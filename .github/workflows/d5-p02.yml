@@ -2,7 +2,7 @@ name: D5-P02 tests
 
 on:
   push:
-    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens, dev/d5-p15-apprentissage-contrastif]
+    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens, dev/d5-p15-apprentissage-contrastif, dev/d5-p16-memoire-persistante]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - "RECHERCHE_D/d5_p03/**"
@@ -18,6 +18,7 @@ on:
       - "RECHERCHE_D/d5_p13/**"
       - "RECHERCHE_D/d5_p14/**"
       - "RECHERCHE_D/d5_p15/**"
+      - "RECHERCHE_D/d5_p16/**"
       - ".github/workflows/d5-p02.yml"
   pull_request:
     branches: [main, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens]
@@ -102,5 +103,9 @@ jobs:
         run: python -m compileall -q RECHERCHE_D/d5_p15
       - name: Executer les tests unitaires D5-P15
         run: python -m unittest discover -s RECHERCHE_D/d5_p15 -p "test_*.py" -v
+      - name: Compiler le module D5-P16
+        run: python -m compileall -q RECHERCHE_D/d5_p16
+      - name: Executer les tests unitaires D5-P16
+        run: python -m unittest discover -s RECHERCHE_D/d5_p16 -p "test_*.py" -v
       - name: Executer le banc DEV de 120 cas
         run: python RECHERCHE_D/d5_p02/banc_dev_d5_p02.py

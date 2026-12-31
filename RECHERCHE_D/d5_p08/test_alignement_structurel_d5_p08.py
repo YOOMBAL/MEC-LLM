@@ -84,10 +84,11 @@ class TestsD5P08(unittest.TestCase):
         t = target(faits=())
         self.assertEqual(self.call(cas_cible=t).statut, "INDETERMINE")
 
-    def test_type_incompatible_ne_devient_pas_candidat(self):
+    def test_declaration_type_cible_contradictoire_refusee(self):
         t = target(types_entites={"pompe-cible": "animal", "eau-cible": "eau"})
         r = self.call(cas_cible=t)
-        self.assertEqual(r.statut, "INDETERMINE")
+        self.assertEqual(r.statut, "REFUS")
+        self.assertTrue(any(x.startswith("type_cible_declare_different") for x in r.raisons))
 
     def test_source_ambigue_refuse_choix_arbitraire(self):
         f = source() + (

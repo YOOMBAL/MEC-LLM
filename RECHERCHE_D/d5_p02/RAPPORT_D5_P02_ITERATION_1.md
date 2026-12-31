@@ -38,6 +38,10 @@ La revision `b2c0028ca41b6fc65d44ad00f4d738c4cb2a0aac` a passe la compilation et
 
 Execution automatisee reussie ; aucune execution locale sous Windows n'a ete effectuee dans cette session.
 
+## Ecart de sequence experimentale
+
+Le protocole initial D5 prevoyait le scellement du banc VAL avant toute execution du prototype. Les tests unitaires et le banc DEV P02 ont ete executes avant qu'un VAL soit constitue. Cet ordre n'a donc pas ete respecte. Les resultats ci-dessus restent des resultats techniques internes de developpement et ne doivent pas etre qualifies d'evaluation independante. Le protocole de construction d'un VAL aveugle est documente dans `PROTOCOLE_VAL_INDEPENDANT_D5.md`.
+
 ## Limites connues
 
 - Les predicats sont des symboles exacts ; aucun traitement du francais libre, des synonymes ou des paraphrases.

@@ -85,8 +85,12 @@ def proposer_transfert_avec_ontologie(
             if valide:
                 chercher(position + 1, essai, indices + [i])
     chercher(0, {}, [])
+    if type_indetermine:
+        return Resultat("INDETERMINE", regle=regle.identifiant,
+                        raisons=["au_moins_un_type_source_inconnu_peut_modifier_l_unification"],
+                        empreinte_regle=empreinte_regle)
     if not solutions:
-        statut = "INDETERMINE" if type_indetermine else "REFUS"
+        statut = "REFUS"
         raison = "type_inconnu_dans_ontologie" if type_indetermine else "premisses_non_etablies_ou_types_incompatibles"
         return Resultat(statut, regle=regle.identifiant,
                         raisons=[raison],

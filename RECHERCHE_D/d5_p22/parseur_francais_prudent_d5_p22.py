@@ -306,9 +306,9 @@ def analyser_phrase_francaise(
     if fin_utile <= 0:
         return ResultatParseP22("INDETERMINE", raisons=("phrase_sans_contenu",))
     jetons = tokeniser(phrase)
-    if len(jetons) < 5:
+    if len(jetons) < 4:
         return ResultatParseP22(
-            "INDETERMINE", raisons=("structure_trop_courte_pour_SVO",)
+            "INDETERMINE", raisons=("structure_trop_courte_pour_SVO_ou_passif",)
         )
 
     if not _est_determinateur(jetons[0].normalise):
@@ -332,9 +332,9 @@ def analyser_phrase_francaise(
         )
 
     iv = indices_verbe[0]
-    if iv < 2 or iv >= len(jetons) - 2:
+    if iv < 2:
         return ResultatParseP22(
-            "INDETERMINE", raisons=("position_du_verbe_incompatible_SVO",)
+            "INDETERMINE", raisons=("position_du_verbe_incompatible_avec_sujet",)
         )
     verbes = lex_verbes[jetons[iv].normalise]
     signatures = {(v.lemme, v.predicat, v.valence) for v in verbes}
@@ -346,6 +346,10 @@ def analyser_phrase_francaise(
     verbe = verbes[0]
     if verbe.valence == "passif_patient_par_agent":
         return _analyser_passif(phrase, offset, jetons, iv, verbe, lex_entites)
+    if iv >= len(jetons) - 2:
+        return ResultatParseP22(
+            "INDETERMINE", raisons=("position_du_verbe_incompatible_SVO",)
+        )
 
     avant = iv - 1 if jetons[iv - 1].normalise in NEGATION_AVANT else iv
     sujet_debut = 1

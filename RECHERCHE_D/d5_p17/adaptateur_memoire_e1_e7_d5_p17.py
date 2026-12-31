@@ -13,10 +13,10 @@ from typing import Sequence
 
 from apprentissage_contrastif_d5_p15 import (
     JugementContrastif, MemoireContrastive, ObservationRelation,
-    ResultatApprentissage, apprendre_et_proposer,
+    ResultatApprentissage,
 )
 from memoire_persistante_d5_p16 import (
-    PaireCandidate, QuestionApprentissage, selectionner_questions_humaines,
+    PaireCandidate, QuestionApprentissage, classer_paire_symetrique,\n    selectionner_questions_humaines,
 )
 
 SCHEMA = "MEC-LLM/D5-P17/JUGEMENT_CONTRASTIF/1"
@@ -262,7 +262,7 @@ def enregistrer_jugement_humain(e1, e7, jugement, statut_e1="validee") -> Enregi
 def proposer_depuis_e1_e7(e1, e7, gauche, droite, seuil=0.62, marge_minimale=0.12):
     """Retourne une hypothèse P15 et les identifiants E1 réellement consultés."""
     snapshot = charger_depuis_e1_e7(e1, e7, seuil, marge_minimale)
-    resultat = apprendre_et_proposer(snapshot.memoire, gauche, droite)
+    resultat = classer_paire_symetrique(snapshot.memoire, gauche, droite)
     return EvaluationP17(
         resultat, tuple(r.entree_e1 for r in snapshot.references),
         snapshot.empreinte_memoire,

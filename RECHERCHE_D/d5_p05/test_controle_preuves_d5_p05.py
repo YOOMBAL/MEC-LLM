@@ -146,11 +146,19 @@ class TestsControlePreuvesD5P05(unittest.TestCase):
         self.assertIn("pieces_preuves_manquantes:etude-cible-01", r.raisons)
 
     def test_identifiant_source_reutilise_avec_natures_differentes_est_refuse(self):
-        reused = (
-            piece("doc-source-01", "regle", "plomberie", "Autre nature"),
-            preuves()[1], preuves()[2],
+        regle_collision = regle()
+        regle_collision = Regle(
+            identifiant=regle_collision.identifiant,
+            variables=regle_collision.variables,
+            premisses=regle_collision.premisses,
+            conclusion=regle_collision.conclusion,
+            domaines_valides=regle_collision.domaines_valides,
+            provenance=("doc-source-01",),
+            preconditions=regle_collision.preconditions,
+            exceptions=regle_collision.exceptions,
+            contre_exemples=regle_collision.contre_exemples,
         )
-        r = self.run_engine(reused)
+        r = self.run_engine(preuves(), regle=regle_collision)
         self.assertEqual(r.statut, "REFUS")
         self.assertTrue(any(x.startswith("identifiant_source_reutilise")
                             for x in r.raisons))

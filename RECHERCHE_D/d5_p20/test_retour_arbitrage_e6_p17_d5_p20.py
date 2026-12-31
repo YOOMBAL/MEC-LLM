@@ -98,11 +98,13 @@ def creer_decision_e6(e6, p19, gauche, droite, dossier, option="EQUIVALENT",
         {
             "description": gauche.extrait_preuve,
             "source": gauche.localisateur,
+            "empreinte": gauche.sha256_extrait,
             "confiance": 1.0,
         },
         {
             "description": droite.extrait_preuve,
             "source": droite.localisateur,
+            "empreinte": droite.sha256_extrait,
             "confiance": 1.0,
         },
     ]

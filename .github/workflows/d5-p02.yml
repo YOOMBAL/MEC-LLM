@@ -2,14 +2,16 @@ name: D5-P02 tests
 
 on:
   push:
-    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231]
+    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract]
     paths:
       - "RECHERCHE_D/d5_p02/**"
+      - "RECHERCHE_D/d5_p03/**"
       - ".github/workflows/d5-p02.yml"
   pull_request:
     branches: [main]
     paths:
       - "RECHERCHE_D/d5_p02/**"
+      - "RECHERCHE_D/d5_p03/**"
       - ".github/workflows/d5-p02.yml"
 
 jobs:
@@ -21,8 +23,10 @@ jobs:
         with:
           python-version: "3.11"
       - name: Compiler les modules D5-P02
-        run: python -m compileall -q RECHERCHE_D/d5_p02
+        run: python -m compileall -q RECHERCHE_D/d5_p02 RECHERCHE_D/d5_p03
       - name: Executer les tests unitaires D5-P02
         run: python -m unittest discover -s RECHERCHE_D/d5_p02 -p "test_*.py" -v
+      - name: Executer les tests unitaires D5-P03
+        run: python -m unittest discover -s RECHERCHE_D/d5_p03 -p "test_*.py" -v
       - name: Executer le banc DEV de 120 cas
         run: python RECHERCHE_D/d5_p02/banc_dev_d5_p02.py

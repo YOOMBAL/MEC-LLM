@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """MEC-LLM D5-P02 — transfert structurel prudent, sans promotion de faits.
 
-Ce module est autonome et experimental. Il ne lit pas le langage naturel,
+Prototype experimental autonome. Il ne comprend pas le langage naturel,
 ne valide pas la verite des faits et ne modifie aucune memoire e1.
 """
 from __future__ import annotations
@@ -96,24 +96,48 @@ def _types_variables(regle: Regle) -> dict[str, str]:
     return {v.nom: v.type for v in regle.variables}
 
 
-def _correspondance(atome: Atome, fait: Fait, types: Mapping[str, str],
-                    liaison: dict[str, str]) -> bool:
+def _lier(atome: Atome, fait: Fait, types: Mapping[str, str],
+          liaison: Mapping[str, str]) -> dict[str, str] | None:
+    """Unifie un atome et un fait sans modifier la liaison reçue."""
     if atome.predicat != fait.atome.predicat:
-        return False
+        return None
     if len(atome.arguments) != len(fait.atome.arguments):
-        return False
+        return None
     if not fait.source.strip() or fait.statut not in {"hypothese", "validee"}:
-        return False
+        return None
     essai = dict(liaison)
     for variable, entite in zip(atome.arguments, fait.atome.arguments):
         if not entite or fait.types_arguments.get(entite) != types[variable]:
-            return False
+            return None
         if variable in essai and essai[variable] != entite:
-            return False
+            return None
         essai[variable] = entite
-    liaison.clear()
-    liaison.update(essai)
-    return True
+    return essai
+
+
+def _resoudre_premisses(
+    premisses: Sequence[Atome],
+    faits: Sequence[Fait],
+    types: Mapping[str, str],
+    domaine: str,
+) -> tuple[dict[str, str], tuple[int, ...]] | None:
+    """Recherche exhaustive avec retour-arriere et faits distincts."""
+    def chercher(position: int, liaison: dict[str, str],
+                 utilises: tuple[int, ...]):
+        if position == len(premisses):
+            return liaison, utilises
+        atome = premisses[position]
+        for index, fait in enumerate(faits):
+            if index in utilises or fait.domaine != domaine:
+                continue
+            suivante = _lier(atome, fait, types, liaison)
+            if suivante is None:
+                continue
+            resultat = chercher(position + 1, suivante, utilises + (index,))
+            if resultat is not None:
+                return resultat
+        return None
+    return chercher(0, {}, ())
 
 
 def proposer_transfert(
@@ -138,36 +162,23 @@ def proposer_transfert(
         return Resultat("REFUS", regle=regle.identifiant, raisons=refus,
                         empreinte_regle=empreinte_regle)
 
-    types = _types_variables(regle)
-    liaison: dict[str, str] = {}
-    utilises: list[Fait] = []
-    indices: set[int] = set()
-    for premisse in regle.premisses:
-        trouve = False
-        for i, fait in enumerate(faits):
-            if i in indices or fait.domaine != domaine_cible:
-                continue
-            essai = dict(liaison)
-            if _correspondance(premisse, fait, types, essai):
-                liaison = essai
-                indices.add(i)
-                utilises.append(fait)
-                trouve = True
-                break
-        if not trouve:
-            return Resultat(
-                "REFUS", regle=regle.identifiant,
-                raisons=["premisse_absente_type_domaine_ou_statut_incompatible"],
-                empreinte_regle=empreinte_regle,
-            )
+    solution = _resoudre_premisses(
+        regle.premisses, faits, _types_variables(regle), domaine_cible
+    )
+    if solution is None:
+        return Resultat(
+            "REFUS", regle=regle.identifiant,
+            raisons=["aucune_unification_complete_des_premisses"],
+            empreinte_regle=empreinte_regle,
+        )
+    liaison, indices = solution
+    utilises = [faits[i] for i in indices]
 
-    # Un contre-exemple est un motif exact et typé. Sa présence bloque le transfert.
     for motif in regle.contre_exemples:
         for fait in faits:
-            essai = dict(liaison)
-            if fait.domaine == domaine_cible and _correspondance(
-                motif, fait, types, essai
-            ):
+            if fait.domaine != domaine_cible:
+                continue
+            if _lier(motif, fait, _types_variables(regle), liaison) is not None:
                 return Resultat(
                     "REFUS", regle=regle.identifiant,
                     correspondance=liaison,

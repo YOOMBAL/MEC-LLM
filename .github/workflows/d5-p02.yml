@@ -24,3 +24,5 @@ jobs:
         run: python -m compileall -q RECHERCHE_D/d5_p02
       - name: Executer les tests unitaires D5-P02
         run: python -m unittest discover -s RECHERCHE_D/d5_p02 -p "test_*.py" -v
+      - name: Executer le banc DEV de 120 cas
+        run: python RECHERCHE_D/d5_p02/banc_dev_d5_p02.py

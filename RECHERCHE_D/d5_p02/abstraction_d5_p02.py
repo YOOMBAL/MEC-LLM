@@ -72,6 +72,12 @@ class Regle:
             for argument in atome.arguments:
                 if argument not in types:
                     raise ErreurContrat(f"variable_non_declaree:{argument}")
+        variables_premisses = {
+            argument for atome in self.premisses for argument in atome.arguments
+        }
+        variables_conclusion = set(self.conclusion.arguments)
+        if not variables_conclusion.issubset(variables_premisses):
+            raise ErreurContrat("conclusion_variable_non_liee_par_premisses")
 
 
 @dataclass
@@ -140,6 +146,26 @@ def _resoudre_premisses(
     return chercher(0, {}, ())
 
 
+def _contre_exemple_compatible(
+    motif: Atome, fait: Fait, liaison: Mapping[str, str]
+) -> bool:
+    """Détecte une contradiction structurelle même si sa métadonnée est invalide.
+
+    Un contre-exemple ne doit pas être écarté simplement parce que sa source
+    ou son statut est incomplet : ces métadonnées déterminent sa traçabilité,
+    pas l'existence possible d'un signal contradictoire.
+    Les variables non liées sont traitées comme des jokers conservateurs.
+    """
+    if motif.predicat != fait.atome.predicat:
+        return False
+    if len(motif.arguments) != len(fait.atome.arguments):
+        return False
+    for variable, entite in zip(motif.arguments, fait.atome.arguments):
+        if variable in liaison and liaison[variable] != entite:
+            return False
+    return True
+
+
 def proposer_transfert(
     regle: Regle,
     faits: Sequence[Fait],
@@ -178,7 +204,7 @@ def proposer_transfert(
         for fait in faits:
             if fait.domaine != domaine_cible:
                 continue
-            if _lier(motif, fait, _types_variables(regle), liaison) is not None:
+            if _contre_exemple_compatible(motif, fait, liaison):
                 return Resultat(
                     "REFUS", regle=regle.identifiant,
                     correspondance=liaison,

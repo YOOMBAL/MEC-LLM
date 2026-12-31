@@ -114,5 +114,7 @@ jobs:
         run: python -m compileall -q RECHERCHE_D/d5_p17
       - name: Executer les tests unitaires D5-P17
         run: python -m unittest discover -s RECHERCHE_D/d5_p17 -p "test_*.py" -v
+      - name: Exécuter le démonstrateur de reprise P17
+        run: python RECHERCHE_D/d5_p17/demo_apprentissage_e1_e7_d5_p17.py
       - name: Executer le banc DEV de 120 cas
         run: python RECHERCHE_D/d5_p02/banc_dev_d5_p02.py

@@ -1,4 +1,10 @@
 import unittest
+from pathlib import Path
+import sys
+
+_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_ROOT / "d5_p02"))
+sys.path.insert(0, str(_ROOT / "d5_p03"))
 
 from abstraction_d5_p02 import Atome, Fait, Regle, Variable
 from transfert_interdomaines_d5_p03 import CasCible, CorrespondanceRole

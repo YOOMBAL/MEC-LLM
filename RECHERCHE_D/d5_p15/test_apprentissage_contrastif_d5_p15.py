@@ -103,10 +103,9 @@ class TestsD5P15(unittest.TestCase):
             self.memoire.ajouter_jugement(jugement("J2", changed, self.b, "EQUIVALENT"))
 
     def test_jugement_sans_decideur_refuse(self):
-        bad = JugementContrastif("JX", self.a, self.b, "EQUIVALENT", "",
-             "motif", "ref")
         with self.assertRaises(ErreurMemoire):
-            self.memoire.ajouter_jugement(bad)
+            JugementContrastif("JX", self.a, self.b, "EQUIVALENT", "",
+                 "motif", "ref")
 
     def test_memoire_vide_s_abstient(self):
         self.assertEqual(apprendre_et_proposer(MemoireContrastive(), self.a, self.b).statut,

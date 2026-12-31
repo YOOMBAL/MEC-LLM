@@ -1,4 +1,8 @@
 import unittest
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "d5_p02"))
 
 from abstraction_d5_p02 import Atome, Fait, Regle, Variable
 from transfert_interdomaines_d5_p03 import (

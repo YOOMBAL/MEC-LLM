@@ -28,9 +28,13 @@ Le module contient 23 methodes de test unitaires, dont :
 - contre-exemples et correspondances alternatives ;
 - balayage systematique de 120 combinaisons domaine/type/statut.
 
+## Banc DEV de 120 cas
+
+Un banc structurel DEV distinct est fourni par `banc_dev_d5_p02.py` : 20 correspondances exactes, 20 refus de domaine, 20 incompatibilites de type, 15 preconditions absentes, 15 exceptions actives, 10 contre-exemples, 10 statuts non admissibles et 10 predicats differents. Ce banc est explicitement qualifie DEV et non independant. Il ne contient pas encore de VAL scelle.
+
 ## Resultats automatises
 
-La revision `b2c0028ca41b6fc65d44ad00f4d738c4cb2a0aac` a passe la compilation et les tests dans GitHub Actions (Python 3.11), y compris le balayage de 120 combinaisons domaine/type/statut. La revision documentaire courante `12b41cbc3b042a12cb44a23f01f18cc36dcf01da` a egalement passe la CI.
+La revision `b2c0028ca41b6fc65d44ad00f4d738c4cb2a0aac` a passe la compilation et les tests dans GitHub Actions (Python 3.11), y compris le balayage de 120 combinaisons domaine/type/statut. La revision `3b1f8b57649f359336b2a90be70ae6f092441161` a egalement passe la compilation, les 23 methodes de tests unitaires et l'execution du banc DEV distinct de 120 cas.
 
 Execution automatisee reussie ; aucune execution locale sous Windows n'a ete effectuee dans cette session.
 
@@ -45,6 +49,6 @@ Execution automatisee reussie ; aucune execution locale sous Windows n'a ete eff
 
 ## Decision provisoire
 
-**P02-ITERATION-1 : tests unitaires et balayage structurel de 120 cas reussis sous CI ; aucune validation cognitive ou linguistique.**
+**P02-ITERATION-1 : 23 tests unitaires, un balayage de 120 combinaisons et un banc DEV de 120 cas reussis sous CI ; aucune validation cognitive ou linguistique, aucun banc VAL independant.**
 
 Poursuivre seulement apres CI verte de la revision courante. Ensuite, construire un banc DEV plus riche, puis un banc VAL separe, scelle avant toute evaluation. Ne pas fusionner dans `main` avant revue des diffs et verification locale.

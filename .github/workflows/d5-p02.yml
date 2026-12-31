@@ -2,7 +2,7 @@ name: D5-P02 tests
 
 on:
   push:
-    branches: [dev/d5-p02]
+    branches: [dev/d5-p02, dev/d5-p02-clean]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - ".github/workflows/d5-p02.yml"

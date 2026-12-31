@@ -83,7 +83,7 @@ def proposer_transfert_avec_preuves(
     )
     if solution is None:
         return _refus(regle, ["premisses_non_etablies_dans_exemple_source"])
-    _, indices = solution
+    liaison_source, indices = solution
     faits_utilises = [faits_source[i] for i in indices]
 
     par_id: dict[str, PiecePreuve] = {}
@@ -96,17 +96,42 @@ def proposer_transfert_avec_preuves(
         return _refus(regle, ["piece_preuve_dupliquee:" + ",".join(sorted(doublons))])
 
     requis: dict[str, tuple[str, str]] = {}
+    collisions_sources: set[str] = set()
+
+    def ajouter_requis(identifiant: str, nature: str, domaine: str) -> None:
+        attendu = (nature, domaine)
+        if identifiant in requis and requis[identifiant] != attendu:
+            collisions_sources.add(identifiant)
+        else:
+            requis[identifiant] = attendu
+
     for identifiant in regle.provenance:
-        requis[identifiant] = ("regle", domaine_source)
+        ajouter_requis(identifiant, "regle", domaine_source)
     for fait in faits_utilises:
         if fait.source:
-            requis[fait.source] = ("fait", fait.domaine)
+            ajouter_requis(fait.source, "fait", fait.domaine)
         else:
             return Resultat(
                 "INDETERMINE", regle=regle.identifiant,
                 raisons=["source_fait_utilise_absente"],
                 empreinte_regle=empreinte(regle),
             )
+    entites_source_utilisees = set(liaison_source.values())
+    for mapping in correspondances:
+        if mapping.entite_source in entites_source_utilisees:
+            if not mapping.source_justification.strip():
+                return Resultat(
+                    "INDETERMINE", regle=regle.identifiant,
+                    raisons=["source_justification_correspondance_absente:"
+                             + mapping.entite_source],
+                    empreinte_regle=empreinte(regle),
+                )
+            ajouter_requis(mapping.source_justification, "correspondance",
+                           cas_cible.domaine)
+
+    if collisions_sources:
+        return _refus(regle, ["identifiant_source_reutilise_avec_natures_ou_domaines_differents:"
+                              + ",".join(sorted(collisions_sources))])
 
     manquantes = sorted(set(requis) - set(par_id))
     if manquantes:

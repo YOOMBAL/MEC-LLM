@@ -186,6 +186,39 @@ class TestsD5P02(unittest.TestCase):
             )
             self.assertEqual(r.statut, "REFUS")
 
+    def test_120_case_domain_type_status_sweep(self):
+        domains = ("irrigation", "agriculture", "pisciculture",
+                   "sanitation", "unknown-domain")
+        type_pairs = (
+            ("installation", "fluide"),
+            ("animal", "fluide"),
+            ("installation", "solide"),
+            ("animal", "solide"),
+            ("installation", "installation"),
+            ("fluide", "installation"),
+        )
+        statuses = ("hypothese", "validee", "refusee", "inconnu")
+        total = 0
+        for domain in domains:
+            for tx, ty in type_pairs:
+                for status in statuses:
+                    fact = fait(tx=tx, ty=ty, statut=status, domaine=domain)
+                    result = proposer_transfert(
+                        regle(), [fact], "irrigation", ["vanne_ouverte"]
+                    )
+                    expected_candidate = (
+                        domain == "irrigation"
+                        and (tx, ty) == ("installation", "fluide")
+                        and status in ("hypothese", "validee")
+                    )
+                    if expected_candidate:
+                        self.assertEqual(result.statut, "CANDIDAT_A_VERIFIER")
+                        self.assertEqual(result.statut_epistemique, "hypothese")
+                    else:
+                        self.assertEqual(result.statut, "REFUS")
+                    total += 1
+        self.assertEqual(total, 120)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

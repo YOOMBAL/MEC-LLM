@@ -8,7 +8,7 @@ on:
       - "RECHERCHE_D/d5_p03/**"
       - ".github/workflows/d5-p02.yml"
   pull_request:
-    branches: [main]
+    branches: [main, dev/d5-p02-clean]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - "RECHERCHE_D/d5_p03/**"

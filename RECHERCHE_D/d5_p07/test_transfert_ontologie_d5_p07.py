@@ -90,7 +90,7 @@ class TestsD5P07(unittest.TestCase):
     def test_type_inconnu_indetermine(self):
         f = facts(types_arguments={"pompe-source": "type_inconnu", "eau-source": "eau"})
         r = self.call(faits_source=f)
-        self.assertEqual(r.statut, "REFUS" if "premisses_non_etablies_ou_types_incompatibles" in r.raisons else "INDETERMINE")
+        self.assertEqual(r.statut, "INDETERMINE")
 
     def test_type_mapping_doit_correspondre_aux_types_concrets(self):
         bad = mappings(items=(

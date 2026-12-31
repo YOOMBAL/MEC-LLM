@@ -92,7 +92,7 @@ class TestsD5P09(unittest.TestCase):
             Fait(Atome("LIE", ("pompe-t", "capteur-t")),
                  {"pompe-t": "pompe", "capteur-t": "capteur"}, "t5", "irrigation", "validee"),
         )
-        r = self.call(faits_source=fs, cas_cible=target(faits=ft))
+        r = self.call(faits_source=fs, cas_cible=target(faits=ft), seuil_minimal=0.75)
         self.assertNotEqual(r.statut, "CANDIDAT_A_VERIFIER")
 
     def test_egalite_de_voisinages_ambigue(self):
@@ -111,6 +111,14 @@ class TestsD5P09(unittest.TestCase):
                       "capteur-t2": "capteur", "pression-t2": "pression"})
         r = self.call(cas_cible=target(faits=target().faits + extra, types_entites=types))
         self.assertEqual(r.statut, "AMBIGUE")
+
+    def test_relation_inversee_ne_produit_pas_de_transfert(self):
+        base = target().faits
+        reversed_fact = Fait(Atome("ALIMENTE", ("eau-t", "pompe-t")),
+                             {"pompe-t": "pompe", "eau-t": "eau"},
+                             "t-inverse", "irrigation", "validee")
+        r = self.call(cas_cible=target(faits=(reversed_fact,) + base[1:]), seuil_minimal=0.75)
+        self.assertNotEqual(r.statut, "CANDIDAT_A_VERIFIER")
 
     def test_types_cible_incoherents_refuses(self):
         t = target(types_entites={"pompe-t": "animal", "eau-t": "eau",

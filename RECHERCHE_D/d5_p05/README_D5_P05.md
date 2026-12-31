@@ -3,9 +3,9 @@
 Statut : prototype expérimental ; aucune validation indépendante.
 
 P05 vérifie :
-- présence de pièces pour les sources de règle et les faits utilisés ;
+- présence de pièces pour les sources de règle, les faits utilisés et les justifications des correspondances de rôles ;
 - unicité des identifiants ;
-- nature et domaine déclarés ;
+- nature et domaine déclarés (source de règle, fait source ou correspondance cible) ;
 - présence d'un extrait et d'un localisateur ;
 - concordance de l'empreinte SHA-256 recalculée sur l'extrait UTF-8.
 

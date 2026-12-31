@@ -10,7 +10,15 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import hashlib
+from pathlib import Path
+import sys
 from typing import Mapping, Sequence
+
+_ROOT = Path(__file__).resolve().parents[1]
+for _dossier in ("d5_p15", "d5_p22"):
+    _chemin = str(_ROOT / _dossier)
+    if _chemin not in sys.path:
+        sys.path.insert(0, _chemin)
 
 from apprentissage_contrastif_d5_p15 import ObservationRelation
 from parseur_francais_prudent_d5_p22 import (

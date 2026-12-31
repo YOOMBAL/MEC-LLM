@@ -165,7 +165,7 @@ class TestsD5P20(unittest.TestCase):
                     e1, e6, e7, did, p19.orchestration_p18.proposition_e6_id,
                     p19, a, b
                 )
-        self.assertEqual(e1.nb(), 1)
+        self.assertEqual(e1.nb(), 2)  # proposition P18 + décision provisoire E6
 
     def test_decision_sans_lien_vers_proposition_refusee(self):
         e1, e2, e6, e7, c12, s, a, b, anchor, p19 = environnement()

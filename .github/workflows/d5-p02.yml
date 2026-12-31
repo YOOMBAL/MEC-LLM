@@ -1,0 +1,100 @@
+name: D5-P02 tests
+
+on:
+  push:
+    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens]
+    paths:
+      - "RECHERCHE_D/d5_p02/**"
+      - "RECHERCHE_D/d5_p03/**"
+      - "RECHERCHE_D/d5_p04/**"
+      - "RECHERCHE_D/d5_p05/**"
+      - "RECHERCHE_D/d5_p06/**"
+      - "RECHERCHE_D/d5_p07/**"
+      - "RECHERCHE_D/d5_p08/**"
+      - "RECHERCHE_D/d5_p09/**"
+      - "RECHERCHE_D/d5_p10/**"
+      - "RECHERCHE_D/d5_p11/**"
+      - "RECHERCHE_D/d5_p12/**"
+      - "RECHERCHE_D/d5_p13/**"
+      - "RECHERCHE_D/d5_p14/**"
+      - ".github/workflows/d5-p02.yml"
+  pull_request:
+    branches: [main, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens]
+    paths:
+      - "RECHERCHE_D/d5_p02/**"
+      - "RECHERCHE_D/d5_p03/**"
+      - "RECHERCHE_D/d5_p04/**"
+      - "RECHERCHE_D/d5_p05/**"
+      - "RECHERCHE_D/d5_p06/**"
+      - "RECHERCHE_D/d5_p07/**"
+      - "RECHERCHE_D/d5_p08/**"
+      - "RECHERCHE_D/d5_p09/**"
+      - "RECHERCHE_D/d5_p10/**"
+      - "RECHERCHE_D/d5_p11/**"
+      - "RECHERCHE_D/d5_p12/**"
+      - "RECHERCHE_D/d5_p13/**"
+      - "RECHERCHE_D/d5_p14/**"
+      - ".github/workflows/d5-p02.yml"
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compiler les modules D5-P02
+        run: python -m compileall -q RECHERCHE_D/d5_p02 RECHERCHE_D/d5_p03
+      - name: Executer les tests unitaires D5-P02
+        run: python -m unittest discover -s RECHERCHE_D/d5_p02 -p "test_*.py" -v
+      - name: Executer les tests unitaires D5-P03
+        run: python -m unittest discover -s RECHERCHE_D/d5_p03 -p "test_*.py" -v
+      - name: Compiler le module D5-P04
+        run: python -m compileall -q RECHERCHE_D/d5_p04
+      - name: Executer les tests unitaires D5-P04
+        run: python -m unittest discover -s RECHERCHE_D/d5_p04 -p "test_*.py" -v
+      - name: Compiler le module D5-P05
+        run: python -m compileall -q RECHERCHE_D/d5_p05
+      - name: Executer les tests unitaires D5-P05
+        run: python -m unittest discover -s RECHERCHE_D/d5_p05 -p "test_*.py" -v
+      - name: Compiler le module D5-P06
+        run: python -m compileall -q RECHERCHE_D/d5_p06
+      - name: Executer les tests unitaires D5-P06
+        run: python -m unittest discover -s RECHERCHE_D/d5_p06 -p "test_*.py" -v
+      - name: Compiler le module D5-P07
+        run: python -m compileall -q RECHERCHE_D/d5_p07
+      - name: Executer les tests unitaires D5-P07
+        run: python -m unittest discover -s RECHERCHE_D/d5_p07 -p "test_*.py" -v
+      - name: Compiler le module D5-P08
+        run: python -m compileall -q RECHERCHE_D/d5_p08
+      - name: Executer les tests unitaires D5-P08
+        run: python -m unittest discover -s RECHERCHE_D/d5_p08 -p "test_*.py" -v
+      - name: Compiler le module D5-P09
+        run: python -m compileall -q RECHERCHE_D/d5_p09
+      - name: Executer les tests unitaires D5-P09
+        run: python -m unittest discover -s RECHERCHE_D/d5_p09 -p "test_*.py" -v
+      - name: Compiler le module D5-P10
+        run: python -m compileall -q RECHERCHE_D/d5_p10
+      - name: Executer les tests unitaires D5-P10
+        run: python -m unittest discover -s RECHERCHE_D/d5_p10 -p "test_*.py" -v
+      - name: Compiler le module D5-P11
+        run: python -m compileall -q RECHERCHE_D/d5_p11
+      - name: Executer les tests unitaires D5-P11
+        run: python -m unittest discover -s RECHERCHE_D/d5_p11 -p "test_*.py" -v
+      - name: Compiler le module D5-P12
+        run: python -m compileall -q RECHERCHE_D/d5_p12
+      - name: Exécuter le banc contrastif D5-P12
+        run: python RECHERCHE_D/d5_p12/evaluer_banc_d5_p12.py
+      - name: Executer les tests unitaires D5-P12
+        run: python -m unittest discover -s RECHERCHE_D/d5_p12 -p "test_*.py" -v
+      - name: Compiler le module D5-P13
+        run: python -m compileall -q RECHERCHE_D/d5_p13
+      - name: Executer les tests unitaires D5-P13
+        run: python -m unittest discover -s RECHERCHE_D/d5_p13 -p "test_*.py" -v
+      - name: Compiler le module D5-P14
+        run: python -m compileall -q RECHERCHE_D/d5_p14
+      - name: Executer les tests unitaires D5-P14
+        run: python -m unittest discover -s RECHERCHE_D/d5_p14 -p "test_*.py" -v
+      - name: Executer le banc DEV de 120 cas
+        run: python RECHERCHE_D/d5_p02/banc_dev_d5_p02.py

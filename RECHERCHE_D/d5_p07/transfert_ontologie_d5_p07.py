@@ -51,11 +51,13 @@ def proposer_transfert_avec_ontologie(
 
     # Unification prudente des prémisses avec sous-types, sans réutiliser un fait.
     solutions = []
+    type_indetermine = False
     def chercher(position, liaison, indices):
         if position == len(regle.premisses):
             solutions.append((dict(liaison), tuple(indices)))
             return
         atome = regle.premisses[position]
+        nonlocal type_indetermine
         for i, fait in enumerate(faits_source):
             if i in indices or fait.domaine != domaine_source:
                 continue
@@ -70,7 +72,9 @@ def proposer_transfert_avec_ontologie(
                 attendu = types_roles[variable]
                 compat = ontologie.verifier_instance(concret or "", attendu)
                 if compat == "INDETERMINE":
-                    return
+                    type_indetermine = True
+                    valide = False
+                    break
                 if compat != "COMPATIBLE" or not entite:
                     valide = False
                     break
@@ -82,8 +86,10 @@ def proposer_transfert_avec_ontologie(
                 chercher(position + 1, essai, indices + [i])
     chercher(0, {}, [])
     if not solutions:
-        return Resultat("REFUS", regle=regle.identifiant,
-                        raisons=["premisses_non_etablies_ou_types_incompatibles"],
+        statut = "INDETERMINE" if type_indetermine else "REFUS"
+        raison = "type_inconnu_dans_ontologie" if type_indetermine else "premisses_non_etablies_ou_types_incompatibles"
+        return Resultat(statut, regle=regle.identifiant,
+                        raisons=[raison],
                         empreinte_regle=empreinte_regle)
     if len(solutions) > 1:
         return Resultat("AMBIGUE", regle=regle.identifiant,

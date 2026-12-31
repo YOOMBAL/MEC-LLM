@@ -137,6 +137,12 @@ def proposer_transfert_avec_ontologie(
             return Resultat("REFUS", regle=regle.identifiant,
                             raisons=["type_mapping_non_conforme_aux_entites:" + variable],
                             empreinte_regle=empreinte_regle)
+        # Une collision de cible est d'abord classée AMBIGUE, même si
+        # les rôles concernés ont ensuite des contraintes de type incompatibles.
+        if c.entite_cible in cibles_vues and cibles_vues[c.entite_cible] != entite_source:
+            return Resultat("AMBIGUE", regle=regle.identifiant,
+                            raisons=["collision_roles_vers_meme_cible:" + c.entite_cible],
+                            empreinte_regle=empreinte_regle)
         source_ok = ontologie.verifier_instance(type_reel_source, role)
         cible_ok = ontologie.verifier_instance(type_reel_cible, role)
         if "INDETERMINE" in (source_ok, cible_ok):
@@ -150,10 +156,6 @@ def proposer_transfert_avec_ontologie(
         if not c.justification.strip() or not c.source_justification.strip():
             return Resultat("INDETERMINE", regle=regle.identifiant,
                             raisons=["justification_mapping_absente:" + variable],
-                            empreinte_regle=empreinte_regle)
-        if c.entite_cible in cibles_vues and cibles_vues[c.entite_cible] != entite_source:
-            return Resultat("AMBIGUE", regle=regle.identifiant,
-                            raisons=["collision_roles_vers_meme_cible:" + c.entite_cible],
                             empreinte_regle=empreinte_regle)
         cibles_vues[c.entite_cible] = entite_source
         types_cibles_normalises[c.entite_cible] = role

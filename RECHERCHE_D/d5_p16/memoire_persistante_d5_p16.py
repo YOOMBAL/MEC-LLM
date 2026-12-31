@@ -12,7 +12,13 @@ import hashlib
 import json
 import os
 from pathlib import Path
-from typing import Iterable, Sequence
+import sys
+from typing import Sequence
+
+_ROOT = Path(__file__).resolve().parents[1]
+_P15 = str(_ROOT / "d5_p15")
+if _P15 not in sys.path:
+    sys.path.insert(0, _P15)
 
 from apprentissage_contrastif_d5_p15 import (
     DECISIONS,

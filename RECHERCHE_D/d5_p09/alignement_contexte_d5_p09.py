@@ -172,5 +172,5 @@ def proposer_transfert_contexte(
          "predicats_non_compares",
          "similarite_non_probabiliste",
          "plusieurs_faits_exiges_par_entite",
-         "equivalence_semantique_non_demon treee".replace(" ", "")),
+         "equivalence_semantique_non_demontree"),
     )

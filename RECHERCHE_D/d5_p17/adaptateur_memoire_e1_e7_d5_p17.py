@@ -42,6 +42,10 @@ class SnapshotP17:
     empreinte_memoire: str
     empreinte_references: str
 
+    @property
+    def nombre_jugements_utilisables(self) -> int:
+        return len(self.memoire.jugements)
+
 
 @dataclass(frozen=True)
 class EnregistrementP17:

@@ -19,18 +19,19 @@ La revue du code a révélé un défaut prudentiel dans le traitement des contre
 
 ## Régressions ajoutées
 
-Deux tests supplémentaires :
+Trois tests supplémentaires :
 1. Un contre-exemple structurellement correspondant, mais avec statut refusé, bloque le candidat.
 2. Un contre-exemple structurellement correspondant, mais sans source, bloque le candidat.
+3. Une règle dont la conclusion utilise une variable absente des prémisses est rejetée dès la construction, au lieu de provoquer une erreur tardive.
 
-Le nombre de méthodes de test passe de 23 à 25.
+Le nombre de méthodes de test passe de 23 à 26.
 
 ## Résultat CI
 
-Workflow : [D5-P02 tests — run 53043731481](https://github.com/YOOMBAL/MEC-LLM/actions/runs/53043731481)
+Workflow : [D5-P02 tests — run 53043822779](https://github.com/YOOMBAL/MEC-LLM/actions/runs/53043822779)
 
 - Compilation Python 3.11 : réussite.
-- 25 méthodes de tests unitaires : réussite.
+- 26 méthodes de tests unitaires : réussite.
 - Banc DEV de 120 cas : réussite.
 - Conclusion GitHub Actions : `success`.
 

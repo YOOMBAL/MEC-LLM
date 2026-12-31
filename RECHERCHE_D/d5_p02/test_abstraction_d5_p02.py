@@ -90,6 +90,20 @@ class TestsD5P02(unittest.TestCase):
                                "irrigation", ["vanne_ouverte"])
         self.assertEqual(r.statut, "REFUS")
 
+    def test_backtracking_finds_later_consistent_match(self):
+        rule = regle(premisses=(
+            Atome("CONTIENT", ("x", "y")),
+            Atome("ALIMENTE", ("x", "y")),
+        ), contre_exemples=())
+        facts = [
+            fait(x="cuve-1", statut="validee"),
+            fait(x="cuve-2", statut="validee"),
+            fait(pred="ALIMENTE", x="cuve-2", statut="validee"),
+        ]
+        r = proposer_transfert(rule, facts, "irrigation", ["vanne_ouverte"])
+        self.assertEqual(r.statut, "CANDIDAT_A_VERIFIER")
+        self.assertEqual(r.correspondance["x"], "cuve-2")
+
     def test_missing_source_rejected(self):
         r = proposer_transfert(regle(), [fait(source="")],
                                "irrigation", ["vanne_ouverte"])

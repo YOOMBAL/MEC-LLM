@@ -81,40 +81,42 @@ class TestsControlePreuvesD5P05(unittest.TestCase):
     def test_piece_manquante_produit_indetermine(self):
         r = self.run_engine((preuves()[0],))
         self.assertEqual(r.statut, "INDETERMINE")
-        self.assertIn("pieces_preuves_manquantes:doc-source-01", r.raisons)
+        self.assertEqual(r.raisons, [
+            "pieces_preuves_manquantes:doc-source-01,etude-cible-01"
+        ])
 
     def test_extrait_modifie_apres_hash_est_refuse(self):
         bad = (preuves()[0], PiecePreuve("doc-source-01", "fait", "plomberie",
                                          "Texte falsifié", preuves()[1].sha256_declare,
-                                         "p. 4"))
+                                         "p. 4"), preuves()[2])
         r = self.run_engine(bad)
         self.assertEqual(r.statut, "REFUS")
         self.assertIn("empreinte_sha256_incorrecte:doc-source-01", r.raisons)
 
     def test_hash_mal_forme_est_refuse(self):
         bad = (PiecePreuve("regle-source-01", "regle", "plomberie", "Texte", "xyz", "p. 1"),
-               preuves()[1])
+               preuves()[1], preuves()[2])
         r = self.run_engine(bad)
         self.assertEqual(r.statut, "REFUS")
         self.assertIn("format_sha256_invalide:regle-source-01", r.raisons)
 
     def test_localisateur_absent_est_refuse(self):
         bad = (PiecePreuve("regle-source-01", "regle", "plomberie", "Texte",
-                           sha256_extrait("Texte"), ""), preuves()[1])
+                           sha256_extrait("Texte"), ""), preuves()[1], preuves()[2])
         r = self.run_engine(bad)
         self.assertEqual(r.statut, "REFUS")
         self.assertIn("localisateur_absent:regle-source-01", r.raisons)
 
     def test_domaine_incompatible_est_refuse(self):
         bad = (preuves()[0], piece("doc-source-01", "fait", "transport",
-                                   "La cuve contient de l'eau."))
+                                   "La cuve contient de l'eau."), preuves()[2])
         r = self.run_engine(bad)
         self.assertEqual(r.statut, "REFUS")
         self.assertIn("domaine_piece_incompatible:doc-source-01", r.raisons)
 
     def test_nature_incompatible_est_refusee(self):
         bad = (piece("regle-source-01", "fait", "plomberie", "La règle."),
-               preuves()[1])
+               preuves()[1], preuves()[2])
         r = self.run_engine(bad)
         self.assertEqual(r.statut, "REFUS")
         self.assertIn("nature_piece_incompatible:regle-source-01", r.raisons)

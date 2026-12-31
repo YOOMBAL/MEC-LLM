@@ -31,6 +31,8 @@ class CorrespondancePredicat:
     justification: str
     extrait_source: str
     localisateur_source: str
+    extrait_cible: str = ""
+    localisateur_cible: str = ""
 
 
 @dataclass(frozen=True)
@@ -66,7 +68,8 @@ def _verifier_contrat_relations(
         if not contrat.predicat_cible.strip():
             return "REFUS", ("predicat_cible_vide:" + premisse.predicat,)
         if (not contrat.justification.strip() or not contrat.extrait_source.strip()
-                or not contrat.localisateur_source.strip()):
+                or not contrat.localisateur_source.strip() or not contrat.extrait_cible.strip()
+                or not contrat.localisateur_cible.strip()):
             return "INDETERMINE", ("preuve_semantique_incomplete:" + premisse.predicat,)
 
         attendus = [None] * arite

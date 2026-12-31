@@ -55,6 +55,8 @@ def preuves():
     return (
         piece("regle-source-01", "regle", "plomberie", "La règle décrit le transfert."),
         piece("doc-source-01", "fait", "plomberie", "La cuve contient de l'eau."),
+        piece("etude-cible-01", "correspondance", "irrigation",
+              "L'étude associe la pompe et l'eau."),
     )
 
 
@@ -126,6 +128,32 @@ class TestsControlePreuvesD5P05(unittest.TestCase):
         r = self.run_engine(faits_source=(fait(source=""),))
         self.assertEqual(r.statut, "INDETERMINE")
         self.assertIn("source_fait_utilise_absente", r.raisons)
+
+    def test_source_de_correspondance_absente_est_indeterminee(self):
+        bad = (
+            mappings()[0],
+            CorrespondanceRole("eau-source", "eau-cible", "fluide", "fluide",
+                               "rôle du fluide", ""),
+        )
+        r = self.run_engine(correspondances=bad)
+        self.assertEqual(r.statut, "INDETERMINE")
+        self.assertIn("source_justification_correspondance_absente:eau-source",
+                      r.raisons)
+
+    def test_piece_de_correspondance_manquante_est_indeterminee(self):
+        r = self.run_engine(tuple(preuves()[:2]))
+        self.assertEqual(r.statut, "INDETERMINE")
+        self.assertIn("pieces_preuves_manquantes:etude-cible-01", r.raisons)
+
+    def test_identifiant_source_reutilise_avec_natures_differentes_est_refuse(self):
+        reused = (
+            piece("doc-source-01", "regle", "plomberie", "Autre nature"),
+            preuves()[1], preuves()[2],
+        )
+        r = self.run_engine(reused)
+        self.assertEqual(r.statut, "REFUS")
+        self.assertTrue(any(x.startswith("identifiant_source_reutilise")
+                            for x in r.raisons))
 
 
 if __name__ == "__main__":

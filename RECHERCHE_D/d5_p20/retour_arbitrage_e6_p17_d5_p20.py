@@ -54,6 +54,7 @@ def _verifier_observation_et_preuve(observation: ObservationRelation, preuves: l
         p for p in preuves
         if p.get("description") == observation.extrait_preuve
         and p.get("source") == observation.localisateur
+        and p.get("empreinte") == observation.sha256_extrait
     ]
     if len(matches) != 1:
         raise ErreurRetourE6P20(

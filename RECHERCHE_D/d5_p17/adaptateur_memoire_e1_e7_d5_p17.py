@@ -225,6 +225,18 @@ def enregistrer_jugement_humain(e1, e7, jugement, statut_e1="validee") -> Enregi
                for _, statut, ancien_j in records):
             raise ErreurAdaptateurP17(f"jugement déjà remplacé : {j.remplace}")
 
+    if statut_e1 == "validee":
+        remplaces_actifs = {
+            ancien.remplace for _, statut, ancien in records
+            if statut == "validee" and ancien.remplace
+        }
+        for _, statut, ancien in records:
+            if (statut == "validee" and ancien.identifiant not in remplaces_actifs
+                    and not j.remplace and _paire(ancien) == _paire(j)):
+                raise ErreurAdaptateurP17(
+                    "paire déjà étiquetée activement; une correction explicite est requise"
+                )
+
     contenu = {"schema": SCHEMA, "jugement": asdict(j)}
     source = (
         f"D5-P17 jugement humain | décideur={j.decideur} | "

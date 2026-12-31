@@ -24,3 +24,11 @@ L'adaptateur n'écrit aucun fichier de mémoire séparé. Pour persister/recharg
 python -m unittest discover -s RECHERCHE_D/d5_p17 -p "test_*.py" -v
 
 Tests internes de développement, non indépendants. P17 ne démontre pas une compréhension autonome du français ni une intelligence générale.
+
+
+## Démonstration reproductible
+Exécuter depuis la racine du dépôt :
+
+`python RECHERCHE_D/d5_p17/demo_apprentissage_e1_e7_d5_p17.py`
+
+Le scénario imprime un JSON avec : première proposition EQUIVALENT, correction humaine DISTINCT, export/rechargement E1, reconstruction E7/P15, vérification de l'invariance à l'ordre de la paire, et abstention sur un cas éloigné. Les exemples sont synthétiques et auto-déclarés; le scénario vérifie le cycle logiciel, pas la validité sémantique des étiquettes.

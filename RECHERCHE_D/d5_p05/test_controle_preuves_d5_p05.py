@@ -24,11 +24,11 @@ def regle():
     )
 
 
-def fait():
+def fait(source="doc-source-01"):
     return Fait(
         Atome("CONTIENT", ("cuve-source", "eau-source")),
         {"cuve-source": "installation", "eau-source": "fluide"},
-        "doc-source-01", "plomberie", "validee",
+        source, "plomberie", "validee",
     )
 
 

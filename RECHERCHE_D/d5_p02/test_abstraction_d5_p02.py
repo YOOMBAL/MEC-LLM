@@ -117,6 +117,75 @@ class TestsD5P02(unittest.TestCase):
         r = proposer_transfert(regle(), [fait()], "irrigation", ["vanne_ouverte"])
         self.assertEqual(r.conclusion_candidate["predicat"], "PEUT_CIRCULER")
 
+    def test_counterexample_for_another_binding_does_not_block_candidate(self):
+        rule = regle(premisses=(
+            Atome("CONTIENT", ("x", "y")),
+            Atome("ALIMENTE", ("x", "y")),
+        ), contre_exemples=(Atome("OBSTRUE", ("x", "y")),))
+        facts = [
+            fait(x="cuve-1", statut="validee"),
+            fait(pred="ALIMENTE", x="cuve-1", statut="validee"),
+            fait(pred="OBSTRUE", x="cuve-2", statut="validee"),
+        ]
+        r = proposer_transfert(rule, facts, "irrigation", ["vanne_ouverte"])
+        self.assertEqual(r.statut, "CANDIDAT_A_VERIFIER")
+        self.assertEqual(r.correspondance["x"], "cuve-1")
+
+    def test_repeated_variable_requires_same_entity(self):
+        rule = regle(
+            variables=(Variable("x", "installation"),),
+            premisses=(Atome("IDENTIQUE", ("x", "x")),),
+            conclusion=Atome("STABLE", ("x",)),
+            contre_exemples=(),
+        )
+        mismatch = Fait(Atome("IDENTIQUE", ("cuve-1", "cuve-2")),
+                        {"cuve-1": "installation", "cuve-2": "installation"},
+                        "doc-01", "irrigation", "validee")
+        r = proposer_transfert(rule, [mismatch], "irrigation", ["vanne_ouverte"])
+        self.assertEqual(r.statut, "REFUS")
+
+    def test_repeated_variable_accepts_same_entity(self):
+        rule = regle(
+            variables=(Variable("x", "installation"),),
+            premisses=(Atome("IDENTIQUE", ("x", "x")),),
+            conclusion=Atome("STABLE", ("x",)),
+            contre_exemples=(),
+        )
+        matching = Fait(Atome("IDENTIQUE", ("cuve-1", "cuve-1")),
+                        {"cuve-1": "installation"},
+                        "doc-01", "irrigation", "validee")
+        r = proposer_transfert(rule, [matching], "irrigation", ["vanne_ouverte"])
+        self.assertEqual(r.statut, "CANDIDAT_A_VERIFIER")
+
+    def test_duplicate_variable_declaration_rejected(self):
+        with self.assertRaises(ErreurContrat):
+            regle(variables=(Variable("x", "installation"),
+                             Variable("x", "fluide")))
+
+    def test_candidate_is_never_promoted_to_fact(self):
+        for status in ("hypothese", "validee"):
+            r = proposer_transfert(regle(), [fait(statut=status)],
+                                   "irrigation", ["vanne_ouverte"])
+            self.assertNotEqual(r.statut, "FAIT_VALIDE")
+            self.assertEqual(r.statut_epistemique, "hypothese")
+
+    def test_adversarial_domain_matrix_never_bypasses_domain_guard(self):
+        for domain_index in range(40):
+            target = "irrigation" if domain_index % 2 == 0 else f"domaine-{domain_index}"
+            r = proposer_transfert(regle(), [fait()], target, ["vanne_ouverte"])
+            if target != "irrigation":
+                self.assertEqual(r.statut, "REFUS")
+                self.assertIn("domaine_hors_validite", r.raisons)
+
+    def test_adversarial_type_matrix_never_bypasses_type_guard(self):
+        for type_index in range(40):
+            wrong_type = f"type-inconnu-{type_index}"
+            r = proposer_transfert(
+                regle(), [fait(tx=wrong_type, ty="fluide")],
+                "irrigation", ["vanne_ouverte"]
+            )
+            self.assertEqual(r.statut, "REFUS")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

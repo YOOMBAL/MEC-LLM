@@ -142,9 +142,6 @@ def corriger_arbitrage_e6_dans_p17(
             raise ErreurCorrectionE6P21(
                 f"{etiquette} décision E6 ne conserve pas le même ancrage P19"
             )
-    if nouvelle_decision_e6_id not in (nouvelle.get("liens") or []):
-        # Une auto-référence explicite de la nouvelle décision est interdite.
-        raise ErreurCorrectionE6P21("lien E6 invalide vers la nouvelle décision")
     if decision_e6_precedente_id not in (nouvelle.get("liens") or []):
         raise ErreurCorrectionE6P21(
             "la nouvelle décision E6 ne référence pas l'ancienne décision"

@@ -9,8 +9,18 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 from tempfile import TemporaryDirectory
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+for dossier in (
+    ROOT / "ESPACE_EXP_E",
+    ROOT / "RECHERCHE_D" / "d5_p15",
+    ROOT / "RECHERCHE_D" / "d5_p16",
+    ROOT / "RECHERCHE_D" / "d5_p17",
+):
+    sys.path.insert(0, str(dossier))
 
 from memoire_connaissances_e1 import MemoireConnaissances
 from memoire_longue_e7 import MemoireLongue

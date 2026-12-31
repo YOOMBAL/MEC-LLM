@@ -38,6 +38,8 @@ on:
       - "RECHERCHE_D/d5_p13/**"
       - "RECHERCHE_D/d5_p14/**"
       - "RECHERCHE_D/d5_p15/**"
+      - "RECHERCHE_D/d5_p16/**"
+      - "RECHERCHE_D/d5_p17/**"
       - ".github/workflows/d5-p02.yml"
 
 jobs:

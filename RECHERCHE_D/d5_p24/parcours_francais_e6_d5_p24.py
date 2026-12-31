@@ -8,6 +8,23 @@ l'ancrage -> P18 sollicite E6. Aucun label ni fait n'est créé automatiquement.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
+import sys
+
+_ROOT = Path(__file__).resolve().parents[1]
+for _dossier in (
+    "d5_p15", "d5_p16", "d5_p17", "d5_p18",
+    "d5_p19", "d5_p22", "d5_p23", "d5_p24",
+):
+    _chemin = str(_ROOT / _dossier)
+    if _chemin not in sys.path:
+        sys.path.insert(0, _chemin)
+_C12 = Path(__file__).resolve().parents[2] / "C12_EXPERIMENTAL"
+if str(_C12) not in sys.path:
+    sys.path.insert(0, str(_C12))
+_ESPACE = Path(__file__).resolve().parents[2] / "ESPACE_EXP_E"
+if str(_ESPACE) not in sys.path:
+    sys.path.insert(0, str(_ESPACE))
 
 from integration_cognitive_c12 import ComprehensionSituation
 from parseur_francais_prudent_d5_p22 import (

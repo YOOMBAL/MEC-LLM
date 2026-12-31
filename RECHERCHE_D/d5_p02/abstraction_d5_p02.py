@@ -72,6 +72,12 @@ class Regle:
             for argument in atome.arguments:
                 if argument not in types:
                     raise ErreurContrat(f"variable_non_declaree:{argument}")
+        variables_premisses = {
+            argument for atome in self.premisses for argument in atome.arguments
+        }
+        variables_conclusion = set(self.conclusion.arguments)
+        if not variables_conclusion.issubset(variables_premisses):
+            raise ErreurContrat("conclusion_variable_non_liee_par_premisses")
 
 
 @dataclass

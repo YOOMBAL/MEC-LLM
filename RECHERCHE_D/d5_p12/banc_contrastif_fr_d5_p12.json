@@ -1,0 +1,366 @@
+{
+  "version": "D5-P12-1.0",
+  "qualification": "BANC INTERNE — cas et attendus co-conçus avec le moteur; non indépendant",
+  "threshold": 0.4,
+  "min_shared_tokens": 2,
+  "cases": [
+    {
+      "id": "F01",
+      "category": "paraphrase_proche",
+      "source": "transfert du fluide vers la pompe",
+      "target": "transfert de l'eau vers la pompe",
+      "roles_source": [
+        "source",
+        "destination"
+      ],
+      "roles_target": [
+        "source",
+        "destination"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F02",
+      "category": "synonymie_sans_recouvrement",
+      "source": "achemine le liquide jusqu'au réservoir",
+      "target": "conduit l'eau vers la cuve",
+      "roles_source": [
+        "source",
+        "destination"
+      ],
+      "roles_target": [
+        "source",
+        "destination"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "ABSTENTION"
+    },
+    {
+      "id": "F03",
+      "category": "morphologie",
+      "source": "alimente le circuit avec le fluide",
+      "target": "alimentation du circuit par le liquide",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "ABSTENTION"
+    },
+    {
+      "id": "F04",
+      "category": "negation",
+      "source": "transmet énergie dans circuit",
+      "target": "ne transmet pas énergie dans circuit",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "negative",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "REFUS_NEGATION"
+    },
+    {
+      "id": "F05",
+      "category": "polysemie_charge",
+      "source": "la charge circule dans le réseau électrique",
+      "target": "la charge circule dans le réseau financier",
+      "roles_source": [
+        "theme",
+        "lieu"
+      ],
+      "roles_target": [
+        "theme",
+        "lieu"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F06",
+      "category": "roles_differents",
+      "source": "transfert du fluide vers la pompe",
+      "target": "transfert du fluide vers la pompe",
+      "roles_source": [
+        "source",
+        "destination"
+      ],
+      "roles_target": [
+        "instrument",
+        "destination"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "ABSTENTION"
+    },
+    {
+      "id": "F07",
+      "category": "ordre_inverse_equivalent",
+      "source": "la pompe pousse l'eau vers la turbine",
+      "target": "la turbine reçoit l'eau depuis la pompe",
+      "roles_source": [
+        "source",
+        "destination"
+      ],
+      "roles_target": [
+        "destination",
+        "source"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F08",
+      "category": "direction_inverse_non_equivalente",
+      "source": "la pompe pousse l'eau vers la turbine",
+      "target": "la pompe reçoit l'eau depuis la turbine",
+      "roles_source": [
+        "source",
+        "destination"
+      ],
+      "roles_target": [
+        "source",
+        "destination"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F09",
+      "category": "paraphrase_avec_contexte",
+      "source": "le fluide traverse le filtre du circuit",
+      "target": "l'eau traverse le filtre du circuit",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F10",
+      "category": "absence",
+      "source": "le capteur détecte la pression",
+      "target": "absence de détection de la pression par le capteur",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "negative",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "REFUS_NEGATION"
+    },
+    {
+      "id": "F11",
+      "category": "negation_commune",
+      "source": "ne transmet pas le signal au capteur",
+      "target": "ne transmet pas le signal au détecteur",
+      "roles_source": [
+        "agent",
+        "destination"
+      ],
+      "roles_target": [
+        "agent",
+        "destination"
+      ],
+      "polarity_source": "negative",
+      "polarity_target": "negative",
+      "gold": "EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F12",
+      "category": "aucun_recouvrement",
+      "source": "la vanne ouvre le passage hydraulique",
+      "target": "le moteur mesure la température ambiante",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "ABSTENTION"
+    },
+    {
+      "id": "F13",
+      "category": "mot_commun_trop_faible",
+      "source": "la pompe transporte le fluide",
+      "target": "le capteur mesure la pression",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "ABSTENTION"
+    },
+    {
+      "id": "F14",
+      "category": "homonymie_circuit",
+      "source": "le circuit reçoit une charge électrique",
+      "target": "le circuit reçoit une charge budgétaire",
+      "roles_source": [
+        "destination",
+        "theme"
+      ],
+      "roles_target": [
+        "destination",
+        "theme"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F15",
+      "category": "meme_lexique_roles_inverses",
+      "source": "le technicien alimente la pompe",
+      "target": "la pompe alimente le technicien",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F16",
+      "category": "paraphrase_courte",
+      "source": "le fluide entre dans la cuve",
+      "target": "l'eau entre dans la cuve",
+      "roles_source": [
+        "theme",
+        "destination"
+      ],
+      "roles_target": [
+        "theme",
+        "destination"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F17",
+      "category": "synonymie_verbale",
+      "source": "le capteur mesure la pression",
+      "target": "le détecteur évalue la pression",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "EQUIVALENT",
+      "expected_engine": "ABSTENTION"
+    },
+    {
+      "id": "F18",
+      "category": "negation_sans",
+      "source": "le courant passe dans le conducteur",
+      "target": "le courant ne passe pas dans le conducteur",
+      "roles_source": [
+        "theme",
+        "lieu"
+      ],
+      "roles_target": [
+        "theme",
+        "lieu"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "negative",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "REFUS_NEGATION"
+    },
+    {
+      "id": "F19",
+      "category": "mots_partages_faux_amis",
+      "source": "la pression commande le débit du fluide",
+      "target": "la pression décrit le débit du fluide",
+      "roles_source": [
+        "agent",
+        "patient"
+      ],
+      "roles_target": [
+        "agent",
+        "patient"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "NON_EQUIVALENT",
+      "expected_engine": "PROPOSER"
+    },
+    {
+      "id": "F20",
+      "category": "definition_vide",
+      "source": "agit",
+      "target": "agit",
+      "roles_source": [
+        "agent"
+      ],
+      "roles_target": [
+        "agent"
+      ],
+      "polarity_source": "positive",
+      "polarity_target": "positive",
+      "gold": "INDETERMINE",
+      "expected_engine": "ABSTENTION"
+    }
+  ]
+}

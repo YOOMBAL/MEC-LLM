@@ -4,6 +4,7 @@ import json
 import sys
 import tempfile
 import unittest
+from dataclasses import replace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -237,6 +238,28 @@ class TestsD5P21(unittest.TestCase):
                     e1, e6, e7, did_correction, did_initial, proposal,
                     p19, a, autre
                 )
+
+    def test_meme_identifiant_mais_definition_modifiee_refusee(self):
+        e1, e2, e6, e7, c12, s, a, b, p19 = env()
+        with tempfile.TemporaryDirectory() as tmp:
+            did_initial, jid_initial = preparer_label_initial(
+                e1, e6, e7, p19, a, b, tmp
+            )
+            proposal = p19.orchestration_p18.proposition_e6_id
+            did_correction = creer_decision(
+                e6, p19, a, b, tmp, "DISTINCT", "relecteur-correctif",
+                [proposal, did_initial],
+            )
+            observation_modifiee = replace(
+                a, definition_fr="le capteur vérifie une autre grandeur"
+            )
+            with self.assertRaises(ErreurCorrectionE6P21):
+                corriger_arbitrage_e6_dans_p17(
+                    e1, e6, e7, did_correction, did_initial, proposal,
+                    p19, observation_modifiee, b
+                )
+        # Aucun nouveau label ni altération du jugement original.
+        self.assertEqual(charger_depuis_e1_e7(e1, e7).nombre_jugements_utilisables, 1)
 
     def test_ancien_label_introuvable_refuse(self):
         e1, e2, e6, e7, c12, s, a, b, p19 = env()

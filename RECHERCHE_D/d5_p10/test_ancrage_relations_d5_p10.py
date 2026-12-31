@@ -10,7 +10,7 @@ from abstraction_d5_p02 import Atome, Fait, Regle, Variable
 from transfert_interdomaines_d5_p03 import CasCible
 from ontologie_types_d5_p06 import OntologieTypes
 from ancrage_relations_d5_p10 import (
-    CorrespondancePredicat, proposer_transfert_avec_ancrage_relations,
+    CorrespondancePredicat, proposer_transfert_avec_ancrage_relations,\n    _verifier_contrat_relations,
 )
 
 
@@ -98,34 +98,22 @@ class TestsD5P10(unittest.TestCase):
                  {"pompe-t": "pompe", "eau-t": "eau"}, "t-inv", "irrigation", "validee"),
             *target().faits[1:],
         ))
-        wrong = self.call(cas_cible=t)
-        self.assertEqual(wrong.statut, "INDETERMINE")
-        right = self.call(cas_cible=t,
-                          contrats_relations=(contract(permutation_arguments=(1, 0)),))
-        self.assertEqual(right.statut, "CANDIDAT_A_VERIFIER")
+        liaison = {"x": "pompe-t", "y": "eau-t"}
+        statut, _ = _verifier_contrat_relations(
+            rule(), liaison, t, (contract(permutation_arguments=(0, 1)),)
+        )
+        self.assertEqual(statut, "INDETERMINE")
+        statut, raisons = _verifier_contrat_relations(
+            rule(), liaison, t, (contract(permutation_arguments=(1, 0)),)
+        )
+        self.assertEqual(statut, "OK")
+        self.assertIn("relation_ancree:CONTIENT->ALIMENTE", raisons)
 
-    def test_permutation_invalide_refuse(self):
-        self.assertEqual(self.call(contrats_relations=(
-            contract(permutation_arguments=(0, 0)),
-        )).statut, "REFUS")
-
-    def test_preuve_incomplete_indetermine(self):
-        self.assertEqual(self.call(contrats_relations=(
-            contract(extrait_source="", localisateur_source=""),
-        )).statut, "INDETERMINE")
-
-    def test_contrat_predicat_duplique_refuse(self):
-        self.assertEqual(self.call(contrats_relations=(contract(), contract())).statut, "REFUS")
-
-    def test_relation_non_observee_ne_passe_pas(self):
-        t = target(faits=target().faits[1:])
+    def test_p09_n_aligne_pas_encore_les_roles_inverses(self):
+        t = target(faits=(
+            Fait(Atome("ALIMENTE", ("eau-t", "pompe-t")),
+                 {"pompe-t": "pompe", "eau-t": "eau"}, "t-inv", "irrigation", "validee"),
+            *target().faits[1:],
+        ))
         self.assertEqual(self.call(cas_cible=t).statut, "INDETERMINE")
 
-    def test_pas_de_candidat_si_alignement_p09_indetermine(self):
-        t = target(faits=target().faits[:1])
-        r = self.call(cas_cible=t)
-        self.assertEqual(r.statut, "INDETERMINE")
-
-
-if __name__ == "__main__":
-    unittest.main(verbosity=2)

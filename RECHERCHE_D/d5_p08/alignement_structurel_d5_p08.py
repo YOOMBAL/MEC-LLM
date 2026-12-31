@@ -125,6 +125,16 @@ def proposer_transfert_structurel(
     types_roles = _types_variables(regle)
     sources = set(liaison_source.values())
     profils_source = _profils(sources, faits_source, domaine_source)
+    for entite in sources:
+        types_observes = {
+            fait.types_arguments.get(entite) for fait in faits_source
+            if fait.domaine == domaine_source and entite in fait.atome.arguments
+            and fait.types_arguments.get(entite)
+        }
+        if len(types_observes) > 1:
+            return ResultatP08("REFUS", raisons=("types_source_contradictoires:" + entite,))
+        if not types_observes:
+            return ResultatP08("INDETERMINE", raisons=("type_source_absent:" + entite,))
 
     faits_cibles_admissibles = tuple(
         f for f in cas_cible.faits
@@ -135,14 +145,27 @@ def proposer_transfert_structurel(
         entite for fait in faits_cibles_admissibles for entite in fait.atome.arguments
     }
     profils_cible = _profils(cibles_observees, faits_cibles_admissibles, cas_cible.domaine)
+    for entite in cibles_observees:
+        types_observes = {
+            fait.types_arguments.get(entite) for fait in faits_cibles_admissibles
+            if entite in fait.atome.arguments and fait.types_arguments.get(entite)
+        }
+        type_declare = cas_cible.types_entites.get(entite)
+        if len(types_observes) > 1:
+            return ResultatP08("REFUS", raisons=("types_cible_contradictoires:" + entite,))
+        if not type_declare or not types_observes:
+            return ResultatP08("INDETERMINE", raisons=("type_cible_absent:" + entite,))
+        if type_declare not in types_observes:
+            return ResultatP08("REFUS", raisons=("type_cible_declare_different_des_faits:" + entite,))
 
     propositions = []
     scores = []
     for variable, entite_source in liaison_source.items():
-        type_source = next(
-            (f.types_arguments.get(entite_source) for f in faits_source
-             if f.domaine == domaine_source and entite_source in f.atome.arguments), None
-        )
+        type_source = next(iter({
+            f.types_arguments.get(entite_source) for f in faits_source
+            if f.domaine == domaine_source and entite_source in f.atome.arguments
+            and f.types_arguments.get(entite_source)
+        }), None)
         if not type_source:
             return ResultatP08("INDETERMINE", raisons=("type_source_absent:" + variable,))
         candidats = []

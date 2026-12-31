@@ -36,6 +36,7 @@ class AncrageSensRelation:
     polarite: str
     extrait_source: str
     localisateur_source: str
+    identifiant_preuve: str = ""
 
 
 @dataclass(frozen=True)

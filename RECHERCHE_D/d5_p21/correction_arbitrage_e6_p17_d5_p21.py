@@ -8,7 +8,7 @@ E1 au lieu de le laisser actif.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from apprentissage_contrastif_d5_p15 import JugementContrastif, ObservationRelation
 from adaptateur_memoire_e1_e7_d5_p17 import (
     SCHEMA as SCHEMA_P17,
@@ -124,6 +124,10 @@ def corriger_arbitrage_e6_dans_p17(
     except ErreurRetourE6P20 as exc:
         raise ErreurCorrectionE6P21(str(exc)) from exc
 
+    if nouvelle_decision_e6_id == decision_e6_precedente_id:
+        raise ErreurCorrectionE6P21(
+            "une correction doit avoir un identifiant E6 distinct de l'original"
+        )
     ancienne = e6.consulter(decision_e6_precedente_id)
     nouvelle = e6.consulter(nouvelle_decision_e6_id)
     if ancienne.get("statut") != "appliquee":
@@ -177,13 +181,22 @@ def corriger_arbitrage_e6_dans_p17(
         raise ErreurCorrectionE6P21("ancien label P17 non actif ou déjà révoqué")
     if ancien_jugement.get("decision") != ancienne_option:
         raise ErreurCorrectionE6P21("label P17 antérieur différent de la décision E6")
-    paire_ancienne = {
-        ancien_jugement["gauche"]["identifiant"],
-        ancien_jugement["droite"]["identifiant"],
+    observations_anciennes = {
+        ancien_jugement["gauche"]["identifiant"]: ancien_jugement["gauche"],
+        ancien_jugement["droite"]["identifiant"]: ancien_jugement["droite"],
     }
-    paire_courante = {relation_gauche.identifiant, relation_droite.identifiant}
-    if paire_ancienne != paire_courante:
+    observations_courantes = {
+        relation_gauche.identifiant: asdict(relation_gauche),
+        relation_droite.identifiant: asdict(relation_droite),
+    }
+    if set(observations_anciennes) != set(observations_courantes):
         raise ErreurCorrectionE6P21("correction demandée sur une autre paire P17")
+    for identifiant, ancienne_observation in observations_anciennes.items():
+        if ancienne_observation != observations_courantes[identifiant]:
+            raise ErreurCorrectionE6P21(
+                "une correction d'etiquette ne peut modifier l'observation ou ses preuves : "
+                + identifiant
+            )
 
     nouveau_id_p17 = "J-E6-" + nouvelle_decision_e6_id
     deja = _jugement_deja_enregistre(e1, nouveau_id_p17)

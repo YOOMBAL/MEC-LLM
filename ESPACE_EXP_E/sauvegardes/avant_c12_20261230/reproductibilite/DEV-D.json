@@ -1,0 +1,716 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 4,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "plateau_B",
+     "etat": "aucune_germination_jour_7"
+    },
+    "source": "constat visuel laboratoire",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"aucune_germination_jour_7\", \"objet\": \"plateau_B\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "plateau_B",
+       "etat": "aucune_germination_jour_7"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "constat visuel laboratoire",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "fait",
+    "contenu": {
+     "objet": "plateau_temoin",
+     "etat": "germination_jour_7"
+    },
+    "source": "constat visuel laboratoire",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"germination_jour_7\", \"objet\": \"plateau_temoin\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "plateau_temoin",
+       "etat": "germination_jour_7"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "constat visuel laboratoire",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "experience",
+    "contenu": {
+     "objet": "graines_conservateur_chaud",
+     "mesure": "germination_jour_7"
+    },
+    "source": "essai enceinte regulee",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"germination_jour_7\", \"objet\": \"graines_conservateur_chaud\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "graines_conservateur_chaud",
+       "mesure": "germination_jour_7"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "essai enceinte regulee",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "conclusion_provisoire",
+     "enonce": "« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade",
+     "statut_epistemique": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "soutien": 1.5
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.65,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"enonce\": \"« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade\", \"issue\": \"conclusion_provisoire\", \"niveau\": \"provisoire\", \"soutien\": 1.5, \"statut_epistemique\": \"hypothese_mieux_soutenue\"}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "conclusion_provisoire",
+       "enonce": "« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade",
+       "statut_epistemique": "hypothese_mieux_soutenue",
+       "niveau": "provisoire",
+       "soutien": 1.5
+      },
+      "statut": "hypothese",
+      "confiance": 0.65,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "85af6970273d1e3b2ba81ca45a936aebdc673c1268a1e7f4d5830deba04bb99f"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 2,
+  "compteur": 3,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {
+   "R-0001": {
+    "id": "R-0001",
+    "type": "ASSOCIATION",
+    "source_id": "E-0004",
+    "cible_id": "E-0001",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0004",
+      "cible_id": "E-0001",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "fc6227cbec2ad8a2f4b960d0a92f562ba3c80ef82c00b30fb251e8b949731218"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0001",
+     "E-0004"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "b2d035c09f3a6ca816e3b39d509aed8c80585afae85c3a0823c999439fc63166"
+   },
+   "R-0002": {
+    "id": "R-0002",
+    "type": "ASSOCIATION",
+    "source_id": "E-0004",
+    "cible_id": "E-0002",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0004",
+      "cible_id": "E-0002",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "f9fce8962fe22450c88610677a63dcb5e18a67080e4d3f0e083e557e7de82ecb"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0002",
+     "E-0004"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "6afdf18f180f32597c060b902ff9c98d3df811de977217825804752d7b220e75"
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "a3824f9c425f43d1d1b9902dacfddef22621457f2df7b4b20005e59891625f6e"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 3,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"aucune_germination_jour_7\", \"objet\": \"plateau_B\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.1,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0002": {
+    "id": "Q-0002",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"germination_jour_7\", \"objet\": \"plateau_temoin\"} » ?",
+    "ancrages": [
+     "E-0002"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.1,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "le conservateur chimique bloque la germination",
+      "preuves_pour": [
+       {
+        "description": "archives d'essais anterieurs concordantes",
+        "source": "carnet laboratoire",
+        "confiance": 0.8,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "plateau_B sans germination",
+        "source": "constat visuel laboratoire",
+        "confiance": 0.7,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « les graines avec conservateur a temperature normale restent dormantes au jour 7 » — résultat « absente »",
+        "source": "essai enceinte regulee",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0001 : prédiction « les graines avec conservateur a temperature normale restent dormantes au jour 7 » — résultat « absente »",
+        "source": "résultat d'expérience XP-0001",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "les graines avec conservateur a temperature normale restent dormantes au jour 7"
+      ],
+      "statut": "refutee"
+     },
+     {
+      "id": "H2",
+      "enonce": "la temperature du local est trop basse",
+      "preuves_pour": [
+       {
+        "description": "le plateau temoin au chaud germine",
+        "source": "constat visuel laboratoire",
+        "confiance": 0.6,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0002 : prédiction « les graines a temperature controlee germinent au jour 7 » — résultat « observee »",
+        "source": "essai enceinte regulee",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "les graines a temperature controlee germinent au jour 7"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "conclu",
+    "conclusion": {
+     "enonce": "« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade",
+     "hypothese": "H2",
+     "statut": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "jamais_un_fait": true,
+     "soutien": 1.5,
+     "concurrentes_eliminees": [
+      "H1"
+     ]
+    },
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "23f9f3c78c77fdfb90a1ce332a5d94a2cba0e4641333e22ade639b42305d13c9"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « les graines avec conservateur a temperature normale restent dormantes au jour 7 » — résultat « absente »",
+       "source": "essai enceinte regulee",
+       "confiance": 0.9
+      },
+      "hash": "10a87d5448695187e5e87ebebe70583e6a9ba871823fe765fb67999699e19c62"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0002 : prédiction « les graines a temperature controlee germinent au jour 7 » — résultat « observee »",
+       "source": "essai enceinte regulee",
+       "confiance": 0.9
+      },
+      "hash": "25c835109b0ace1776493b95027d8fc51cbb5205b730073fb1b6901bb5598544"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "elimination",
+      "hypothese": "H1",
+      "preuve": {
+       "description": "XP-0001 : prédiction « les graines avec conservateur a temperature normale restent dormantes au jour 7 » — résultat « absente »",
+       "source": "résultat d'expérience XP-0001",
+       "confiance": 0.9
+      },
+      "motif": "XP-0001 : prédiction discriminante « les graines avec conservateur a temperature normale restent dormantes au jour 7 » absente (confiance 0.90 ≥ seuil 0.70)",
+      "hash": "00a10ab9c930858f36a3662cad160befb9fd5e046eb388efd9ba1c1342f5bef0"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "conclusion",
+      "hypothese": "H2",
+      "soutien": 1.5,
+      "hash": "b590407f15529be518dc43025ea5138b3f509ef349f88078ee2f964d5a8a4ec4"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "c8ca5d7d3fd99b68e1018351fbf03a417636d19eeb82fa7f665584f51bbeebce"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 3
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "DEV-D",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "le conservateur chimique bloque la germination",
+      "predictions": [
+       "les graines avec conservateur a temperature normale restent dormantes au jour 7"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "la temperature du local est trop basse",
+      "predictions": [
+       "les graines a temperature controlee germinent au jour 7"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "les graines avec conservateur a temperature normale restent dormantes au jour 7"
+     ],
+     "H2": [
+      "les graines a temperature controlee germinent au jour 7"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "les graines avec conservateur a temperature normale restent dormantes au jour 7",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "absente",
+       "confiance": 0.9,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0002",
+      "prediction": "les graines a temperature controlee germinent au jour 7",
+      "porteurs": [
+       "H2"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "observee",
+       "confiance": 0.9,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0003",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0002",
+      "observation_id": "E-0003",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H2"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "conclusion_provisoire",
+      "raisons": [],
+      "eliminations": [
+       {
+        "hypothese": "H1",
+        "experience": "XP-0001",
+        "confiance": 0.9,
+        "motif": "XP-0001 : prédiction discriminante « les graines avec conservateur a temperature normale restent dormantes au jour 7 » absente (confiance 0.90 ≥ seuil 0.70)"
+       }
+      ],
+      "conclusion": {
+       "enonce": "« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade",
+       "hypothese": "H2",
+       "statut": "hypothese_mieux_soutenue",
+       "niveau": "provisoire",
+       "jamais_un_fait": true,
+       "soutien": 1.5,
+       "concurrentes_eliminees": [
+        "H1"
+       ]
+      },
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "conclusion_provisoire",
+    "conclusion": {
+     "enonce": "« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade",
+     "hypothese": "H2",
+     "statut": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "jamais_un_fait": true,
+     "soutien": 1.5,
+     "concurrentes_eliminees": [
+      "H1"
+     ]
+    },
+    "dossier_empreinte_decision": "d62112686c5296f07d8aa849becfdd1df36d8d5e22343d6e71827431254baf45",
+    "memoire": {
+     "entree_decision": "E-0004",
+     "associations": 2,
+     "e4_prevision": "PR-0005",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 2,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f31586d0e7a7ffdbdcabeb052c559b95a8b3d68190b013d7fb1425d2be7b2e0e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "les graines avec conservateur a temperature normale restent dormantes au jour 7",
+      "discriminante": true,
+      "hash": "cfe11ffaa582dd284aeb77150c23dfe1d8dd2802e51a81868c0b6d9733cf3404"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0002",
+      "prediction": "les graines a temperature controlee germinent au jour 7",
+      "discriminante": true,
+      "hash": "c6b03b88e821eb2f5b9353cd3a875249cbf59d43690167b13680428eb5e170e3"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0003",
+      "orientation": "contre",
+      "hash": "4a5e03ad1dd79c386cbb55309eae91d84a029a74098186a67dbeb710f2f2a8a2"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0002",
+      "resultat": "observee",
+      "observation": "E-0003",
+      "orientation": "pour",
+      "hash": "b73ddf86d7cffcffec40ea17b920b0e405a77bb2c9b8d46902ec4c8f41110db8"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "conclusion_provisoire",
+      "eliminations": [
+       "H1"
+      ],
+      "raisons": [],
+      "hash": "0366d51b6ba279760c4cdc73897f6adb9d82ee986fd6d749c089f7a07e2e3ede"
+     },
+     {
+      "index": 7,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0004",
+      "verdict": "conclusion_provisoire",
+      "hash": "0d9cb1c630f6b3419f9f16b93e94afa282baae587c3df65ef017a2d072ac7c17"
+     }
+    ],
+    "incertitudes": {
+     "soutien_leader": 1.5,
+     "sources_pour": 2,
+     "seuil_refutation": 0.7,
+     "concurrentes_eliminees": 1,
+     "conflits_non_resolus": []
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "b9bb254a79e2e8d2cc40c8348f67d0ec813b9d860a4e9c7764139390fc3ae364"
+ },
+ "empreinte_globale": "908521d0ddc99460e31879de735d8630575251267dcf70f3c8bdcf2d1ecf069b"
+}

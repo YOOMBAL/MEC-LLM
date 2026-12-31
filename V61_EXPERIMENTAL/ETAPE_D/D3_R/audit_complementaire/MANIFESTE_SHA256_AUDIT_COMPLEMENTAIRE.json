@@ -1,0 +1,101 @@
+{
+ "objet": "MANIFESTE_SHA256_AUDIT_COMPLEMENTAIRE — empreintes des livrables + preuve d'intégrité des fichiers protégés",
+ "horodatage": "2026-12-30T17:25:58+00:00Z",
+ "verdict_audit": "C — CORRECTION DOCUMENTAIRE SUPPLÉMENTAIRE NÉCESSAIRE (candidate v1.0.2 produite ; v1.0.1 non approvable en l'état ; phase 1 toujours bloquée)",
+ "sauvegarde_avant_audit": "sauvegardes/audit_complementaire_lexique_2026-12-29",
+ "integrite_fichiers_proteges": {
+  "ETAPE_D/D3_R/lexique_infinitifs_v1.json": {
+   "avant": "8d887a6462a66718…",
+   "apres": "8d887a6462a66718…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/lexique_infinitifs_v1_0_1.json": {
+   "avant": "3a4cf52d82b3a60a…",
+   "apres": "3a4cf52d82b3a60a…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/LEXIQUE_INFINTIFS_EMPREINTE.txt": {
+   "avant": "ab2955b6990d4f2c…",
+   "apres": "ab2955b6990d4f2c…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/LEXIQUE_INFINITIFS_EMPREINTE_V1_0_1.txt": {
+   "avant": "42573c716b4673ab…",
+   "apres": "42573c716b4673ab…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_semantique_v61.py": {
+   "avant": "91aff036b228dac5…",
+   "apres": "91aff036b228dac5…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_validateur_semantique_v61.py": {
+   "avant": "12ffc6d138204af4…",
+   "apres": "12ffc6d138204af4…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_m13_perception_v61.py": {
+   "avant": "085ba302b5a18d9a…",
+   "apres": "085ba302b5a18d9a…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_m14_semantique_v61.py": {
+   "avant": "e6b2c0c0161feb36…",
+   "apres": "e6b2c0c0161feb36…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/banc_evaluation/BANC_EVALUATION_FIGE.json": {
+   "avant": "ebd8c2f0fd357066…",
+   "apres": "ebd8c2f0fd357066…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/banc_developpement_d0.json": {
+   "avant": "8b2f868c043a4dfc…",
+   "apres": "8b2f868c043a4dfc…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/BDEV_PHRASES_ATTENDUS.json": {
+   "avant": "f39bd8e0ca1d0b35…",
+   "apres": "f39bd8e0ca1d0b35…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/BVAL_PHRASES_ATTENDUS.json": {
+   "avant": "1c8e4613223463f8…",
+   "apres": "1c8e4613223463f8…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/comparateur_d3.py": {
+   "avant": "86be734900a9143a…",
+   "apres": "86be734900a9143a…",
+   "statut": "INCHANGÉ"
+  },
+  "SCHEMA_DONNEES_SEMANTIQUES_V61.json": {
+   "avant": "6d93c1560f108082…",
+   "apres": "6d93c1560f108082…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/JOURNAL_REGLES_M13M14M15.md": {
+   "avant": "c985b79bc34072c6…",
+   "apres": "c985b79bc34072c6…",
+   "statut": "INCHANGÉ"
+  }
+ },
+ "resume_integrite": "15/15 fichiers protégés INCHANGÉS (v1.0.0, v1.0.1, M11, M12, M13, M14, bancs 130/D0/BDEV/BVAL, comparateur, schéma, journal)",
+ "livrables_sha256": {
+  "ETAPE_D/D3_R/audit_complementaire/RAPPORT_AUDIT_COMPLEMENTAIRE_LEXIQUE_V1_0_1.md": "6271dd00a796393365d7bdd2610d0f6c5e65640cb483689bb26165e94d62ba39",
+  "ETAPE_D/D3_R/audit_complementaire/TABLEAU_COMPLET_VERIFICATION_970_ENTREES.csv": "5b0484d7b0814515e7739d35eba8a79cdba07ccb6b8111d758f2ab9a6b74493f",
+  "ETAPE_D/D3_R/audit_complementaire/ANOMALIES_LEXIQUE_V1_0_1.json": "2fb246018414747ab62e2208f255ba5cb098a56a9c1596ec55e6b8df583e42c3",
+  "ETAPE_D/D3_R/audit_complementaire/RECONCILIATION_COMPTABLE_V1_0_1.md": "4360ebd9999fd15b02290ba64994a165d423769381402be675a59a0a2541249f",
+  "ETAPE_D/D3_R/audit_complementaire/RAPPORT_CONTROLE_H13_COMPLET.md": "80b63d7b981fb61232238089e190d35a91fbec1d01ecb117912175e9c089b556",
+  "ETAPE_D/D3_R/audit_complementaire/lexique_infinitifs_v1_0_2_CANDIDAT.json": "bae136e13cda849868f113653d2449fc82ff4373b32b4633208aff000fe01e78",
+  "ETAPE_D/D3_R/audit_complementaire/LEXIQUE_INFINITIFS_V1_0_2_CANDIDAT_EMPREINTE.txt": "0626585ca4871b7c1a37f8ce7bef88ce3cf1bf052ecefa2dc3738e78cb3e4aba",
+  "ETAPE_D/D3_R/audit_complementaire/_data_diff.json": "5bcd36729dea7102768d23ebb8fcddebd36aa87657192bbf6a7947b6af028523",
+  "ETAPE_D/D3_R/audit_complementaire/_data_h13.json": "5c9e8b68b9951a297be78dc19390a36317ab380321074014b0c7abdf551dc47b"
+ },
+ "versions_lexique": {
+  "v1.0.0 (historique, non modifié)": "8d887a6462a667185eb74b9bb1e7aafc67b789efd3a494d9a8656319ea8e421b",
+  "v1.0.1 (candidate auditée, non modifiée)": "3a4cf52d82b3a60a6c447e5be827706004724e4a13970fa4d73c6dac29327f4a",
+  "v1.0.2-CANDIDAT (en attente de décision)": "bae136e13cda849868f113653d2449fc82ff4373b32b4633208aff000fe01e78"
+ },
+ "note": "aucun code écrit ; aucune campagne lancée ; journal non modifié conformément au périmètre de protection de la mission"
+}

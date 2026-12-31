@@ -1,0 +1,13 @@
+{
+  "experiences_reussies": 6,
+  "experiences_echouees": 0,
+  "experiences_non_concluantes": 0,
+  "tests_unite_reussis": 26,
+  "tests_unite_echoues": 0,
+  "tests_unite_non_concluants": 0,
+  "tests_robustesse_reussis": 10,
+  "tests_robustesse_echoues": 0,
+  "tests_robustesse_non_concluants": 0
+}
+Journal  : /home/user/MEC-LLM/V24_EXPERIMENTAL/EXPERIENCE_CAPACITES/JOURNAL_EXECUTION.txt
+Resultats: /home/user/MEC-LLM/V24_EXPERIMENTAL/EXPERIENCE_CAPACITES/RESULTATS_EXPERIMENTAUX.json

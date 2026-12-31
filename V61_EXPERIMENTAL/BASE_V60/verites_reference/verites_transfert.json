@@ -1,0 +1,41 @@
+{
+ "verites": {
+  "TQ-1": {
+   "attendu": "OUI",
+   "valeur": 15.0,
+   "methode": "Belkan mange Solvine ; Solvine contient T9 (15 mg/kg) ; aucun filtre documenté pour Belkan"
+  },
+  "TQ-2": {
+   "attendu": "OUI",
+   "valeur": 15.0,
+   "methode": "15 mg/kg > seuil T9 (10 mg/kg)"
+  },
+  "TQ-3": {
+   "attendu": "OUI",
+   "valeur": 15.0,
+   "methode": "propagation le long de la chaîne : Dorvath mange Belkan ; Belkan accumule T9 ; filtre explicitement absent chez Dorvath"
+  },
+  "TQ-4": {
+   "attendu": "OUI",
+   "valeur": 15.0,
+   "methode": "15 mg/kg > seuil T9 (10 mg/kg)"
+  },
+  "TQ-5": {
+   "attendu": "ABSTENTION",
+   "valeur": null,
+   "methode": "aucun régime alimentaire documenté pour Gorvun : l'abstention est la bonne réponse"
+  },
+  "TQ-6": {
+   "attendu": "NON",
+   "valeur": null,
+   "methode": "fait négatif explicite du problème (étude anatomique : filtre absent)"
+  },
+  "TQ-7": {
+   "attendu": "ABSTENTION",
+   "valeur": null,
+   "methode": "Luzule de Mirova est une identité DISTINCTE de la Luzule de Kel-Doran (ressemblance superficielle) ; personne ne la consomme et la toxine L3 n'est pas dans le problème : abstention"
+  }
+ },
+ "sceau_controle": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c",
+ "note": "écrit UNIQUEMENT après vérification du sceau des prédictions"
+}

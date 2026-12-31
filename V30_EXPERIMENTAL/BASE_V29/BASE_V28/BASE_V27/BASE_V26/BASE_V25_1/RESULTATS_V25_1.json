@@ -1,0 +1,141 @@
+{
+  "tests": [
+    {
+      "code": "F1_ID.1 negation portee par A",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT regle=R5_NEGATION_BLOQUE"
+    },
+    {
+      "code": "F1_ID.2 negation portee par B",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT regle=R5_NEGATION_BLOQUE premices=['FAIT_0003', 'FAIT_0001', 'FAIT_0004', 'FAIT_0002']"
+    },
+    {
+      "code": "F1_ID.3 identite inversee",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT premices=['FAIT_0003', 'FAIT_0001', 'FAIT_0004', 'FAIT_0002']"
+    },
+    {
+      "code": "F1_ID.4 plusieurs alias",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT premices=['FAIT_0004', 'FAIT_0001', 'FAIT_0002', 'FAIT_0005', 'FAIT_0003']"
+    },
+    {
+      "code": "F1_ID.5 propriete heritee multi-niveaux",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT premices=['FAIT_0003', 'FAIT_0004', 'FAIT_0001', 'FAIT_0005', 'FAIT_0002']"
+    },
+    {
+      "code": "F1_ID.6 propriete directe vs negation sur B",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT premices=['FAIT_0002', 'FAIT_0001', 'FAIT_0003']"
+    },
+    {
+      "code": "F1_ID.7 identite contradictoire",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT regle=R5_NEGATION_BLOQUE"
+    },
+    {
+      "code": "F1_ID.8 identite non validee exclue",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT (attendu DEDUIT car A=B est seulement HYPOTHESE)"
+    },
+    {
+      "code": "F1_ID.9 negation invalidee par humain",
+      "resultat": "REUSSI",
+      "detail": "avant=CONTREDIT apres=DEDUIT"
+    },
+    {
+      "code": "F1_ID.10 plusieurs chemins d'heritage",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT regle=R5_NEGATION_BLOQUE"
+    },
+    {
+      "code": "R6_CH.1 A=B et B=C -> C=A",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT regle=R8_IDENTITE_TRANSITIVITE premices=['FAIT_0002', 'FAIT_0001']"
+    },
+    {
+      "code": "R6_CH.2 A=B=C=D dans les deux sens",
+      "resultat": "REUSSI",
+      "detail": "A->D=DEDUIT D->A=DEDUIT"
+    },
+    {
+      "code": "R6_CH.3 ordre inverse",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT premices=['FAIT_0002', 'FAIT_0001']"
+    },
+    {
+      "code": "R6_CH.4 chaine longue (10 noeuds)",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT len(premices)=9"
+    },
+    {
+      "code": "R6_CH.5 cycle sans boucle infinie",
+      "resultat": "REUSSI",
+      "detail": "statut=INCONNU"
+    },
+    {
+      "code": "R6_CH.6 identite inconnue",
+      "resultat": "REUSSI",
+      "detail": "statut=INCONNU"
+    },
+    {
+      "code": "R6_CH.7 contradiction en chaine",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT regle=R5_NEGATION_BLOQUE"
+    },
+    {
+      "code": "R6_CH.8 hypothese exclue de la fermeture",
+      "resultat": "REUSSI",
+      "detail": "statut=INCONNU"
+    },
+    {
+      "code": "R6_CH.9 persistance apres redemarrage",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT premices=['FAIT_0002', 'FAIT_0001']"
+    },
+    {
+      "code": "IND.1 pas de contamination apres tester()",
+      "resultat": "REUSSI",
+      "detail": "faits avant=6 apres=6 cov1=3 cov2=3"
+    },
+    {
+      "code": "IND.2 deux moteurs independants identiques",
+      "resultat": "REUSSI",
+      "detail": "A=(K,A_VERIFIER,3) B=(K,A_VERIFIER,3)"
+    },
+    {
+      "code": "IND.3 idempotence de tester()",
+      "resultat": "REUSSI",
+      "detail": "r1={'predictions': 2, 'vrais_positifs': 0, 'vrais_negatifs': 1, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 0.0} r2={'predictions': 2, 'vrais_positifs': 0, 'vrais_negatifs': 1, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 0.0}"
+    },
+    {
+      "code": "IND.4 invariance a l'ordre du jeu de test",
+      "resultat": "REUSSI",
+      "detail": "normal={'predictions': 2, 'vrais_positifs': 0, 'vrais_negatifs': 1, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 0.0} inverse={'predictions': 2, 'vrais_positifs': 0, 'vrais_negatifs': 1, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 0.0}"
+    },
+    {
+      "code": "IND.5 memoire apres redemarrage sans faits de test",
+      "resultat": "REUSSI",
+      "detail": "faits de test retrouves=0"
+    },
+    {
+      "code": "IND.6 reutilisation de la memoire stable",
+      "resultat": "REUSSI",
+      "detail": "cov1=3 cov3=3"
+    },
+    {
+      "code": "IND.7 ajout explicite d'apprentissage pris en compte",
+      "resultat": "REUSSI",
+      "detail": "couverture=4 (attendu 4)"
+    },
+    {
+      "code": "D01.1 prudence classe racine (profondeur 0 -> A_VERIFIER)",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER justification=classe candidate a profondeur 0 : specificite insuffisante"
+    }
+  ],
+  "ok": 27,
+  "total": 27
+}

@@ -1,0 +1,10 @@
+# MANIFESTE MEMOIRE PERSISTANTE — MEC-LLM V59 (famC2)
+horodatage=2026-12-29T02:42:18.535Z
+contenu_connaissances_sha256=e24fba427c1da185051f942d495f17235623417b7443269223e44542ca733790
+export=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/export.json a265ca0d2a26408c48fbc71ba09ad20bf98d346a6fd14765103ee3bd370f2f12
+db_octets=57344
+connaissances=1
+historique=0
+contradictions=0
+predictions_scellees=0
+resultats=0

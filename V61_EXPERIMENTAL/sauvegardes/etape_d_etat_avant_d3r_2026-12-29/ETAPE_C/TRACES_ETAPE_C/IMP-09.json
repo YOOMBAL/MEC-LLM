@@ -1,0 +1,136 @@
+{
+ "phrase": "Aucun des deux candidats n'a répondu.",
+ "attendu": {
+  "negations": [
+   {
+    "verbe": "repondre",
+    "polarite": "niee"
+   }
+  ],
+  "quantites": [
+   {
+    "entite": "candidats",
+    "valeur": 2,
+    "portee": "negative_universelle"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-IMP-09",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Aucun des deux candidats n'a répondu.",
+   "reprise_textuelle": "Aucun des deux candidats n'a répondu.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "candidats",
+    "forme_originale": "Aucun des deux candidats",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Aucun des deux candidats"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "repondre",
+    "forme_textuelle": "a répondu",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Aucun des deux candidats n'a répondu.",
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 2,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E1",
+    "portee_quantification": "negative_universelle",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "repondre",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 2,
+      "portee": "negative_universelle"
+     }
+    ]
+   }
+  },
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "repondre",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 2,
+      "portee": "negative_universelle"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

@@ -1,0 +1,218 @@
+{
+ "graphe": {
+  "mec_acquisition_cognitive_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_apprentissage_experientiel_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_auditeur_independant_v60": [
+   "mec_garde_v60",
+   "mec_noyau_v60"
+  ],
+  "mec_consolidation_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_dialogue_explication_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_garde_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_identification_concepts_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_memoire_persistante_v60": [
+   "mec_garde_v60",
+   "mec_noyau_v60"
+  ],
+  "mec_modelisation_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_noyau_v60": [],
+  "mec_planification_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_raisonnement_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_revision_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_structureur_v60": [
+   "mec_noyau_v60"
+  ],
+  "mec_transfert_v60": [
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_raisonnement_v60"
+  ]
+ },
+ "externes": {
+  "mec_acquisition_cognitive_v60": [
+   "re"
+  ],
+  "mec_apprentissage_experientiel_v60": [
+   "json",
+   "os"
+  ],
+  "mec_auditeur_independant_v60": [
+   "glob",
+   "json",
+   "os",
+   "re",
+   "sqlite3",
+   "subprocess"
+  ],
+  "mec_consolidation_v60": [
+   "collections"
+  ],
+  "mec_dialogue_explication_v60": [
+   "re"
+  ],
+  "mec_garde_v60": [
+   "json",
+   "os",
+   "time"
+  ],
+  "mec_identification_concepts_v60": [
+   "re"
+  ],
+  "mec_memoire_persistante_v60": [
+   "json",
+   "os",
+   "shutil",
+   "sqlite3"
+  ],
+  "mec_modelisation_v60": [],
+  "mec_noyau_v60": [
+   "datetime",
+   "hashlib",
+   "json",
+   "os",
+   "resource"
+  ],
+  "mec_planification_v60": [],
+  "mec_raisonnement_v60": [
+   "collections"
+  ],
+  "mec_revision_v60": [
+   "collections"
+  ],
+  "mec_structureur_v60": [
+   "re"
+  ],
+  "mec_transfert_v60": []
+ },
+ "usage_par_scripts_tests": {
+  "scripts/mec_audit_critique_v59.py": [
+   "mec_comparateur_aveugles_v59"
+  ],
+  "scripts/mec_orchestrateur_sessions_v60.py": [
+   "mec_garde_v60",
+   "mec_noyau_v60"
+  ],
+  "scripts/mec_persistance_v60.py": [
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_raisonnement_v60"
+  ],
+  "scripts/mec_protocole_500_v60.py": [
+   "mec_garde_v60",
+   "mec_noyau_v60"
+  ],
+  "scripts/mec_protocole_aveugles_v60.py": [
+   "mec_garde_v60",
+   "mec_noyau_v60"
+  ],
+  "tests/mec_tests_v60_compat.py": [
+   "mec_acquisition_cognitive_v60",
+   "mec_apprentissage_experientiel_v60",
+   "mec_auditeur_independant_v60",
+   "mec_consolidation_v60",
+   "mec_dialogue_explication_v60",
+   "mec_garde_v60",
+   "mec_identification_concepts_v60",
+   "mec_memoire_persistante_v60",
+   "mec_modelisation_v60",
+   "mec_noyau_v60",
+   "mec_planification_v60",
+   "mec_raisonnement_v60",
+   "mec_revision_v60",
+   "mec_structureur_v60",
+   "mec_transfert_v60"
+  ],
+  "tests_aveugles/mec_comparateur_500_v60.py": [],
+  "tests_aveugles/mec_comparateur_aveugles_v60.py": [],
+  "tests_aveugles/mec_construction_cas_v60.py": [],
+  "tests_aveugles/mec_generateur_500_v60.py": [],
+  "tests_aveugles/mec_generateur_aveugles_v60.py": [
+   "mec_construction_cas_v60"
+  ],
+  "tests_aveugles/mec_generateur_probleme_v60.py": [],
+  "tests_aveugles/mec_runner_500_v60.py": [
+   "mec_acquisition_cognitive_v60",
+   "mec_apprentissage_experientiel_v60",
+   "mec_dialogue_explication_v60",
+   "mec_identification_concepts_v60",
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_raisonnement_v60",
+   "mec_revision_v60",
+   "mec_structureur_v60",
+   "mec_transfert_v60"
+  ],
+  "tests_aveugles/mec_runner_aveugles_v60.py": [
+   "mec_acquisition_cognitive_v60",
+   "mec_apprentissage_experientiel_v60",
+   "mec_consolidation_v60",
+   "mec_dialogue_explication_v60",
+   "mec_identification_concepts_v60",
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_planification_v60",
+   "mec_raisonnement_v60",
+   "mec_revision_v60",
+   "mec_structureur_v60",
+   "mec_transfert_v60"
+  ],
+  "tests_aveugles/mec_verites_aveugles_v60.py": [
+   "mec_construction_cas_v60"
+  ],
+  "sessions/session1_apprendre.py": [
+   "mec_acquisition_cognitive_v60",
+   "mec_consolidation_v60",
+   "mec_identification_concepts_v60",
+   "mec_memoire_persistante_v60",
+   "mec_modelisation_v60",
+   "mec_noyau_v60",
+   "mec_revision_v60",
+   "mec_structureur_v60"
+  ],
+  "sessions/session2_souvenir.py": [
+   "mec_dialogue_explication_v60",
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_raisonnement_v60"
+  ],
+  "sessions/session3_evoluer.py": [
+   "mec_acquisition_cognitive_v60",
+   "mec_apprentissage_experientiel_v60",
+   "mec_consolidation_v60",
+   "mec_identification_concepts_v60",
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_raisonnement_v60",
+   "mec_revision_v60",
+   "mec_structureur_v60"
+  ],
+  "sessions/session4_transferer.py": [
+   "mec_dialogue_explication_v60",
+   "mec_memoire_persistante_v60",
+   "mec_noyau_v60",
+   "mec_planification_v60",
+   "mec_raisonnement_v60",
+   "mec_transfert_v60"
+  ]
+ }
+}

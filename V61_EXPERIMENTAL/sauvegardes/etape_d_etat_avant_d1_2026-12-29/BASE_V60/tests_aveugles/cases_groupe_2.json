@@ -1,0 +1,1640 @@
+{
+ "groupe": 2,
+ "nb_cas": 50,
+ "garde": "aucune vérité incluse ; vérités écrites seulement après scellement par mec_verites_aveugles_v60.py",
+ "cas": [
+  {
+   "case_id": "G2-A-01",
+   "famille": "A",
+   "type": "acquisition_analyse",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 |\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=6 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 4 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil"
+   },
+   "meta_construction": {
+    "variante": "complet"
+   }
+  },
+  {
+   "case_id": "G2-A-02",
+   "famille": "A",
+   "type": "acquisition_analyse",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 |\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=9 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | INCOMPLET | Velorn vit dans ??? | SRC-A | 2026-05-04 | manquant=milieu\nOBS-006 | SEUIL | seuil toxine Q4 = 4 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil"
+   },
+   "meta_construction": {
+    "variante": "incomplet"
+   }
+  },
+  {
+   "case_id": "G2-A-03",
+   "famille": "A",
+   "type": "acquisition_analyse",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 |\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=6 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 4 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil"
+   },
+   "meta_construction": {
+    "variante": "complet"
+   }
+  },
+  {
+   "case_id": "G2-A-04",
+   "famille": "A",
+   "type": "acquisition_analyse",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 |\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=12 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 10 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil\nOBS-009 | QUANTITE | Velom contient toxine Q4 dose=7 | SRC-D | 2026-05-06 |"
+   },
+   "meta_construction": {
+    "variante": "sans_unite"
+   }
+  },
+  {
+   "case_id": "G2-A-05",
+   "famille": "A",
+   "type": "acquisition_analyse",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 |\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=12 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 8 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil"
+   },
+   "meta_construction": {
+    "variante": "complet"
+   }
+  },
+  {
+   "case_id": "G2-B-06",
+   "famille": "B",
+   "type": "conceptualisation",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 | synonymes=Velorns\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=9 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 10 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil",
+    "alias_declares": [
+     "Velorns"
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-B-07",
+   "famille": "B",
+   "type": "conceptualisation",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 | synonymes=Velorns,Velule des plaines\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=9 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 4 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil",
+    "alias_declares": [
+     "Velorns",
+     "Velule des plaines"
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-B-08",
+   "famille": "B",
+   "type": "conceptualisation",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 | synonymes=Velorns,Velule des plaines\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=15 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 8 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil",
+    "alias_declares": [
+     "Velorns",
+     "Velule des plaines"
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-B-09",
+   "famille": "B",
+   "type": "conceptualisation",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 | synonymes=Velorns\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=15 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 8 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil",
+    "alias_declares": [
+     "Velorns"
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-B-10",
+   "famille": "B",
+   "type": "conceptualisation",
+   "donnees": {
+    "corpus": "OBS-001 | CONCEPT | Velorn est un animal du biotop test | SRC-A | 2026-05-01 | synonymes=Velorns,Velule des plaines\nOBS-002 | CONCEPT | Velule est une plante du biotop test | SRC-A | 2026-05-01 |\nOBS-003 | QUANTITE | Velule contient toxine Q4 dose=15 mg/kg | SRC-B | 2026-05-02 |\nOBS-004 | FAIT | Velorn mange Velule | SRC-A | 2026-05-03 |\nOBS-005 | FAIT | Velorn vit dans marais Vel | SRC-A | 2026-05-04 |\nOBS-006 | SEUIL | seuil toxine Q4 = 10 mg/kg | SRC-P2 | 2026-01-10 |\nOBS-007 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1\nOBS-008 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil",
+    "alias_declares": [
+     "Velorns",
+     "Velule des plaines"
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-C-11",
+   "famille": "C",
+   "type": "persistance",
+   "donnees": {
+    "connaissances": [
+     {
+      "sujet": "Velorn0",
+      "predicat": "vit_dans",
+      "objet": "marais Vel0",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn1",
+      "predicat": "vit_dans",
+      "objet": "marais Vel1",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "nb": 2
+   }
+  },
+  {
+   "case_id": "G2-C-12",
+   "famille": "C",
+   "type": "persistance",
+   "donnees": {
+    "connaissances": [
+     {
+      "sujet": "Velorn0",
+      "predicat": "vit_dans",
+      "objet": "marais Vel0",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn1",
+      "predicat": "vit_dans",
+      "objet": "marais Vel1",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn2",
+      "predicat": "vit_dans",
+      "objet": "marais Vel2",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "nb": 3
+   }
+  },
+  {
+   "case_id": "G2-C-13",
+   "famille": "C",
+   "type": "persistance",
+   "donnees": {
+    "connaissances": [
+     {
+      "sujet": "Velorn0",
+      "predicat": "vit_dans",
+      "objet": "marais Vel0",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn1",
+      "predicat": "vit_dans",
+      "objet": "marais Vel1",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn2",
+      "predicat": "vit_dans",
+      "objet": "marais Vel2",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn3",
+      "predicat": "vit_dans",
+      "objet": "marais Vel3",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "nb": 4
+   }
+  },
+  {
+   "case_id": "G2-C-14",
+   "famille": "C",
+   "type": "persistance",
+   "donnees": {
+    "connaissances": [
+     {
+      "sujet": "Velorn0",
+      "predicat": "vit_dans",
+      "objet": "marais Vel0",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn1",
+      "predicat": "vit_dans",
+      "objet": "marais Vel1",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn2",
+      "predicat": "vit_dans",
+      "objet": "marais Vel2",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn3",
+      "predicat": "vit_dans",
+      "objet": "marais Vel3",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn4",
+      "predicat": "vit_dans",
+      "objet": "marais Vel4",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "nb": 5
+   }
+  },
+  {
+   "case_id": "G2-D-15",
+   "famille": "D",
+   "type": "rappel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ],
+    "question": "Où vit Velorn ?"
+   },
+   "meta_construction": {
+    "modele": 0
+   }
+  },
+  {
+   "case_id": "G2-D-16",
+   "famille": "D",
+   "type": "rappel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-A"
+     }
+    ],
+    "question": "Quelle toxine Velule contient ?"
+   },
+   "meta_construction": {
+    "modele": 1
+   }
+  },
+  {
+   "case_id": "G2-D-17",
+   "famille": "D",
+   "type": "rappel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ],
+    "question": "Quelle est la dose de toxine Q4 chez Velorn ?"
+   },
+   "meta_construction": {
+    "modele": 2
+   }
+  },
+  {
+   "case_id": "G2-D-18",
+   "famille": "D",
+   "type": "rappel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ],
+    "question": "Où vit Velphant ?"
+   },
+   "meta_construction": {
+    "modele": 3
+   }
+  },
+  {
+   "case_id": "G2-E-19",
+   "famille": "E",
+   "type": "consolidation",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-B"
+     }
+    ],
+    "hypothese": true
+   },
+   "meta_construction": {
+    "k": 2
+   }
+  },
+  {
+   "case_id": "G2-E-20",
+   "famille": "E",
+   "type": "consolidation",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-B"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-C"
+     }
+    ],
+    "hypothese": true
+   },
+   "meta_construction": {
+    "k": 3
+   }
+  },
+  {
+   "case_id": "G2-E-21",
+   "famille": "E",
+   "type": "consolidation",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-B"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-C"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-D"
+     }
+    ],
+    "hypothese": true
+   },
+   "meta_construction": {
+    "k": 4
+   }
+  },
+  {
+   "case_id": "G2-E-22",
+   "famille": "E",
+   "type": "consolidation",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-B"
+     }
+    ],
+    "hypothese": true
+   },
+   "meta_construction": {
+    "k": 2
+   }
+  },
+  {
+   "case_id": "G2-F-23",
+   "famille": "F",
+   "type": "contradiction",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     }
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-F-24",
+   "famille": "F",
+   "type": "contradiction",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     }
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-F-25",
+   "famille": "F",
+   "type": "contradiction",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     }
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-F-26",
+   "famille": "F",
+   "type": "contradiction",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     }
+    ]
+   },
+   "meta_construction": {}
+  },
+  {
+   "case_id": "G2-G-27",
+   "famille": "G",
+   "type": "revision",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-F",
+      "negatif": false,
+      "annotation": "analyse stomacale n=40 ; 38/40 fragments"
+     }
+    ]
+   },
+   "meta_construction": {
+    "preuve_forte": "positif"
+   }
+  },
+  {
+   "case_id": "G2-G-28",
+   "famille": "G",
+   "type": "revision",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-F",
+      "negatif": false,
+      "annotation": "analyse stomacale n=40 ; 38/40 fragments"
+     }
+    ]
+   },
+   "meta_construction": {
+    "preuve_forte": "positif"
+   }
+  },
+  {
+   "case_id": "G2-G-29",
+   "famille": "G",
+   "type": "revision",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-F",
+      "negatif": false,
+      "annotation": "analyse stomacale n=40 ; 38/40 fragments"
+     }
+    ]
+   },
+   "meta_construction": {
+    "preuve_forte": "positif"
+   }
+  },
+  {
+   "case_id": "G2-G-30",
+   "famille": "G",
+   "type": "revision",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A",
+      "negatif": false
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-E",
+      "negatif": true
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-F",
+      "negatif": false,
+      "annotation": "analyse stomacale n=40 ; 38/40 fragments"
+     }
+    ]
+   },
+   "meta_construction": {
+    "preuve_forte": "positif"
+   }
+  },
+  {
+   "case_id": "G2-H-31",
+   "famille": "H",
+   "type": "raisonnement",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 9.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "toxine Q4",
+      "predicat": "a_pour_seuil",
+      "source": "SRC-P2",
+      "quantites": {
+       "seuil": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "question": {
+     "sujet": "Velorn",
+     "predicat": "en_danger",
+     "objet": "toxine Q4"
+    },
+    "mode": "direct"
+   },
+   "meta_construction": {
+    "dose": 9,
+    "seuil": 8,
+    "mode": "direct"
+   }
+  },
+  {
+   "case_id": "G2-H-32",
+   "famille": "H",
+   "type": "raisonnement",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "toxine Q4",
+      "predicat": "a_pour_seuil",
+      "source": "SRC-P2",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "question": {
+     "sujet": "Velorn",
+     "predicat": "en_danger",
+     "objet": "toxine Q4"
+    },
+    "mode": "direct"
+   },
+   "meta_construction": {
+    "dose": 15,
+    "seuil": 10,
+    "mode": "direct"
+   }
+  },
+  {
+   "case_id": "G2-H-33",
+   "famille": "H",
+   "type": "raisonnement",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 9.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "toxine Q4",
+      "predicat": "a_pour_seuil",
+      "source": "SRC-P2",
+      "quantites": {
+       "seuil": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "question": {
+     "sujet": "Velorn",
+     "predicat": "en_danger",
+     "objet": "toxine Q4"
+    },
+    "mode": "sous_seuil"
+   },
+   "meta_construction": {
+    "dose": 9,
+    "seuil": 8,
+    "mode": "sous_seuil"
+   }
+  },
+  {
+   "case_id": "G2-H-34",
+   "famille": "H",
+   "type": "raisonnement",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B"
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "toxine Q4",
+      "predicat": "a_pour_seuil",
+      "source": "SRC-P2",
+      "quantites": {
+       "seuil": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "question": {
+     "sujet": "Velorn",
+     "predicat": "en_danger",
+     "objet": "toxine Q4"
+    },
+    "mode": "abstention_dose"
+   },
+   "meta_construction": {
+    "dose": 15,
+    "seuil": 8,
+    "mode": "abstention_dose"
+   }
+  },
+  {
+   "case_id": "G2-H-35",
+   "famille": "H",
+   "type": "raisonnement",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine Q4",
+      "predicat": "a_pour_seuil",
+      "source": "SRC-P2",
+      "quantites": {
+       "seuil": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ],
+    "question": {
+     "sujet": "Velorn",
+     "predicat": "en_danger",
+     "objet": "toxine Q4"
+    },
+    "mode": "abstention_regime"
+   },
+   "meta_construction": {
+    "dose": 15,
+    "seuil": 8,
+    "mode": "abstention_regime"
+   }
+  },
+  {
+   "case_id": "G2-I-36",
+   "famille": "I",
+   "type": "experientiel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     }
+    ],
+    "ecart": 0.0,
+    "tolerance": 5.0,
+    "unite": "mg/kg"
+   },
+   "meta_construction": {
+    "dose": 12,
+    "ecart": 0.0
+   }
+  },
+  {
+   "case_id": "G2-I-37",
+   "famille": "I",
+   "type": "experientiel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     }
+    ],
+    "ecart": 2.0,
+    "tolerance": 5.0,
+    "unite": "mg/kg"
+   },
+   "meta_construction": {
+    "dose": 15,
+    "ecart": 2.0
+   }
+  },
+  {
+   "case_id": "G2-I-38",
+   "famille": "I",
+   "type": "experientiel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     }
+    ],
+    "ecart": 6.0,
+    "tolerance": 5.0,
+    "unite": "mg/kg"
+   },
+   "meta_construction": {
+    "dose": 12,
+    "ecart": 6.0
+   }
+  },
+  {
+   "case_id": "G2-I-39",
+   "famille": "I",
+   "type": "experientiel",
+   "donnees": {
+    "faits": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     }
+    ],
+    "ecart": 0.5,
+    "tolerance": 5.0,
+    "unite": "mg/kg"
+   },
+   "meta_construction": {
+    "dose": 12,
+    "ecart": 0.5
+   }
+  },
+  {
+   "case_id": "G2-J-40",
+   "famille": "J",
+   "type": "transfert",
+   "donnees": {
+    "appris": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velphor",
+      "predicat": "mange",
+      "objet": "Velorn",
+      "source": "SRC-C"
+     }
+    ],
+    "probleme": [
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "mange",
+      "objet": "MIR-Velvine"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "mange",
+      "objet": "MIR-Velkan"
+     },
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "contient",
+      "objet": "toxine M3",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine M3",
+      "predicat": "a_pour_seuil",
+      "source": "PROBLEME",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "JQ1",
+      "sujet": "MIR-Velkan",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     },
+     {
+      "id": "JQ2",
+      "sujet": "MIR-Velvath",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     }
+    ],
+    "variante": "chaine"
+   },
+   "meta_construction": {
+    "variante": "chaine"
+   }
+  },
+  {
+   "case_id": "G2-J-41",
+   "famille": "J",
+   "type": "transfert",
+   "donnees": {
+    "appris": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velphor",
+      "predicat": "mange",
+      "objet": "Velorn",
+      "source": "SRC-C"
+     }
+    ],
+    "probleme": [
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "mange",
+      "objet": "MIR-Velvine"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "mange",
+      "objet": "MIR-Velkan"
+     },
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "contient",
+      "objet": "toxine M3",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine M3",
+      "predicat": "a_pour_seuil",
+      "source": "PROBLEME",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "possede_filtre",
+      "objet": "toxine M3",
+      "negatif": true
+     }
+    ],
+    "questions": [
+     {
+      "id": "JQ1",
+      "sujet": "MIR-Velkan",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     },
+     {
+      "id": "JQ2",
+      "sujet": "MIR-Velvath",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     }
+    ],
+    "variante": "filtre"
+   },
+   "meta_construction": {
+    "variante": "filtre"
+   }
+  },
+  {
+   "case_id": "G2-J-42",
+   "famille": "J",
+   "type": "transfert",
+   "donnees": {
+    "appris": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velphor",
+      "predicat": "mange",
+      "objet": "Velorn",
+      "source": "SRC-C"
+     }
+    ],
+    "probleme": [
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "mange",
+      "objet": "MIR-Velvine"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "mange",
+      "objet": "MIR-Velkan"
+     }
+    ],
+    "questions": [
+     {
+      "id": "JQ1",
+      "sujet": "MIR-Velkan",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     },
+     {
+      "id": "JQ2",
+      "sujet": "MIR-Velvath",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     }
+    ],
+    "variante": "sans_substance"
+   },
+   "meta_construction": {
+    "variante": "sans_substance"
+   }
+  },
+  {
+   "case_id": "G2-J-43",
+   "famille": "J",
+   "type": "transfert",
+   "donnees": {
+    "appris": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velphor",
+      "predicat": "mange",
+      "objet": "Velorn",
+      "source": "SRC-C"
+     }
+    ],
+    "probleme": [
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "mange",
+      "objet": "MIR-Velvine"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "mange",
+      "objet": "MIR-Velkan"
+     },
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "contient",
+      "objet": "toxine M3",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine M3",
+      "predicat": "a_pour_seuil",
+      "source": "PROBLEME",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "JQ1",
+      "sujet": "MIR-Velkan",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     },
+     {
+      "id": "JQ2",
+      "sujet": "MIR-Velvath",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     }
+    ],
+    "variante": "chaine"
+   },
+   "meta_construction": {
+    "variante": "chaine"
+   }
+  },
+  {
+   "case_id": "G2-J-44",
+   "famille": "J",
+   "type": "transfert",
+   "donnees": {
+    "appris": [
+     {
+      "sujet": "Velule",
+      "predicat": "contient",
+      "objet": "toxine Q4",
+      "source": "SRC-B",
+      "quantites": {
+       "dose": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velorn",
+      "predicat": "mange",
+      "objet": "Velule",
+      "source": "SRC-A"
+     },
+     {
+      "sujet": "Velphor",
+      "predicat": "mange",
+      "objet": "Velorn",
+      "source": "SRC-C"
+     }
+    ],
+    "probleme": [
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velkan",
+      "predicat": "mange",
+      "objet": "MIR-Velvine"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "MIR-Velvath",
+      "predicat": "mange",
+      "objet": "MIR-Velkan"
+     },
+     {
+      "sujet": "MIR-Velvine",
+      "predicat": "contient",
+      "objet": "toxine M3",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine M3",
+      "predicat": "a_pour_seuil",
+      "source": "PROBLEME",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Velule de Mirova",
+      "predicat": "est_un",
+      "objet": "plante"
+     }
+    ],
+    "questions": [
+     {
+      "id": "JQ1",
+      "sujet": "MIR-Velkan",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     },
+     {
+      "id": "JQ2",
+      "sujet": "MIR-Velvath",
+      "predicat": "accumule",
+      "objet": "toxine M3"
+     }
+    ],
+    "variante": "superficiel"
+   },
+   "meta_construction": {
+    "variante": "superficiel"
+   }
+  },
+  {
+   "case_id": "G2-K-45",
+   "famille": "K",
+   "type": "planification",
+   "donnees": {
+    "nom": "problème Vel-0",
+    "observation_contradictoire": false
+   },
+   "meta_construction": {
+    "adaptation": false
+   }
+  },
+  {
+   "case_id": "G2-K-46",
+   "famille": "K",
+   "type": "planification",
+   "donnees": {
+    "nom": "problème Vel-1",
+    "observation_contradictoire": true
+   },
+   "meta_construction": {
+    "adaptation": true
+   }
+  },
+  {
+   "case_id": "G2-K-47",
+   "famille": "K",
+   "type": "planification",
+   "donnees": {
+    "nom": "problème Vel-2",
+    "observation_contradictoire": false
+   },
+   "meta_construction": {
+    "adaptation": false
+   }
+  },
+  {
+   "case_id": "G2-L-48",
+   "famille": "L",
+   "type": "integrite",
+   "donnees": {
+    "type": "alteration_octet",
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "type": "alteration_octet"
+   }
+  },
+  {
+   "case_id": "G2-L-49",
+   "famille": "L",
+   "type": "integrite",
+   "donnees": {
+    "type": "source_manquante",
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "type": "source_manquante"
+   }
+  },
+  {
+   "case_id": "G2-L-50",
+   "famille": "L",
+   "type": "integrite",
+   "donnees": {
+    "type": "doublon_identifiant",
+    "faits": [
+     {
+      "sujet": "Velorn",
+      "predicat": "vit_dans",
+      "objet": "marais Vel",
+      "source": "SRC-A"
+     }
+    ]
+   },
+   "meta_construction": {
+    "type": "doublon_identifiant"
+   }
+  }
+ ]
+}

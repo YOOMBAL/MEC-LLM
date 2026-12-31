@@ -1,0 +1,66 @@
+{
+ "format": "MEC-LLM-memoire-E/1.0",
+ "nb_entrees": 2,
+ "entrees": {
+  "E-0001": {
+   "id": "E-0001",
+   "type": "fait",
+   "contenu": {
+    "predicat": "valide_permis(bassin_7)"
+   },
+   "source": "enseignement",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"valide_permis(bassin_7)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:29:28+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "valide_permis(bassin_7)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement",
+     "motif": null
+    }
+   ]
+  },
+  "E-0002": {
+   "id": "E-0002",
+   "type": "regle",
+   "contenu": {
+    "type": "regle_cognitive",
+    "version": 1,
+    "si": [
+     "certifie_agrement(?X)"
+    ],
+    "alors": "autorise_export(?X)"
+   },
+   "source": "enseignement",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"alors\": \"autorise_export(?X)\", \"si\": [\"certifie_agrement(?X)\"], \"type\": \"regle_cognitive\", \"version\": 1}, \"t\": \"regle\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:29:28+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "type": "regle_cognitive",
+      "version": 1,
+      "si": [
+       "certifie_agrement(?X)"
+      ],
+      "alors": "autorise_export(?X)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement",
+     "motif": null
+    }
+   ]
+  }
+ },
+ "horodatage": "2026-12-30T22:29:28+00:00Z",
+ "empreinte_contenu": "6be68d872a9c16269190b13d47e9805ff535376c4dcd09002cc321685a2c2ab6"
+}

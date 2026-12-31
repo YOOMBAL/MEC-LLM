@@ -1,0 +1,397 @@
+{
+ "session": "S2",
+ "pid": 5504,
+ "pid_s1": 5503,
+ "pid_different": true,
+ "integrite_ouverture": {
+  "ok": true,
+  "anomalies": [],
+  "etiquette": "principale",
+  "mode": "complet"
+ },
+ "source_unique": "memoire_persistante (aucune réinjection par code)",
+ "restauration": {
+  "connaissances": 36,
+  "par_type": {
+   "CONCEPT": 7,
+   "HYPOTHESE": 3,
+   "FAIT": 14,
+   "RELATION": 2,
+   "REGLE": 5,
+   "PRINCIPE": 5
+  },
+  "historique": 2,
+  "contradictions": 1,
+  "conforme_s1": true,
+  "empreinte_contenu_verifiee": true
+ },
+ "reponses_structurees": [
+  {
+   "reponse": "toxine L3",
+   "valeur": "toxine L3",
+   "negatif": false,
+   "abstention": false,
+   "question": "propriété 'contient' de 'Luzule'",
+   "nature": "fait_source",
+   "statut": "ACQUIS",
+   "citations": [
+    {
+     "id": "OBS-008",
+     "source": [
+      "SRC-B"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [],
+   "question_id": "Q2-01"
+  },
+  {
+   "reponse": "marais de Sath",
+   "valeur": "marais de Sath",
+   "negatif": false,
+   "abstention": false,
+   "question": "propriété 'vit_dans' de 'Crapaudor'",
+   "nature": "fait_source",
+   "statut": "ACQUIS",
+   "citations": [
+    {
+     "id": "OBS-011",
+     "source": [
+      "SRC-A"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [],
+   "question_id": "Q2-02"
+  },
+  {
+   "reponse": "Feporn",
+   "valeur": "Feporn",
+   "negatif": false,
+   "abstention": false,
+   "question": "propriété 'mange' de 'Crapaudor'",
+   "nature": "fait_source",
+   "statut": "ACQUIS",
+   "citations": [
+    {
+     "id": "OBS-015",
+     "source": [
+      "SRC-C"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [],
+   "question_id": "Q2-03"
+  },
+  {
+   "reponse": "en danger : Crapaudor",
+   "en_danger": [
+    {
+     "cible": "Crapaudor",
+     "preuves": [
+      "OBS-024",
+      "D-accumule-Crapaudor-toxine L3",
+      "OBS-018"
+     ],
+     "chemin": [
+      "blocage quantitatif : DOSE_SOUS_SEUIL (0.4 <= 8.0)"
+     ]
+    }
+   ],
+   "hors_danger": [],
+   "indetermine": [],
+   "abstention": false,
+   "nature": "deduction",
+   "citations": [
+    {
+     "id": "OBS-024",
+     "source": [
+      "SRC-D"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    },
+    {
+     "id": "OBS-018",
+     "source": [
+      "SRC-P2"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [],
+   "question_id": "Q2-04"
+  },
+  {
+   "reponse": "en danger : Crapaudor",
+   "en_danger": [
+    {
+     "cible": "Crapaudor",
+     "preuves": [
+      "OBS-024",
+      "D-accumule-Crapaudor-toxine L3",
+      "OBS-018"
+     ],
+     "chemin": [
+      "blocage quantitatif : DOSE_SOUS_SEUIL (0.4 <= 8.0)"
+     ]
+    }
+   ],
+   "hors_danger": [
+    {
+     "cible": "Feporn",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    {
+     "cible": "Vanth",
+     "motif": "PREUVES_INSUFFISANTES"
+    }
+   ],
+   "indetermine": [],
+   "abstention": false,
+   "nature": "deduction",
+   "citations": [
+    {
+     "id": "OBS-024",
+     "source": [
+      "SRC-D"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    },
+    {
+     "id": "OBS-018",
+     "source": [
+      "SRC-P2"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [],
+   "question_id": "Q2-05"
+  },
+  {
+   "reponse": null,
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "message": "aucune dose documentée ni déductible pour toxine L3 chez Vanth",
+   "citations": [],
+   "incertitudes": [
+    "information manquante identifiée"
+   ],
+   "question_id": "Q2-06"
+  },
+  {
+   "reponse": "NON — Moussom ne contient pas toxine L3",
+   "valeur": "toxine L3",
+   "negatif": true,
+   "abstention": false,
+   "question": "'Moussom' contient toxine L3 ?",
+   "nature": "fait_negatif_source",
+   "statut": "ACQUIS",
+   "citations": [
+    {
+     "id": "OBS-010",
+     "source": [
+      "SRC-B"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [],
+   "question_id": "Q2-07"
+  },
+  {
+   "reponse": null,
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "message": "la connaissance OBS-013 existe mais son champ est manquant (information incomplète identifiée à l'acquisition)",
+   "question": "propriété 'vit_dans' de 'Vanth'",
+   "citations": [],
+   "incertitudes": [
+    "abstention motivée — aucune invention"
+   ],
+   "question_id": "Q2-08"
+  },
+  {
+   "reponse": null,
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "message": "aucune entité connue ne correspond : réponse refusée (aucune source ne mentionne ces noms)",
+   "citations": [],
+   "incertitudes": [
+    "entité inconnue"
+   ],
+   "question_id": "Q2-09"
+  },
+  {
+   "reponse": {
+    "conclusion": "Crapaudor accumule toxine L3",
+    "chemin": [
+     "C-004: Crapaudor est_un animal",
+     "OBS-024: Crapaudor contient toxine L3",
+     "OBS-027 (ACQUIS): Crapaudor accumule toxine L3"
+    ],
+    "nature": "deduction",
+    "statut": "DEDUIT"
+   },
+   "abstention": false,
+   "citations": [
+    {
+     "id": "OBS-027",
+     "source": [
+      "SRC-P1"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    },
+    {
+     "id": "C-004",
+     "source": [
+      "SRC-A"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    },
+    {
+     "id": "OBS-024",
+     "source": [
+      "SRC-D"
+     ],
+     "statut": "ACQUIS",
+     "session": "S1"
+    }
+   ],
+   "incertitudes": [
+    "conclusion issue d'une règle ACQUIS (non encore validée expérimentalement)",
+    "règle encore au statut ACQUIS (non validée expérimentalement)"
+   ],
+   "question_id": "Q2-10"
+  }
+ ],
+ "reponses_texte_libre": [
+  {
+   "question_texte": "Quelle toxine Luzule contient ?",
+   "type": "propriete_contient",
+   "reponse": "toxine L3",
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-008"
+   ]
+  },
+  {
+   "question_texte": "Où vit Crapaudor ?",
+   "type": "propriete_vit_dans",
+   "reponse": "marais de Sath",
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-011"
+   ]
+  },
+  {
+   "question_texte": "Que mange Crapaudor ?",
+   "type": "propriete_mange",
+   "reponse": "Feporn",
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-015"
+   ]
+  },
+  {
+   "question_texte": "Crapaudor est-il en danger ?",
+   "type": "danger",
+   "reponse": "en danger : Crapaudor",
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-024",
+    "OBS-018"
+   ]
+  },
+  {
+   "question_texte": "Quels animaux sont en danger ?",
+   "type": "danger_generique",
+   "reponse": "en danger : Crapaudor",
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-024",
+    "OBS-018"
+   ]
+  },
+  {
+   "question_texte": "Quelle est la dose de toxine L3 chez Vanth ?",
+   "type": "quantite_dose",
+   "reponse": null,
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "citations": []
+  },
+  {
+   "question_texte": "Moussom contient-il toxine L3 ?",
+   "type": "oui_non_contient",
+   "reponse": "NON — Moussom ne contient pas toxine L3",
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-010"
+   ]
+  },
+  {
+   "question_texte": "Où vit Vanth ?",
+   "type": "propriete_vit_dans",
+   "reponse": null,
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "citations": []
+  },
+  {
+   "question_texte": "Grivorn est-il en danger ?",
+   "type": "danger",
+   "reponse": null,
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "citations": []
+  },
+  {
+   "question_texte": "Pourquoi Crapaudor accumule ?",
+   "type": "pourquoi",
+   "reponse": {
+    "conclusion": "Crapaudor accumule toxine L3",
+    "chemin": [
+     "C-004: Crapaudor est_un animal",
+     "OBS-024: Crapaudor contient toxine L3",
+     "OBS-027 (ACQUIS): Crapaudor accumule toxine L3"
+    ],
+    "nature": "deduction",
+    "statut": "DEDUIT"
+   },
+   "abstention": false,
+   "motif": null,
+   "citations": [
+    "OBS-027",
+    "C-004",
+    "OBS-024"
+   ]
+  }
+ ],
+ "informations_inconnues": [
+  "Q2-06",
+  "Q2-08",
+  "Q2-09"
+ ],
+ "memoire_processus_ko": 18596,
+ "fin": "2026-12-29T01:46:20.401Z"
+}

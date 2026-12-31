@@ -1,0 +1,121 @@
+{
+ "objet": "MANIFESTE_SHA256_V1_0_3 — clôture documentaire du lexique (R4 complète, doutre, exceptions)",
+ "horodatage": "2026-12-30T18:39:13+00:00Z",
+ "verdict": "Candidate v1.0.3 recommandée pour APPROBATION SOUS RÉSERVE (3 entrées à confirmer : seoir, forfaire, s'évanouir-base ; 3 participes présents à confirmer : falloir, forfaire, seoir) — décision du décideur requise ; phase 1 D3-R toujours bloquée",
+ "sauvegarde_avant_correction": "sauvegardes/cloture_lexique_2026-12-29",
+ "integrite_fichiers_proteges": {
+  "ETAPE_D/D3_R/lexique_infinitifs_v1.json": {
+   "avant": "8d887a6462a66718…",
+   "apres": "8d887a6462a66718…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/lexique_infinitifs_v1_0_1.json": {
+   "avant": "3a4cf52d82b3a60a…",
+   "apres": "3a4cf52d82b3a60a…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/audit_complementaire/lexique_infinitifs_v1_0_2_CANDIDAT.json": {
+   "avant": "bae136e13cda8498…",
+   "apres": "bae136e13cda8498…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/LEXIQUE_INFINTIFS_EMPREINTE.txt": {
+   "avant": "ab2955b6990d4f2c…",
+   "apres": "ab2955b6990d4f2c…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/LEXIQUE_INFINITIFS_EMPREINTE_V1_0_1.txt": {
+   "avant": "42573c716b4673ab…",
+   "apres": "42573c716b4673ab…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_semantique_v61.py": {
+   "avant": "91aff036b228dac5…",
+   "apres": "91aff036b228dac5…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_validateur_semantique_v61.py": {
+   "avant": "12ffc6d138204af4…",
+   "apres": "12ffc6d138204af4…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_m13_perception_v61.py": {
+   "avant": "085ba302b5a18d9a…",
+   "apres": "085ba302b5a18d9a…",
+   "statut": "INCHANGÉ"
+  },
+  "modules/mec_m14_semantique_v61.py": {
+   "avant": "e6b2c0c0161feb36…",
+   "apres": "e6b2c0c0161feb36…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/banc_evaluation/BANC_EVALUATION_FIGE.json": {
+   "avant": "ebd8c2f0fd357066…",
+   "apres": "ebd8c2f0fd357066…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/banc_developpement_d0.json": {
+   "avant": "8b2f868c043a4dfc…",
+   "apres": "8b2f868c043a4dfc…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/BDEV_PHRASES_ATTENDUS.json": {
+   "avant": "f39bd8e0ca1d0b35…",
+   "apres": "f39bd8e0ca1d0b35…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/D3_R/BVAL_PHRASES_ATTENDUS.json": {
+   "avant": "1c8e4613223463f8…",
+   "apres": "1c8e4613223463f8…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/comparateur_d3.py": {
+   "avant": "86be734900a9143a…",
+   "apres": "86be734900a9143a…",
+   "statut": "INCHANGÉ"
+  },
+  "SCHEMA_DONNEES_SEMANTIQUES_V61.json": {
+   "avant": "6d93c1560f108082…",
+   "apres": "6d93c1560f108082…",
+   "statut": "INCHANGÉ"
+  },
+  "ETAPE_D/JOURNAL_REGLES_M13M14M15.md": {
+   "avant": "c985b79bc34072c6…",
+   "apres": "c985b79bc34072c6…",
+   "statut": "INCHANGÉ"
+  }
+ },
+ "resume_integrite": "16/16 fichiers protégés INCHANGÉS (v1.0.0, v1.0.1, v1.0.2, M11, M12, M13, M14, bancs 130/D0/BDEV/BVAL, comparateur, schéma, journal)",
+ "versions_lexique": {
+  "v1.0.0 (historique)": "8d887a6462a667185eb74b9bb1e7aafc67b789efd3a494d9a8656319ea8e421b",
+  "v1.0.1 (audité)": "3a4cf52d82b3a60a6c447e5be827706004724e4a13970fa4d73c6dac29327f4a",
+  "v1.0.2-CANDIDAT (audité, contient encore doutre)": "bae136e13cda849868f113653d2449fc82ff4373b32b4633208aff000fe01e78",
+  "v1.0.3-CANDIDAT (en attente de décision)": "e572e18a90647c84556347c75c7b5d09569690c4d4e2ce8a3d2077197a1d78d3"
+ },
+ "comptabilite_v1_0_3": {
+  "total": 980,
+  "par_groupe": {
+   "irreguliers": 188,
+   "deuxieme_groupe": 94,
+   "troisieme_groupe": 34,
+   "premier_groupe": 615,
+   "pronominaux": 49
+  },
+  "equation": "980 (v1.0.2) − 1 (doutre) + 1 (lamenter) = 980 ✓ (diff ensembliste indépendant)"
+ },
+ "livrables_sha256": {
+  "ETAPE_D/D3_R/cloture_lexique/RAPPORT_CLOTURE_R4_LEXIQUE.md": "4c56faa82ce8ec683093b3b5dab6d4f2918d4883b3267b71ebb8b1681a257818",
+  "ETAPE_D/D3_R/cloture_lexique/AUDIT_EXCEPTIONS_VERBES_IR.csv": "9125fabc8a34eaa9d85a57f90227f30cb7cce09c9c066c281a672eeef2826b10",
+  "ETAPE_D/D3_R/cloture_lexique/RECONCILIATION_HISTORIQUE_DOUTRE.md": "69b03891a3eb2918e2645b88cbfda3ccba1ef3e997e697e16ac78a7c01450848",
+  "ETAPE_D/D3_R/cloture_lexique/TABLEAU_FINAL_VERIFICATION_LEXIQUE.csv": "27b8ddced2b792b5ce8725c511eff9a1a036df36b7e825f95bcafeeb83c5b89d",
+  "ETAPE_D/D3_R/cloture_lexique/lexique_infinitifs_v1_0_3_CANDIDAT.json": "e572e18a90647c84556347c75c7b5d09569690c4d4e2ce8a3d2077197a1d78d3",
+  "ETAPE_D/D3_R/cloture_lexique/LEXIQUE_INFINITIFS_V1_0_3_CANDIDAT_EMPREINTE.txt": "620aac522fb3c2c20e43947b00e7cefa0ec8e2e036c4d8625ffc1b92e2c44ef9",
+  "ETAPE_D/D3_R/cloture_lexique/_doutre_traces.json": "0abaabec46c8dab7801237cf9d673b268dc21553ab2baf40e8f4574e595a097a"
+ },
+ "incidents_consignes": [
+  "incident de contrôle 1 : répertoire cloture_lexique non créé par une expression conditionnelle du premier script (le print 'traces stockées' était faux) — corrigé, traces réécrites",
+  "incident de contrôle 2 : dictionnaire de participes présents à clés accentuées vs recherche sur clés normalisées → 60 faux 'à confirmer' — corrigé (clés normalisées, familles complétées)",
+  "aucun incident n'a affecté les données du lexique ni les fichiers protégés"
+ ],
+ "note": "aucun test moteur lancé ; aucun code écrit ; journal historique non modifié conformément au périmètre de protection de la mission"
+}

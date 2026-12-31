@@ -1,0 +1,550 @@
+{
+ "connaissances": [
+  {
+   "id": "F-BRUNA-MANGE",
+   "type": "FAIT",
+   "sujet": "Bruna",
+   "predicat": "mange",
+   "objet": "Cactee",
+   "negatif": false,
+   "contenu": "Bruna mange Cactee",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-2"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.707Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-CACTEE-T2",
+   "type": "FAIT",
+   "sujet": "Cactee",
+   "predicat": "contient",
+   "objet": "toxine T2",
+   "negatif": false,
+   "contenu": "Cactee contient toxine T2",
+   "quantites": {
+    "dose": {
+     "valeur": 7.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-2"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.731Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-COLIM-MANGE",
+   "type": "FAIT",
+   "sujet": "Colim",
+   "predicat": "mange",
+   "objet": "Esturge",
+   "negatif": false,
+   "contenu": "Colim mange Esturge",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-3"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.924Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-DORNOR-MANGE",
+   "type": "FAIT",
+   "sujet": "Dornor",
+   "predicat": "mange",
+   "objet": "Vulpee",
+   "negatif": false,
+   "contenu": "Dornor mange Vulpee",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-4"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.212Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-ELIK-MANGE",
+   "type": "FAIT",
+   "sujet": "Elik",
+   "predicat": "mange",
+   "objet": "Rondelle",
+   "negatif": false,
+   "contenu": "Elik mange Rondelle",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-5"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.304Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-ESTURGE-T1",
+   "type": "FAIT",
+   "sujet": "Esturge",
+   "predicat": "contient",
+   "objet": "toxine T1",
+   "negatif": false,
+   "contenu": "Esturge contient toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 14.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-3"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.966Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-GIBULE-T1",
+   "type": "FAIT",
+   "sujet": "Gibule",
+   "predicat": "contient",
+   "objet": "toxine T1",
+   "negatif": false,
+   "contenu": "Gibule contient toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 12.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-1"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.510Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-ORNE-MANGE",
+   "type": "FAIT",
+   "sujet": "Orne",
+   "predicat": "mange",
+   "objet": "Gibule",
+   "negatif": false,
+   "contenu": "Orne mange Gibule",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-6"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.367Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-PIKO-MANGE",
+   "type": "FAIT",
+   "sujet": "Piko",
+   "predicat": "mange",
+   "objet": "Cactee",
+   "negatif": false,
+   "contenu": "Piko mange Cactee",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-7"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.413Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-RONDELLE-T1",
+   "type": "FAIT",
+   "sujet": "Rondelle",
+   "predicat": "contient",
+   "objet": "toxine T1",
+   "negatif": false,
+   "contenu": "Rondelle contient toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 20.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-5"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.326Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-T1-SEUIL",
+   "type": "FAIT",
+   "sujet": "toxine T1",
+   "predicat": "a_pour_seuil",
+   "objet": null,
+   "negatif": false,
+   "contenu": "toxine T1 a_pour_seuil ",
+   "quantites": {
+    "seuil": {
+     "valeur": 10.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-1"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.535Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-T2-SEUIL",
+   "type": "FAIT",
+   "sujet": "toxine T2",
+   "predicat": "a_pour_seuil",
+   "objet": null,
+   "negatif": false,
+   "contenu": "toxine T2 a_pour_seuil ",
+   "quantites": {
+    "seuil": {
+     "valeur": 10.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-2"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.754Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-TADI-MANGE",
+   "type": "FAIT",
+   "sujet": "Tadi",
+   "predicat": "mange",
+   "objet": "Esturge",
+   "negatif": false,
+   "contenu": "Tadi mange Esturge",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-8"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.662Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-VULPEE-T2",
+   "type": "FAIT",
+   "sujet": "Vulpee",
+   "predicat": "contient",
+   "objet": "toxine T2",
+   "negatif": false,
+   "contenu": "Vulpee contient toxine T2",
+   "quantites": {
+    "dose": {
+     "valeur": 3.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-4"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:13.242Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-ZORGA-MANGE",
+   "type": "FAIT",
+   "sujet": "Zorga",
+   "predicat": "mange",
+   "objet": "Gibule",
+   "negatif": false,
+   "contenu": "Zorga mange Gibule",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-1"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.486Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "R1-AV",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "règle R1-AV",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "mange",
+      "Y"
+     ],
+     [
+      "Y",
+      "contient",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "accumule",
+     "T"
+    ]
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P9-R"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.444Z",
+   "session": "P9",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "R2-AV",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "règle R2-AV",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "accumule",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "en_danger",
+     "T"
+    ],
+    "quantitatif": "dose_vs_seuil"
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P9-R"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.464Z",
+   "session": "P9",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

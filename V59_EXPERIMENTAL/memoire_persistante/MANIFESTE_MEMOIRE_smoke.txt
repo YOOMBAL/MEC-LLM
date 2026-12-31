@@ -1,0 +1,9 @@
+# MANIFESTE MEMOIRE PERSISTANTE — MEC-LLM V59 (smoke)
+horodatage=2026-12-29T00:13:57.736Z
+db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_smoke.db 45ed594040b90d8d78a04725fceec8b11ff336e7d068e73b40c2048f6af19cb2
+export=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/export_smoke.json 77bb3d21e78795fc820e246384c2fdff4ce738ad716447e0e6d09d565faabd81
+connaissances=1
+historique=1
+contradictions=1
+predictions_scellees=1
+resultats=0

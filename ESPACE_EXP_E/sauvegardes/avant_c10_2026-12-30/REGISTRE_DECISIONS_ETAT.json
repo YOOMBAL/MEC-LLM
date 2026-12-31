@@ -1,0 +1,38 @@
+{
+ "format": "MEC-LLM-decisions-E/1.0",
+ "compteur": 6,
+ "decisions": {
+  "D-0001": {
+   "id": "D-0001",
+   "id_entree": "E-0001",
+   "statut": "appliquee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0002": {
+   "id": "D-0002",
+   "id_entree": "E-0002",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0003": {
+   "id": "D-0003",
+   "id_entree": "E-0003",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0004": {
+   "id": "D-0004",
+   "id_entree": "E-0004",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0005": {
+   "id": "D-0005",
+   "id_entree": "E-0005",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  }
+ },
+ "horodatage": "2026-12-30T20:16:23+00:00Z",
+ "empreinte_contenu": "ec240e8fb602c40e2bc3746a8203ae1f5ab14ed2476c654c0cf043dfbac473c3"
+}

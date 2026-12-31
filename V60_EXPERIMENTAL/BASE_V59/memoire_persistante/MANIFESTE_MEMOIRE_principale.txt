@@ -1,0 +1,10 @@
+# MANIFESTE MEMOIRE PERSISTANTE — MEC-LLM V59 (principale)
+horodatage=2026-12-29T01:39:25.812Z
+contenu_connaissances_sha256=850b487fc3ac38bc021a50be594f9326cbf8628635e774d3b650d6110366ad1d
+export=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/export_principale.json d0149f5089e87d172d353f6da9cd0aa235d5ca12d5a9c1376785de284eaea8bd
+db_octets=114688
+connaissances=43
+historique=17
+contradictions=3
+predictions_scellees=3
+resultats=2

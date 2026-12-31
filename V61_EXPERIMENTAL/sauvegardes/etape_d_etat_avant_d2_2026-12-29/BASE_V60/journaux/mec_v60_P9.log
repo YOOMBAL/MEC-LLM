@@ -1,0 +1,198 @@
+2026-12-29T02:38:13.625Z | session=P9 | pid=6634 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:26.128Z | session=P9 | pid=6645 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:26.323Z | session=P9 | pid=6645 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle1
+2026-12-29T02:38:26.338Z | session=P9 | pid=6645 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:26.391Z | session=P9 | pid=6645 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:26.551Z | session=P9 | pid=6645 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle2
+2026-12-29T02:38:26.564Z | session=P9 | pid=6645 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:54.944Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:55.140Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle1
+2026-12-29T02:38:55.152Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:55.202Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:55.352Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle2
+2026-12-29T02:38:55.363Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:55.412Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:55.649Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:38:55.669Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:55.760Z | session=P9-SIGKILL | pid=6671 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:55.833Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:55.859Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:55.915Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:56.025Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle4
+2026-12-29T02:38:56.038Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:56.091Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:56.264Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:38:56.278Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:56.330Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:56.374Z | session=P9 | pid=6669 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:38:56.398Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:56.462Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:56.586Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle6
+2026-12-29T02:38:56.598Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:56.647Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:56.687Z | session=P9 | pid=6669 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:38:56.716Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:56.777Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:57.131Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle7
+2026-12-29T02:38:57.143Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:57.209Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:57.605Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle8
+2026-12-29T02:38:57.620Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:57.693Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:57.818Z | session=P9 | pid=6669 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:38:57.835Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:38:57.928Z | session=P9 | pid=6669 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:38:57.948Z | session=P9 | pid=6669 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:39:30.747Z | session=P9-PROBE | pid=6677 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:16.732Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:16.917Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle1
+2026-12-29T02:40:16.932Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:16.994Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:17.136Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle2
+2026-12-29T02:40:17.146Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:17.215Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:17.447Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:40:17.461Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:17.566Z | session=P9-SIGKILL | pid=6689 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:17.635Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:17.663Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:17.727Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:17.816Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle4
+2026-12-29T02:40:17.829Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:17.902Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:18.051Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:40:18.063Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:18.111Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:18.156Z | session=P9 | pid=6687 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:40:18.177Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:18.238Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:18.350Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle6
+2026-12-29T02:40:18.361Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:18.410Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:18.453Z | session=P9 | pid=6687 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:40:18.476Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:18.542Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:18.869Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle7
+2026-12-29T02:40:18.882Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:18.939Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:19.302Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle8
+2026-12-29T02:40:19.314Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:19.374Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:19.517Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:40:19.528Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:19.583Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:19.598Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:19.657Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:19.690Z | session=P9 | pid=6687 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:40:19.712Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:19.773Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:19.930Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle10
+2026-12-29T02:40:19.942Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:19.993Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:20.441Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle11
+2026-12-29T02:40:20.453Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:20.503Z | session=P9 | pid=6687 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:40:20.666Z | session=P9 | pid=6687 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle12
+2026-12-29T02:40:20.677Z | session=P9 | pid=6687 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:40:38.682Z | session=P9-DIAG | pid=6693 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:02.576Z | session=P9-DIAG | pid=6697 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:11.745Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:11.930Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle1
+2026-12-29T02:41:11.943Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:11.991Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:12.159Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle2
+2026-12-29T02:41:12.170Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:12.220Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:12.450Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:41:12.470Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:12.563Z | session=P9-SIGKILL | pid=6710 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:12.642Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:12.668Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:12.736Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:12.827Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle4
+2026-12-29T02:41:12.837Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:12.887Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:13.041Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:41:13.052Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:13.104Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:13.143Z | session=P9 | pid=6708 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:41:13.166Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:13.222Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:13.348Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle6
+2026-12-29T02:41:13.361Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:13.414Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:13.446Z | session=P9 | pid=6708 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:41:13.473Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:13.525Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:13.820Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle7
+2026-12-29T02:41:13.833Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:13.884Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:14.246Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle8
+2026-12-29T02:41:14.257Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:14.311Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:14.461Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:41:14.475Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:14.541Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:14.554Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:14.612Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:14.648Z | session=P9 | pid=6708 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:41:14.671Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:14.722Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:14.883Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle10
+2026-12-29T02:41:14.897Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:14.956Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:15.398Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle11
+2026-12-29T02:41:15.410Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:41:15.461Z | session=P9 | pid=6708 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:41:15.629Z | session=P9 | pid=6708 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle12
+2026-12-29T02:41:15.643Z | session=P9 | pid=6708 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:11.441Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:11.624Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle1
+2026-12-29T02:42:11.636Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:11.686Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:11.830Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle2
+2026-12-29T02:42:11.842Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:11.894Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:12.145Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:42:12.156Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:12.248Z | session=P9-SIGKILL | pid=6727 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:12.325Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:12.350Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:12.399Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:12.485Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle4
+2026-12-29T02:42:12.496Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:12.558Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:12.705Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:42:12.715Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:12.770Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:12.812Z | session=P9 | pid=6725 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle5
+2026-12-29T02:42:12.833Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:12.883Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:13.028Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle6
+2026-12-29T02:42:13.041Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:13.094Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:13.125Z | session=P9 | pid=6725 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3
+2026-12-29T02:42:13.148Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:13.202Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:13.533Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle7
+2026-12-29T02:42:13.546Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:13.599Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:13.976Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle8
+2026-12-29T02:42:13.988Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:14.041Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:14.191Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:42:14.211Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:14.262Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:14.276Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:14.332Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:14.366Z | session=P9 | pid=6725 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9
+2026-12-29T02:42:14.385Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:14.447Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:14.616Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle10
+2026-12-29T02:42:14.627Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:14.672Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:15.112Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle11
+2026-12-29T02:42:15.130Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9
+2026-12-29T02:42:15.213Z | session=P9 | pid=6725 | OUVERTURE_MEMOIRE | mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db
+2026-12-29T02:42:15.383Z | session=P9 | pid=6725 | SAUVEGARDE | P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle12
+2026-12-29T02:42:15.404Z | session=P9 | pid=6725 | FERMETURE_MEMOIRE | etiquette=P9

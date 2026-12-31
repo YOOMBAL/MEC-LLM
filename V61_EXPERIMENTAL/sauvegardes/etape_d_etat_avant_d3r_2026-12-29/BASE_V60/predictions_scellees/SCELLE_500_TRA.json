@@ -1,0 +1,8 @@
+{
+ "famille": "TRA",
+ "fichier_predictions": "/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/predictions500_TRA.json",
+ "sceau": "355d805d7a80c44ec3a8a23085eda2d0915b1b5647e07a9f2b1b5e59b6dbf056",
+ "horodatage_scellement": "2026-12-29T02:08:01.171Z",
+ "pid": 6063,
+ "garde": "les vérités ne sont publiées qu'après contrôle de ce sceau"
+}

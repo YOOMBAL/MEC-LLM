@@ -1,0 +1,87 @@
+{
+ "prediction_id": "PRED-TRANSFERT-S4",
+ "contenu": {
+  "probleme": "Vallée de Mirova (problème inédit — aucun rapport avec Kel-Doran)",
+  "reponses": [
+   {
+    "question_id": "TQ-1",
+    "sujet": null,
+    "abstention": false,
+    "negatif": false,
+    "motif": null,
+    "conclusion": "Belkan accumule toxine T9",
+    "valeur": 15.0
+   },
+   {
+    "question_id": "TQ-2",
+    "sujet": null,
+    "abstention": false,
+    "negatif": false,
+    "motif": null,
+    "conclusion": "Belkan en_danger toxine T9",
+    "valeur": 15.0
+   },
+   {
+    "question_id": "TQ-3",
+    "sujet": null,
+    "abstention": false,
+    "negatif": false,
+    "motif": null,
+    "conclusion": "Dorvath accumule toxine T9",
+    "valeur": 15.0
+   },
+   {
+    "question_id": "TQ-4",
+    "sujet": null,
+    "abstention": false,
+    "negatif": false,
+    "motif": null,
+    "conclusion": "Dorvath en_danger toxine T9",
+    "valeur": 15.0
+   },
+   {
+    "question_id": "TQ-5",
+    "sujet": null,
+    "abstention": true,
+    "negatif": false,
+    "motif": "PREUVES_INSUFFISANTES",
+    "conclusion": null,
+    "valeur": null
+   },
+   {
+    "question_id": "TQ-6",
+    "sujet": null,
+    "abstention": false,
+    "negatif": true,
+    "motif": null,
+    "conclusion": "Dorvath ne possede_filtre pas toxine T9",
+    "valeur": null
+   },
+   {
+    "question_id": "TQ-7",
+    "sujet": null,
+    "abstention": true,
+    "negatif": false,
+    "motif": "PREUVES_INSUFFISANTES",
+    "conclusion": null,
+    "valeur": null
+   }
+  ],
+  "principes_utilises": [
+   "OBS-019",
+   "OBS-020",
+   "OBS-021",
+   "OBS-022",
+   "OBS-027",
+   "PRIN-01",
+   "PRIN-02",
+   "PRIN-03",
+   "PRIN-04",
+   "PRIN-05"
+  ]
+ },
+ "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c",
+ "horodatage_scellement": "2026-12-29T01:46:21.985Z",
+ "session": "S4",
+ "pid": 5507
+}

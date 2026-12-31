@@ -1,0 +1,164 @@
+{
+ "phrase": "Si le marché ferme tôt, les vendeurs rentrent chez eux.",
+ "attendu": {
+  "conditions": [
+   {
+    "type": "condition",
+    "antecedent_contient": "ferme",
+    "consequence_contient": "rentrent",
+    "causalite_explicite": false
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-019",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Si le marché ferme tôt, les vendeurs rentrent chez eux.",
+   "reprise_textuelle": "Si le marché ferme tôt, les vendeurs rentrent chez eux.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "si le marche",
+    "forme_originale": "Si le marché",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Si le marché"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "tot",
+    "forme_originale": "tôt",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "tôt"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "vendeurs",
+    "forme_originale": "les vendeurs",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "les vendeurs"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   },
+   {
+    "nom": "chez eux",
+    "forme_originale": "chez eux",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "chez eux"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E4"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "fermer",
+    "forme_textuelle": "ferme",
+    "temps": "passe_compose",
+    "etat": "hypothetique",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "rentrer",
+    "forme_textuelle": "rentrent",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E3",
+    "patient": "E4",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [
+   {
+    "type": "condition",
+    "antecedent": "Si le marché ferme tôt",
+    "consequence": "les vendeurs rentrent chez eux.",
+    "modalite": "necessaire",
+    "portee": "propositionnelle",
+    "informations_manquantes": [],
+    "causalite_explicite": false,
+    "statut": "EXPLICITE",
+    "identifiant": "C1"
+   }
+  ],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "ferme",
+      "consequence_contient": "rentrent",
+      "causalite_explicite": false
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

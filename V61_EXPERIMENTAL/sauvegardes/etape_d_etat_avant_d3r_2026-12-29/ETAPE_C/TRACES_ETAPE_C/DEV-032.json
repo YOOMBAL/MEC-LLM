@@ -1,0 +1,120 @@
+{
+ "phrase": "Les élèves apportent leurs cahiers.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "leurs",
+    "referent": "élèves"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-032",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Les élèves apportent leurs cahiers.",
+   "reprise_textuelle": "Les élèves apportent leurs cahiers.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "eleves",
+    "forme_originale": "Les élèves",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Les élèves"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "cahiers",
+    "forme_originale": "leurs cahiers",
+    "categorie": "objet",
+    "proprietes": {
+     "possesseur_ref": "E1"
+    },
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "leurs cahiers"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "apporter",
+    "forme_textuelle": "apportent",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "leurs",
+    "forme_pronom": "possessif",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "accord du possessif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "possessif : possesseur = sujet du segment",
+    "ambigu": false,
+    "statut": "EXPLICITE",
+    "identifiant": "REF1"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "leurs",
+      "referent": "élèves"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

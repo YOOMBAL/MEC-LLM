@@ -1,0 +1,10 @@
+2026-12-29T02:59:37.934Z | session=AUDIT7 | pid=7013 | OUVERTURE_MEMOIRE | mode=complet etiquette=sauv_ancienne db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_ancienne.db
+2026-12-29T02:59:38.002Z | session=AUDIT7 | pid=7013 | SAUVEGARDE | sauv_ancienne -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/audit_sauv_ancienne_v1
+2026-12-29T02:59:38.096Z | session=AUDIT7 | pid=7013 | OUVERTURE_MEMOIRE | mode=complet etiquette=sauv_ancienne db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_ancienne.db
+2026-12-29T02:59:38.128Z | session=AUDIT7 | pid=7013 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/audit_sauv_ancienne_v1
+2026-12-29T03:00:39.487Z | session=AUDIT7 | pid=7033 | OUVERTURE_MEMOIRE | mode=complet etiquette=sauv_ancienne db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_ancienne.db
+2026-12-29T03:00:39.569Z | session=AUDIT7 | pid=7033 | SAUVEGARDE | sauv_ancienne -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/audit_sauv_ancienne_v1
+2026-12-29T03:00:39.682Z | session=AUDIT7 | pid=7033 | OUVERTURE_MEMOIRE | mode=complet etiquette=sauv_ancienne db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_ancienne.db
+2026-12-29T03:00:39.715Z | session=AUDIT7 | pid=7033 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/audit_sauv_ancienne_v1
+2026-12-29T03:00:39.748Z | session=AUDIT7 | pid=7033 | FERMETURE_MEMOIRE | etiquette=sauv_ancienne
+2026-12-29T03:00:39.811Z | session=AUDIT7 | pid=7033 | OUVERTURE_MEMOIRE | mode=complet etiquette=sauv_ancienne db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_ancienne.db

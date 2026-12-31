@@ -1,0 +1,18 @@
+2026-12-29T01:46:41.842Z | session=C-BRUT | pid=5580 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T01:46:42.172Z | session=C-APRES | pid=5571 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T01:46:42.203Z | session=C-APRES | pid=5571 | FERMETURE_MEMOIRE | etiquette=brut
+2026-12-29T01:47:00.540Z | session=C-BRUT | pid=5604 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T01:47:00.913Z | session=C-APRES | pid=5595 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T01:47:00.948Z | session=C-APRES | pid=5595 | FERMETURE_MEMOIRE | etiquette=brut
+2026-12-29T01:47:10.832Z | session=C-BRUT | pid=5623 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T01:47:11.156Z | session=C-APRES | pid=5614 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T01:47:11.190Z | session=C-APRES | pid=5614 | FERMETURE_MEMOIRE | etiquette=brut
+2026-12-29T02:05:35.207Z | session=C-BRUT | pid=5998 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T02:05:35.525Z | session=C-APRES | pid=5989 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T02:05:35.557Z | session=C-APRES | pid=5989 | FERMETURE_MEMOIRE | etiquette=brut
+2026-12-29T02:07:13.618Z | session=C-BRUT | pid=6036 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T02:07:13.938Z | session=C-APRES | pid=6027 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T02:07:13.975Z | session=C-APRES | pid=6027 | FERMETURE_MEMOIRE | etiquette=brut
+2026-12-29T02:42:17.832Z | session=C-BRUT | pid=6737 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T02:42:18.152Z | session=C-APRES | pid=6728 | OUVERTURE_MEMOIRE | mode=complet etiquette=brut db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC/brutal.db
+2026-12-29T02:42:18.192Z | session=C-APRES | pid=6728 | FERMETURE_MEMOIRE | etiquette=brut

@@ -1,0 +1,141 @@
+{
+ "phrase": "Chaque participant reçoit un badge.",
+ "attendu": {
+  "quantites": [
+   {
+    "entite": "participant",
+    "portee": "universelle"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-050",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Chaque participant reçoit un badge.",
+   "reprise_textuelle": "Chaque participant reçoit un badge.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "participant",
+    "forme_originale": "Chaque participant",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Chaque participant"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "badge",
+    "forme_originale": "un badge",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "un badge"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "recevoir",
+    "forme_textuelle": "reçoit",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q2"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 1,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   },
+   {
+    "grandeur": "nombre",
+    "valeur": null,
+    "unite": null,
+    "operateur": "au_moins",
+    "entite_ref": "E1",
+    "portee_quantification": "universelle",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q2"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "participant",
+      "portee": "universelle"
+     }
+    ]
+   }
+  },
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "participant",
+      "portee": "universelle"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

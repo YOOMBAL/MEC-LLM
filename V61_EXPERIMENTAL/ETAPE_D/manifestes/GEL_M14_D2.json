@@ -1,0 +1,112 @@
+{
+ "objet": "GEL_M14_D2 — empreintes SHA-256 des livrables D2 (dernière opération après toutes éditions)",
+ "horodatage": "2026-12-29T21:42:50.736Z",
+ "module_gelé": "M14_semantique",
+ "point_arret": "fin D2 : M14 gelé ; ni D3, ni D4, ni D5, ni exécution du banc d'évaluation 130 sans nouveau GO explicite",
+ "reserve": "absence de relecture humaine indépendante ; résultats rapportés par Arena AI, non reproduits indépendamment",
+ "fichiers": [
+  {
+   "chemin": "modules/mec_m14_semantique_v61.py",
+   "sha256": "e6b2c0c0161feb3668151c43a55497bdf3eaf0c04c2aa8e6089bd65d21c689ca",
+   "octets": 85224
+  },
+  {
+   "chemin": "tests/mec_tests_m14_v61.py",
+   "sha256": "181be414815f93f55dc3ab31045520a9a7292a9887a790e7a9b025223539584f",
+   "octets": 18959
+  },
+  {
+   "chemin": "ETAPE_D/TRACES_M14_D2.json",
+   "sha256": "84dfca049b68d326ffef134ed42d14fe8ac787778a80a96265c73f322033564d",
+   "octets": 45868
+  },
+  {
+   "chemin": "ETAPE_D/JOURNAL_REGLES_M13M14M15.md",
+   "sha256": "ce6d61a8481161e8b9047aa662ff992f142dae1c5d812efacfcdc358c862abff",
+   "octets": 35331
+  },
+  {
+   "chemin": "ETAPE_D/RAPPORT_ERREURS_LIMITES_M14_D2.md",
+   "sha256": "d93e0a518abb7f09628e4f7349a911898066fe4129d3eaa12089d2a952830732",
+   "octets": 6264
+  },
+  {
+   "chemin": "ETAPE_D/RAPPORT_D2.md",
+   "sha256": "a871cbbe222915416334a1f23dd99e91f91448c302b06dbbc59fedbf129d4ef8",
+   "octets": 5898
+  },
+  {
+   "chemin": "ETAPE_D/BASELINE_M14_BANC_DEV.sha256",
+   "sha256": "5241f071b11f01bdfee49594d5d41a2e17a5fb86b63ef6c1d4e3a475e8d7f092",
+   "octets": 65
+  }
+ ],
+ "verifications_integrite": {
+  "modules/mec_m13_perception_v61.py": {
+   "attendu": "085ba302b5a18d9a",
+   "reel": "085ba302b5a18d9a",
+   "identique": true
+  },
+  "tests/mec_tests_m13_v61.py": {
+   "attendu": "f1d5a69c58137626",
+   "reel": "f1d5a69c58137626",
+   "identique": true
+  },
+  "ETAPE_D/TRACES_M13_D1.json": {
+   "attendu": "fdf31a2bc0a31c60",
+   "reel": "fdf31a2bc0a31c60",
+   "identique": true
+  },
+  "ETAPE_D/BASELINE_M13_BANC_DEV.sha256": {
+   "attendu": "dca6a708522c9f0b",
+   "reel": "dca6a708522c9f0b",
+   "identique": true
+  },
+  "modules/mec_garde_v61.py": {
+   "attendu": "d850f3d7f35f322e",
+   "reel": "d850f3d7f35f322e",
+   "identique": true
+  },
+  "modules/mec_memoire_persistante_v61.py": {
+   "attendu": "8fcb0632ca9a0122",
+   "reel": "8fcb0632ca9a0122",
+   "identique": true
+  },
+  "modules/mec_noyau_v61.py": {
+   "attendu": "ae1a3c6156be6470",
+   "reel": "ae1a3c6156be6470",
+   "identique": true
+  },
+  "modules/mec_semantique_v61.py": {
+   "attendu": "91aff036b228dac5",
+   "reel": "91aff036b228dac5",
+   "identique": true
+  },
+  "modules/mec_validateur_semantique_v61.py": {
+   "attendu": "12ffc6d138204af4",
+   "reel": "12ffc6d138204af4",
+   "identique": true
+  },
+  "tests/mec_tests_equivalences_v61.py": {
+   "attendu": "2ced55e195e9bd1d",
+   "reel": "2ced55e195e9bd1d",
+   "identique": true
+  },
+  "tests/mec_tests_etape_c_v61.py": {
+   "attendu": "acc072896f03f7eb",
+   "reel": "acc072896f03f7eb",
+   "identique": true
+  },
+  "tests/mec_tests_m03v61.py": {
+   "attendu": "66a3daad956eb974",
+   "reel": "66a3daad956eb974",
+   "identique": true
+  },
+  "SCHEMA_DONNEES_SEMANTIQUES_V61.json": {
+   "attendu": "6d93c156…6bfc",
+   "reel": "6d93c156…6bfc",
+   "identique": true
+  }
+ },
+ "nota": "JOURNAL_REGLES_M13M14M15.md a été étendu pendant D2 (R-D-63→R-D-71 + G.4) : son empreinte diffère de celle du gel D1 (38ef0a9f…) — évolution déclarée ; toutes les autres empreintes D1/C restent identiques."
+}

@@ -1,0 +1,507 @@
+{
+  "ok": 100,
+  "total": 100,
+  "duree_ms": 0.97,
+  "checks": [
+    {
+      "code": "K01.01",
+      "resultat": "REUSSI",
+      "detail": "k01 1"
+    },
+    {
+      "code": "K01.02",
+      "resultat": "REUSSI",
+      "detail": "k01 2"
+    },
+    {
+      "code": "K01.03",
+      "resultat": "REUSSI",
+      "detail": "k01 3"
+    },
+    {
+      "code": "K01.04",
+      "resultat": "REUSSI",
+      "detail": "k01 4"
+    },
+    {
+      "code": "K01.05",
+      "resultat": "REUSSI",
+      "detail": "k01 5"
+    },
+    {
+      "code": "K01.06",
+      "resultat": "REUSSI",
+      "detail": "k01 6"
+    },
+    {
+      "code": "K01.07",
+      "resultat": "REUSSI",
+      "detail": "k01 7"
+    },
+    {
+      "code": "K01.08",
+      "resultat": "REUSSI",
+      "detail": "k01 8"
+    },
+    {
+      "code": "K01.09",
+      "resultat": "REUSSI",
+      "detail": "k01 9"
+    },
+    {
+      "code": "K01.10",
+      "resultat": "REUSSI",
+      "detail": "k01 10"
+    },
+    {
+      "code": "K02.01",
+      "resultat": "REUSSI",
+      "detail": "syn probable"
+    },
+    {
+      "code": "K02.02",
+      "resultat": "REUSSI",
+      "detail": "pas de fusion auto"
+    },
+    {
+      "code": "K02.03",
+      "resultat": "REUSSI",
+      "detail": "identite"
+    },
+    {
+      "code": "K02.04",
+      "resultat": "REUSSI",
+      "detail": "diff 4"
+    },
+    {
+      "code": "K02.05",
+      "resultat": "REUSSI",
+      "detail": "diff 5"
+    },
+    {
+      "code": "K02.06",
+      "resultat": "REUSSI",
+      "detail": "diff 6"
+    },
+    {
+      "code": "K02.07",
+      "resultat": "REUSSI",
+      "detail": "diff 7"
+    },
+    {
+      "code": "K02.08",
+      "resultat": "REUSSI",
+      "detail": "diff 8"
+    },
+    {
+      "code": "K02.09",
+      "resultat": "REUSSI",
+      "detail": "diff 9"
+    },
+    {
+      "code": "K02.10",
+      "resultat": "REUSSI",
+      "detail": "diff 10"
+    },
+    {
+      "code": "K03.01",
+      "resultat": "REUSSI",
+      "detail": "def 1"
+    },
+    {
+      "code": "K03.02",
+      "resultat": "REUSSI",
+      "detail": "def 2"
+    },
+    {
+      "code": "K03.03",
+      "resultat": "REUSSI",
+      "detail": "def 3"
+    },
+    {
+      "code": "K03.04",
+      "resultat": "REUSSI",
+      "detail": "def 4"
+    },
+    {
+      "code": "K03.05",
+      "resultat": "REUSSI",
+      "detail": "def 5"
+    },
+    {
+      "code": "K03.06",
+      "resultat": "REUSSI",
+      "detail": "def 6"
+    },
+    {
+      "code": "K03.07",
+      "resultat": "REUSSI",
+      "detail": "def 7"
+    },
+    {
+      "code": "K03.08",
+      "resultat": "REUSSI",
+      "detail": "def 8"
+    },
+    {
+      "code": "K03.09",
+      "resultat": "REUSSI",
+      "detail": "def 9"
+    },
+    {
+      "code": "K03.10",
+      "resultat": "REUSSI",
+      "detail": "def 10"
+    },
+    {
+      "code": "K04.01",
+      "resultat": "REUSSI",
+      "detail": "prov 1"
+    },
+    {
+      "code": "K04.02",
+      "resultat": "REUSSI",
+      "detail": "prov 2"
+    },
+    {
+      "code": "K04.03",
+      "resultat": "REUSSI",
+      "detail": "prov 3"
+    },
+    {
+      "code": "K04.04",
+      "resultat": "REUSSI",
+      "detail": "prov 4"
+    },
+    {
+      "code": "K04.05",
+      "resultat": "REUSSI",
+      "detail": "prov 5"
+    },
+    {
+      "code": "K04.06",
+      "resultat": "REUSSI",
+      "detail": "val 6"
+    },
+    {
+      "code": "K04.07",
+      "resultat": "REUSSI",
+      "detail": "val 7"
+    },
+    {
+      "code": "K04.08",
+      "resultat": "REUSSI",
+      "detail": "val 8"
+    },
+    {
+      "code": "K04.09",
+      "resultat": "REUSSI",
+      "detail": "val 9"
+    },
+    {
+      "code": "K04.10",
+      "resultat": "REUSSI",
+      "detail": "val 10"
+    },
+    {
+      "code": "K05.01",
+      "resultat": "REUSSI",
+      "detail": "dom 1"
+    },
+    {
+      "code": "K05.02",
+      "resultat": "REUSSI",
+      "detail": "dom 2"
+    },
+    {
+      "code": "K05.03",
+      "resultat": "REUSSI",
+      "detail": "dom 3"
+    },
+    {
+      "code": "K05.04",
+      "resultat": "REUSSI",
+      "detail": "dom 4"
+    },
+    {
+      "code": "K05.05",
+      "resultat": "REUSSI",
+      "detail": "dom 5"
+    },
+    {
+      "code": "K05.06",
+      "resultat": "REUSSI",
+      "detail": "dom 6"
+    },
+    {
+      "code": "K05.07",
+      "resultat": "REUSSI",
+      "detail": "dom 7"
+    },
+    {
+      "code": "K05.08",
+      "resultat": "REUSSI",
+      "detail": "dom 8"
+    },
+    {
+      "code": "K05.09",
+      "resultat": "REUSSI",
+      "detail": "dom 9"
+    },
+    {
+      "code": "K05.10",
+      "resultat": "REUSSI",
+      "detail": "dom 10"
+    },
+    {
+      "code": "K06.01",
+      "resultat": "REUSSI",
+      "detail": "mod 1"
+    },
+    {
+      "code": "K06.02",
+      "resultat": "REUSSI",
+      "detail": "mod 2"
+    },
+    {
+      "code": "K06.03",
+      "resultat": "REUSSI",
+      "detail": "mod 3"
+    },
+    {
+      "code": "K06.04",
+      "resultat": "REUSSI",
+      "detail": "mod 4"
+    },
+    {
+      "code": "K06.05",
+      "resultat": "REUSSI",
+      "detail": "mod 5"
+    },
+    {
+      "code": "K06.06",
+      "resultat": "REUSSI",
+      "detail": "mod 6"
+    },
+    {
+      "code": "K06.07",
+      "resultat": "REUSSI",
+      "detail": "mod 7"
+    },
+    {
+      "code": "K06.08",
+      "resultat": "REUSSI",
+      "detail": "mod 8"
+    },
+    {
+      "code": "K06.09",
+      "resultat": "REUSSI",
+      "detail": "mod 9"
+    },
+    {
+      "code": "K06.10",
+      "resultat": "REUSSI",
+      "detail": "mod 10"
+    },
+    {
+      "code": "K07.01",
+      "resultat": "REUSSI",
+      "detail": "lacune detectee"
+    },
+    {
+      "code": "K07.02",
+      "resultat": "REUSSI",
+      "detail": "conflit 2"
+    },
+    {
+      "code": "K07.03",
+      "resultat": "REUSSI",
+      "detail": "conflit 3"
+    },
+    {
+      "code": "K07.04",
+      "resultat": "REUSSI",
+      "detail": "conflit 4"
+    },
+    {
+      "code": "K07.05",
+      "resultat": "REUSSI",
+      "detail": "conflit 5"
+    },
+    {
+      "code": "K07.06",
+      "resultat": "REUSSI",
+      "detail": "conflit 6"
+    },
+    {
+      "code": "K07.07",
+      "resultat": "REUSSI",
+      "detail": "conflit 7"
+    },
+    {
+      "code": "K07.08",
+      "resultat": "REUSSI",
+      "detail": "conflit 8"
+    },
+    {
+      "code": "K07.09",
+      "resultat": "REUSSI",
+      "detail": "conflit 9"
+    },
+    {
+      "code": "K07.10",
+      "resultat": "REUSSI",
+      "detail": "conflit 10"
+    },
+    {
+      "code": "K08.01",
+      "resultat": "REUSSI",
+      "detail": "ev 1"
+    },
+    {
+      "code": "K08.02",
+      "resultat": "REUSSI",
+      "detail": "ev 2"
+    },
+    {
+      "code": "K08.03",
+      "resultat": "REUSSI",
+      "detail": "ev 3"
+    },
+    {
+      "code": "K08.04",
+      "resultat": "REUSSI",
+      "detail": "ev 4"
+    },
+    {
+      "code": "K08.05",
+      "resultat": "REUSSI",
+      "detail": "ev 5"
+    },
+    {
+      "code": "K08.06",
+      "resultat": "REUSSI",
+      "detail": "ev 6"
+    },
+    {
+      "code": "K08.07",
+      "resultat": "REUSSI",
+      "detail": "ev 7"
+    },
+    {
+      "code": "K08.08",
+      "resultat": "REUSSI",
+      "detail": "ev 8"
+    },
+    {
+      "code": "K08.09",
+      "resultat": "REUSSI",
+      "detail": "ev 9"
+    },
+    {
+      "code": "K08.10",
+      "resultat": "REUSSI",
+      "detail": "ev 10"
+    },
+    {
+      "code": "K09.01",
+      "resultat": "REUSSI",
+      "detail": "refus 1"
+    },
+    {
+      "code": "K09.02",
+      "resultat": "REUSSI",
+      "detail": "refus 2"
+    },
+    {
+      "code": "K09.03",
+      "resultat": "REUSSI",
+      "detail": "refus 3"
+    },
+    {
+      "code": "K09.04",
+      "resultat": "REUSSI",
+      "detail": "refus 4"
+    },
+    {
+      "code": "K09.05",
+      "resultat": "REUSSI",
+      "detail": "refus 5"
+    },
+    {
+      "code": "K09.06",
+      "resultat": "REUSSI",
+      "detail": "autorise 6"
+    },
+    {
+      "code": "K09.07",
+      "resultat": "REUSSI",
+      "detail": "autorise 7"
+    },
+    {
+      "code": "K09.08",
+      "resultat": "REUSSI",
+      "detail": "autorise 8"
+    },
+    {
+      "code": "K09.09",
+      "resultat": "REUSSI",
+      "detail": "autorise 9"
+    },
+    {
+      "code": "K09.10",
+      "resultat": "REUSSI",
+      "detail": "autorise 10"
+    },
+    {
+      "code": "K10.01",
+      "resultat": "REUSSI",
+      "detail": "k10 1"
+    },
+    {
+      "code": "K10.02",
+      "resultat": "REUSSI",
+      "detail": "k10 2"
+    },
+    {
+      "code": "K10.03",
+      "resultat": "REUSSI",
+      "detail": "k10 3"
+    },
+    {
+      "code": "K10.04",
+      "resultat": "REUSSI",
+      "detail": "k10 4"
+    },
+    {
+      "code": "K10.05",
+      "resultat": "REUSSI",
+      "detail": "k10 5"
+    },
+    {
+      "code": "K10.06",
+      "resultat": "REUSSI",
+      "detail": "k10 6"
+    },
+    {
+      "code": "K10.07",
+      "resultat": "REUSSI",
+      "detail": "k10 7"
+    },
+    {
+      "code": "K10.08",
+      "resultat": "REUSSI",
+      "detail": "k10 8"
+    },
+    {
+      "code": "K10.09",
+      "resultat": "REUSSI",
+      "detail": "k10 9"
+    },
+    {
+      "code": "K10.10",
+      "resultat": "REUSSI",
+      "detail": "k10 10"
+    }
+  ]
+}

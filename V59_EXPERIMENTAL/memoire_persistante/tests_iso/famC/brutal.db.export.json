@@ -1,0 +1,91 @@
+{
+ "connaissances": [
+  {
+   "id": "PB-0",
+   "type": "FAIT",
+   "sujet": "S0",
+   "predicat": "vit_dans",
+   "objet": "O0",
+   "negatif": false,
+   "contenu": "S0 vit_dans O0",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T01:20:50.132Z",
+   "session": "C-BRUT",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "PB-1",
+   "type": "FAIT",
+   "sujet": "S1",
+   "predicat": "vit_dans",
+   "objet": "O1",
+   "negatif": false,
+   "contenu": "S1 vit_dans O1",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T01:20:50.160Z",
+   "session": "C-BRUT",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "PB-2",
+   "type": "FAIT",
+   "sujet": "S2",
+   "predicat": "vit_dans",
+   "objet": "O2",
+   "negatif": false,
+   "contenu": "S2 vit_dans O2",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T01:20:50.186Z",
+   "session": "C-BRUT",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

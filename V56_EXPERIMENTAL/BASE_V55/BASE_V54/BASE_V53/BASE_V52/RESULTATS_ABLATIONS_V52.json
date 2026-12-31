@@ -1,0 +1,12 @@
+{
+  "total_cas": 15,
+  "A_complete": 12,
+  "B_sans_analyse_linguistique": 7,
+  "C_sans_formalisation": 1,
+  "D_sans_fidelite": 12,
+  "E_sans_validation_note": {
+    "fausse_solution_acceptee_sans_validation": true,
+    "resultat_faux": 99,
+    "exemple_rep": "CALCULER"
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "connaissances": [
+  {
+   "id": "F1",
+   "type": "FAIT",
+   "sujet": "alpha",
+   "predicat": "contient",
+   "objet": "toxine T1",
+   "negatif": false,
+   "contenu": "alpha contient toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 12.0
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-TEST"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-30T19:00:55.859Z",
+   "session": "T61",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F2",
+   "type": "FAIT",
+   "sujet": "beta",
+   "predicat": "contient",
+   "objet": "toxine T2",
+   "negatif": false,
+   "contenu": "beta contient toxine T2",
+   "quantites": {
+    "dose": {
+     "valeur": 8.0
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-TEST"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-30T19:00:55.892Z",
+   "session": "T61",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

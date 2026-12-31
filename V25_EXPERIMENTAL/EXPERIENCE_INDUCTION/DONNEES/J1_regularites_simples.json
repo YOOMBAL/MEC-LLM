@@ -1,0 +1,32 @@
+{
+  "id": "J1",
+  "description": "Régularités simples : trois mammifères observés avec la même propriété.",
+  "hierarchie": [
+    ["dauphin", "est_un", "mammifère"],
+    ["chien", "est_un", "mammifère"],
+    ["chat", "est_un", "mammifère"],
+    ["mammifère", "est_un", "animal"],
+    ["poisson", "est_un", "animal"],
+    ["oiseau", "est_un", "animal"],
+    ["canari", "est_un", "oiseau"]
+  ],
+  "observations": [
+    {"sujet": "dauphin", "relation": "possede_propriete", "objet": "poil"},
+    {"sujet": "chien", "relation": "possede_propriete", "objet": "poil"},
+    {"sujet": "chat", "relation": "possede_propriete", "objet": "poil"},
+    {"sujet": "canari", "relation": "possede_propriete", "objet": "plumes"},
+    {"sujet": "poisson", "relation": "possede_propriete", "objet": "ecaille"}
+  ],
+  "observations_test": [
+    {"sujet": "vache", "relation": "est_un", "objet": "mammifère"},
+    {"sujet": "vache", "relation": "possede_propriete", "objet": "poil"},
+    {"sujet": "poisson", "relation": "possede_propriete", "objet": "poil"}
+  ],
+  "attendu": {
+    "candidates": 2,
+    "meilleure_classe": "mammifère",
+    "meilleur_objet": "poil",
+    "statut": "HYPOTHESE",
+    "precision": 1.0
+  }
+}

@@ -1,0 +1,114 @@
+{
+ "phrase": "Fatou n'a pas de radio.",
+ "attendu": {
+  "negations": [
+   {
+    "verbe": "avoir",
+    "polarite": "niee"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-010",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Fatou n'a pas de radio.",
+   "reprise_textuelle": "Fatou n'a pas de radio.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "fatou",
+    "forme_originale": "Fatou",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Fatou"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "radio",
+    "forme_originale": "de radio",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "de radio"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "avoir",
+    "forme_textuelle": "n'a pas",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Fatou n'a pas de radio.",
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [
+   {
+    "type": "possession",
+    "sujet": "E1",
+    "predicat": "possede",
+    "objet": "E2",
+    "negatif": true,
+    "quantite_ref": null,
+    "causalite_explicite": null,
+    "statut": "EXPLICITE",
+    "identifiant": "R1"
+   }
+  ],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

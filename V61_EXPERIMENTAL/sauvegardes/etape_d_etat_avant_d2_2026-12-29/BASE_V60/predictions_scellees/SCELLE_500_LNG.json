@@ -1,0 +1,8 @@
+{
+ "famille": "LNG",
+ "fichier_predictions": "/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/predictions500_LNG.json",
+ "sceau": "1ac14bbb594c500786acbc473eeff877f1ec1ceb2551586260c1291bbaaed8d3",
+ "horodatage_scellement": "2026-12-29T02:07:59.962Z",
+ "pid": 6061,
+ "garde": "les vérités ne sont publiées qu'après contrôle de ce sceau"
+}

@@ -1,0 +1,642 @@
+{
+ "format": "MEC-LLM-memoire-E/1.0",
+ "nb_entrees": 26,
+ "entrees": {
+  "E-0001": {
+   "id": "E-0001",
+   "type": "regle",
+   "contenu": {
+    "type": "regle_cognitive",
+    "si": [
+     "certificat_sanitaire_ok(?X)"
+    ],
+    "alors": "libre_traiter_avant_vente(?X)",
+    "version": 1
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"alors\": \"libre_traiter_avant_vente(?X)\", \"si\": [\"certificat_sanitaire_ok(?X)\"], \"type\": \"regle_cognitive\", \"version\": 1}, \"t\": \"regle\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "type": "regle_cognitive",
+      "si": [
+       "certificat_sanitaire_ok(?X)"
+      ],
+      "alors": "libre_traiter_avant_vente(?X)",
+      "version": 1
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0002": {
+   "id": "E-0002",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Menthe_0)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Menthe_0)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Menthe_0)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0003": {
+   "id": "E-0003",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Tomate_1)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Tomate_1)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Tomate_1)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0004": {
+   "id": "E-0004",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_2)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_2)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_2)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0005": {
+   "id": "E-0005",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_3)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_3)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_3)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0006": {
+   "id": "E-0006",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_4)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_4)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_4)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0007": {
+   "id": "E-0007",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_5)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_5)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_5)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0008": {
+   "id": "E-0008",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Menthe_6)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Menthe_6)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Menthe_6)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0009": {
+   "id": "E-0009",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Tomate_7)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Tomate_7)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Tomate_7)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0010": {
+   "id": "E-0010",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Rose_8)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Rose_8)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Rose_8)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0011": {
+   "id": "E-0011",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_9)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_9)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_9)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0012": {
+   "id": "E-0012",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_10)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_10)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_10)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0013": {
+   "id": "E-0013",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_11)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_11)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_11)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0014": {
+   "id": "E-0014",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_12)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_12)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_12)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0015": {
+   "id": "E-0015",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_13)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_13)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_13)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0016": {
+   "id": "E-0016",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Rose_14)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Rose_14)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Rose_14)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0017": {
+   "id": "E-0017",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_15)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_15)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_15)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0018": {
+   "id": "E-0018",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_16)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_16)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_16)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0019": {
+   "id": "E-0019",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_17)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_17)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_17)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0020": {
+   "id": "E-0020",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Tomate_18)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Tomate_18)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Tomate_18)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0021": {
+   "id": "E-0021",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_19)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_19)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_19)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0022": {
+   "id": "E-0022",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Tomate_20)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Tomate_20)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Tomate_20)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0023": {
+   "id": "E-0023",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Rose_21)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Rose_21)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Rose_21)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0024": {
+   "id": "E-0024",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_22)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_22)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_22)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0025": {
+   "id": "E-0025",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Basilic_23)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Basilic_23)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Basilic_23)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  },
+  "E-0026": {
+   "id": "E-0026",
+   "type": "fait",
+   "contenu": {
+    "predicat": "certificat_sanitaire_ok(lot_Houx_24)"
+   },
+   "source": "enseignement-lot1",
+   "confiance": 0.9,
+   "statut": "validee",
+   "_cle": "{\"c\": {\"predicat\": \"certificat_sanitaire_ok(lot_Houx_24)\"}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T22:04:36+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "predicat": "certificat_sanitaire_ok(lot_Houx_24)"
+     },
+     "statut": "validee",
+     "confiance": 0.9,
+     "source": "enseignement-lot1",
+     "motif": null
+    }
+   ]
+  }
+ },
+ "horodatage": "2026-12-30T22:04:36+00:00Z",
+ "empreinte_contenu": "ce496ff6c0563bdc4260a7e9f2709f0585f5e896d13c73dfbfeccfb1153414af"
+}

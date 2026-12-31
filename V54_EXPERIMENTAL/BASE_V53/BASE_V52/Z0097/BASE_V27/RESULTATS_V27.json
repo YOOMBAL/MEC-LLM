@@ -1,0 +1,185 @@
+{
+  "ok": 14,
+  "total": 14,
+  "duree_ms": 2.8,
+  "empreinte_predictions_sha256": "71b363a2cf4f42d0adbc7bf7dceb8ca7400a74278cd4e7647fd9b2333fa5ff69",
+  "checks": [
+    {
+      "code": "PARA.1 possede == appartient a",
+      "resultat": "REUSSI",
+      "detail": "statut=EQUIVALENT"
+    },
+    {
+      "code": "PARA.2 possede == est celle de",
+      "resultat": "REUSSI",
+      "detail": "statut=EQUIVALENT"
+    },
+    {
+      "code": "PARA.3 paires distinctes",
+      "resultat": "REUSSI",
+      "detail": "statut=DISTINCT"
+    },
+    {
+      "code": "PARA.4 non reconnues -> INSUFFISANT",
+      "resultat": "REUSSI",
+      "detail": "statut=INSUFFISANT"
+    },
+    {
+      "code": "COR.1 il -> mecanicien (unique masculin)",
+      "resultat": "REUSSI",
+      "detail": "{'pronom': 'il', 'statut': 'RESOLU', 'referent': 'mécanicien', 'regle': 'COREPHERENCE_UNIQUE_GENRE'}"
+    },
+    {
+      "code": "COR.2 celle-ci -> voiture (anaphore proche)",
+      "resultat": "REUSSI",
+      "detail": "{'pronom': 'celle-ci', 'statut': 'RESOLU', 'referent': 'voiture', 'regle': 'ANAPHORE_PROCHE'}"
+    },
+    {
+      "code": "COR.3 il ambigu (2 masculins)",
+      "resultat": "REUSSI",
+      "detail": "{'pronom': 'il', 'statut': 'AMBIGU', 'referent': None, 'candidats': ['mécanicien', 'client'], 'regle': 'MULTIPLES_ANTECEDENTS_COMPATIBLES'}"
+    },
+    {
+      "code": "COR.4 elle inconnu (aucun feminin)",
+      "resultat": "REUSSI",
+      "detail": "{'pronom': 'elle', 'statut': 'INCONNU', 'referent': None, 'raison': 'aucun antecedent compatible'}"
+    },
+    {
+      "code": "POL.1 avocat -> metier",
+      "resultat": "REUSSI",
+      "detail": "{'mot': 'avocat', 'statut': 'DESAMBIGUISE', 'sens': 'avocat_metier', 'indices': ['client', 'plaide', 'tribunal']}"
+    },
+    {
+      "code": "POL.2 avocat -> fruit",
+      "resultat": "REUSSI",
+      "detail": "{'mot': 'avocat', 'statut': 'DESAMBIGUISE', 'sens': 'avocat_fruit', 'indices': ['mange', 'mûr', 'salade']}"
+    },
+    {
+      "code": "POL.3 avocat sans indice -> AMBIGU",
+      "resultat": "REUSSI",
+      "detail": "{'mot': 'avocat', 'statut': 'AMBIGU', 'sens': None, 'raison': 'aucun indice contextuel', 'indices': {}}"
+    },
+    {
+      "code": "POL.4 souris -> informatique",
+      "resultat": "REUSSI",
+      "detail": "{'mot': 'souris', 'statut': 'DESAMBIGUISE', 'sens': 'souris_informatique', 'indices': ['ordinateur', 'écran']}"
+    },
+    {
+      "code": "TEXTE.1 evaluation scellee multi-phrases",
+      "resultat": "REUSSI",
+      "detail": "4/4 conformes sha256=71b363a2cf4f42d0..."
+    },
+    {
+      "code": "TEXTE.2 coreference ambigue signalee",
+      "resultat": "REUSSI",
+      "detail": "statut=AMBIGU"
+    }
+  ],
+  "predictions_texte_inedit": [
+    {
+      "phrase": "Le mécanicien possède une voiture.",
+      "phrase_resolue": "Le mécanicien possède une voiture.",
+      "statut": "REUSSI",
+      "regle": "ANALYSE_V26",
+      "extraction": {
+        "phrase": "Le mécanicien possède une voiture.",
+        "sujet": "mécanicien",
+        "verbe": "possède",
+        "objet": "voiture",
+        "propriete": "voiture",
+        "negation": false,
+        "relation": "possede_propriete",
+        "condition": null,
+        "quantificateur": null,
+        "inconnu": false
+      },
+      "coreference": {
+        "phrase_originale": "Le mécanicien possède une voiture.",
+        "phrase_resolue": "Le mécanicien possède une voiture.",
+        "statut": "INCHANGE",
+        "resolution": null
+      },
+      "polysemie": {}
+    },
+    {
+      "phrase": "Il détient une clé.",
+      "phrase_resolue": "mécanicien détient une clé.",
+      "statut": "REUSSI",
+      "regle": "PARAPHRASE_POSSESSION_DIRECTE",
+      "extraction": {
+        "phrase": "mécanicien détient une clé.",
+        "sujet": "mécanicien",
+        "verbe": null,
+        "objet": "clé",
+        "propriete": null,
+        "negation": false,
+        "relation": "possede_propriete",
+        "condition": null,
+        "quantificateur": null,
+        "inconnu": false
+      },
+      "coreference": {
+        "phrase_originale": "Il détient une clé.",
+        "phrase_resolue": "mécanicien détient une clé.",
+        "statut": "RESOLU",
+        "resolution": {
+          "pronom": "Il",
+          "statut": "RESOLU",
+          "referent": "mécanicien",
+          "regle": "COREPHERENCE_UNIQUE_GENRE"
+        }
+      },
+      "polysemie": {}
+    },
+    {
+      "phrase": "La voiture appartient au mécanicien.",
+      "phrase_resolue": "La voiture appartient au mécanicien.",
+      "statut": "REUSSI",
+      "regle": "PARAPHRASE_APPARTIENT_A",
+      "extraction": {
+        "phrase": "La voiture appartient au mécanicien.",
+        "sujet": "mécanicien",
+        "verbe": null,
+        "objet": "voiture",
+        "propriete": null,
+        "negation": false,
+        "relation": "possede_propriete",
+        "condition": null,
+        "quantificateur": null,
+        "inconnu": false
+      },
+      "coreference": {
+        "phrase_originale": "La voiture appartient au mécanicien.",
+        "phrase_resolue": "La voiture appartient au mécanicien.",
+        "statut": "INCHANGE",
+        "resolution": null
+      },
+      "polysemie": {}
+    },
+    {
+      "phrase": "Une formulation libre et inconnue survient ici.",
+      "phrase_resolue": "Une formulation libre et inconnue survient ici.",
+      "statut": "INSUFFISANT",
+      "regle": "ANALYSE_V26",
+      "extraction": {
+        "phrase": "Une formulation libre et inconnue survient ici.",
+        "sujet": null,
+        "verbe": null,
+        "objet": null,
+        "propriete": null,
+        "negation": false,
+        "relation": null,
+        "condition": null,
+        "quantificateur": null,
+        "inconnu": true
+      },
+      "coreference": {
+        "phrase_originale": "Une formulation libre et inconnue survient ici.",
+        "phrase_resolue": "Une formulation libre et inconnue survient ici.",
+        "statut": "INCHANGE",
+        "resolution": null
+      },
+      "polysemie": {}
+    }
+  ]
+}

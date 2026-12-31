@@ -1,0 +1,139 @@
+{
+  "ok": 14,
+  "total": 14,
+  "duree_ms": 1.25,
+  "empreinte_predictions_sha256": "983bbc1e0e0a0ed02966de30d72cfdf39725f7692c82fec8c61a47445c6880a2",
+  "checks": [
+    {
+      "code": "AXE_A.1 doc1 paragraphes/phrases",
+      "resultat": "REUSSI",
+      "detail": "P=3 S=4 offset_exact=True"
+    },
+    {
+      "code": "AXE_A.2 doc2 paragraphes/phrases",
+      "resultat": "REUSSI",
+      "detail": "P=2 S=4"
+    },
+    {
+      "code": "AXE_B.1 conditionnelle non promue",
+      "resultat": "REUSSI",
+      "detail": "statut=CONDITIONNEL cond=la batterie surchauffe"
+    },
+    {
+      "code": "AXE_B.2 causale (parce que)",
+      "resultat": "REUSSI",
+      "detail": "cause=les capteurs sont actifs"
+    },
+    {
+      "code": "AXE_B.3 exception (sauf)",
+      "resultat": "REUSSI",
+      "detail": "exception=le capteur nord"
+    },
+    {
+      "code": "AXE_B.4 relative (qui)",
+      "resultat": "REUSSI",
+      "detail": "relative={'pronom': 'qui', 'clause': 'dirige la station publie un rapport'}"
+    },
+    {
+      "code": "AXE_E.1 negation + annee",
+      "resultat": "REUSSI",
+      "detail": "neg=True annee=2024"
+    },
+    {
+      "code": "AXE_C.1 resolution unique inter-paragraphes",
+      "resultat": "REUSSI",
+      "detail": "il->directeur elle->station"
+    },
+    {
+      "code": "AXE_C.2 ambiguite inter-paragraphes signalee",
+      "resultat": "REUSSI",
+      "detail": "statut=AMBIGU candidats=['mécanicien', 'client']"
+    },
+    {
+      "code": "AXE_D.1 evolution temporelle (2022 vs 2024)",
+      "resultat": "REUSSI",
+      "detail": "2022 != 2024 -> evolution temporelle, pas contradiction"
+    },
+    {
+      "code": "AXE_D.2 contradiction reelle (meme annee 2024)",
+      "resultat": "REUSSI",
+      "detail": "opposition directe en 2024"
+    },
+    {
+      "code": "AXE_D.3 conditionnel non contradictoire",
+      "resultat": "REUSSI",
+      "detail": "conditionnel != affirmation"
+    },
+    {
+      "code": "AXE_G.1 questions multi-passages scellees",
+      "resultat": "REUSSI",
+      "detail": "6/6 conformes sha256=983bbc1e0e0a0ed0..."
+    },
+    {
+      "code": "AXE_H.1 invariance a l'ordre des passages",
+      "resultat": "REUSSI",
+      "detail": "normal=False inverse=False"
+    }
+  ],
+  "predictions_multi_passages": [
+    {
+      "question": "atelier possede-t-il voiture_electrique en 2022 ?",
+      "resultat": true,
+      "statut": "ECRIT",
+      "passages": [
+        "DOC1_P1_S1"
+      ],
+      "regle": "EXTRACTION_PASSAGE_SOURCE",
+      "justification": "issu du passage DOC1_P1_S1 (annee 2022)"
+    },
+    {
+      "question": "atelier possede-t-il voiture_electrique en 2024 ?",
+      "resultat": false,
+      "statut": "ECRIT",
+      "passages": [
+        "DOC1_P3_S1"
+      ],
+      "regle": "EXTRACTION_PASSAGE_SOURCE",
+      "justification": "issu du passage DOC1_P3_S1 (annee 2024)"
+    },
+    {
+      "question": "atelier possede-t-il voiture_electrique ?",
+      "resultat": false,
+      "statut": "DEDUIT",
+      "passages": [
+        "DOC1_P3_S1"
+      ],
+      "regle": "SELECTION_TEMPORELLE_RECENTE",
+      "justification": "issu du passage DOC1_P3_S1 (annee 2024)"
+    },
+    {
+      "question": "atelier possede-t-il voiture_electrique ?",
+      "resultat": null,
+      "statut": "INCONNU",
+      "passages": [
+        "DOC1_P2_S1"
+      ],
+      "regle": "CONDITIONNEL_NON_ACQUIS",
+      "justification": "seule une affirmation conditionnelle existe (non promue en fait acquis)"
+    },
+    {
+      "question": "atelier possede-t-il voiture_electrique ?",
+      "resultat": null,
+      "statut": "CONTREDIT",
+      "passages": [
+        "DOC1_P3_S1",
+        "DOC1_P3_S2"
+      ],
+      "regle": "COHERENCE_INTER_PARAGRAPHES",
+      "justification": "opposition directe sur (atelier, voiture_electrique)"
+    },
+    {
+      "question": "station possede-t-il fusee ?",
+      "resultat": null,
+      "statut": "INCONNU",
+      "passages": [],
+      "regle": "AUCUNE",
+      "justification": "aucun passage pertinent trouve"
+    }
+  ]
+}

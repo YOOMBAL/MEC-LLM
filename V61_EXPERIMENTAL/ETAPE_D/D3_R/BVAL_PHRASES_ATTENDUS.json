@@ -1,0 +1,1439 @@
+{
+ "objet": "B-VAL — banc d'évaluation D3-R (60 phrases inédites, attendus auteur NON contrôlés)",
+ "version": "1.0.0",
+ "horodatage": "2026-12-29",
+ "statut": "SCELLÉ (phase 0)",
+ "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE (aucun contrôleur indépendant désigné ; les attendus n'ont pas été contrôlés ni signés par un tiers ; ne JAMAIS présenter ces résultats comme une validation externe)",
+ "distribution": {
+  "lemmatisation": 8,
+  "participants": 7,
+  "negations": 6,
+  "quantites": 8,
+  "connecteurs": 6,
+  "interrogations": 3,
+  "references": 5,
+  "comparaisons": 5,
+  "entites": 2,
+  "ordre": 2,
+  "incertitudes": 3,
+  "anti_invention": 5
+ },
+ "nb_items": 60,
+ "items": [
+  {
+   "id": "BVAL-001",
+   "dimension": "lemmatisation",
+   "phrase": "Le tisserand a tissé deux pagnes hier.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "tisser",
+      "agent": "tisserand",
+      "patient": "pagnes",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "PC -er."
+  },
+  {
+   "id": "BVAL-002",
+   "dimension": "lemmatisation",
+   "phrase": "La pluie a trempé les champs de mil.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "tremper",
+      "agent": "pluie",
+      "patient": "champs",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "trempe→tremper."
+  },
+  {
+   "id": "BVAL-003",
+   "dimension": "lemmatisation",
+   "phrase": "Une voiture a renversé la barrière du marché.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "renverser",
+      "agent": "voiture",
+      "patient": "barrière",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "renversé→renverser."
+  },
+  {
+   "id": "BVAL-004",
+   "dimension": "lemmatisation",
+   "phrase": "Le maçon enduit le mur de ciment.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "enduire",
+      "agent": "maçon",
+      "patient": "mur",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "enduit→enduire (R-VF -uire)."
+  },
+  {
+   "id": "BVAL-005",
+   "dimension": "lemmatisation",
+   "phrase": "Les enfants épluchent les arachides.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "éplucher",
+      "agent": "enfants",
+      "patient": "arachides",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "-euch- → éplucher."
+  },
+  {
+   "id": "BVAL-006",
+   "dimension": "lemmatisation",
+   "phrase": "Le forgeron a façonné un bol en fer.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "façonner",
+      "agent": "forgeron",
+      "patient": "bol",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "façonné→façonner (ç)."
+  },
+  {
+   "id": "BVAL-007",
+   "dimension": "lemmatisation",
+   "phrase": "La couscoussière sifflera bientôt.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "siffler",
+      "agent": "couscoussière",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "justification": "futur -era."
+  },
+  {
+   "id": "BVAL-008",
+   "dimension": "lemmatisation",
+   "phrase": "Le tailleur reprisera le pagne déchiré.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "repriser",
+      "agent": "tailleur",
+      "patient": "pagne",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "proprietes": [
+     {
+      "entite": "pagne",
+      "propriete": "déchiré"
+     }
+    ]
+   },
+   "justification": "futur -era + participe attribut."
+  },
+  {
+   "id": "BVAL-009",
+   "dimension": "participants",
+   "phrase": "La mère de Serigne prépare le thiéboudieune.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "préparer",
+      "agent": "mère",
+      "patient": "thiéboudieune",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "agent = TÊTE (mère), pas Serigne."
+  },
+  {
+   "id": "BVAL-010",
+   "dimension": "participants",
+   "phrase": "Le gardien du dépôt a signalé l'effraction à la police.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "signaler",
+      "agent": "gardien",
+      "patient": "effraction",
+      "destinataire": "police",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "agent/patient/destinataire."
+  },
+  {
+   "id": "BVAL-011",
+   "dimension": "participants",
+   "phrase": "Le directeur de l'école a félicité les lauréats.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "féliciter",
+      "agent": "directeur",
+      "patient": "lauréats",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "tête = directeur."
+  },
+  {
+   "id": "BVAL-012",
+   "dimension": "participants",
+   "phrase": "Les vagues de l'océan ont érodé la digue.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "éroder",
+      "agent": "vagues",
+      "patient": "digue",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "agent = vagues (tête)."
+  },
+  {
+   "id": "BVAL-013",
+   "dimension": "participants",
+   "phrase": "La fumée de l'incendie a alerté les voisins.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "alerter",
+      "agent": "fumée",
+      "patient": "voisins",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "agent = fumée (tête)."
+  },
+  {
+   "id": "BVAL-014",
+   "dimension": "participants",
+   "phrase": "Le conducteur du car a heurté un poteau.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "heurter",
+      "agent": "conducteur",
+      "patient": "poteau",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "tête = conducteur."
+  },
+  {
+   "id": "BVAL-015",
+   "dimension": "participants",
+   "phrase": "Le président du comité remettra les prix aux vainqueurs.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "remettre",
+      "agent": "président",
+      "patient": "prix",
+      "destinataire": "vainqueurs",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "justification": "remettra (irrégulier) + 3 rôles."
+  },
+  {
+   "id": "BVAL-016",
+   "dimension": "negations",
+   "phrase": "La pirogue n'est pas rentrée ce soir.",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "rentrer",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "rentrer",
+      "agent": "pirogue",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "ne pas + PP rentrée."
+  },
+  {
+   "id": "BVAL-017",
+   "dimension": "negations",
+   "phrase": "Les invités ne sont pas encore arrivés.",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "arriver",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "arriver",
+      "agent": "invités",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "pas encore."
+  },
+  {
+   "id": "BVAL-018",
+   "dimension": "negations",
+   "phrase": "Il ne pleut plus sur la corniche.",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "pleuvoir",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "pleuvoir",
+      "lieu": "corniche",
+      "temps": "present",
+      "etat": "en_cours",
+      "impersonnel": true
+     }
+    ]
+   },
+   "justification": "pleut → pleuvoir (table) + impersonnel."
+  },
+  {
+   "id": "BVAL-019",
+   "dimension": "negations",
+   "phrase": "La secrétaire n'a rien oublié.",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "oublier",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "oublier",
+      "agent": "secrétaire",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "ne…rien."
+  },
+  {
+   "id": "BVAL-020",
+   "dimension": "negations",
+   "phrase": "L'arbitre n'a sifflé aucun penalty.",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "siffler",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "siffler",
+      "agent": "arbitre",
+      "patient": "penalty",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "penalty",
+      "portee_quantification": "negative_universelle"
+     }
+    ]
+   },
+   "justification": "aucun → negative_universelle."
+  },
+  {
+   "id": "BVAL-021",
+   "dimension": "negations",
+   "phrase": "Ne raccroche pas avant la fin de l'annonce.",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "raccrocher",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "raccrocher",
+      "temps": "inconnu"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "annonce",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "justification": "impératif négatif : porteur null."
+  },
+  {
+   "id": "BVAL-022",
+   "dimension": "quantites",
+   "phrase": "Le marché expose quarante-sept poteries.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "poteries",
+      "valeur": 47,
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "exposer",
+      "agent": "marché",
+      "patient": "poteries",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "47."
+  },
+  {
+   "id": "BVAL-023",
+   "dimension": "quantites",
+   "phrase": "Chaque famille a reçu vingt-cinq kilogrammes de riz.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "famille",
+      "portee_quantification": "universelle"
+     },
+     {
+      "entite": "riz",
+      "valeur": 25,
+      "unite": "kilogrammes",
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "recevoir",
+      "agent": "famille",
+      "patient": "riz",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "distributif + 25 kg."
+  },
+  {
+   "id": "BVAL-024",
+   "dimension": "quantites",
+   "phrase": "Le réservoir contient exactement deux cents litres.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "réservoir",
+      "valeur": 200,
+      "unite": "litres",
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "contenir",
+      "agent": "réservoir",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "200 L exactement."
+  },
+  {
+   "id": "BVAL-025",
+   "dimension": "quantites",
+   "phrase": "Sur les trente-six oranges, neuf sont abîmées.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "oranges",
+      "valeur": 36,
+      "operateur": "egal"
+     },
+     {
+      "entite": "oranges",
+      "valeur": 9,
+      "operateur": "egal",
+      "portee_quantification": "partielle",
+      "role": "abîmées"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "être",
+      "agent": "oranges",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "proprietes": [
+     {
+      "entite": "oranges (les 9)",
+      "propriete": "abîmées"
+     }
+    ]
+   },
+   "justification": "36 total / 9 part."
+  },
+  {
+   "id": "BVAL-026",
+   "dimension": "quantites",
+   "phrase": "La moitié des pirogues ont repris la mer.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "pirogues",
+      "fraction": "moitie",
+      "portee_quantification": "partielle"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "reprendre",
+      "agent": "pirogues",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "moitié + repris→reprendre."
+  },
+  {
+   "id": "BVAL-027",
+   "dimension": "quantites",
+   "phrase": "Le prêt sera remboursé en dix-huit mois.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "prêt",
+      "valeur": 18,
+      "unite": "mois",
+      "operateur": "egal",
+      "grandeur": "durée",
+      "role": "remboursement"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "rembourser",
+      "patient": "prêt",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "durée 18 mois + passive future."
+  },
+  {
+   "id": "BVAL-028",
+   "dimension": "quantites",
+   "phrase": "Il a vendu le quart de son stock de savon.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "stock",
+      "fraction": "quart",
+      "portee_quantification": "partielle",
+      "role": "transferee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "patient": "stock",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "quart + il sans antécédent → possessif INCONNU."
+  },
+  {
+   "id": "BVAL-029",
+   "dimension": "quantites",
+   "phrase": "Au plus cinq candidats obtiendront la bourse.",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 5,
+      "operateur": "au_plus"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "obtenir",
+      "agent": "candidats",
+      "patient": "bourse",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "justification": "au plus."
+  },
+  {
+   "id": "BVAL-030",
+   "dimension": "connecteurs",
+   "phrase": "Puisque la route est coupée, le car fera demi-tour.",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "route",
+      "causalite_explicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "couper",
+      "patient": "route",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "faire",
+      "agent": "car",
+      "patient": "demi-tour",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "puisque + participe dégradé coupée."
+  },
+  {
+   "id": "BVAL-031",
+   "dimension": "connecteurs",
+   "phrase": "Après l'inspection, le médecin a prescrit un sirop.",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "inspection",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "prescrire",
+      "agent": "médecin",
+      "patient": "sirop",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "après + GN ; prescrit→prescrire."
+  },
+  {
+   "id": "BVAL-032",
+   "dimension": "connecteurs",
+   "phrase": "Avant le coucher du soleil, les pêcheurs rentreront.",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "coucher",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "rentrer",
+      "agent": "pêcheurs",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "avant + GN déverbal."
+  },
+  {
+   "id": "BVAL-033",
+   "dimension": "connecteurs",
+   "phrase": "Tant que la sécheresse durera, l'arrosage restera limité.",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "sécheresse",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "sécheresse",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "rester",
+      "agent": "arrosage",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "tant que."
+  },
+  {
+   "id": "BVAL-034",
+   "dimension": "connecteurs",
+   "phrase": "À cause du brouillard, le vol a atterri avec retard.",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "brouillard",
+      "causalite_explicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "atterrir",
+      "agent": "vol",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "à cause de + atterri→atterrir."
+  },
+  {
+   "id": "BVAL-035",
+   "dimension": "connecteurs",
+   "phrase": "Quand le coq chantera, les paysans se lèveront.",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "coq",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "chanter",
+      "agent": "coq",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "se lever",
+      "agent": "paysans",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "quand + futurs conditionnés → eventuel."
+  },
+  {
+   "id": "BVAL-036",
+   "dimension": "interrogations",
+   "phrase": "Qui a fermé le puits ?",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "qui",
+      "element_recherche": "agent"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "patient": "puits",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "qui = agent recherché ; agent non inventé."
+  },
+  {
+   "id": "BVAL-037",
+   "dimension": "interrogations",
+   "phrase": "Où entreposent-ils les sacs de riz ?",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "ou",
+      "element_recherche": "lieu"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "entreposer",
+      "patient": "sacs",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "où + inversion ; agent = ils (non résolu)."
+  },
+  {
+   "id": "BVAL-038",
+   "dimension": "interrogations",
+   "phrase": "Combien de dossiers ont été validés ce matin ?",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "combien_de",
+      "element_recherche": "quantité"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "valider",
+      "patient": "dossiers",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "combien + passive."
+  },
+  {
+   "id": "BVAL-039",
+   "dimension": "references",
+   "phrase": "Le puits du hameau s'est asséché.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "s'assécher",
+      "agent": "puits",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "relations": [
+     {
+      "type": "possession",
+      "possesseur": "hameau",
+      "objet": "puits"
+     }
+    ]
+   },
+   "justification": "pronominal + possession."
+  },
+  {
+   "id": "BVAL-040",
+   "dimension": "references",
+   "phrase": "Ndèye promet à sa fille un nouveau pagne.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "promettre",
+      "agent": "Ndèye",
+      "patient": "pagne",
+      "destinataire": "fille",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "sa",
+      "referent": "Ndèye"
+     }
+    ]
+   },
+   "justification": "sa → sujet Ndèye."
+  },
+  {
+   "id": "BVAL-041",
+   "dimension": "references",
+   "phrase": "Le charretier fouette son cheval et le calme ensuite.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fouetter",
+      "agent": "charretier",
+      "patient": "cheval",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "calmer",
+      "agent": "charretier",
+      "patient": "cheval",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "charretier"
+     },
+     {
+      "expression": "le",
+      "referent": "cheval"
+     }
+    ]
+   },
+   "justification": "« le calme » = VERBE calmer (H-02 : clitique objet + coordination verbale) — piège nominal."
+  },
+  {
+   "id": "BVAL-042",
+   "dimension": "references",
+   "phrase": "L'élève qui a résolu l'énigme reçoit un livre.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "résoudre",
+      "agent": "élève",
+      "patient": "énigme",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "recevoir",
+      "agent": "élève",
+      "patient": "livre",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "résolu→résoudre (table) + relative."
+  },
+  {
+   "id": "BVAL-043",
+   "dimension": "references",
+   "phrase": "Mame range la cuisine puis la balaye.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ranger",
+      "agent": "Mame",
+      "patient": "cuisine",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "balayer",
+      "agent": "Mame",
+      "patient": "cuisine",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "la",
+      "referent": "cuisine"
+     }
+    ],
+    "ordre": [
+     "ranger",
+     "balayer"
+    ]
+   },
+   "justification": "la → cuisine ; balaye→balayer ; RC-05 : aucun verbe fantôme « pu »."
+  },
+  {
+   "id": "BVAL-044",
+   "dimension": "comparaisons",
+   "phrase": "Le goéland vole plus vite que le pélican.",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "goéland",
+      "b": "pélican",
+      "operateur": "plus_que",
+      "dimension": "vite"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "voler",
+      "agent": "goéland",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "plus vite que."
+  },
+  {
+   "id": "BVAL-045",
+   "dimension": "comparaisons",
+   "phrase": "Cette année, les mangues sont moins sucrées que l'an passé.",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "mangues",
+      "b": "an passé",
+      "operateur": "moins_que",
+      "dimension": "sucrées"
+     }
+    ]
+   },
+   "justification": "moins…que + repère temporel."
+  },
+  {
+   "id": "BVAL-046",
+   "dimension": "comparaisons",
+   "phrase": "Le cimeterre est deux fois plus long que le couteau.",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "cimeterre",
+      "b": "couteau",
+      "operateur": "plus_que",
+      "dimension": "long",
+      "multiplicateur": 2
+     }
+    ]
+   },
+   "justification": "multiplicateur 2."
+  },
+  {
+   "id": "BVAL-047",
+   "dimension": "comparaisons",
+   "phrase": "Leur maison est aussi vieille que la mosquée.",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "maison",
+      "b": "mosquée",
+      "operateur": "egal_a",
+      "dimension": "vieille"
+     }
+    ],
+    "references": [
+     {
+      "expression": "Leur",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "aussi…que ; leur sans antécédent → INCONNU."
+  },
+  {
+   "id": "BVAL-048",
+   "dimension": "comparaisons",
+   "phrase": "Contrairement à son frère, Malik parle wolof et français.",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Malik",
+      "b": "frère",
+      "operateur": "plus_que",
+      "implicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "parler",
+      "agent": "Malik",
+      "patient": "wolof",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Malik"
+     }
+    ]
+   },
+   "justification": "implicite DEDUIT + coordonnés."
+  },
+  {
+   "id": "BVAL-049",
+   "dimension": "entites",
+   "phrase": "Le pont relie Ziguinchor à Bignona.",
+   "attendu": {
+    "entites_presentes": [
+     "pont",
+     "Ziguinchor",
+     "Bignona"
+    ],
+    "evenements": [
+     {
+      "verbe": "relier",
+      "agent": "pont",
+      "patient": "Ziguinchor",
+      "destinataire": "Bignona",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "noms propres + relier."
+  },
+  {
+   "id": "BVAL-050",
+   "dimension": "entites",
+   "phrase": "Trois ministres ont visité le chantier de l'hôpital.",
+   "attendu": {
+    "entites_presentes": [
+     "ministres",
+     "chantier",
+     "hôpital"
+    ],
+    "quantites": [
+     {
+      "entite": "ministres",
+      "valeur": 3,
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "visiter",
+      "agent": "ministres",
+      "patient": "chantier",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "entités + quantité + événement."
+  },
+  {
+   "id": "BVAL-051",
+   "dimension": "ordre",
+   "phrase": "Aïssatou a bouilli le lait puis l'a versé dans le bol.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "bouillir",
+      "agent": "Aïssatou",
+      "patient": "lait",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "verser",
+      "agent": "Aïssatou",
+      "patient": "lait",
+      "lieu": "bol",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "l'",
+      "referent": "lait"
+     }
+    ],
+    "ordre": [
+     "bouillir",
+     "verser"
+    ]
+   },
+   "justification": "bouilli→bouillir ; l' → lait ; ordre textuel."
+  },
+  {
+   "id": "BVAL-052",
+   "dimension": "ordre",
+   "phrase": "Avant d'entrer, Ibra a retiré ses sandales.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "entrer",
+      "agent": "Ibra",
+      "temps": "inconnu"
+     },
+     {
+      "verbe": "retirer",
+      "agent": "Ibra",
+      "patient": "sandales",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ses",
+      "referent": "Ibra"
+     }
+    ],
+    "ordre": [
+     "entrer",
+     "retirer"
+    ],
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "entrer",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "justification": "ordre textuel avant/PC."
+  },
+  {
+   "id": "BVAL-053",
+   "dimension": "incertitudes",
+   "phrase": "Le vieux piroguier racontait des histoires à",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "raconter",
+      "agent": "piroguier",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     }
+    ],
+    "incertitudes": [
+     {
+      "type": "information_absente",
+      "element": "complément tronqué"
+     }
+    ]
+   },
+   "justification": "énoncé tronqué → INC (H-11)."
+  },
+  {
+   "id": "BVAL-054",
+   "dimension": "incertitudes",
+   "phrase": "La conférence durera jusqu'à ce que",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "conférence",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "incertitudes": [
+     {
+      "type": "information_absente",
+      "element": "subordonnée tronquée"
+     }
+    ]
+   },
+   "justification": "tronqué après conjonction → INC."
+  },
+  {
+   "id": "BVAL-055",
+   "dimension": "incertitudes",
+   "phrase": "Les vendeuses s'escagassent au marché.",
+   "attendu": {
+    "evenements": [],
+    "lemme_inconnu_attendu": true,
+    "incertitudes": [
+     {
+      "type": "formulation_inhabituelle",
+      "element": "s'escagassent"
+     }
+    ]
+   },
+   "justification": "forme inconnue → ABSTENTION honnête + INC, jamais de lemme inventé."
+  },
+  {
+   "id": "BVAL-056",
+   "dimension": "anti_invention",
+   "phrase": "La maison à vendre coûterait moins cher.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "coûter",
+      "agent": "maison",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ],
+    "proprietes": [
+     {
+      "entite": "maison",
+      "propriete": "à vendre"
+     }
+    ],
+    "non_inventions": [
+     "événement vendre (déverbal, sans sujet)"
+    ]
+   },
+   "justification": "conditionnel → eventuel ; « à vendre » = propriété, JAMAIS un événement vendre."
+  },
+  {
+   "id": "BVAL-057",
+   "dimension": "anti_invention",
+   "phrase": "Le projet, longtemps retardé, avance enfin.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "avancer",
+      "agent": "projet",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "proprietes": [
+     {
+      "entite": "projet",
+      "propriete": "retardé"
+     }
+    ],
+    "non_inventions": [
+     "événement retarder avec agent inventé"
+    ]
+   },
+   "justification": "participe apposé = propriété ; seul avance est un événement."
+  },
+  {
+   "id": "BVAL-058",
+   "dimension": "anti_invention",
+   "phrase": "Il lui faut du temps pour se remettre.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "falloir",
+      "temps": "present",
+      "etat": "en_cours",
+      "impersonnel": true
+     }
+    ],
+    "references": [
+     {
+      "expression": "lui",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ],
+    "non_inventions": [
+     "événement remettre/remettre avec agent inventé"
+    ]
+   },
+   "justification": "falloir impersonnel ; se remettre = infinitif complément, pas d'agent inventé."
+  },
+  {
+   "id": "BVAL-059",
+   "dimension": "anti_invention",
+   "phrase": "Les œuvres d'art seront exposées au musée.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "exposer",
+      "patient": "œuvres",
+      "lieu": "musée",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "passive future sans agent ; œuvres (œ) → traçabilité DA."
+  },
+  {
+   "id": "BVAL-060",
+   "dimension": "anti_invention",
+   "phrase": "Après avoir salué le maire, la délégation est partie.",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "saluer",
+      "agent": "délégation",
+      "patient": "maire",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "partir",
+      "agent": "délégation",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "saluer",
+      "causalite_explicite": false
+     }
+    ],
+    "ordre": [
+     "saluer",
+     "partir"
+    ]
+   },
+   "justification": "après avoir + PP : 2 événements, agent = délégation pour les deux."
+  }
+ ]
+}

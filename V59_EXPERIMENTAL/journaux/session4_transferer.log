@@ -1,0 +1,9 @@
+2026-12-29T01:20:35.761Z | S4 | pid=4909 | SESSION_DEBUT S4 (nouveau processus python)
+2026-12-29T01:20:35.824Z | S4 | pid=4909 | INTEGRITE_OUVERTURE: {"ok": true, "anomalies": [], "etiquette": "principale", "mode": "complet"}
+2026-12-29T01:20:35.827Z | S4 | pid=4909 | PIDS_PRECEDENTS: {'S1': 4905, 'S2': 4906, 'S3': 4907} ; PID_S4=4909 (tous différents=True)
+2026-12-29T01:20:35.835Z | S4 | pid=4909 | RESTAURATION: 43 connaissances depuis le disque
+2026-12-29T01:20:35.837Z | S4 | pid=4909 | PROBLEME_INEDIT_CHARGE: Vallée de Mirova (problème inédit — aucun rapport avec Kel-Doran) — 13 faits, 7 questions ; méthode de résolution NON fournie ; vérité de référence NON présente sur disque
+2026-12-29T01:20:35.854Z | S4 | pid=4909 | PRINCIPES_NON_TRANSFERABLES: 3 identifiés
+2026-12-29T01:20:35.888Z | S4 | pid=4909 | PREDICTIONS_TRANSFERT_SCELLEES: sceau=2e32b83f81dc4875 à 2026-12-29T01:20:35.887Z
+2026-12-29T01:20:35.909Z | S4 | pid=4909 | PROVENANCE_TRANSFERT_VERIFIEE: True (10 principes)
+2026-12-29T01:20:36.037Z | S4 | pid=4909 | SESSION_FIN S4

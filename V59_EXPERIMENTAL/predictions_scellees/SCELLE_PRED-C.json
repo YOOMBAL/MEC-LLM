@@ -1,0 +1,10 @@
+{
+ "prediction_id": "PRED-C",
+ "contenu": {
+  "valeur": 42
+ },
+ "sceau": "9d8383707bf7c6c3862beace908b9433225f34f78ac71e44f7cd50e20557213a",
+ "horodatage_scellement": "2026-12-29T01:20:48.804Z",
+ "session": "C-ECR",
+ "pid": 4973
+}

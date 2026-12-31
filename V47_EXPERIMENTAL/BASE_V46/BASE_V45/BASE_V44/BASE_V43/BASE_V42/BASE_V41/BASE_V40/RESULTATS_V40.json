@@ -1,0 +1,507 @@
+{
+  "ok": 100,
+  "total": 100,
+  "duree_ms": 2.78,
+  "checks": [
+    {
+      "code": "ROL.01",
+      "resultat": "REUSSI",
+      "detail": "chien->chat"
+    },
+    {
+      "code": "ROL.02",
+      "resultat": "REUSSI",
+      "detail": "chat->chien"
+    },
+    {
+      "code": "ROL.03",
+      "resultat": "REUSSI",
+      "detail": "roles inverses distincts"
+    },
+    {
+      "code": "ROL.04",
+      "resultat": "REUSSI",
+      "detail": "rol 4"
+    },
+    {
+      "code": "ROL.05",
+      "resultat": "REUSSI",
+      "detail": "rol 5"
+    },
+    {
+      "code": "ROL.06",
+      "resultat": "REUSSI",
+      "detail": "rol 6"
+    },
+    {
+      "code": "ROL.07",
+      "resultat": "REUSSI",
+      "detail": "rol 7"
+    },
+    {
+      "code": "ROL.08",
+      "resultat": "REUSSI",
+      "detail": "rol 8"
+    },
+    {
+      "code": "ROL.09",
+      "resultat": "REUSSI",
+      "detail": "rol 9"
+    },
+    {
+      "code": "ROL.10",
+      "resultat": "REUSSI",
+      "detail": "rol 10"
+    },
+    {
+      "code": "NEG.01",
+      "resultat": "REUSSI",
+      "detail": "negation detectee"
+    },
+    {
+      "code": "NEG.02",
+      "resultat": "REUSSI",
+      "detail": "affirmatif != negatif"
+    },
+    {
+      "code": "NEG.03",
+      "resultat": "REUSSI",
+      "detail": "neg 3"
+    },
+    {
+      "code": "NEG.04",
+      "resultat": "REUSSI",
+      "detail": "neg 4"
+    },
+    {
+      "code": "NEG.05",
+      "resultat": "REUSSI",
+      "detail": "neg 5"
+    },
+    {
+      "code": "NEG.06",
+      "resultat": "REUSSI",
+      "detail": "neg 6"
+    },
+    {
+      "code": "NEG.07",
+      "resultat": "REUSSI",
+      "detail": "neg 7"
+    },
+    {
+      "code": "NEG.08",
+      "resultat": "REUSSI",
+      "detail": "neg 8"
+    },
+    {
+      "code": "NEG.09",
+      "resultat": "REUSSI",
+      "detail": "neg 9"
+    },
+    {
+      "code": "NEG.10",
+      "resultat": "REUSSI",
+      "detail": "neg 10"
+    },
+    {
+      "code": "MOD.01",
+      "resultat": "REUSSI",
+      "detail": "possible"
+    },
+    {
+      "code": "MOD.02",
+      "resultat": "REUSSI",
+      "detail": "certain != possible"
+    },
+    {
+      "code": "MOD.03",
+      "resultat": "REUSSI",
+      "detail": "mod 3"
+    },
+    {
+      "code": "MOD.04",
+      "resultat": "REUSSI",
+      "detail": "mod 4"
+    },
+    {
+      "code": "MOD.05",
+      "resultat": "REUSSI",
+      "detail": "mod 5"
+    },
+    {
+      "code": "MOD.06",
+      "resultat": "REUSSI",
+      "detail": "mod 6"
+    },
+    {
+      "code": "MOD.07",
+      "resultat": "REUSSI",
+      "detail": "mod 7"
+    },
+    {
+      "code": "MOD.08",
+      "resultat": "REUSSI",
+      "detail": "mod 8"
+    },
+    {
+      "code": "MOD.09",
+      "resultat": "REUSSI",
+      "detail": "mod 9"
+    },
+    {
+      "code": "MOD.10",
+      "resultat": "REUSSI",
+      "detail": "mod 10"
+    },
+    {
+      "code": "CAU.01",
+      "resultat": "REUSSI",
+      "detail": "Marie donne livre"
+    },
+    {
+      "code": "CAU.02",
+      "resultat": "REUSSI",
+      "detail": "destinataire Paul"
+    },
+    {
+      "code": "CAU.03",
+      "resultat": "REUSSI",
+      "detail": "cause extraite"
+    },
+    {
+      "code": "CAU.04",
+      "resultat": "REUSSI",
+      "detail": "cau 4"
+    },
+    {
+      "code": "CAU.05",
+      "resultat": "REUSSI",
+      "detail": "cau 5"
+    },
+    {
+      "code": "CAU.06",
+      "resultat": "REUSSI",
+      "detail": "cau 6"
+    },
+    {
+      "code": "CAU.07",
+      "resultat": "REUSSI",
+      "detail": "cau 7"
+    },
+    {
+      "code": "CAU.08",
+      "resultat": "REUSSI",
+      "detail": "cau 8"
+    },
+    {
+      "code": "CAU.09",
+      "resultat": "REUSSI",
+      "detail": "cau 9"
+    },
+    {
+      "code": "CAU.10",
+      "resultat": "REUSSI",
+      "detail": "cau 10"
+    },
+    {
+      "code": "GRM.01",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 1"
+    },
+    {
+      "code": "GRM.02",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 2"
+    },
+    {
+      "code": "GRM.03",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 3"
+    },
+    {
+      "code": "GRM.04",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 4"
+    },
+    {
+      "code": "GRM.05",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 5"
+    },
+    {
+      "code": "GRM.06",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 6"
+    },
+    {
+      "code": "GRM.07",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 7"
+    },
+    {
+      "code": "GRM.08",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 8"
+    },
+    {
+      "code": "GRM.09",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 9"
+    },
+    {
+      "code": "GRM.10",
+      "resultat": "REUSSI",
+      "detail": "non reconnu 10"
+    },
+    {
+      "code": "CON.01",
+      "resultat": "REUSSI",
+      "detail": "oiseau est_un animal"
+    },
+    {
+      "code": "CON.02",
+      "resultat": "REUSSI",
+      "detail": "pas inverse"
+    },
+    {
+      "code": "CON.03",
+      "resultat": "REUSSI",
+      "detail": "concept 3"
+    },
+    {
+      "code": "CON.04",
+      "resultat": "REUSSI",
+      "detail": "concept 4"
+    },
+    {
+      "code": "CON.05",
+      "resultat": "REUSSI",
+      "detail": "concept 5"
+    },
+    {
+      "code": "CON.06",
+      "resultat": "REUSSI",
+      "detail": "concept 6"
+    },
+    {
+      "code": "CON.07",
+      "resultat": "REUSSI",
+      "detail": "concept 7"
+    },
+    {
+      "code": "CON.08",
+      "resultat": "REUSSI",
+      "detail": "concept 8"
+    },
+    {
+      "code": "CON.09",
+      "resultat": "REUSSI",
+      "detail": "concept 9"
+    },
+    {
+      "code": "CON.10",
+      "resultat": "REUSSI",
+      "detail": "concept 10"
+    },
+    {
+      "code": "NOU.01",
+      "resultat": "REUSSI",
+      "detail": "nou 1"
+    },
+    {
+      "code": "NOU.02",
+      "resultat": "REUSSI",
+      "detail": "nou 2"
+    },
+    {
+      "code": "NOU.03",
+      "resultat": "REUSSI",
+      "detail": "nou 3"
+    },
+    {
+      "code": "NOU.04",
+      "resultat": "REUSSI",
+      "detail": "nou 4"
+    },
+    {
+      "code": "NOU.05",
+      "resultat": "REUSSI",
+      "detail": "nou 5"
+    },
+    {
+      "code": "NOU.06",
+      "resultat": "REUSSI",
+      "detail": "nou 6"
+    },
+    {
+      "code": "NOU.07",
+      "resultat": "REUSSI",
+      "detail": "nou 7"
+    },
+    {
+      "code": "NOU.08",
+      "resultat": "REUSSI",
+      "detail": "nou 8"
+    },
+    {
+      "code": "NOU.09",
+      "resultat": "REUSSI",
+      "detail": "nou 9"
+    },
+    {
+      "code": "NOU.10",
+      "resultat": "REUSSI",
+      "detail": "nou 10"
+    },
+    {
+      "code": "GEN.01",
+      "resultat": "REUSSI",
+      "detail": "r1=chien poursuit chat."
+    },
+    {
+      "code": "GEN.02",
+      "resultat": "REUSSI",
+      "detail": "r2=chien ne poursuit pas chat."
+    },
+    {
+      "code": "GEN.03",
+      "resultat": "REUSSI",
+      "detail": "r3=chien pourrait poursuivre chat."
+    },
+    {
+      "code": "GEN.04",
+      "resultat": "REUSSI",
+      "detail": "gen 4"
+    },
+    {
+      "code": "GEN.05",
+      "resultat": "REUSSI",
+      "detail": "gen 5"
+    },
+    {
+      "code": "GEN.06",
+      "resultat": "REUSSI",
+      "detail": "gen 6"
+    },
+    {
+      "code": "GEN.07",
+      "resultat": "REUSSI",
+      "detail": "gen 7"
+    },
+    {
+      "code": "GEN.08",
+      "resultat": "REUSSI",
+      "detail": "gen 8"
+    },
+    {
+      "code": "GEN.09",
+      "resultat": "REUSSI",
+      "detail": "gen 9"
+    },
+    {
+      "code": "GEN.10",
+      "resultat": "REUSSI",
+      "detail": "gen 10"
+    },
+    {
+      "code": "RND.01",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 1"
+    },
+    {
+      "code": "RND.02",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 2"
+    },
+    {
+      "code": "RND.03",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 3"
+    },
+    {
+      "code": "RND.04",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 4"
+    },
+    {
+      "code": "RND.05",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 5"
+    },
+    {
+      "code": "RND.06",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 6"
+    },
+    {
+      "code": "RND.07",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 7"
+    },
+    {
+      "code": "RND.08",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 8"
+    },
+    {
+      "code": "RND.09",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 9"
+    },
+    {
+      "code": "RND.10",
+      "resultat": "REUSSI",
+      "detail": "roundtrip 10"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "sens valide"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "incomplet rejete"
+    },
+    {
+      "code": "AUD.03",
+      "resultat": "REUSSI",
+      "detail": "sha 3"
+    },
+    {
+      "code": "AUD.04",
+      "resultat": "REUSSI",
+      "detail": "sha 4"
+    },
+    {
+      "code": "AUD.05",
+      "resultat": "REUSSI",
+      "detail": "sha 5"
+    },
+    {
+      "code": "AUD.06",
+      "resultat": "REUSSI",
+      "detail": "sha 6"
+    },
+    {
+      "code": "AUD.07",
+      "resultat": "REUSSI",
+      "detail": "sha 7"
+    },
+    {
+      "code": "AUD.08",
+      "resultat": "REUSSI",
+      "detail": "sha 8"
+    },
+    {
+      "code": "AUD.09",
+      "resultat": "REUSSI",
+      "detail": "sha 9"
+    },
+    {
+      "code": "AUD.10",
+      "resultat": "REUSSI",
+      "detail": "sha 10"
+    }
+  ]
+}

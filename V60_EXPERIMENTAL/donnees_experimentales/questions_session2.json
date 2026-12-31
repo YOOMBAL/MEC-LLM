@@ -1,0 +1,80 @@
+{
+ "session": "S2",
+ "note": "Questions INÉDITES posées après extinction complète de S1. Aucune de ces questions n'apparaît dans le corpus d'acquisition. La seule source de réponse autorisée est la mémoire persistante sur disque.",
+ "questions_texte": [
+  "Quelle toxine Luzule contient ?",
+  "Où vit Crapaudor ?",
+  "Que mange Crapaudor ?",
+  "Crapaudor est-il en danger ?",
+  "Quels animaux sont en danger ?",
+  "Quelle est la dose de toxine L3 chez Vanth ?",
+  "Moussom contient-il toxine L3 ?",
+  "Où vit Vanth ?",
+  "Grivorn est-il en danger ?",
+  "Pourquoi Crapaudor accumule ?"
+ ],
+ "questions_structurees": [
+  {
+   "id": "Q2-01",
+   "type": "propriete_contient",
+   "cible": "Luzule",
+   "predicat": "contient"
+  },
+  {
+   "id": "Q2-02",
+   "type": "propriete_vit_dans",
+   "cible": "Crapaudor",
+   "predicat": "vit_dans"
+  },
+  {
+   "id": "Q2-03",
+   "type": "propriete_mange",
+   "cible": "Crapaudor",
+   "predicat": "mange"
+  },
+  {
+   "id": "Q2-04",
+   "type": "danger",
+   "cible": "Crapaudor",
+   "predicat": "en_danger"
+  },
+  {
+   "id": "Q2-05",
+   "type": "danger_generique",
+   "classe": "animal",
+   "predicat": "en_danger"
+  },
+  {
+   "id": "Q2-06",
+   "type": "quantite_dose",
+   "substance": "toxine L3",
+   "cible": "Vanth",
+   "predicat": "accumule"
+  },
+  {
+   "id": "Q2-07",
+   "type": "oui_non_contient",
+   "cible": "Moussom",
+   "valeur": "toxine L3",
+   "predicat": "contient"
+  },
+  {
+   "id": "Q2-08",
+   "type": "propriete_vit_dans",
+   "cible": "Vanth",
+   "predicat": "vit_dans"
+  },
+  {
+   "id": "Q2-09",
+   "type": "danger",
+   "cible": "Grivorn",
+   "predicat": "en_danger"
+  },
+  {
+   "id": "Q2-10",
+   "type": "pourquoi",
+   "cible": "Crapaudor",
+   "predicat": "accumule"
+  }
+ ]
+}

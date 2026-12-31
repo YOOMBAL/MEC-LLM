@@ -1,0 +1,163 @@
+{
+ "phrase": "Tous les eleves ont reussi sauf deux.",
+ "attendu": {
+  "quantites": [
+   {
+    "entite": "eleves",
+    "portee": "universelle"
+   },
+   {
+    "entite": "eleves",
+    "valeur": 2,
+    "portee": "exceptionnelle"
+   }
+  ],
+  "incertitudes_origine": [
+   "faute_orthographe"
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-065",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Tous les eleves ont reussi sauf deux.",
+   "reprise_textuelle": "Tous les eleves ont reussi sauf deux.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [
+    {
+     "original": "eleves",
+     "corrige": "élèves"
+    },
+    {
+     "original": "reussi",
+     "corrige": "réussi"
+    }
+   ],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "eleves",
+    "forme_originale": "Tous les élèves",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Tous les élèves"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "reussir",
+    "forme_textuelle": "réussi",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": null,
+    "unite": null,
+    "operateur": "au_moins",
+    "entite_ref": "E1",
+    "portee_quantification": "universelle",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   },
+   {
+    "grandeur": "nombre",
+    "valeur": 2,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E1",
+    "portee_quantification": "exceptionnelle",
+    "role": "exceptionnelle",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q2"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [
+   {
+    "element": "orthographe : 'eleves'",
+    "origine": "faute_orthographe",
+    "hypotheses_possibles": [
+     "élèves"
+    ],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "DEDUIT",
+    "identifiant": "INC1"
+   },
+   {
+    "element": "orthographe : 'reussi'",
+    "origine": "faute_orthographe",
+    "hypotheses_possibles": [
+     "réussi"
+    ],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "DEDUIT",
+    "identifiant": "INC2"
+   }
+  ],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "eleves",
+      "portee": "universelle"
+     },
+     {
+      "entite": "eleves",
+      "valeur": 2,
+      "portee": "exceptionnelle"
+     }
+    ],
+    "incertitudes_origine": [
+     "faute_orthographe"
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

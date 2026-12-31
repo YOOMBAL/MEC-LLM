@@ -1,0 +1,23 @@
+{
+ "objet": "Sauvegarde AVANT clôture documentaire du lexique (v1.0.2 → v1.0.3)",
+ "horodatage": "2026-12-30T18:27:21.702Z",
+ "empreintes_sha256": {
+  "ETAPE_D/D3_R/lexique_infinitifs_v1.json": "8d887a6462a667185eb74b9bb1e7aafc67b789efd3a494d9a8656319ea8e421b",
+  "ETAPE_D/D3_R/lexique_infinitifs_v1_0_1.json": "3a4cf52d82b3a60a6c447e5be827706004724e4a13970fa4d73c6dac29327f4a",
+  "ETAPE_D/D3_R/audit_complementaire/lexique_infinitifs_v1_0_2_CANDIDAT.json": "bae136e13cda849868f113653d2449fc82ff4373b32b4633208aff000fe01e78",
+  "ETAPE_D/D3_R/LEXIQUE_INFINTIFS_EMPREINTE.txt": "ab2955b6990d4f2c157680d4fddd5f4c52853041931357a0125157dbdeceffb4",
+  "ETAPE_D/D3_R/LEXIQUE_INFINITIFS_EMPREINTE_V1_0_1.txt": "42573c716b4673abdee9f93dd4c99763d00e959166338327329e52456d189672",
+  "modules/mec_semantique_v61.py": "91aff036b228dac5e5b9542c21eecf75f6b60aaac10a1b1b769729b03c4255e7",
+  "modules/mec_validateur_semantique_v61.py": "12ffc6d138204af464d51e54e0bf7c08130d96d72f63ee734ac080857bb6d305",
+  "modules/mec_m13_perception_v61.py": "085ba302b5a18d9abd19cf52ab7a0520bb1ca66f5a954bf1e6073f6cb6396672",
+  "modules/mec_m14_semantique_v61.py": "e6b2c0c0161feb3668151c43a55497bdf3eaf0c04c2aa8e6089bd65d21c689ca",
+  "ETAPE_D/banc_evaluation/BANC_EVALUATION_FIGE.json": "ebd8c2f0fd35706649aa37f39904eb02fc532608f661caf554cb1b4fb67f10f1",
+  "ETAPE_D/banc_developpement_d0.json": "8b2f868c043a4dfc8dcfe0c4f8ce736486f18620715ced632ee14cbc2e71501a",
+  "ETAPE_D/D3_R/BDEV_PHRASES_ATTENDUS.json": "f39bd8e0ca1d0b35b179a395ba6ea5361e537a03cca0617074c72912958547bb",
+  "ETAPE_D/D3_R/BVAL_PHRASES_ATTENDUS.json": "1c8e4613223463f8458c40ae6fcc5f321ab317d49a9f70c28883fa32ac5c399b",
+  "ETAPE_D/comparateur_d3.py": "86be734900a9143af548dce4c46f0cf2c0e78ddda4744a754dd3d4809196d66a",
+  "SCHEMA_DONNEES_SEMANTIQUES_V61.json": "6d93c1560f108082a8dd012e3660a4a23bd680676e22629abaf800f6e12e6bfc",
+  "ETAPE_D/JOURNAL_REGLES_M13M14M15.md": "c985b79bc34072c6c15b626317e0ee16caaab05ceee49f0e50ca349dfe7c3c8e"
+ },
+ "portee": "M11/M12/M13/M14, bancs, comparateur, schéma, journal : protégés — aucun ne sera modifié"
+}

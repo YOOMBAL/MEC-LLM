@@ -1,0 +1,117 @@
+{
+ "phrase": "Awa a acheté une radio hier.",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "acheter",
+    "temps": "passe_compose",
+    "etat": "termine"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-039",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa a acheté une radio hier.",
+   "reprise_textuelle": "Awa a acheté une radio hier.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "radio hier",
+    "forme_originale": "une radio hier",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "une radio hier"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "acheter",
+    "forme_textuelle": "a acheté",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 1,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D4": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

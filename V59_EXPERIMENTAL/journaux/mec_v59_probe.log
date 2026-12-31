@@ -1,0 +1,2 @@
+2026-12-29T00:58:54.226Z | session=T | pid=3719 | OUVERTURE_MEMOIRE | mode=ram etiquette=probe db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_probe.db
+2026-12-29T01:00:00.406Z | session=T | pid=3734 | OUVERTURE_MEMOIRE | mode=ram etiquette=probe db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_probe.db

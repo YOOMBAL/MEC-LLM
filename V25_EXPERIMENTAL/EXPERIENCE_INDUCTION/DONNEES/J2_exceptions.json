@@ -1,0 +1,28 @@
+{
+  "id": "J2",
+  "description": "Exceptions : une régularité avec un contre-exemple explicite.",
+  "hierarchie": [
+    ["canari", "est_un", "oiseau"],
+    ["moineau", "est_un", "oiseau"],
+    ["pingouin", "est_un", "oiseau"],
+    ["oiseau", "est_un", "animal"]
+  ],
+  "observations": [
+    {"sujet": "canari", "relation": "possede_propriete", "objet": "voler"},
+    {"sujet": "moineau", "relation": "possede_propriete", "objet": "voler"},
+    {"sujet": "pingouin", "relation": "ne_possede_pas_propriete", "objet": "voler"}
+  ],
+  "observations_test": [
+    {"sujet": "hirondelle", "relation": "est_un", "objet": "oiseau"},
+    {"sujet": "hirondelle", "relation": "possede_propriete", "objet": "voler"},
+    {"sujet": "autruche", "relation": "est_un", "objet": "oiseau"},
+    {"sujet": "autruche", "relation": "ne_possede_pas_propriete", "objet": "voler"}
+  ],
+  "attendu": {
+    "candidates": 1,
+    "meilleure_classe": "oiseau",
+    "meilleur_objet": "voler",
+    "statut": "PARTIELLE",
+    "contre_exemples_min": 1
+  }
+}

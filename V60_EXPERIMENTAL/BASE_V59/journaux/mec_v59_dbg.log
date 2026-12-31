@@ -1,0 +1,7 @@
+2026-12-29T00:55:29.125Z | session=T | pid=3531 | OUVERTURE_MEMOIRE | mode=complet etiquette=dbg db=tests/memoire_tests/dbgC/memoire.db
+2026-12-29T00:55:29.158Z | session=T | pid=3531 | FERMETURE_MEMOIRE | etiquette=dbg
+2026-12-29T00:55:29.219Z | session=T | pid=3531 | OUVERTURE_MEMOIRE | mode=complet etiquette=dbg db=tests/memoire_tests/dbgC/memoire.db
+2026-12-29T00:55:29.243Z | session=T | pid=3531 | SAUVEGARDE | dbg -> /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/dbg_sv
+2026-12-29T00:55:29.267Z | session=T | pid=3531 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T00:55:29.297Z | session=T | pid=3531 | RESTAURATION | depuis /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/dbg_sv
+2026-12-29T00:55:29.322Z | session=T | pid=3531 | FERMETURE_MEMOIRE | etiquette=dbg

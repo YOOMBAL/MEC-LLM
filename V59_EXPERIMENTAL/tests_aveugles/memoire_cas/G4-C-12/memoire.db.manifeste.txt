@@ -1,0 +1,10 @@
+# MANIFESTE MEMOIRE PERSISTANTE — MEC-LLM V59 (cas)
+horodatage=2026-12-29T01:20:43.595Z
+contenu_connaissances_sha256=a976d68d2ee183d75694abda160299792d8a259110164fc4f68955b25d6e5521
+export=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db.export.json 692bac5d79f26245a68c14a9117b2e3c61a23145e7f06920f8960d0644ce2306
+db_octets=57344
+connaissances=3
+historique=0
+contradictions=0
+predictions_scellees=0
+resultats=0

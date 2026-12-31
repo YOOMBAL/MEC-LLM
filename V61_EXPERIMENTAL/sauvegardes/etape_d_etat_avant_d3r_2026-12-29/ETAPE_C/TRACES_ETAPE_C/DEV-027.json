@@ -1,0 +1,185 @@
+{
+ "phrase": "Il dit à son frère qu'il doit partir.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "il",
+    "ambigu": true
+   },
+   {
+    "expression": "il",
+    "ambigu": true
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-027",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Il dit à son frère qu'il doit partir.",
+   "reprise_textuelle": "Il dit à son frère qu'il doit partir.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "frere",
+    "forme_originale": "son frère",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "son frère"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "dire",
+    "forme_textuelle": "dit",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": null,
+    "patient": null,
+    "destinataire": "E1",
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "partir",
+    "forme_textuelle": "doit partir",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": null,
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "Il",
+    "forme_pronom": "sujet",
+    "candidats": [],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": null,
+    "justification": "",
+    "ambigu": false,
+    "statut": "INCONNU",
+    "identifiant": "REF1"
+   },
+   {
+    "expression": "son",
+    "forme_pronom": "possessif",
+    "candidats": [],
+    "criteres_resolution": [
+     "accord du possessif avec le possesseur"
+    ],
+    "referent_retenu": null,
+    "justification": "",
+    "ambigu": true,
+    "statut": "INCONNU",
+    "identifiant": "REF2"
+   },
+   {
+    "expression": "il",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": null,
+    "justification": "sujet matrice non résolu : ambiguïté héritée (conservée)",
+    "ambigu": true,
+    "statut": "AMBIGU",
+    "identifiant": "REF3"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [
+   {
+    "element": "pronom 'Il'",
+    "origine": "ambiguite_referentielle",
+    "hypotheses_possibles": [],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "INCONNU",
+    "identifiant": "INC1"
+   },
+   {
+    "element": "pronom 'il'",
+    "origine": "ambiguite_referentielle",
+    "hypotheses_possibles": [
+     "frere"
+    ],
+    "informations_necessaires": [],
+    "decision": "demander_precision",
+    "statut": "AMBIGU",
+    "identifiant": "INC2"
+   }
+  ],
+  "statut_global": "ambigu"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     },
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

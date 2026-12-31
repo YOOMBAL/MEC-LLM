@@ -1,0 +1,29 @@
+{
+ "objet": "MANIFESTE_BVAL_D3R — scellement du banc d'évaluation (5 étapes)",
+ "horodatage": "2026-12-29",
+ "fichier": "ETAPE_D/D3_R/BVAL_PHRASES_ATTENDUS.json",
+ "sha256": "1c8e4613223463f8458c40ae6fcc5f321ab317d49a9f70c28883fa32ac5c399b",
+ "nb_items": 60,
+ "scellement_5_etapes": {
+  "1_redaction": "fait (60 items, distribution déclarée dans le fichier)",
+  "2_controle_non_chevauchement": {
+   "avec_banc_130": {},
+   "avec_banc_d0": [],
+   "avec_bdev": {},
+   "statut": "VIDE — OK"
+  },
+  "3_gel_empreinte": {
+   "sha256": "1c8e4613223463f8458c40ae6fcc5f321ab317d49a9f70c28883fa32ac5c399b",
+   "version": "1.0.0",
+   "statut": "scellé"
+  },
+  "4_signature_attendus": {
+   "controleur": "ABSENT (aucun contrôleur indépendant désigné)",
+   "attendus_controles_par_tiers": false,
+   "signataire": "aucun — les attendus restent des attendus d'auteur"
+  },
+  "5_qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE (enregistrée dans le fichier B-VAL et le rapport de phase 0)"
+ },
+ "similarite_informative_jaccard_sup_0_55": [],
+ "note": "la similarité est INFORMATIVE : seule l'identité normalisée constitue le chevauchement réglémentaire"
+}

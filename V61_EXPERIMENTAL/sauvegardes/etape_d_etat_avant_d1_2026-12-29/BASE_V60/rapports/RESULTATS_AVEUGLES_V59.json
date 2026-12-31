@@ -1,0 +1,123 @@
+{
+ "total": {
+  "cases": 250,
+  "conformes": 250,
+  "erreurs": 0,
+  "faux_positifs": 0,
+  "faux_negatifs": 0,
+  "abstentions_correctes": 25
+ },
+ "exactitude_globale": 1.0,
+ "par_famille": {
+  "A": {
+   "cases": 25,
+   "conformes": 25,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "B": {
+   "cases": 25,
+   "conformes": 25,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "C": {
+   "cases": 20,
+   "conformes": 20,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "D": {
+   "cases": 20,
+   "conformes": 20,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 10,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "E": {
+   "cases": 20,
+   "conformes": 20,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "F": {
+   "cases": 20,
+   "conformes": 20,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "G": {
+   "cases": 20,
+   "conformes": 20,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "H": {
+   "cases": 25,
+   "conformes": 25,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 10,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "I": {
+   "cases": 20,
+   "conformes": 20,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "J": {
+   "cases": 25,
+   "conformes": 25,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 5,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "K": {
+   "cases": 15,
+   "conformes": 15,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  },
+  "L": {
+   "cases": 15,
+   "conformes": 15,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 0,
+   "erreurs": 0,
+   "exactitude": 1.0
+  }
+ },
+ "ventilation": "résultats ventilés par famille A..L, jamais fusionnés en un score unique",
+ "non_conformes": []
+}

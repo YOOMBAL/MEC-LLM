@@ -1,0 +1,14 @@
+{
+ "session": "S3",
+ "pid": 5505,
+ "connaissances_avant": 36,
+ "connaissances_apres": 43,
+ "historique": 17,
+ "contradictions": 3,
+ "predictions_scellees": 2,
+ "resultats": 2,
+ "empreinte_db": "c523e8265a48efcdeaa785348880542b078f8a78edb8275bbea13dec6b456639",
+ "empreinte_export": "7d87a65ba65e648c0138178e8bd845b2ae0c916fffbe47100b3f785368a8d8bd",
+ "sauvegarde": "/home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/apres_S3",
+ "fin": "2026-12-29T01:46:21.717Z"
+}

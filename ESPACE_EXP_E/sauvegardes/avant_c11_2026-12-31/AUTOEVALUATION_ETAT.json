@@ -1,0 +1,763 @@
+{
+ "format": "MEC-LLM-autoevaluation-E/1.0",
+ "compteurs": {
+  "P": 11,
+  "AE": 1,
+  "PR": 13,
+  "M": 26
+ },
+ "pretentions": {
+  "P-0001": {
+   "id": "P-0001",
+   "enonce": "mémoire de connaissances traçable : révision sans destruction, réfutation sans effacement, export avec empreinte",
+   "composant": "e1",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0001",
+     "suite": "tests_memoire_e1.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e1",
+     "hash": "b237ee3032528d4abc45e9a597f87aae6bf5588b7a1fe9418d78b5e8dd8d7fe0"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0001",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "8ea59ff165cc56f03279103061e92b0ab6daed71b6cb6ae43da958eff209eb87"
+    }
+   ]
+  },
+  "P-0002": {
+   "id": "P-0002",
+   "enonce": "relations typées : association ≠ dépendance ≠ causalité appliquées par le schéma ; contradictions refusées/tracées ; intégrité par chaîne de hachage",
+   "composant": "e2",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0002",
+     "suite": "tests_relations_e2.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e2",
+     "hash": "14857a5449da6f889e42da2c468b59ca331706472aea09174ed309bee9d14f10"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0002",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "11cfc8ea089b1303af3fe140e73678f45158667883368bf6614eedb705346a64"
+    }
+   ]
+  },
+  "P-0003": {
+   "id": "P-0003",
+   "enonce": "questions/hypothèses : dossiers concurrents obligatoires, conclusion refusée si preuves insuffisantes, conclusion jamais un fait",
+   "composant": "e3",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0003",
+     "suite": "tests_questions_e3.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e3",
+     "hash": "39ecfd8bd24e902951c8a875df240052b8ca3adb6ec26b90a9c8de34ffb5a93a"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0003",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "8f5f1793c81c464660f1c358481cfd74b374db63bc0308e94180a2ceb3dbae46"
+    }
+   ]
+  },
+  "P-0004": {
+   "id": "P-0004",
+   "enonce": "autoévaluation : capacité générale refusée par construction, verdicts calculés, dégradation automatique si une preuve tombe",
+   "composant": "e4",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0004",
+     "suite": "tests_autoevaluation_e4.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e4",
+     "hash": "a99fd611c4381ac67808ce2fe9324400613a6e1a209ffe3a1d746b2af2e9764b"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0004",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "0ae56ad606526f4fa1236e755302ba7602b96312bec95f04023a398802d139e0"
+    }
+   ]
+  },
+  "P-0005": {
+   "id": "P-0005",
+   "enonce": "boucle expérimentale intégrée : observations→questions→hypothèses concurrentes→prédictions→expériences→comparaison→élimination→conclusion provisoire→mémoire",
+   "composant": "e5",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0009",
+     "suite": "tests_boucle_e5.py",
+     "date": "2026-12-30T20:14:04+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T20:14:05+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e5",
+     "hash": "ad6e814d1072eb9d69e5ab77ae1d18cc26971ac5e4c3639843db29d88984d498"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T20:14:05+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0009",
+     "source": "mesure réelle subprocess (C08)",
+     "hash": "bba27b23e2f93b9b5a86ca6a7bf2f8340af461e67b81bb0f5770f0944a77dca1"
+    }
+   ]
+  },
+  "P-0006": {
+   "id": "P-0006",
+   "enonce": "intégration e1–e5 sur 8 scénarios (5 DEV + 3 VAL) : verdicts conformes aux attentes de domaine, refus documentés, reproductibilité par paquet vérifiée",
+   "composant": "e5+e1..e4",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0010",
+     "suite": "tests_integration_e1_e5.py",
+     "date": "2026-12-30T20:14:05+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T20:14:05+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e5+e1..e4",
+     "hash": "5e5e919928ee494b6a1ed2917936b2aa6c10ac888d6cfc47f94cbc109687a4b7"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T20:14:05+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0010",
+     "source": "mesure réelle subprocess (C08)",
+     "hash": "21b09ab2618dabae0aff0801983104aab18a9cf7c1bd89adb96e371932bd1629"
+    }
+   ]
+  },
+  "P-0007": {
+   "id": "P-0007",
+   "enonce": "comportement validé SUR DOMAINE SYNTHÉTIQUE LIMITÉ : 8 scénarios, conclusion seulement quand les critères sont réunis, « impossible de conclure » dans les cas prévus — AUCUNE généralisation au monde réel",
+   "composant": "e5+e1..e4",
+   "niveau": "valide_domaine_limite",
+   "domaine": "scénarios synthétiques de jeux_experimentaux/ (DEV+VAL)",
+   "preuves": [
+    {
+     "mesure": "M-0010",
+     "suite": "tests_integration_e1_e5.py",
+     "date": "2026-12-30T20:14:05+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T20:14:05+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e5+e1..e4",
+     "hash": "5e5e919928ee494b6a1ed2917936b2aa6c10ac888d6cfc47f94cbc109687a4b7"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T20:14:05+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "valide_domaine_limite",
+     "preuve": "M-0010",
+     "source": "exécutions réelles des scénarios par le pilote C08",
+     "hash": "5c9b789bf0f98610e5f89daa1802d046a86e2267f2504369634e92314b0f4dc3"
+    }
+   ]
+  },
+  "P-0008": {
+   "id": "P-0008",
+   "enonce": "mémoire des décisions avec preuves d'empreinte, propositions décideur en statut « proposee » (jamais appliquées), annulation tracée sans effacement",
+   "composant": "e6",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0017",
+     "suite": "tests_decisions_e6.py",
+     "date": "2026-12-30T20:16:25+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T20:16:25+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e6",
+     "hash": "df90c50f3c472d5293c51ab91a87c5ee765098cb6ab1ab55963ce189097c2b2d"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T20:16:25+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0017",
+     "source": "mesure réelle subprocess (C09)",
+     "hash": "8c33bb8db57a900dec8975755ccff68ba80c7ec273f18a30220d0771702009cf"
+    }
+   ]
+  },
+  "P-0009": {
+   "id": "P-0009",
+   "enonce": "décisions complètes (15 champs), 7 statuts à transitions contrôlées, proposition jamais transformée en décision appliquée, remplacement non destructif, liens+cycles de dépendance, journal d'exécution des cycles",
+   "composant": "e6",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0024",
+     "suite": "tests_decisions_e6.py",
+     "date": "2026-12-30T20:42:11+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T20:42:11+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e6",
+     "hash": "ed8bd1671530386d76c84458d593d0c55d4c4e33ae3556ecdb5e763ad882d6f0"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T20:42:11+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0024",
+     "source": "mesure réelle subprocess (C10)",
+     "hash": "3fbdcba3a28b217d3930353d231e7c4b0c047491b6a66768b837f0823ef20a06"
+    }
+   ]
+  },
+  "P-0010": {
+   "id": "P-0010",
+   "enonce": "continuité décisionnelle : fermeture/rechargement/poursuite, corruption ≠ décalage, restauration explicite, campagne 10 cycles avec interruptions (contenus inchangés, propositions intactes, double exécution refusée)",
+   "composant": "e6",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0025",
+     "suite": "tests_continuite_c10.py",
+     "date": "2026-12-30T20:42:11+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T20:42:11+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e6",
+     "hash": "ed8bd1671530386d76c84458d593d0c55d4c4e33ae3556ecdb5e763ad882d6f0"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T20:42:11+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0025",
+     "source": "mesure réelle subprocess (C10)",
+     "hash": "0648c3b4c89f8e26977d3df4fa05fc9eeae64723d966c815f3f5fca7e28d60d3"
+    }
+   ]
+  }
+ },
+ "erreurs": {},
+ "previsions": {
+  "PR-0001": {
+   "id": "PR-0001",
+   "composant": "ESPACE_EXP_E",
+   "metrique": "tests_passants_suite_complete",
+   "cible": 152,
+   "direction": "min",
+   "description": "non-régression au prochain cycle",
+   "resultat": {
+    "valeur": 152,
+    "source": "somme des 4 suites exécutées réellement (C07)",
+    "date": "2026-12-30T19:37:15+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  "PR-0002": {
+   "id": "PR-0002",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_DEV-A_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (DEV-A)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0003": {
+   "id": "PR-0003",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_DEV-B_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (DEV-B)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0004": {
+   "id": "PR-0004",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_DEV-C_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (DEV-C)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0005": {
+   "id": "PR-0005",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_DEV-D_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (DEV-D)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0006": {
+   "id": "PR-0006",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_DEV-E_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (DEV-E)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0007": {
+   "id": "PR-0007",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_VAL-1_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (VAL-1)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0008": {
+   "id": "PR-0008",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_VAL-2_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (VAL-2)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0009": {
+   "id": "PR-0009",
+   "composant": "e5",
+   "metrique": "rejouer_conforme_VAL-3_C-0001",
+   "cible": 1,
+   "direction": "min",
+   "description": "reproductibilité du cycle C-0001 (VAL-3)",
+   "resultat": {
+    "valeur": 1,
+    "source": "boucle e5 (rejouer)",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:13:53+00:00Z"
+  },
+  "PR-0010": {
+   "id": "PR-0010",
+   "composant": "ESPACE_EXP_E",
+   "metrique": "tests_passants_suite_complete",
+   "cible": 200,
+   "direction": "min",
+   "description": "suite complète au terme de C08",
+   "resultat": {
+    "valeur": 200,
+    "source": "somme réelle des 6 suites exécutées (C08)",
+    "date": "2026-12-30T20:14:05+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:14:05+00:00Z"
+  },
+  "PR-0011": {
+   "id": "PR-0011",
+   "composant": "ESPACE_EXP_E",
+   "metrique": "tests_passants_suite_complete",
+   "cible": 212,
+   "direction": "min",
+   "description": "suite complète au terme du début C09 (e6 cœur)",
+   "resultat": {
+    "valeur": 212,
+    "source": "somme réelle des 7 suites exécutées (C09)",
+    "date": "2026-12-30T20:16:25+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:16:25+00:00Z"
+  },
+  "PR-0012": {
+   "id": "PR-0012",
+   "composant": "ESPACE_EXP_E",
+   "metrique": "tests_passants_suite_complete",
+   "cible": 246,
+   "direction": "min",
+   "description": "suite complète au terme de C10",
+   "resultat": {
+    "valeur": 246,
+    "source": "somme réelle des 8 suites exécutées (C10, re-mesure)",
+    "date": "2026-12-30T20:42:11+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T20:42:11+00:00Z"
+  }
+ },
+ "mesures": [
+  {
+   "id": "M-0001",
+   "suite": "tests_memoire_e1.py",
+   "nb_tests": 30,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0002",
+   "suite": "tests_relations_e2.py",
+   "nb_tests": 58,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0003",
+   "suite": "tests_questions_e3.py",
+   "nb_tests": 39,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0004",
+   "suite": "tests_autoevaluation_e4.py",
+   "nb_tests": 25,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0005",
+   "suite": "tests_memoire_e1.py",
+   "nb_tests": 30,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:14:03+00:00Z"
+  },
+  {
+   "id": "M-0006",
+   "suite": "tests_relations_e2.py",
+   "nb_tests": 58,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:14:03+00:00Z"
+  },
+  {
+   "id": "M-0007",
+   "suite": "tests_questions_e3.py",
+   "nb_tests": 39,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:14:03+00:00Z"
+  },
+  {
+   "id": "M-0008",
+   "suite": "tests_autoevaluation_e4.py",
+   "nb_tests": 25,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:14:04+00:00Z"
+  },
+  {
+   "id": "M-0009",
+   "suite": "tests_boucle_e5.py",
+   "nb_tests": 36,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:14:04+00:00Z"
+  },
+  {
+   "id": "M-0010",
+   "suite": "tests_integration_e1_e5.py",
+   "nb_tests": 12,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:14:05+00:00Z"
+  },
+  {
+   "id": "M-0011",
+   "suite": "tests_memoire_e1.py",
+   "nb_tests": 30,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  {
+   "id": "M-0012",
+   "suite": "tests_relations_e2.py",
+   "nb_tests": 58,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  {
+   "id": "M-0013",
+   "suite": "tests_questions_e3.py",
+   "nb_tests": 39,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  {
+   "id": "M-0014",
+   "suite": "tests_autoevaluation_e4.py",
+   "nb_tests": 25,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  {
+   "id": "M-0015",
+   "suite": "tests_boucle_e5.py",
+   "nb_tests": 36,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  {
+   "id": "M-0016",
+   "suite": "tests_integration_e1_e5.py",
+   "nb_tests": 12,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:24+00:00Z"
+  },
+  {
+   "id": "M-0017",
+   "suite": "tests_decisions_e6.py",
+   "nb_tests": 12,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:16:25+00:00Z"
+  },
+  {
+   "id": "M-0018",
+   "suite": "tests_memoire_e1.py",
+   "nb_tests": 30,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:09+00:00Z"
+  },
+  {
+   "id": "M-0019",
+   "suite": "tests_relations_e2.py",
+   "nb_tests": 58,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:09+00:00Z"
+  },
+  {
+   "id": "M-0020",
+   "suite": "tests_questions_e3.py",
+   "nb_tests": 39,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:09+00:00Z"
+  },
+  {
+   "id": "M-0021",
+   "suite": "tests_autoevaluation_e4.py",
+   "nb_tests": 25,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:09+00:00Z"
+  },
+  {
+   "id": "M-0022",
+   "suite": "tests_boucle_e5.py",
+   "nb_tests": 36,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:10+00:00Z"
+  },
+  {
+   "id": "M-0023",
+   "suite": "tests_integration_e1_e5.py",
+   "nb_tests": 12,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:11+00:00Z"
+  },
+  {
+   "id": "M-0024",
+   "suite": "tests_decisions_e6.py",
+   "nb_tests": 28,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:11+00:00Z"
+  },
+  {
+   "id": "M-0025",
+   "suite": "tests_continuite_c10.py",
+   "nb_tests": 18,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T20:42:11+00:00Z"
+  }
+ ],
+ "horodatage": "2026-12-30T20:42:11+00:00Z",
+ "empreinte_contenu": "136cb774c66ebd789cf38a29f1c4e9b1ac71af43d3f81c8cbcd2adf6b762f993"
+}

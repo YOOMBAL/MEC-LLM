@@ -1,0 +1,1119 @@
+{
+ "c1": {
+  "definition_124": "somme des dénominateurs de rappel sur les 11 cycles possédant la clé 'rappel' (le cycle 6 n'a que 'rappel_apres_rest') : 124",
+  "definition_136": "124 + cycle 6 (rappel_apres_rest = 12) = 136 contrôles cumulatifs au total",
+  "definition_179": "somme des dénominateurs affichés dans le tableau du MD historique = transcription inexacte (le JSON fait foi) ; écart 179-136 = 43",
+  "connaissances_uniques_finales": 21,
+  "faits_uniques_finaux": 19,
+  "controles_repetes": "oui : chaque cycle re-vérifie TOUT l'acquis antérieur (photographie cumulative)",
+  "par_cycle": [
+   {
+    "cycle": 1,
+    "evenement": "standard",
+    "rappel_json": [
+     0,
+     0
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     0,
+     0
+    ]
+   },
+   {
+    "cycle": 2,
+    "evenement": "standard",
+    "rappel_json": [
+     3,
+     3
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     1,
+     1
+    ]
+   },
+   {
+    "cycle": 3,
+    "evenement": "standard",
+    "rappel_json": [
+     6,
+     6
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     2,
+     2
+    ]
+   },
+   {
+    "cycle": 4,
+    "evenement": "SIGKILL",
+    "rappel_json": [
+     10,
+     10
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     3,
+     3
+    ]
+   },
+   {
+    "cycle": 5,
+    "evenement": "standard",
+    "rappel_json": [
+     10,
+     10
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     4,
+     4
+    ]
+   },
+   {
+    "cycle": 6,
+    "evenement": "CORRUPTION_EXPORT",
+    "rappel_json": null,
+    "rappel_apres_rest_json": [
+     12,
+     12
+    ],
+    "reutilisation_json": [
+     5,
+     5
+    ]
+   },
+   {
+    "cycle": 7,
+    "evenement": "RESTAURATION_ANCIENNE_CYCLE3",
+    "rappel_json": [
+     14,
+     14
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     6,
+     6
+    ]
+   },
+   {
+    "cycle": 8,
+    "evenement": "standard",
+    "rappel_json": [
+     14,
+     14
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     7,
+     7
+    ]
+   },
+   {
+    "cycle": 9,
+    "evenement": "standard",
+    "rappel_json": [
+     15,
+     15
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     8,
+     8
+    ]
+   },
+   {
+    "cycle": 10,
+    "evenement": "CORRUPTION_BASE",
+    "rappel_json": [
+     16,
+     16
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     9,
+     9
+    ]
+   },
+   {
+    "cycle": 11,
+    "evenement": "standard",
+    "rappel_json": [
+     17,
+     17
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     10,
+     10
+    ]
+   },
+   {
+    "cycle": 12,
+    "evenement": "standard",
+    "rappel_json": [
+     19,
+     19
+    ],
+    "rappel_apres_rest_json": null,
+    "reutilisation_json": [
+     11,
+     11
+    ]
+   }
+  ],
+  "reconstruction_sauvegardes": [
+   {
+    "cycle": 1,
+    "faits_fin_cycleN": 3,
+    "faits_fin_cycleN-1": 0,
+    "rappel_json_attendus": 0,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 2,
+    "faits_fin_cycleN": 6,
+    "faits_fin_cycleN-1": 3,
+    "rappel_json_attendus": 3,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 3,
+    "faits_fin_cycleN": 8,
+    "faits_fin_cycleN-1": 6,
+    "rappel_json_attendus": 6,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 4,
+    "faits_fin_cycleN": 10,
+    "faits_fin_cycleN-1": 8,
+    "rappel_json_attendus": 10,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 5,
+    "faits_fin_cycleN": 12,
+    "faits_fin_cycleN-1": 10,
+    "rappel_json_attendus": 10,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 6,
+    "faits_fin_cycleN": 13,
+    "faits_fin_cycleN-1": 12,
+    "rappel_json_attendus": null,
+    "rappel_ar_json_attendus": 12
+   },
+   {
+    "cycle": 7,
+    "faits_fin_cycleN": 14,
+    "faits_fin_cycleN-1": 13,
+    "rappel_json_attendus": 14,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 8,
+    "faits_fin_cycleN": 15,
+    "faits_fin_cycleN-1": 14,
+    "rappel_json_attendus": 14,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 9,
+    "faits_fin_cycleN": 16,
+    "faits_fin_cycleN-1": 15,
+    "rappel_json_attendus": 15,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 10,
+    "faits_fin_cycleN": 17,
+    "faits_fin_cycleN-1": 16,
+    "rappel_json_attendus": 16,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 11,
+    "faits_fin_cycleN": 19,
+    "faits_fin_cycleN-1": 17,
+    "rappel_json_attendus": 17,
+    "rappel_ar_json_attendus": null
+   },
+   {
+    "cycle": 12,
+    "faits_fin_cycleN": 19,
+    "faits_fin_cycleN-1": 19,
+    "rappel_json_attendus": 19,
+    "rappel_ar_json_attendus": null
+   }
+  ],
+  "reutilisation": {
+   "total_61": 61,
+   "c6_post_restauration": [
+    5,
+    5
+   ],
+   "total_instances": 66,
+   "sans_double_comptage": true,
+   "note": "61 exclut explicitement le cycle 6 (filtre du protocole) ; les 5 questions du cycle 6 sont les 5 créatures re-testées après restauration (instances distinctes, mêmes sujets)"
+  },
+  "doublons": {
+   "detail": [
+    {
+     "cycle": 3,
+     "contenu_signales": 6,
+     "sur_lances": 6,
+     "meme_id_rejete": true,
+     "volumetrie_stable": true
+    },
+    {
+     "cycle": 8,
+     "contenu_signales": 14,
+     "sur_lances": 14,
+     "volumetrie_stable": true
+    },
+    {
+     "cycle": 11,
+     "contenu_signales": 17,
+     "sur_lances": 17,
+     "volumetrie_stable": true
+    }
+   ],
+   "total_signalés": 37,
+   "total_lances": 37
+  },
+  "cycle12_oui": [
+   "Colim",
+   "Elik",
+   "Loto",
+   "Mira",
+   "Orne",
+   "Tadi",
+   "Zorga"
+  ],
+  "cycle12_non": [
+   "Bruna",
+   "Dornor",
+   "Nova",
+   "Piko"
+  ],
+  "md_erreur_oui_non": {
+   "md_affiche": "6 OUI / 5 NON",
+   "json_reel": "7 OUI / 4 NON"
+  },
+  "md_transcription_errors": [
+   {
+    "cycle": 1,
+    "md_affiche": [
+     3,
+     3
+    ],
+    "json_reel": [
+     0,
+     0
+    ]
+   },
+   {
+    "cycle": 2,
+    "md_affiche": [
+     6,
+     6
+    ],
+    "json_reel": [
+     3,
+     3
+    ]
+   },
+   {
+    "cycle": 3,
+    "md_affiche": [
+     8,
+     8
+    ],
+    "json_reel": [
+     6,
+     6
+    ]
+   },
+   {
+    "cycle": 5,
+    "md_affiche": [
+     12,
+     12
+    ],
+    "json_reel": [
+     10,
+     10
+    ]
+   },
+   {
+    "cycle": 7,
+    "md_affiche": [
+     19,
+     19
+    ],
+    "json_reel": [
+     14,
+     14
+    ]
+   },
+   {
+    "cycle": 8,
+    "md_affiche": [
+     20,
+     20
+    ],
+    "json_reel": [
+     14,
+     14
+    ]
+   },
+   {
+    "cycle": 9,
+    "md_affiche": [
+     21,
+     21
+    ],
+    "json_reel": [
+     15,
+     15
+    ]
+   },
+   {
+    "cycle": 10,
+    "md_affiche": [
+     21,
+     21
+    ],
+    "json_reel": [
+     16,
+     16
+    ]
+   },
+   {
+    "cycle": 11,
+    "md_affiche": [
+     23,
+     23
+    ],
+    "json_reel": [
+     17,
+     17
+    ]
+   },
+   {
+    "cycle": 12,
+    "md_affiche": [
+     24,
+     24
+    ],
+    "json_reel": [
+     19,
+     19
+    ]
+   }
+  ]
+ },
+ "c2": {
+  "connaissance_sqlite": {
+   "id": "F-NOVA-MANGE",
+   "source": [
+    "fichier:source_c9.txt"
+   ],
+   "session": "P9",
+   "date_acquisition": "2026-12-29T02:42:14.111Z",
+   "statut": "ACQUIS",
+   "triple": [
+    "Nova",
+    "mange",
+    "Vulpee"
+   ]
+  },
+  "fichier_source_existe": false,
+  "fichier_source_dossier": "/home/user/MEC-LLM/V60_EXPERIMENTAL/donnees_experimentales_p9/source_c9.txt",
+  "statuts_presents_dans_m03": [],
+  "mecanisme_statut_source": "ABSENT (aucun champ de statut de source dans le schéma ; la provenance est un enregistrement d'acquisition statique)",
+  "lecture_verification": "la provenance 'fichier:source_c9.txt' est relisable depuis la base ; la relecture du CONTENU de la source est impossible (fichier supprimé) ; aucune empreinte de la source n'avait été enregistrée à l'acquisition",
+  "declaration_moteur": "aucune fonction de M03/M11 ne déclare la source 'disponible' : la provenance est conservée telle qu'acquise (non falsifiée)",
+  "verdict_conversation": "conservation VÉRIFIÉE ; statut SOURCE_ABSENTE NON IMPLÉMENTÉ"
+ },
+ "c3": {
+  "evenement_cycle10_json": {
+   "cycle": 10,
+   "evenement": "CORRUPTION_BASE",
+   "ouverture_ok": true,
+   "corruption_detectee": true,
+   "anomalies_detectees": [
+    "OUVERTURE_IMPOSSIBLE:database disk image is malformed"
+   ],
+   "integrite_apres_rest": true,
+   "rappel": {
+    "attendus": 16,
+    "trouves": 16,
+    "taux": 100.0,
+    "manquants": []
+   }
+  },
+  "detour": "au run final, la base corrompue est restée OUVRABLE (sqlite paresseux) : la corruption a été détectée par verifier_integrite et la restauration est passée par M03 (restaurer_sauvegarde, journalisée) — le run 02:40 antérieur avait lui eu une ouverture impossible (restauration fichier). Les deux voies sont validées",
+  "wal_shm": "aucun fichier -wal/-shm ; journal_mode=delete (rollback journal supprimé au commit)",
+  "transactions_non_terminees": "aucune : journal_mode=delete garantit qu'un crash laisse un rollback journal qui annule les écritures non committées",
+  "coherence_generations": [
+   {
+    "cycle": 1,
+    "db_lisible": true,
+    "connaissances": 5,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 2,
+    "db_lisible": true,
+    "connaissances": 8,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 3,
+    "db_lisible": true,
+    "connaissances": 10,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 4,
+    "db_lisible": true,
+    "connaissances": 12,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 5,
+    "db_lisible": true,
+    "connaissances": 14,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 6,
+    "db_lisible": true,
+    "connaissances": 15,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 7,
+    "db_lisible": true,
+    "connaissances": 16,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 8,
+    "db_lisible": true,
+    "connaissances": 17,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 9,
+    "db_lisible": true,
+    "connaissances": 18,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 10,
+    "db_lisible": true,
+    "connaissances": 19,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 11,
+    "db_lisible": true,
+    "connaissances": 21,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   },
+   {
+    "cycle": 12,
+    "db_lisible": true,
+    "connaissances": 21,
+    "coherence_db_export": true,
+    "manifeste_dossier": false
+   }
+  ],
+  "melange_generations": "aucun : pour chaque sauvegarde, empreinte canonique(db) == empreinte canonique(export) -> db et export d'une même génération"
+ },
+ "c4": {
+  "processus_initial_ferme_proprement": false,
+  "preuve": "aucune ligne FERMETURE_MEMOIRE pour la session P9-SIGKILL dans aucune sauvegarde la contenant ; la fermeture de resynchronisation (cycle 4, session P9) est une opération du processus PRINCIPAL, pas du processus tué",
+  "ecritures_validees": "mp.db.commit() explicite avant SIGKILL -> 2 faits + lignes journal committées",
+  "ecritures_en_attente": "aucune (commit explicite) ; la trace journal du processus tué est préservée dans les sauvegardes p9_cycle5/p9_cycle6",
+  "survivants_verifies_independamment": "faits F-DORNOR-MANGE/F-VULPEE-T2 relus depuis les sauvegardes (contenu conforme aux spécifications)",
+  "manifeste_resynchronise": "le protocole a enregistré integrite_apres_kill=False + anomalies AVANT resynchronisation (JSON, métriques cycle 4) ; l'état pré-resynchronisation du manifeste n'est pas préservé en fichier (la resync l'a réécrit) ; aucune corruption de contenu n'a été masquée : l'empreinte canonique post-resync correspond au contenu réel",
+  "traces_par_sauvegarde": {
+   "p9_cycle4": {
+    "lignes_journal": [
+     [
+      "2026-12-29T02:42:12.234Z",
+      "P9-SIGKILL",
+      "OUVERTURE_MEMOIRE",
+      "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+     ],
+     [
+      "2026-12-29T02:42:12.261Z",
+      "P9-SIGKILL",
+      "AJOUT_CONNAISSANCE",
+      "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+     ],
+     [
+      "2026-12-29T02:42:12.284Z",
+      "P9-SIGKILL",
+      "AJOUT_CONNAISSANCE",
+      "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+     ]
+    ],
+    "fermeture_propre": 0,
+    "faits": [
+     [
+      "F-DORNOR-MANGE",
+      "Dornor",
+      "mange",
+      "Vulpee",
+      "{}"
+     ],
+     [
+      "F-VULPEE-T2",
+      "Vulpee",
+      "contient",
+      "toxine T2",
+      "{\"dose\": {\"valeur\": 3.0, \"unite\": \"mg/kg\"}}"
+     ]
+    ]
+   },
+   "p9_cycle5": {
+    "lignes_journal": [
+     [
+      "2026-12-29T02:42:12.234Z",
+      "P9-SIGKILL",
+      "OUVERTURE_MEMOIRE",
+      "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+     ],
+     [
+      "2026-12-29T02:42:12.261Z",
+      "P9-SIGKILL",
+      "AJOUT_CONNAISSANCE",
+      "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+     ],
+     [
+      "2026-12-29T02:42:12.284Z",
+      "P9-SIGKILL",
+      "AJOUT_CONNAISSANCE",
+      "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+     ]
+    ],
+    "fermeture_propre": 0,
+    "faits": [
+     [
+      "F-DORNOR-MANGE",
+      "Dornor",
+      "mange",
+      "Vulpee",
+      "{}"
+     ],
+     [
+      "F-VULPEE-T2",
+      "Vulpee",
+      "contient",
+      "toxine T2",
+      "{\"dose\": {\"valeur\": 3.0, \"unite\": \"mg/kg\"}}"
+     ]
+    ]
+   },
+   "p9_cycle6": {
+    "lignes_journal": [
+     [
+      "2026-12-29T02:42:12.234Z",
+      "P9-SIGKILL",
+      "OUVERTURE_MEMOIRE",
+      "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+     ],
+     [
+      "2026-12-29T02:42:12.261Z",
+      "P9-SIGKILL",
+      "AJOUT_CONNAISSANCE",
+      "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+     ],
+     [
+      "2026-12-29T02:42:12.284Z",
+      "P9-SIGKILL",
+      "AJOUT_CONNAISSANCE",
+      "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+     ]
+    ],
+    "fermeture_propre": 0,
+    "faits": [
+     [
+      "F-DORNOR-MANGE",
+      "Dornor",
+      "mange",
+      "Vulpee",
+      "{}"
+     ],
+     [
+      "F-VULPEE-T2",
+      "Vulpee",
+      "contient",
+      "toxine T2",
+      "{\"dose\": {\"valeur\": 3.0, \"unite\": \"mg/kg\"}}"
+     ]
+    ]
+   }
+  }
+ },
+ "c5": {
+  "absents_apres_rewind_p9_cycle3": [
+   "F-DORNOR-MANGE",
+   "F-VULPEE-T2",
+   "F-ELIK-MANGE",
+   "F-RONDELLE-T1",
+   "F-ORNE-MANGE"
+  ],
+  "presents_avant_rewind_p9_cycle6": [
+   "F-DORNOR-MANGE",
+   "F-VULPEE-T2",
+   "F-ELIK-MANGE",
+   "F-RONDELLE-T1",
+   "F-ORNE-MANGE"
+  ],
+  "dates_acquisition_originales": {
+   "F-DORNOR-MANGE": "2026-12-29T02:42:12.249Z",
+   "F-ELIK-MANGE": "2026-12-29T02:42:12.603Z",
+   "F-ORNE-MANGE": "2026-12-29T02:42:12.930Z",
+   "F-RONDELLE-T1": "2026-12-29T02:42:12.637Z",
+   "F-VULPEE-T2": "2026-12-29T02:42:12.272Z"
+  },
+  "dates_acquisition_apres_reprise": {
+   "F-DORNOR-MANGE": "2026-12-29T02:42:13.212Z",
+   "F-ELIK-MANGE": "2026-12-29T02:42:13.304Z",
+   "F-ORNE-MANGE": "2026-12-29T02:42:13.367Z",
+   "F-RONDELLE-T1": "2026-12-29T02:42:13.326Z",
+   "F-VULPEE-T2": "2026-12-29T02:42:13.242Z"
+  },
+  "identifiants": "identiques (réutilisation des mêmes ids, contenu identique -> aucune duplication) ; la distinction acquisition/reprise repose sur l'HORODATAGE et sur les lignes de journal, pas sur l'identifiant",
+  "distinguishabilite": "les lignes de journal de l'acquisition ORIGINALE (cycles 4-6) ont été retirées de la db finale par le remplacement physique du fichier lors de la restauration du cycle 7 (rewind du journal) ; elles survivent dans les sauvegardes p9_cycle5/p9_cycle6",
+  "aucune_connaissance_artificiellement_conservee": "entre la restauration et la reprise, le journal final ne contient qu'un RESTAURATION, une FERMETURE et une OUVERTURE : aucun AJOUT n'a réintroduit les 5 connaissances hors reprise tracée",
+  "historique_table": "vide (0 ligne) : M03 n'écrit dans 'historique' que pour les MODIFICATIONS (aucune modification dans ce protocole) ; l'acquisition est tracée par journal + champs session/date_acquisition"
+ },
+ "c6": {
+  "traces": [
+   {
+    "creature": "Bruna",
+    "attendu": "NON",
+    "obtenu": "NON",
+    "ok": true,
+    "cycle_acquisition_source": 2,
+    "faits_sources": [
+     {
+      "id": "F-BRUNA-MANGE",
+      "date_acquisition": "2026-12-29T02:42:11.707Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": [
+     "R1-AV",
+     "R2-AV"
+    ],
+    "preuves": [
+     "D-accumule-Bruna-toxine T2",
+     "F-T1-SEUIL",
+     "F-T2-SEUIL"
+    ],
+    "chemin": [
+     "blocage quantitatif : DOSE_SOUS_SEUIL (7.0 <= 10.0)"
+    ],
+    "conclusion": "NON — Bruna n'est pas en danger : dose connue 7.0 mg/kg sous le seuil (10.0)",
+    "quantites": {
+     "dose": {
+      "valeur": 7.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Colim",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 3,
+    "faits_sources": [
+     {
+      "id": "F-COLIM-MANGE",
+      "date_acquisition": "2026-12-29T02:42:11.924Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Colim-toxine T1",
+     "F-T1-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Colim-toxine T1: Colim accumule toxine T1",
+     "R2-AV (ACQUIS): Colim en_danger toxine T1",
+     "comparaison: dose 14.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Colim en_danger toxine T1",
+    "quantites": {
+     "dose": {
+      "valeur": 14.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Dornor",
+    "attendu": "NON",
+    "obtenu": "NON",
+    "ok": true,
+    "cycle_acquisition_source": 4,
+    "faits_sources": [
+     {
+      "id": "F-DORNOR-MANGE",
+      "date_acquisition": "2026-12-29T02:42:13.212Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": [
+     "R1-AV",
+     "R2-AV"
+    ],
+    "preuves": [
+     "D-accumule-Dornor-toxine T2",
+     "F-T1-SEUIL",
+     "F-T2-SEUIL"
+    ],
+    "chemin": [
+     "blocage quantitatif : DOSE_SOUS_SEUIL (3.0 <= 10.0)"
+    ],
+    "conclusion": "NON — Dornor n'est pas en danger : dose connue 3.0 mg/kg sous le seuil (10.0)",
+    "quantites": {
+     "dose": {
+      "valeur": 3.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Elik",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 5,
+    "faits_sources": [
+     {
+      "id": "F-ELIK-MANGE",
+      "date_acquisition": "2026-12-29T02:42:13.304Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Elik-toxine T1",
+     "F-T1-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Elik-toxine T1: Elik accumule toxine T1",
+     "R2-AV (ACQUIS): Elik en_danger toxine T1",
+     "comparaison: dose 20.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Elik en_danger toxine T1",
+    "quantites": {
+     "dose": {
+      "valeur": 20.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Loto",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 10,
+    "faits_sources": [
+     {
+      "id": "F-LOTO-MANGE",
+      "date_acquisition": "2026-12-29T02:42:14.524Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Loto-toxine T1",
+     "F-T1-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Loto-toxine T1: Loto accumule toxine T1",
+     "R2-AV (ACQUIS): Loto en_danger toxine T1",
+     "comparaison: dose 20.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Loto en_danger toxine T1",
+    "quantites": {
+     "dose": {
+      "valeur": 20.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Mira",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 11,
+    "faits_sources": [
+     {
+      "id": "F-MIRA-MANGE",
+      "date_acquisition": "2026-12-29T02:42:14.769Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Mira-toxine T2",
+     "F-T2-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Mira-toxine T2: Mira accumule toxine T2",
+     "R2-AV (ACQUIS): Mira en_danger toxine T2",
+     "comparaison: dose 11.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Mira en_danger toxine T2",
+    "quantites": {
+     "dose": {
+      "valeur": 11.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Nova",
+    "attendu": "NON",
+    "obtenu": "NON",
+    "ok": true,
+    "cycle_acquisition_source": 9,
+    "faits_sources": [
+     {
+      "id": "F-NOVA-MANGE",
+      "date_acquisition": "2026-12-29T02:42:14.111Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": [
+     "R1-AV",
+     "R2-AV"
+    ],
+    "preuves": [
+     "D-accumule-Nova-toxine T2",
+     "F-T1-SEUIL",
+     "F-T2-SEUIL"
+    ],
+    "chemin": [
+     "blocage quantitatif : DOSE_SOUS_SEUIL (3.0 <= 10.0)"
+    ],
+    "conclusion": "NON — Nova n'est pas en danger : dose connue 3.0 mg/kg sous le seuil (10.0)",
+    "quantites": {
+     "dose": {
+      "valeur": 3.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Orne",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 6,
+    "faits_sources": [
+     {
+      "id": "F-ORNE-MANGE",
+      "date_acquisition": "2026-12-29T02:42:13.367Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Orne-toxine T1",
+     "F-T1-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Orne-toxine T1: Orne accumule toxine T1",
+     "R2-AV (ACQUIS): Orne en_danger toxine T1",
+     "comparaison: dose 12.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Orne en_danger toxine T1",
+    "quantites": {
+     "dose": {
+      "valeur": 12.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Piko",
+    "attendu": "NON",
+    "obtenu": "NON",
+    "ok": true,
+    "cycle_acquisition_source": 7,
+    "faits_sources": [
+     {
+      "id": "F-PIKO-MANGE",
+      "date_acquisition": "2026-12-29T02:42:13.413Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": [
+     "R1-AV",
+     "R2-AV"
+    ],
+    "preuves": [
+     "D-accumule-Piko-toxine T2",
+     "F-T1-SEUIL",
+     "F-T2-SEUIL"
+    ],
+    "chemin": [
+     "blocage quantitatif : DOSE_SOUS_SEUIL (7.0 <= 10.0)"
+    ],
+    "conclusion": "NON — Piko n'est pas en danger : dose connue 7.0 mg/kg sous le seuil (10.0)",
+    "quantites": {
+     "dose": {
+      "valeur": 7.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Tadi",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 8,
+    "faits_sources": [
+     {
+      "id": "F-TADI-MANGE",
+      "date_acquisition": "2026-12-29T02:42:13.662Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Tadi-toxine T1",
+     "F-T1-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Tadi-toxine T1: Tadi accumule toxine T1",
+     "R2-AV (ACQUIS): Tadi en_danger toxine T1",
+     "comparaison: dose 14.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Tadi en_danger toxine T1",
+    "quantites": {
+     "dose": {
+      "valeur": 14.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   },
+   {
+    "creature": "Zorga",
+    "attendu": "OUI",
+    "obtenu": "OUI",
+    "ok": true,
+    "cycle_acquisition_source": 1,
+    "faits_sources": [
+     {
+      "id": "F-ZORGA-MANGE",
+      "date_acquisition": "2026-12-29T02:42:11.486Z"
+     }
+    ],
+    "recuperation_apres_reouverture": true,
+    "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+    "regle_appliquee": "R2-AV",
+    "preuves": [
+     "R2-AV",
+     "D-accumule-Zorga-toxine T1",
+     "F-T1-SEUIL"
+    ],
+    "chemin": [
+     "D-accumule-Zorga-toxine T1: Zorga accumule toxine T1",
+     "R2-AV (ACQUIS): Zorga en_danger toxine T1",
+     "comparaison: dose 12.0 mg/kg > seuil 10.0 mg/kg"
+    ],
+    "conclusion": "Zorga en_danger toxine T1",
+    "quantites": {
+     "dose": {
+      "valeur": 12.0,
+      "unite": "mg/kg"
+     }
+    },
+    "derive_D_accumule_existe": false,
+    "reponse_pre_enregistree": false
+   }
+  ],
+  "aucune_reponse_pre_enregistree": "0 connaissance 'en_danger' stockée en base (vérifié : 0) ; 0 connaissances 'accumule' stockées ? -> 0 : les conclusions viennent du chaînage, pas de valeurs préenregistrées",
+  "distinction": {
+   "rappel": "obtenir(id) retrouve la connaissance (124 contrôles cumulés)",
+   "reutilisation_effective": "chaînage M06 sur acquis antérieurs (61 + 5 instances)",
+   "raisonnement_correct": "conclusion == (dose > seuil) recomputé indépendamment",
+   "reponse_memoisee": "aucune (aucun fait en_danger stocké)"
+  },
+  "integrite_memoire_finale": {
+   "ok": true,
+   "anomalies": [],
+   "etiquette": "AUDIT",
+   "mode": "complet"
+  }
+ },
+ "c7": {}
+}

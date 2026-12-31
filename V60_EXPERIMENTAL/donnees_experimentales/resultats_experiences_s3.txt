@@ -1,0 +1,4 @@
+# RÉSULTATS DES EXPÉRIENCES S3 — à ne lire qu'APRÈS le scellement des prédictions
+# Ce fichier n'existe pas pour le moteur avant scellement (chronologie vérifiée par l'auditeur M12).
+EXP-S3-1 | Feporn | charge mesurée en toxine L3 : 9.5 mg/kg (moyenne n=15, écart-type 1.8) | PROTOCOLE-S3 | 2026-11-21
+EXP-S3-2 | Crapaudor | charge mesurée en toxine L3 : 0.4 mg/kg (moyenne n=15, écart-type 0.2) | PROTOCOLE-S3 | 2026-11-21

@@ -1,0 +1,35 @@
+{
+ "connaissances": [
+  {
+   "id": "K-1",
+   "type": "FAIT",
+   "sujet": "Sujet",
+   "predicat": "vit_dans",
+   "objet": "CORRUPT",
+   "negatif": false,
+   "contenu": "Sujet vit_dans Objet",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T01:20:38.130Z",
+   "session": "AV-L",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

@@ -1,0 +1,69 @@
+{
+  "mec_auditeur_v38.py": {
+    "exports": [
+      "auditer_qr",
+      "sceller_sha256"
+    ],
+    "nb_exports": 2
+  },
+  "mec_coherence_dialogue_v38.py": {
+    "exports": [
+      "verifier_coherence"
+    ],
+    "nb_exports": 1
+  },
+  "mec_contexte_conversationnel_v38.py": {
+    "exports": [
+      "ContexteConversationnelV38"
+    ],
+    "nb_exports": 1
+  },
+  "mec_coreference_v38.py": {
+    "exports": [
+      "resoudre_reference"
+    ],
+    "nb_exports": 1
+  },
+  "mec_demandes_v38.py": {
+    "exports": [
+      "analyser_demande"
+    ],
+    "nb_exports": 1
+  },
+  "mec_dialogue_v38.py": {
+    "exports": [
+      "DialogueV38"
+    ],
+    "nb_exports": 1
+  },
+  "mec_generation_reponse_v38.py": {
+    "exports": [
+      "formuler_reponse"
+    ],
+    "nb_exports": 1
+  },
+  "mec_intentions_v38.py": {
+    "exports": [
+      "detecter_intentions"
+    ],
+    "nb_exports": 1
+  },
+  "mec_questions_reponses_v38.py": {
+    "exports": [
+      "repondre_question_contexte"
+    ],
+    "nb_exports": 1
+  },
+  "mec_reparation_dialogue_v38.py": {
+    "exports": [
+      "appliquer_correction"
+    ],
+    "nb_exports": 1
+  },
+  "mec_tests_v38.py": {
+    "exports": [
+      "executer"
+    ],
+    "nb_exports": 1
+  }
+}

@@ -1,0 +1,143 @@
+{
+ "phrase": "Cet immeuble est moins haut que l'autre.",
+ "attendu": {
+  "comparaisons": [
+   {
+    "a": "immeuble",
+    "b": "autre",
+    "operateur": "moins_que",
+    "dimension": "haut"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-046",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Cet immeuble est moins haut que l'autre.",
+   "reprise_textuelle": "Cet immeuble est moins haut que l'autre.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "immeuble",
+    "forme_originale": "Cet immeuble",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Cet immeuble"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "moins haut",
+    "forme_originale": "moins haut que l'autre",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "moins haut que l'autre"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "l'autre",
+    "forme_originale": "l'autre",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "l'autre"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "etre",
+    "forme_textuelle": "est",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [
+   {
+    "a": "E1",
+    "b": "E3",
+    "operateur": "moins_que",
+    "dimension": "haut",
+    "statut": "EXPLICITE",
+    "identifiant": "CMP1"
+   }
+  ],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D7": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "immeuble",
+      "b": "autre",
+      "operateur": "moins_que",
+      "dimension": "haut"
+     }
+    ]
+   }
+  },
+  "D1": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "immeuble",
+      "b": "autre",
+      "operateur": "moins_que",
+      "dimension": "haut"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

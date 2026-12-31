@@ -1,0 +1,7 @@
+SCELLEMENT D2 — banc français indépendant (scellé AVANT les prototypes)
+date : 2026-12-31
+banc_fr_d2.json           : d5414fb6884d913a2e11c0eccb39c0008681ce98b0d7498f0259552809fcb786
+lexique_serre.json        : 312c81790af2bb7de969ef321acea88d1bafdf6aacb4731bcae6f8111c7bdb18
+CONTRAT_REPRESENTATION.md : 82b6f2be6710ffd9f99cef9135a1c44e23c5e3ea598555a34f27ecaecde02bd2
+items : 48 (16 phénomènes × 3) — {"assertion_simple": 3, "negation": 3, "question": 3, "synonymie": 3, "homonymie": 3, "accords_conjugaisons": 3, "pronoms": 3, "temporalite": 3, "relations_propositions": 3, "causalite": 3, "conditions": 3, "phrases_complexes": 3, "expression_nouvelle": 3, "ambiguite_structurelle": 3, "valeur_numerique": 3, "homonyme_contexte": 3}
+AUCUN prototype front-end n'a été écrit avant ce scellement.

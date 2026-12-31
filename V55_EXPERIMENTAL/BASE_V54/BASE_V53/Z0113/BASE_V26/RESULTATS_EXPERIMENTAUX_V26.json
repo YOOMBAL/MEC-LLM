@@ -1,0 +1,481 @@
+{
+  "experiences": {
+    "A": {
+      "enregistrees": 15,
+      "doublons": 1,
+      "ambiguites": 1,
+      "contradictions": 1,
+      "refusees": 1,
+      "hypotheses": 1,
+      "incompletes": 1
+    },
+    "B": {
+      "ok": 7,
+      "total": 7,
+      "details": [
+        {
+          "phrase": "Le chat est un felin.",
+          "ok": true,
+          "attendu": {
+            "relation": "est_un",
+            "sujet": "chat",
+            "objet": "felin",
+            "negation": false
+          },
+          "obtenu": {
+            "phrase": "Le chat est un felin.",
+            "sujet": "chat",
+            "verbe": "est_un",
+            "objet": "felin",
+            "propriete": null,
+            "negation": false,
+            "relation": "est_un",
+            "condition": null,
+            "quantificateur": null,
+            "inconnu": false
+          }
+        },
+        {
+          "phrase": "Le tigre possède des rayures.",
+          "ok": true,
+          "attendu": {
+            "relation": "possede_propriete",
+            "sujet": "tigre",
+            "objet": "rayures",
+            "negation": false
+          },
+          "obtenu": {
+            "phrase": "Le tigre possède des rayures.",
+            "sujet": "tigre",
+            "verbe": "possède",
+            "objet": "rayures",
+            "propriete": "rayures",
+            "negation": false,
+            "relation": "possede_propriete",
+            "condition": null,
+            "quantificateur": null,
+            "inconnu": false
+          }
+        },
+        {
+          "phrase": "La baleine ne possède pas de poils.",
+          "ok": true,
+          "attendu": {
+            "relation": "ne_possede_pas_propriete",
+            "sujet": "baleine",
+            "objet": "poils",
+            "negation": true
+          },
+          "obtenu": {
+            "phrase": "La baleine ne possède pas de poils.",
+            "sujet": "baleine",
+            "verbe": "ne_possede_pas",
+            "objet": "poils",
+            "propriete": "poils",
+            "negation": true,
+            "relation": "ne_possede_pas_propriete",
+            "condition": null,
+            "quantificateur": null,
+            "inconnu": false
+          }
+        },
+        {
+          "phrase": "La foudre provoque un incendie.",
+          "ok": true,
+          "attendu": {
+            "relation": "cause",
+            "sujet": "foudre",
+            "objet": "incendie",
+            "negation": false
+          },
+          "obtenu": {
+            "phrase": "La foudre provoque un incendie.",
+            "sujet": "foudre",
+            "verbe": "provoque",
+            "objet": "incendie",
+            "propriete": null,
+            "negation": false,
+            "relation": "cause",
+            "condition": null,
+            "quantificateur": null,
+            "inconnu": false
+          }
+        },
+        {
+          "phrase": "Si il pleut, alors le sol possède de l'eau.",
+          "ok": true,
+          "attendu": {
+            "relation": "implication",
+            "condition": "il pleut"
+          },
+          "obtenu": {
+            "phrase": "Si il pleut, alors le sol possède de l'eau.",
+            "sujet": "sol",
+            "verbe": "possède",
+            "objet": "de l'eau",
+            "propriete": "de l'eau",
+            "negation": false,
+            "relation": "implication",
+            "condition": "il pleut",
+            "quantificateur": null,
+            "inconnu": false
+          }
+        },
+        {
+          "phrase": "Tous les chats possèdent des griffes.",
+          "ok": true,
+          "attendu": {
+            "quantificateur": "tous les",
+            "relation": "possede_propriete"
+          },
+          "obtenu": {
+            "phrase": "Tous les chats possèdent des griffes.",
+            "sujet": "chats",
+            "verbe": "possèdent",
+            "objet": "griffes",
+            "propriete": "griffes",
+            "negation": false,
+            "relation": "possede_propriete",
+            "condition": null,
+            "quantificateur": "tous les",
+            "inconnu": false
+          }
+        },
+        {
+          "phrase": "Le soleil brille fortement.",
+          "ok": true,
+          "attendu": {
+            "inconnu": true
+          },
+          "obtenu": {
+            "phrase": "Le soleil brille fortement.",
+            "sujet": null,
+            "verbe": null,
+            "objet": null,
+            "propriete": null,
+            "negation": false,
+            "relation": null,
+            "condition": null,
+            "quantificateur": null,
+            "inconnu": true
+          }
+        }
+      ]
+    },
+    "C": [
+      {
+        "code": "C1_directe",
+        "reponse": {
+          "question": "tigre possede_propriete rayures ?",
+          "resultat": true,
+          "statut": "ACQUIS",
+          "premices": [
+            "FAIT_0005"
+          ],
+          "regle": "OBSERVATION_DIRECTE",
+          "etapes": [
+            "tigre possede_propriete rayures [FAIT_0005]"
+          ]
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "OBSERVATION_DIRECTE",
+          "nb_premices": 1
+        }
+      },
+      {
+        "code": "C2_relation",
+        "reponse": {
+          "question": "chat est_un mammifere ?",
+          "resultat": true,
+          "statut": "DEDUIT",
+          "premices": [
+            "FAIT_0001",
+            "FAIT_0002"
+          ],
+          "regle": "R1_TRANSITIVITE_EST_UN",
+          "etapes": [
+            "chat est_un felin [FAIT_0001]",
+            "felin est_un mammifere [FAIT_0002]",
+            "=> chat est_un mammifere (transitivite)"
+          ]
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "R1_TRANSITIVITE_EST_UN",
+          "nb_premices": 2
+        }
+      },
+      {
+        "code": "C3_multi_sauts",
+        "reponse": {
+          "question": "chat possede_propriete sang_chaud ?",
+          "resultat": true,
+          "statut": "DEDUIT",
+          "premices": [
+            "FAIT_0001",
+            "FAIT_0002",
+            "FAIT_0003"
+          ],
+          "regle": "R2_HERITAGE_PROPRIETE_DESCENDANT",
+          "etapes": [
+            "chat est_un felin [FAIT_0001]",
+            "felin est_un mammifere [FAIT_0002]",
+            "mammifere possede_propriete sang_chaud [FAIT_0003]",
+            "=> chat possede_propriete sang_chaud"
+          ]
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "R2_HERITAGE_PROPRIETE_DESCENDANT",
+          "nb_premices": 3
+        }
+      },
+      {
+        "code": "C4_negation_bloquee",
+        "reponse": {
+          "question": "baleine possede_propriete poils_abondants ?",
+          "resultat": false,
+          "statut": "CONTREDIT",
+          "premices": [
+            "FAIT_0008",
+            "FAIT_0010",
+            "FAIT_0009"
+          ],
+          "regle": "R5_NEGATION_BLOQUE",
+          "etapes": [
+            "mammifere possede_propriete poils_abondants [FAIT_0010]",
+            "baleine ne_possede_pas_propriete poils_abondants [FAIT_0009]",
+            "=> BLOQUE (F1) : la negation explicite de baleine prime sur l'heritage"
+          ]
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "R5_NEGATION_BLOQUE",
+          "nb_premices": 3
+        }
+      },
+      {
+        "code": "C5_contradiction",
+        "reponse": {
+          "question": "pingouin possede_propriete vole ?",
+          "resultat": false,
+          "statut": "CONTREDIT",
+          "premices": [
+            "FAIT_0012",
+            "FAIT_0013"
+          ],
+          "regle": "R5_NEGATION_BLOQUE",
+          "etapes": [
+            "pingouin possede_propriete vole [FAIT_0012]",
+            "pingouin ne_possede_pas_propriete vole [FAIT_0013]",
+            "=> CONFLIT explicite"
+          ]
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "R5_NEGATION_BLOQUE",
+          "nb_premices": 2
+        }
+      },
+      {
+        "code": "C6_ambigue",
+        "reponse": {
+          "question": "avocat possede_propriete noyau ?",
+          "resultat": null,
+          "statut": "AMBIGU",
+          "premices": [],
+          "regle": "DETECTION_POLYSEMIE",
+          "etapes": [
+            "le mot 'avocat' renvoie a plusieurs concepts distincts : ['avocat_metier', 'avocat_fruit']",
+            "fusion interdite : preciser le concept vise"
+          ]
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "DETECTION_POLYSEMIE",
+          "nb_premices": 0
+        }
+      },
+      {
+        "code": "C7_inconnue",
+        "reponse": {
+          "question": "poisson possede_propriete plumes ?",
+          "resultat": null,
+          "statut": "INCONNU",
+          "premices": [],
+          "regle": "AUCUNE",
+          "etapes": []
+        },
+        "explication_audit": {
+          "valide": true,
+          "anomalies": [],
+          "regle": "AUCUNE",
+          "nb_premices": 0
+        }
+      }
+    ],
+    "D": {
+      "empreinte_predictions_sha256": "b9968ff0c7f2d18299315329f6e9044e29132431121b13884aacae5d65d9ec62",
+      "memoire_intacte": true,
+      "metriques": {
+        "total": 3,
+        "vrais_positifs": 1,
+        "faux_positifs": 0,
+        "faux_negatifs": 0,
+        "abstentions": 1,
+        "contradictions_detectees": 1,
+        "precision": 1.0,
+        "rappel": 1.0,
+        "taux_abstention": 0.3333,
+        "taux_fausses_deductions": 0.0
+      },
+      "predictions": [
+        {
+          "sujet": "poodle",
+          "relation": "possede_propriete",
+          "objet": "crocs",
+          "statut": "DEDUIT",
+          "resultat": true,
+          "regle": "R2_HERITAGE_PROPRIETE_DESCENDANT",
+          "premices": [
+            "FAIT_0001",
+            "FAIT_0002",
+            "FAIT_0003"
+          ]
+        },
+        {
+          "sujet": "chien_sans_crocs",
+          "relation": "possede_propriete",
+          "objet": "crocs",
+          "statut": "CONTREDIT",
+          "resultat": false,
+          "regle": "R5_NEGATION_BLOQUE",
+          "premices": [
+            "FAIT_0004",
+            "FAIT_0002",
+            "FAIT_0003",
+            "FAIT_0005"
+          ]
+        },
+        {
+          "sujet": "robot",
+          "relation": "possede_propriete",
+          "objet": "crocs",
+          "statut": "INCONNU",
+          "resultat": null,
+          "regle": "AUCUNE",
+          "premices": []
+        }
+      ],
+      "erreurs": []
+    },
+    "E": {
+      "test_negatif_preuve_inventee": {
+        "valide": false,
+        "anomalies": [
+          "regle inconnue ou non documentee: REGLE_INVENTEE",
+          "premisse absente de la memoire: FAIT_INEXISTANT_999"
+        ],
+        "regle": "REGLE_INVENTEE",
+        "nb_premices": 1
+      }
+    }
+  },
+  "checks": [
+    {
+      "code": "EXP_A.1 polysemie non fusionnee",
+      "resultat": "REUSSI",
+      "detail": "sens=['avocat_metier', 'avocat_fruit']"
+    },
+    {
+      "code": "EXP_A.2 doublon detecte",
+      "resultat": "REUSSI",
+      "detail": "doublons=1"
+    },
+    {
+      "code": "EXP_A.3 contradiction detectee",
+      "resultat": "REUSSI",
+      "detail": "contradictions=1"
+    },
+    {
+      "code": "EXP_A.4 incomplete et refusee comptees",
+      "resultat": "REUSSI",
+      "detail": "incompletes=1 refusees=1"
+    },
+    {
+      "code": "EXP_A.5 hypothese jamais promue en ACQUIS",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE"
+    },
+    {
+      "code": "EXP_B.1 extraction structuree francais",
+      "resultat": "REUSSI",
+      "detail": "7/7 phrases conformes"
+    },
+    {
+      "code": "EXP_C.C1_directe",
+      "resultat": "REUSSI",
+      "detail": "statut=ACQUIS (attendu ACQUIS) preuve_ok=True"
+    },
+    {
+      "code": "EXP_C.C2_relation",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT (attendu DEDUIT) preuve_ok=True"
+    },
+    {
+      "code": "EXP_C.C3_multi_sauts",
+      "resultat": "REUSSI",
+      "detail": "statut=DEDUIT (attendu DEDUIT) preuve_ok=True"
+    },
+    {
+      "code": "EXP_C.C4_negation_bloquee",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT (attendu CONTREDIT) preuve_ok=True"
+    },
+    {
+      "code": "EXP_C.C5_contradiction",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTREDIT (attendu CONTREDIT) preuve_ok=True"
+    },
+    {
+      "code": "EXP_C.C6_ambigue",
+      "resultat": "REUSSI",
+      "detail": "statut=AMBIGU (attendu AMBIGU) preuve_ok=True"
+    },
+    {
+      "code": "EXP_C.C7_inconnue",
+      "resultat": "REUSSI",
+      "detail": "statut=INCONNU (attendu INCONNU) preuve_ok=True"
+    },
+    {
+      "code": "EXP_D.1 memoire fermee intacte",
+      "resultat": "REUSSI",
+      "detail": "sha256=b9968ff0c7f2d182..."
+    },
+    {
+      "code": "EXP_D.2 0 faux positif",
+      "resultat": "REUSSI",
+      "detail": "metriques={'total': 3, 'vrais_positifs': 1, 'faux_positifs': 0, 'faux_negatifs': 0, 'abstentions': 1, 'contradictions_detectees': 1, 'precision': 1.0, 'rappel': 1.0, 'taux_abstention': 0.3333, 'taux_fausses_deductions': 0.0}"
+    },
+    {
+      "code": "EXP_D.3 invariance permutation ordre",
+      "resultat": "REUSSI",
+      "detail": "normal=1.0 inverse=1.0"
+    },
+    {
+      "code": "EXP_E.1 rejet preuve inventee",
+      "resultat": "REUSSI",
+      "detail": "anomalies=['regle inconnue ou non documentee: REGLE_INVENTEE', 'premisse absente de la memoire: FAIT_INEXISTANT_999']"
+    }
+  ],
+  "ok": 17,
+  "total": 17,
+  "duree_ms": 9.59
+}

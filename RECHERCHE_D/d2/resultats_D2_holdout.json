@@ -1,0 +1,400 @@
+{
+ "H1": {
+  "f1": 0.897,
+  "exact": 0.636,
+  "echecs": [
+   {
+    "id": "H-02",
+    "att": [
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_B)",
+     "NEGATION: arroser(serre_C)",
+     "TEMPORALITE: cette nuit"
+    ],
+    "obs": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "H-06",
+    "att": [
+     "OBJET: serre_B",
+     "FAIT: traiter(vournel)",
+     "INCONNU: vournel"
+    ],
+    "obs": [
+     "INCONNU: vournel",
+     "OBJET: serre_B",
+     "FAIT: traiter(serre_B)"
+    ]
+   },
+   {
+    "id": "H-07",
+    "att": [
+     "OBJET: serre_C",
+     "INCONNU: fermer"
+    ],
+    "obs": [
+     "INCONNU: fermée",
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)"
+    ]
+   },
+   {
+    "id": "H-08",
+    "att": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: traiter(basilic)",
+     "FAIT: ouvrir(serre_A)"
+    ],
+    "obs": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: ouvrir(serre_A)"
+    ]
+   }
+  ]
+ },
+ "H2": {
+  "f1": 0.824,
+  "exact": 0.364,
+  "echecs": [
+   {
+    "id": "H-01",
+    "att": [
+     "OBJET: planton",
+     "OBJET: tomate",
+     "FAIT: arroser(tomate)",
+     "TEMPORALITE: ce soir"
+    ],
+    "obs": [
+     "TEMPORALITE: ce soir",
+     "OBJET: planton",
+     "OBJET: tomate",
+     "FAIT: arroser(planton)"
+    ]
+   },
+   {
+    "id": "H-02",
+    "att": [
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_B)",
+     "NEGATION: arroser(serre_C)",
+     "TEMPORALITE: cette nuit"
+    ],
+    "obs": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "H-03",
+    "att": [
+     "OBJET: basilic",
+     "FAIT: traiter(basilic)",
+     "FAIT: malade(basilic)"
+    ],
+    "obs": [
+     "OBJET: basilic",
+     "FAIT: traiter(basilic)",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "H-06",
+    "att": [
+     "OBJET: serre_B",
+     "FAIT: traiter(vournel)",
+     "INCONNU: vournel"
+    ],
+    "obs": [
+     "INCONNU: vournel",
+     "OBJET: serre_B",
+     "FAIT: traiter(serre_B)"
+    ]
+   },
+   {
+    "id": "H-07",
+    "att": [
+     "OBJET: serre_C",
+     "INCONNU: fermer"
+    ],
+    "obs": [
+     "INCONNU: fermée",
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)"
+    ]
+   },
+   {
+    "id": "H-08",
+    "att": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: traiter(basilic)",
+     "FAIT: ouvrir(serre_A)"
+    ],
+    "obs": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: traiter(tomate)",
+     "FAIT: ouvrir(serre_A)"
+    ]
+   },
+   {
+    "id": "H-09",
+    "att": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "TEMPORALITE: ce soir"
+    ],
+    "obs": [
+     "TEMPORALITE: ce soir",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(planton)",
+     "FAIT: porter_fruits(planton)"
+    ]
+   }
+  ]
+ },
+ "H3": {
+  "f1": 0.857,
+  "exact": 0.364,
+  "echecs": [
+   {
+    "id": "H-01",
+    "att": [
+     "OBJET: planton",
+     "OBJET: tomate",
+     "FAIT: arroser(tomate)",
+     "TEMPORALITE: ce soir"
+    ],
+    "obs": [
+     "TEMPORALITE: ce soir",
+     "OBJET: planton",
+     "OBJET: tomate",
+     "FAIT: arroser(tomate)",
+     "FAIT: arroser(planton)"
+    ]
+   },
+   {
+    "id": "H-02",
+    "att": [
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_B)",
+     "NEGATION: arroser(serre_C)",
+     "TEMPORALITE: cette nuit"
+    ],
+    "obs": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "H-03",
+    "att": [
+     "OBJET: basilic",
+     "FAIT: traiter(basilic)",
+     "FAIT: malade(basilic)"
+    ],
+    "obs": [
+     "OBJET: basilic",
+     "FAIT: traiter(basilic)",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "H-06",
+    "att": [
+     "OBJET: serre_B",
+     "FAIT: traiter(vournel)",
+     "INCONNU: vournel"
+    ],
+    "obs": [
+     "INCONNU: vournel",
+     "OBJET: serre_B",
+     "FAIT: traiter(serre_B)"
+    ]
+   },
+   {
+    "id": "H-07",
+    "att": [
+     "OBJET: serre_C",
+     "INCONNU: fermer"
+    ],
+    "obs": [
+     "INCONNU: fermée",
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)"
+    ]
+   },
+   {
+    "id": "H-08",
+    "att": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: traiter(basilic)",
+     "FAIT: ouvrir(serre_A)"
+    ],
+    "obs": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: ouvrir(serre_A)",
+     "FAIT: traiter(tomate)"
+    ]
+   },
+   {
+    "id": "H-09",
+    "att": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "TEMPORALITE: ce soir"
+    ],
+    "obs": [
+     "TEMPORALITE: ce soir",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "FAIT: ouvrir(planton)"
+    ]
+   }
+  ]
+ },
+ "H4": {
+  "f1": 0.831,
+  "exact": 0.364,
+  "echecs": [
+   {
+    "id": "H-01",
+    "att": [
+     "OBJET: planton",
+     "OBJET: tomate",
+     "FAIT: arroser(tomate)",
+     "TEMPORALITE: ce soir"
+    ],
+    "obs": [
+     "TEMPORALITE: ce soir",
+     "OBJET: planton",
+     "OBJET: tomate",
+     "FAIT: arroser(planton)"
+    ]
+   },
+   {
+    "id": "H-02",
+    "att": [
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_B)",
+     "NEGATION: arroser(serre_C)",
+     "TEMPORALITE: cette nuit"
+    ],
+    "obs": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: serre_B",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "H-03",
+    "att": [
+     "OBJET: basilic",
+     "FAIT: traiter(basilic)",
+     "FAIT: malade(basilic)"
+    ],
+    "obs": [
+     "OBJET: basilic",
+     "FAIT: traiter(basilic)",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "H-06",
+    "att": [
+     "OBJET: serre_B",
+     "FAIT: traiter(vournel)",
+     "INCONNU: vournel"
+    ],
+    "obs": [
+     "INCONNU: vournel",
+     "OBJET: serre_B",
+     "FAIT: traiter(serre_B)"
+    ]
+   },
+   {
+    "id": "H-07",
+    "att": [
+     "OBJET: serre_C",
+     "INCONNU: fermer"
+    ],
+    "obs": [
+     "INCONNU: fermée",
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)"
+    ]
+   },
+   {
+    "id": "H-08",
+    "att": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: traiter(basilic)",
+     "FAIT: ouvrir(serre_A)"
+    ],
+    "obs": [
+     "OBJET: tomate",
+     "OBJET: basilic",
+     "OBJET: serre_A",
+     "FAIT: arroser(tomate)",
+     "FAIT: traiter(tomate)",
+     "FAIT: ouvrir(serre_A)"
+    ]
+   },
+   {
+    "id": "H-09",
+    "att": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "TEMPORALITE: ce soir"
+    ],
+    "obs": [
+     "TEMPORALITE: ce soir",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(planton)"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prediction_id": "PRED-I-3",
+ "contenu": {
+  "experience_id": "I-3",
+  "prediction": 5.0,
+  "unite": "mg/kg",
+  "mode_de_calcul": "test",
+  "preuves_utilisees": [],
+  "incertitudes": [],
+  "branche_hypothese": null
+ },
+ "sceau": "5eb3b6a725aac94bae51a4daeefd4571b87d922a8d7382d4197a6f2e91b155c6",
+ "horodatage_scellement": "2026-12-29T02:42:18.843Z",
+ "session": "TEST",
+ "pid": 6728
+}

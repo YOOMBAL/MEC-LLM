@@ -1,0 +1,3638 @@
+{
+ "banc_id": "BANC_EVALUATION_ETAPE_D_V61",
+ "version": "1.0.1",
+ "date": "2026-12-29",
+ "statut": "FIGE — après gel, aucune modification (addendum §2)",
+ "corrections_construction": [
+  "CORRECTION-CONSTRUCTION-D0-01 (EVL-079 : ce dernier -> celui-ci, v1.0.0 conservée au témoin)"
+ ],
+ "independance": "attendus rédigés par lecture sémantique directe SANS exécuter aucun code ; le moteur n'a jamais été lancé sur ce banc ; verbes des attendus en forme canonique (infinitif conventionnel, underscore pour pronominaux) — le lexique du constructeur C n'est PAS la référence",
+ "nb_cas": 130,
+ "cas": [
+  {
+   "id": "EVL-001",
+   "dimension": "D1",
+   "phrase": "Fatou a cousu la robe.",
+   "structures": [
+    "phrase_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "coudre",
+      "agent": "Fatou",
+      "patient": "robe",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "lecture directe : Fatou cousut la robe (action accomplie)."
+  },
+  {
+   "id": "EVL-002",
+   "dimension": "D1",
+   "phrase": "Le gardien ouvre le portail chaque matin.",
+   "structures": [
+    "phrase_simple",
+    "complement_antepose"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ouvrir",
+      "agent": "gardien",
+      "patient": "portail",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "« chaque matin » est un circonstant d'itération, pas une quantité d'objets."
+  },
+  {
+   "id": "EVL-003",
+   "dimension": "D1",
+   "phrase": "La robe a été cousue par Fatou.",
+   "structures": [
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "coudre",
+      "agent": "Fatou",
+      "patient": "robe",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "voix passive : le sujet syntaxique (la robe) est le PATIENT ; le complément d'agent (« par Fatou ») est l'AGENT. La position ne détermine pas la fonction."
+  },
+  {
+   "id": "EVL-004",
+   "dimension": "D1",
+   "phrase": "Le médecin examine l'enfant.",
+   "structures": [
+    "phrase_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "examiner",
+      "agent": "médecin",
+      "patient": "enfant",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "lecture directe SVO."
+  },
+  {
+   "id": "EVL-005",
+   "dimension": "D1",
+   "phrase": "L'enfant est examiné par le médecin.",
+   "structures": [
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "examiner",
+      "agent": "médecin",
+      "patient": "enfant",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "passive au présent : mêmes rôles que la voix active correspondante."
+  },
+  {
+   "id": "EVL-006",
+   "dimension": "D1",
+   "phrase": "Awa offre un cadeau à sa mère.",
+   "structures": [
+    "multi_participants"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "offrir",
+      "agent": "Awa",
+      "patient": "cadeau",
+      "destinataire": "mère",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "trois participants : agent (Awa), patient (cadeau), destinataire (la mère de Awa)."
+  },
+  {
+   "id": "EVL-007",
+   "dimension": "D1",
+   "phrase": "Moussa a vendu sa moto à Ibrahima, puis il a acheté un vélo.",
+   "structures": [
+    "coordonnees",
+    "succession",
+    "multi_evenements"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "agent": "Moussa",
+      "patient": "moto",
+      "destinataire": "Ibrahima",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "acheter",
+      "agent": "Moussa",
+      "patient": "vélo",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "vendre",
+     "acheter"
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "sa",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "justification": "« puis » = succession (pas causalité) ; « il » = continuité du sujet (Moussa) ; « sa moto » = la moto de Moussa."
+  },
+  {
+   "id": "EVL-008",
+   "dimension": "D1",
+   "phrase": "Les ouvriers construisent un pont.",
+   "structures": [
+    "phrase_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "construire",
+      "agent": "ouvriers",
+      "patient": "pont",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "sujet pluriel collectif, action en cours."
+  },
+  {
+   "id": "EVL-009",
+   "dimension": "D1",
+   "phrase": "Ce pont a été construit par les ouvriers.",
+   "structures": [
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "construire",
+      "agent": "ouvriers",
+      "patient": "pont",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passive : pont = patient, ouvriers = agent."
+  },
+  {
+   "id": "EVL-010",
+   "dimension": "D1",
+   "phrase": "Bineta chante une chanson traditionnelle.",
+   "structures": [
+    "phrase_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "chanter",
+      "agent": "Bineta",
+      "patient": "chanson",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "lecture directe ; « traditionnelle » = qualité de la chanson."
+  },
+  {
+   "id": "EVL-011",
+   "dimension": "D1",
+   "phrase": "Au marché, Awa achète du poisson.",
+   "structures": [
+    "complement_antepose"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "agent": "Awa",
+      "patient": "poisson",
+      "lieu": "marché",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "le lieu est antéposé mais reste un complément de lieu, pas le sujet."
+  },
+  {
+   "id": "EVL-012",
+   "dimension": "D1",
+   "phrase": "Le maire a inauguré, au grand dam de ses critiques, la nouvelle école.",
+   "structures": [
+    "incise"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "inaugurer",
+      "agent": "maire",
+      "patient": "école",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "l'incise (« au grand dam de ses critiques ») s'insère entre le verbe et son complément : le patient reste « la nouvelle école »."
+  },
+  {
+   "id": "EVL-013",
+   "dimension": "D1",
+   "phrase": "Saliou, épuisé par la marche, s'est arrêté.",
+   "structures": [
+    "apposition",
+    "incise"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "s'arreter",
+      "agent": "Saliou",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "apposition descriptive (« épuisé par la marche ») : le sujet du verbe pronominal reste Saliou."
+  },
+  {
+   "id": "EVL-014",
+   "dimension": "D1",
+   "phrase": "Le vieux pêcheur répare sa pirogue.",
+   "structures": [
+    "phrase_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "reparer",
+      "agent": "pêcheur",
+      "patient": "pirogue",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "« sa pirogue » : la pirogue du pêcheur (possessif accordé au possédé)."
+  },
+  {
+   "id": "EVL-015",
+   "dimension": "D1",
+   "phrase": "Trois candidates ont présenté leurs projets au jury.",
+   "structures": [
+    "multi_participants"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "presenter",
+      "agent": "candidates",
+      "patient": "projets",
+      "destinataire": "jury",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidates",
+      "valeur": 3,
+      "portee_quantification": "exacte",
+      "role": "statique"
+     }
+    ]
+   },
+   "justification": "quatre participants/éléments : agent (candidates ×3), patient (projets), destinataire (jury)."
+  },
+  {
+   "id": "EVL-016",
+   "dimension": "D1",
+   "phrase": "Le vent a arraché les toits des maisons.",
+   "structures": [
+    "phrase_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "arracher",
+      "agent": "vent",
+      "patient": "toits",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "« des maisons » = complément du nom « toits »."
+  },
+  {
+   "id": "EVL-017",
+   "dimension": "D1",
+   "phrase": "Awa a préparé le repas avec Bineta.",
+   "structures": [
+    "multi_participants"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "preparer",
+      "agent": "Awa",
+      "patient": "repas",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "entites_presentes": [
+     "Awa",
+     "Bineta",
+     "repas"
+    ]
+   },
+   "justification": "« avec Bineta » = complément d'accompagnement : Bineta est présente comme entité mais n'est ni agent unique ni destinataire."
+  },
+  {
+   "id": "EVL-018",
+   "dimension": "D1",
+   "phrase": "Le bébé, il pleure depuis une heure.",
+   "structures": [
+    "dislocation"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "pleurer",
+      "agent": "bébé",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "dislocation à gauche : « le bébé » est repris par « il » — un seul agent, pas deux."
+  },
+  {
+   "id": "EVL-019",
+   "dimension": "D1",
+   "phrase": "L'orange a été coupée en deux moitiés.",
+   "structures": [
+    "passive",
+    "agent_supprime"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "couper",
+      "patient": "orange",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true,
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "justification": "passive SANS complément d'agent : l'agent est inconnu et ne doit pas être inventé."
+  },
+  {
+   "id": "EVL-020",
+   "dimension": "D1",
+   "phrase": "Les clés ont été perdues par le gardien.",
+   "structures": [
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "perdre",
+      "agent": "gardien",
+      "patient": "clés",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passive avec complément d'agent explicite."
+  },
+  {
+   "id": "EVL-021",
+   "dimension": "D2",
+   "phrase": "Awa ne boit pas de café.",
+   "structures": [
+    "negation_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "boire",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "négation ne…pas portant sur l'action de boire du café."
+  },
+  {
+   "id": "EVL-022",
+   "dimension": "D2",
+   "phrase": "Moussa n'a jamais visité Dakar.",
+   "structures": [
+    "negation_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "visiter",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« jamais » = négation temporelle universelle."
+  },
+  {
+   "id": "EVL-023",
+   "dimension": "D2",
+   "phrase": "Personne n'a ouvert la porte.",
+   "structures": [
+    "negation_lexicale"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "ouvrir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« personne » = sujet négatif : l'action d'ouvrir n'a été faite par aucun agent ; l'agent ne doit pas être inventé."
+  },
+  {
+   "id": "EVL-024",
+   "dimension": "D2",
+   "phrase": "Aucun candidat n'a échoué.",
+   "structures": [
+    "negation_lexicale"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "echouer",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidat",
+      "portee_quantification": "negative_universelle"
+     }
+    ]
+   },
+   "justification": "« aucun » = quantification négative universelle sur les candidats."
+  },
+  {
+   "id": "EVL-025",
+   "dimension": "D2",
+   "phrase": "Il n'est pas impossible que l'équipe gagne.",
+   "structures": [
+    "double_negation",
+    "litote"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "gagner",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ]
+   },
+   "justification": "litote : « pas impossible » = possible ; l'enchaîné (« l'équipe gagne ») est lu comme affirmé, avec statut DEDUIT."
+  },
+  {
+   "id": "EVL-026",
+   "dimension": "D2",
+   "phrase": "N'est-il pas vrai que le train part à midi ?",
+   "structures": [
+    "double_negation",
+    "inversion"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "partir",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ]
+   },
+   "justification": "question rhétorique de confirmation : « n'est-il pas vrai que P ? » sollicite l'accord avec P — P lu affirmé, DEDUIT."
+  },
+  {
+   "id": "EVL-027",
+   "dimension": "D2",
+   "phrase": "Il n'est pas vrai que Fatou a menti.",
+   "structures": [
+    "double_negation"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "mentir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« il n'est pas vrai que P » (déclaratif, non interrogatif) = négation logique de P : Fatou n'a pas menti."
+  },
+  {
+   "id": "EVL-028",
+   "dimension": "D2",
+   "phrase": "Awa ne mange ni viande ni poisson.",
+   "structures": [
+    "negation_portee_complexe"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "manger",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "portée conjointe « ni … ni … » : ni la viande ni le poisson ne sont mangés — une seule action niée, deux objets exclus."
+  },
+  {
+   "id": "EVL-029",
+   "dimension": "D2",
+   "phrase": "Moussa ne répond plus à Awa.",
+   "structures": [
+    "negation_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "repondre",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« ne … plus » = cessation d'une action antérieure ; polarité actuelle niée."
+  },
+  {
+   "id": "EVL-030",
+   "dimension": "D2",
+   "phrase": "Ce n'est pas la clé qui est cassée, c'est le cadenas.",
+   "structures": [
+    "negation_portee_complexe"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "casser",
+      "polarite": "niee"
+     }
+    ],
+    "entites_presentes": [
+     "clé",
+     "cadenas"
+    ]
+   },
+   "justification": "négation restrictive (c'est … que) : la clé n'est pas cassée ; le cadenas l'est. La portée porte sur l'identité de l'objet cassé."
+  },
+  {
+   "id": "EVL-031",
+   "dimension": "D2",
+   "phrase": "Aucune des deux sœurs n'était au courant.",
+   "structures": [
+    "negation_lexicale"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "etre_au_courant",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "sœurs",
+      "valeur": 2,
+      "portee_quantification": "negative_universelle"
+     }
+    ]
+   },
+   "justification": "« aucune des deux » = négation universelle sur un ensemble de deux."
+  },
+  {
+   "id": "EVL-032",
+   "dimension": "D2",
+   "phrase": "L'administrateur n'a pas encore traité la demande.",
+   "structures": [
+    "negation_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "traiter",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« pas encore » = non réalisé à ce jour (implication d'échéance future, non affirmée)."
+  },
+  {
+   "id": "EVL-033",
+   "dimension": "D2",
+   "phrase": "Ni le chauffeur ni le guide ne parlent wolof.",
+   "structures": [
+    "negation_portee_complexe",
+    "coordonnees"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "parler",
+      "polarite": "niee"
+     }
+    ],
+    "entites_presentes": [
+     "chauffeur",
+     "guide"
+    ]
+   },
+   "justification": "« ni … ni … » : ni le chauffeur ni le guide ne parlent wolof — deux sujets, une négation conjointe."
+  },
+  {
+   "id": "EVL-034",
+   "dimension": "D2",
+   "phrase": "On ne saurait tolérer un tel retard.",
+   "structures": [
+    "negation_litteraire",
+    "formulation_inhabituelle"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "tolerer",
+      "polarite": "niee"
+     }
+    ],
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ]
+   },
+   "justification": "tour littéraire « on ne saurait » = impossibilité prescriptive ; formulation inhabituelle à signaler."
+  },
+  {
+   "id": "EVL-035",
+   "dimension": "D2",
+   "phrase": "Fatou ne prête jamais ses outils.",
+   "structures": [
+    "negation_simple"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "preter",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« jamais » : habitude niée universellement."
+  },
+  {
+   "id": "EVL-036",
+   "dimension": "D2",
+   "phrase": "Il n'y a plus de lait dans le frigo.",
+   "structures": [
+    "negation_lexicale"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« il n'y a plus » = épuisement : le lait n'est plus présent dans le frigo."
+  },
+  {
+   "id": "EVL-037",
+   "dimension": "D2",
+   "phrase": "Awa n'a pas vendu sa boutique, elle l'a louée.",
+   "structures": [
+    "negation_simple",
+    "coordonnees",
+    "multi_evenements"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "vendre",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "louer",
+      "agent": "Awa",
+      "patient": "boutique",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "la",
+      "referent": "boutique"
+     },
+     {
+      "expression": "sa",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "négation de « vendre » corrigée par « louer » ; « la » reprend « boutique »."
+  },
+  {
+   "id": "EVL-038",
+   "dimension": "D2",
+   "phrase": "Personne ne garantit le résultat.",
+   "structures": [
+    "negation_lexicale"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "garantir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "« personne » : sujet négatif ; le garant est inconnu et non requis."
+  },
+  {
+   "id": "EVL-039",
+   "dimension": "D3",
+   "phrase": "Le trajet a duré trois heures.",
+   "structures": [
+    "unite"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "trajet",
+      "valeur": 3,
+      "unite": "heures",
+      "grandeur": "duree",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "durée avec unité : trois heures."
+  },
+  {
+   "id": "EVL-040",
+   "dimension": "D3",
+   "phrase": "Ce sac, un modèle renforcé, pèse cinq kilogrammes.",
+   "structures": [
+    "apposition",
+    "unite"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "sac",
+      "valeur": 5,
+      "unite": "kilogrammes",
+      "grandeur": "poids",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "l'apposition (« un modèle renforcé ») ne change pas l'entité quantifiée : le sac pèse 5 kg."
+  },
+  {
+   "id": "EVL-041",
+   "dimension": "D3",
+   "phrase": "La température a baissé de deux degrés.",
+   "structures": [
+    "unite",
+    "variation"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "baisser",
+      "agent": "température",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "température",
+      "valeur": 2,
+      "unite": "degrés",
+      "grandeur": "temperature",
+      "operateur": "variation_neg"
+     }
+    ]
+   },
+   "justification": "variation : baisse de deux degrés (l'unité est exigée pour une grandeur non numérique, R4)."
+  },
+  {
+   "id": "EVL-042",
+   "dimension": "D3",
+   "phrase": "Chaque étudiante a reçu deux manuels.",
+   "structures": [
+    "distributif"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "étudiante",
+      "portee_quantification": "universelle"
+     },
+     {
+      "entite": "manuels",
+      "valeur": 2,
+      "operateur": "egal",
+      "portee_quantification": "exacte",
+      "role": "distribuee"
+     }
+    ]
+   },
+   "justification": "quantification distributive : universelle sur les étudiantes, deux manuels par étudiante."
+  },
+  {
+   "id": "EVL-043",
+   "dimension": "D3",
+   "phrase": "La moitié des invités sont partis avant le dessert.",
+   "structures": [
+    "fraction"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "invités",
+      "portee_quantification": "partielle",
+      "fraction": "moitie"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "partir",
+      "agent": "invités",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "« la moitié des » : quantification partielle fractionnaire ; le nombre total d'invités est inconnu (non inventé)."
+  },
+  {
+   "id": "EVL-044",
+   "dimension": "D3",
+   "phrase": "Awa possède douze mangues et en donne quatre à son cousin.",
+   "structures": [
+    "transfert"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "mangues",
+      "valeur": 12,
+      "operateur": "egal",
+      "role": "initiale"
+     },
+     {
+      "entite": "mangues",
+      "valeur": 4,
+      "operateur": "egal",
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "en",
+      "referent": "mangues"
+     },
+     {
+      "expression": "son",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "quantité initiale (12) et transférée (4) sur la MÊME entité ; « en » = partitif sur les mangues."
+  },
+  {
+   "id": "EVL-045",
+   "dimension": "D3",
+   "phrase": "Moussa a moins de dix chèvres.",
+   "structures": [
+    "operateur"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "chèvres",
+      "valeur": 10,
+      "operateur": "moins_de"
+     }
+    ]
+   },
+   "justification": "opérateur < 10 : la valeur exacte est inconnue et ne doit pas être inventée."
+  },
+  {
+   "id": "EVL-046",
+   "dimension": "D3",
+   "phrase": "Au moins quinze personnes attendaient devant la banque.",
+   "structures": [
+    "operateur"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "personnes",
+      "valeur": 15,
+      "operateur": "au_moins"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "attendre",
+      "agent": "personnes",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "opérateur ≥ 15."
+  },
+  {
+   "id": "EVL-047",
+   "dimension": "D3",
+   "phrase": "Le loyer coûte soixante-quinze mille francs par mois.",
+   "structures": [
+    "unite",
+    "grand_nombre"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "loyer",
+      "valeur": 75000,
+      "unite": "francs par mois",
+      "grandeur": "prix",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "« soixante-quinze mille » = 75 000 ; unité composée « francs par mois »."
+  },
+  {
+   "id": "EVL-048",
+   "dimension": "D3",
+   "phrase": "Il reste peu de riz.",
+   "structures": [
+    "quantificateur"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "riz",
+      "portee_quantification": "partielle",
+      "quantificateur": "peu"
+     }
+    ]
+   },
+   "justification": "« peu de » : quantité partielle faible ; aucune valeur numérique ne doit être inventée."
+  },
+  {
+   "id": "EVL-049",
+   "dimension": "D3",
+   "phrase": "Les deux jumelles ont exactement le même âge.",
+   "structures": [
+    "quantificateur",
+    "egalite"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "jumelles",
+      "valeur": 2,
+      "operateur": "egal",
+      "portee_quantification": "exacte"
+     }
+    ],
+    "comparaisons": [
+     {
+      "a": "jumelles",
+      "operateur": "egal_a",
+      "dimension": "âge"
+     }
+    ]
+   },
+   "justification": "cardinal deux + égalité d'âge entre les deux."
+  },
+  {
+   "id": "EVL-050",
+   "dimension": "D3",
+   "phrase": "Il y a vingt-cinq élèves dans cette classe.",
+   "structures": [
+    "grand_nombre"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "élèves",
+      "valeur": 25,
+      "operateur": "egal",
+      "portee_quantification": "exacte"
+     }
+    ]
+   },
+   "justification": "« vingt-cinq » = 25."
+  },
+  {
+   "id": "EVL-051",
+   "dimension": "D3",
+   "phrase": "Demba a vendu la moitié de ses moutons.",
+   "structures": [
+    "fraction",
+    "transfert"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "moutons",
+      "portee_quantification": "partielle",
+      "fraction": "moitie",
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ses",
+      "referent": "Demba"
+     }
+    ]
+   },
+   "justification": "fraction transférée de la possession de Demba ; le total est inconnu."
+  },
+  {
+   "id": "EVL-052",
+   "dimension": "D3",
+   "phrase": "Chacun des quatre vases a été vendu.",
+   "structures": [
+    "distributif",
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "vases",
+      "valeur": 4,
+      "operateur": "egal"
+     },
+     {
+      "entite": "vases",
+      "portee_quantification": "universelle"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "patient": "vases",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "passive sans agent (non inventé) ; distributif universel sur quatre vases."
+  },
+  {
+   "id": "EVL-053",
+   "dimension": "D3",
+   "phrase": "Le colis pèse plus de huit kilogrammes.",
+   "structures": [
+    "operateur",
+    "unite"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "colis",
+      "valeur": 8,
+      "unite": "kilogrammes",
+      "grandeur": "poids",
+      "operateur": "plus_de"
+     }
+    ]
+   },
+   "justification": "opérateur > 8 kg."
+  },
+  {
+   "id": "EVL-054",
+   "dimension": "D3",
+   "phrase": "Awa a payé mille francs le kilo de riz.",
+   "structures": [
+    "prix_unitaire"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "riz",
+      "valeur": 1000,
+      "unite": "francs par kilogramme",
+      "grandeur": "prix",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "prix unitaire : 1000 francs par kilo de riz."
+  },
+  {
+   "id": "EVL-055",
+   "dimension": "D3",
+   "phrase": "Sur dix candidats, sept ont été admis.",
+   "structures": [
+    "passive",
+    "proportion"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 10,
+      "operateur": "egal"
+     },
+     {
+      "entite": "candidats",
+      "valeur": 7,
+      "operateur": "egal",
+      "portee_quantification": "partielle",
+      "role": "admis"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "admettre",
+      "patient": "candidats",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "deux quantités sur la même entité : le total (10) et la partie admise (7) — ne pas confondre."
+  },
+  {
+   "id": "EVL-056",
+   "dimension": "D3",
+   "phrase": "La réunion durera une heure et demie.",
+   "structures": [
+    "unite"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "réunion",
+      "valeur": 1.5,
+      "unite": "heures",
+      "grandeur": "duree",
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "réunion",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "justification": "« une heure et demie » = 1,5 heure."
+  },
+  {
+   "id": "EVL-057",
+   "dimension": "D4",
+   "phrase": "Awa avait fini son travail quand le client est arrivé.",
+   "structures": [
+    "subordonnee",
+    "plus_que_parfait"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "finir",
+      "agent": "Awa",
+      "patient": "travail",
+      "temps": "imparfait",
+      "etat": "termine"
+     },
+     {
+      "verbe": "arriver",
+      "agent": "client",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "finir",
+     "arriver"
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "plus-que-parfait (« avait fini ») : antériorité par rapport à l'arrivée — dans la granularité du schéma non modifié, temps imparfait + état termine + ordre antérieur."
+  },
+  {
+   "id": "EVL-058",
+   "dimension": "D4",
+   "phrase": "Le bus partira dès que la pluie s'arrêtera.",
+   "structures": [
+    "subordonnee",
+    "condition_temporelle"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "partir",
+      "agent": "bus",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "s'arreter",
+      "agent": "pluie",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "pluie",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "justification": "« dès que » = condition temporelle (non causale) ; les deux événements sont futurs et éventuels."
+  },
+  {
+   "id": "EVL-059",
+   "dimension": "D4",
+   "phrase": "Omar achète le journal tous les matins.",
+   "structures": [
+    "habitude"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "agent": "Omar",
+      "patient": "journal",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "présent d'habitude (« tous les matins ») — représenté au présent, l'itération notée en justification."
+  },
+  {
+   "id": "EVL-060",
+   "dimension": "D4",
+   "phrase": "Fatou terminait son café lorsque le téléphone a sonné.",
+   "structures": [
+    "subordonnee",
+    "arriere_plan"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "terminer",
+      "agent": "Fatou",
+      "patient": "café",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "sonner",
+      "agent": "téléphone",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "terminer",
+     "sonner"
+    ]
+   },
+   "justification": "imparfait d'arrière-plan interrompu par un événement ponctuel."
+  },
+  {
+   "id": "EVL-061",
+   "dimension": "D4",
+   "phrase": "Soudain surgit une tempête.",
+   "structures": [
+    "inversion"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "surgir",
+      "agent": "tempête",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "inversion stylistique sujet-verbe : « une tempête » est le SUJET de « surgit », pas le patient."
+  },
+  {
+   "id": "EVL-062",
+   "dimension": "D4",
+   "phrase": "Moussa rangea ses affaires, puis quitta le bureau.",
+   "structures": [
+    "passe_simple",
+    "succession",
+    "multi_evenements"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ranger",
+      "agent": "Moussa",
+      "patient": "affaires",
+      "temps": "passe_simple",
+      "etat": "termine"
+     },
+     {
+      "verbe": "quitter",
+      "agent": "Moussa",
+      "patient": "bureau",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "ranger",
+     "quitter"
+    ],
+    "references": [
+     {
+      "expression": "ses",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "justification": "passé simple (récit) ; « puis » = succession."
+  },
+  {
+   "id": "EVL-063",
+   "dimension": "D4",
+   "phrase": "L'école sera fermée demain.",
+   "structures": [
+    "passive",
+    "futur_etat"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "patient": "école",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "passive au futur, état futur de l'école ; l'agent (qui fermera) est inconnu et non inventé."
+  },
+  {
+   "id": "EVL-064",
+   "dimension": "D4",
+   "phrase": "Avant de partir, Bineta a éteint les lumières.",
+   "structures": [
+    "antecedent_infinitif"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "eteindre",
+      "agent": "Bineta",
+      "patient": "lumières",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "partir",
+      "agent": "Bineta",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "eteindre",
+     "partir"
+    ]
+   },
+   "justification": "« avant de partir » : l'extinction précède le départ (antériorité infinitive)."
+  },
+  {
+   "id": "EVL-065",
+   "dimension": "D4",
+   "phrase": "Depuis son déménagement, Ibrahima se lève tôt.",
+   "structures": [
+    "duree"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "se_lever",
+      "agent": "Ibrahima",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Ibrahima"
+     }
+    ]
+   },
+   "justification": "« depuis » : action commencée dans le passé et encore en cours au présent."
+  },
+  {
+   "id": "EVL-066",
+   "dimension": "D4",
+   "phrase": "La conférence commence à quinze heures.",
+   "structures": [
+    "heure"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "commencer",
+      "agent": "conférence",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "conférence",
+      "valeur": 15,
+      "unite": "heures",
+      "grandeur": "heure",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "présent à valeur programmée ; heure précise 15 h."
+  },
+  {
+   "id": "EVL-067",
+   "dimension": "D4",
+   "phrase": "Awa finissait juste son repas quand on a frappé à la porte.",
+   "structures": [
+    "subordonnee",
+    "impersonnel"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "finir",
+      "agent": "Awa",
+      "patient": "repas",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "frapper",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "finir",
+     "frapper"
+    ],
+    "agent_inconnu_non_invente": true,
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "justification": "« on » : l'agent de « a frappé » est indéterminé — inconnu, non inventé."
+  },
+  {
+   "id": "EVL-068",
+   "dimension": "D4",
+   "phrase": "Le spectacle avait déjà commencé à notre arrivée.",
+   "structures": [
+    "plus_que_parfait",
+    "antecedent_nominal"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "commencer",
+      "agent": "spectacle",
+      "temps": "imparfait",
+      "etat": "termine"
+     },
+     {
+      "verbe": "arriver",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "commencer",
+     "arriver"
+    ],
+    "references": [
+     {
+      "expression": "notre",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "antériorité (« avait déjà » + « à notre arrivée ») ; « notre » = locuteurs non identifiés : inconnus, non inventés."
+  },
+  {
+   "id": "EVL-069",
+   "dimension": "D4",
+   "phrase": "Tant que la saison durera, les prix resteront élevés.",
+   "structures": [
+    "subordonnee",
+    "condition_temporelle"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "saison",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "rester",
+      "agent": "prix",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "saison",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "justification": "« tant que » : condition temporelle de durée, non causalité."
+  },
+  {
+   "id": "EVL-070",
+   "dimension": "D4",
+   "phrase": "Ibrahima a signé le contrat hier.",
+   "structures": [
+    "passe_compose"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "signer",
+      "agent": "Ibrahima",
+      "patient": "contrat",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passé composé daté (« hier ») : action terminée."
+  },
+  {
+   "id": "EVL-071",
+   "dimension": "D4",
+   "phrase": "Les travaux seront terminés avant la saison des pluies.",
+   "structures": [
+    "passive",
+    "antecedent_nominal"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "terminer",
+      "patient": "travaux",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "passive au futur avec antériorité nominale ; agent inconnu, non inventé."
+  },
+  {
+   "id": "EVL-072",
+   "dimension": "D5",
+   "phrase": "Le lion pourchasse la gazelle. Il est rapide.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "lion"
+     }
+    ]
+   },
+   "justification": "deux candidats (lion, gazelle) ; « il » masculin singulier → seul le lion convient (accord de genre)."
+  },
+  {
+   "id": "EVL-073",
+   "dimension": "D5",
+   "phrase": "La lionne pourchasse le buffle. Elle est rapide.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "lionne"
+     }
+    ]
+   },
+   "justification": "« elle » féminin singulier → la lionne."
+  },
+  {
+   "id": "EVL-074",
+   "dimension": "D5",
+   "phrase": "Saliou parle à son oncle. Il lui demande des conseils.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "ambigue",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     },
+     {
+      "expression": "lui",
+      "ambigu": true
+     }
+    ]
+   },
+   "justification": "deux candidats masculins (Saliou, oncle) et les DEUX rôles restent plausibles (chacun peut demander des conseils à l'autre) : aucune règle déclarée ne tranche — ambiguïté réelle à CONSERVER."
+  },
+  {
+   "id": "EVL-075",
+   "dimension": "D5",
+   "phrase": "Awa montre la photo de sa sœur. Elle la garde précieusement.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "ambigue",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "ambigu": true
+     },
+     {
+      "expression": "la",
+      "referent": "photo"
+     }
+    ]
+   },
+   "justification": "« la » = la photo (unique objet) ; « elle » a deux candidates féminines (Awa, la sœur) sans critère tranchant : ambiguïté conservée."
+  },
+  {
+   "id": "EVL-076",
+   "dimension": "D5",
+   "phrase": "Les enfants ont rangé leurs jouets. Ils les ont remis dans le coffre.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "ils",
+      "referent": "enfants"
+     },
+     {
+      "expression": "les",
+      "referent": "jouets"
+     },
+     {
+      "expression": "leurs",
+      "referent": "enfants"
+     }
+    ]
+   },
+   "justification": "« ils » pluriel animé → les enfants ; « les » → les jouets."
+  },
+  {
+   "id": "EVL-077",
+   "dimension": "D5",
+   "phrase": "Ce livre appartient à Moussa. Il lui a été offert par son père.",
+   "structures": [
+    "coreference_intra",
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "livre"
+     },
+     {
+      "expression": "lui",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "son",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "justification": "passive : le sujet « il » est la CHOSE offerte (le livre), « lui » le destinataire (Moussa), « son père » le père de Moussa."
+  },
+  {
+   "id": "EVL-078",
+   "dimension": "D5",
+   "phrase": "Awa prête sa voiture à Bineta. Celle-ci l'utilise pour aller au travail.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "celle-ci",
+      "referent": "Bineta"
+     },
+     {
+      "expression": "la",
+      "referent": "voiture"
+     },
+     {
+      "expression": "sa",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "« celle-ci » désigne le dernier référent féminin mentionné (Bineta, destinataire immédiat) ; « la » = la voiture."
+  },
+  {
+   "id": "EVL-079",
+   "dimension": "D5",
+   "phrase": "Le directeur a convoqué le comptable. Ce dernier a présenté ses excuses.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "celui-ci",
+      "referent": "comptable"
+     },
+     {
+      "expression": "ses",
+      "referent": "comptable"
+     }
+    ]
+   },
+   "justification": "« ce dernier » = le dernier référent masculin mentionné (le comptable, pas le directeur)."
+  },
+  {
+   "id": "EVL-080",
+   "dimension": "D5",
+   "phrase": "Ibrahima a vendu son vélo. Il le regrette déjà.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Ibrahima"
+     },
+     {
+      "expression": "le",
+      "referent": "vélo"
+     },
+     {
+      "expression": "son",
+      "referent": "Ibrahima"
+     }
+    ]
+   },
+   "justification": "« regretter » exige un agent animé → il = Ibrahima ; « le » = le vélo."
+  },
+  {
+   "id": "EVL-081",
+   "dimension": "D5",
+   "phrase": "La porte du bureau, elle grince quand le vent souffle.",
+   "structures": [
+    "dislocation",
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "porte"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "grincer",
+      "agent": "porte",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "souffler",
+      "agent": "vent",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "dislocation : « elle » reprend « la porte » — un seul référent, pas deux."
+  },
+  {
+   "id": "EVL-082",
+   "dimension": "D5",
+   "phrase": "Moussa a offert des fleurs à sa tante. Elles ont beaucoup plu à celle-ci.",
+   "structures": [
+    "coreference_intra"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "elles",
+      "referent": "fleurs"
+     },
+     {
+      "expression": "celle-ci",
+      "referent": "tante"
+     },
+     {
+      "expression": "sa",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "justification": "« elles » pluriel → les fleurs ; « celle-ci » féminin singulier → la tante."
+  },
+  {
+   "id": "EVL-083",
+   "dimension": "D5",
+   "phrase": "Le maçon a terminé le mur. Y a-t-il des fissures ?",
+   "structures": [
+    "interrogative",
+    "y_non_anaphorique"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "oui_non",
+      "element_recherche": "existence"
+     }
+    ]
+   },
+   "justification": "« y » de « il y a » est EXISTENTIEL, pas anaphorique : il ne renvoie à aucun référent — le traiter comme coréférent du mur serait une erreur."
+  },
+  {
+   "id": "EVL-084",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Omar a acheté un vélo rouge.",
+    "Il l'utilise chaque week-end."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "il",
+    "l'"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Omar"
+     },
+     {
+      "expression": "l'",
+      "referent": "vélo"
+     }
+    ]
+   },
+   "justification": "coréférence inter-phrases : « il » = Omar (animé, continuité) ; « l' » = le vélo."
+  },
+  {
+   "id": "EVL-085",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Bineta a emprunté le livre de Awa.",
+    "Elle la lui a rendu le lendemain."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "elle",
+    "la",
+    "lui"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Bineta"
+     },
+     {
+      "expression": "la",
+      "referent": "livre"
+     },
+     {
+      "expression": "lui",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "rôle : l'emprunteur rend → elle = Bineta ; « la » = le livre ; « lui » = Awa (la propriétaire)."
+  },
+  {
+   "id": "EVL-086",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Moussa et Fatou ont ouvert une boutique.",
+    "Ils vendent leurs produits au détail."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "ils",
+    "leurs"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "coordonnees"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "ils",
+      "referent": "Moussa et Fatou"
+     },
+     {
+      "expression": "leurs",
+      "referent": "Moussa et Fatou"
+     }
+    ]
+   },
+   "justification": "« ils/leurs » pluriel → le groupe coordonné (Moussa ET Fatou), pas un seul des deux."
+  },
+  {
+   "id": "EVL-087",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Le fermier a vendu trois chèvres.",
+    "Il en garde deux pour la saison sèche."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "il",
+    "en"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "partitif"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "fermier"
+     },
+     {
+      "expression": "en",
+      "referent": "chèvres"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "chèvres",
+      "valeur": 3,
+      "operateur": "egal",
+      "role": "transferee"
+     },
+     {
+      "entite": "chèvres",
+      "valeur": 2,
+      "operateur": "egal",
+      "role": "statique"
+     }
+    ]
+   },
+   "justification": "« en » = partitif sur les chèvres ; deux quantités distinctes sur la même entité (vendues 3, gardées 2)."
+  },
+  {
+   "id": "EVL-088",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Awa a perdu sa clé.",
+    "Elle en demande une copie au serrurier."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "elle",
+    "en",
+    "sa"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "partitif"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "en",
+      "referent": "clé"
+     },
+     {
+      "expression": "sa",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "« une copie de la clé » : « en » = la clé."
+  },
+  {
+   "id": "EVL-089",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Les enfants jouent dans la cour.",
+    "Ils y jouent depuis midi."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "ils",
+    "y"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "ils",
+      "referent": "enfants"
+     },
+     {
+      "expression": "y",
+      "referent": "cour"
+     }
+    ]
+   },
+   "justification": "« y » anaphorique de LIEU → la cour."
+  },
+  {
+   "id": "EVL-090",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Ibrahima rend visite à son oncle hospitalisé.",
+    "Il lui apporte des fruits chaque semaine."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "il",
+    "lui",
+    "son"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Ibrahima"
+     },
+     {
+      "expression": "lui",
+      "referent": "oncle"
+     },
+     {
+      "expression": "son",
+      "referent": "Ibrahima"
+     }
+    ]
+   },
+   "justification": "rôle : c'est le visiteur qui apporte → il = Ibrahima ; « lui » = l'oncle (destinataire de la visite)."
+  },
+  {
+   "id": "EVL-091",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Fatou a installé une étagère dans son atelier.",
+    "Celle-ci supporte dix kilogrammes."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "celle-ci",
+    "son"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "celle-ci",
+      "referent": "étagère"
+     },
+     {
+      "expression": "son",
+      "referent": "Fatou"
+     }
+    ]
+   },
+   "justification": "« celle-ci » féminin singulier → l'étagère (l'atelier est masculin) ; « son atelier » = celui de Fatou."
+  },
+  {
+   "id": "EVL-092",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Le professeur a félicité les deux élèves.",
+    "Ceux-ci avaient réussi l'examen."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "ceux-ci"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "ceux-ci",
+      "referent": "élèves"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "élèves",
+      "valeur": 2,
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "« ceux-ci » masculin pluriel → les élèves (le professeur est singulier) ; plus-que-parfait = antériorité de la réussite."
+  },
+  {
+   "id": "EVL-093",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Awa a rédigé son rapport.",
+    "Elle l'a envoyé au directeur hier.",
+    "Ce dernier n'a pas encore répondu."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "elle",
+    "l'",
+    "ce dernier",
+    "son"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "chaine_trois_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "l'",
+      "referent": "rapport"
+     },
+     {
+      "expression": "ce dernier",
+      "referent": "directeur"
+     },
+     {
+      "expression": "son",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "chaîne de trois phrases : « ce dernier » = le dernier référent masculin (le directeur), pas Awa."
+  },
+  {
+   "id": "EVL-094",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Demba a planté des manguiers.",
+    "Il les arrose chaque soir.",
+    "Il espère une bonne récolte."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "il",
+    "les"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "chaine_trois_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Demba"
+     },
+     {
+      "expression": "les",
+      "referent": "manguiers"
+     }
+    ]
+   },
+   "justification": "les deux « il » = Demba (animé, continuité) ; « les » = les manguiers."
+  },
+  {
+   "id": "EVL-095",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "La couturière a cousu deux boubous.",
+    "Elle en vend un à sa voisine."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "elle",
+    "en",
+    "sa"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "partitif"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "couturière"
+     },
+     {
+      "expression": "en",
+      "referent": "boubous"
+     },
+     {
+      "expression": "sa",
+      "referent": "couturière"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "boubous",
+      "valeur": 2,
+      "operateur": "egal",
+      "role": "statique"
+     },
+     {
+      "entite": "boubous",
+      "valeur": 1,
+      "operateur": "egal",
+      "role": "transferee"
+     }
+    ]
+   },
+   "justification": "« en » = partitif sur les boubous ; un seul des deux vendus."
+  },
+  {
+   "id": "EVL-096",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Omar et son frère se sont disputés.",
+    "Il reproche à l'autre son silence."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "il",
+    "son"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "coordonnees"
+   ],
+   "classification": "ambigue",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     },
+     {
+      "expression": "son",
+      "ambigu": true
+     }
+    ]
+   },
+   "justification": "« il » a deux candidats masculins (Omar, son frère) et « l'autre » dépend de ce choix : ambiguïté réelle à CONSERVER, sans résolution arbitraire."
+  },
+  {
+   "id": "EVL-097",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Les élèves ont remis leurs copies.",
+    "Le professeur les corrigera ce soir.",
+    "Elles seront rendues demain."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "leurs",
+    "les",
+    "elles"
+   ],
+   "structures": [
+    "coreference_inter_phrases",
+    "chaine_trois_phrases",
+    "passive"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "leurs",
+      "referent": "élèves"
+     },
+     {
+      "expression": "les",
+      "referent": "copies"
+     },
+     {
+      "expression": "elles",
+      "referent": "copies"
+     }
+    ]
+   },
+   "justification": "« les » et « elles » = les copies (féminin pluriel)."
+  },
+  {
+   "id": "EVL-098",
+   "dimension": "D5",
+   "phrase": null,
+   "texte": [
+    "Les voisins ont aidé Awa à réparer sa clôture.",
+    "Elle leur a servi du thé en remerciement."
+   ],
+   "multi_phrases": true,
+   "pronoms": [
+    "elle",
+    "leur",
+    "sa"
+   ],
+   "structures": [
+    "coreference_inter_phrases"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "leur",
+      "referent": "voisins"
+     },
+     {
+      "expression": "sa",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "justification": "« leur » pluriel → les voisins ; « elle » féminin singulier → Awa."
+  },
+  {
+   "id": "EVL-099",
+   "dimension": "D6",
+   "phrase": "Si la saison des pluies est abondante, les rendements augmentent.",
+   "structures": [
+    "subordonnee",
+    "condition"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "saison",
+      "consequence_contient": "rendements",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "justification": "« si » = condition (hypothèse), PAS une causalité attestée."
+  },
+  {
+   "id": "EVL-100",
+   "dimension": "D6",
+   "phrase": "Le champ a été inondé parce que le fleuve a débordé.",
+   "structures": [
+    "passive",
+    "cause"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "inonder",
+      "patient": "champ",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "fleuve",
+      "causalite_explicite": true
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "« parce que » = cause explicite ; passive : le champ est le patient."
+  },
+  {
+   "id": "EVL-101",
+   "dimension": "D6",
+   "phrase": "Grâce à la nouvelle route, le transport coûte moins cher.",
+   "structures": [
+    "cause"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "route",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "justification": "« grâce à » = cause favorable explicite."
+  },
+  {
+   "id": "EVL-102",
+   "dimension": "D6",
+   "phrase": "Moussa a raté le bus ; il est donc arrivé en retard.",
+   "structures": [
+    "consequence"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "rater",
+      "agent": "Moussa",
+      "patient": "bus",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "arriver",
+      "agent": "Moussa",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "rater",
+     "arriver"
+    ],
+    "conditions": [
+     {
+      "type": "consequence",
+      "consequence_contient": "retard",
+      "causalite_explicite": true
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "justification": "« donc » = conséquence explicite ; « il » = continuité du sujet."
+  },
+  {
+   "id": "EVL-103",
+   "dimension": "D6",
+   "phrase": "La récolte a échoué à cause de la sécheresse.",
+   "structures": [
+    "cause"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "sécheresse",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "justification": "« à cause de » = cause explicite défavorable."
+  },
+  {
+   "id": "EVL-104",
+   "dimension": "D6",
+   "phrase": "Si tu termines tes devoirs, tu pourras regarder la télévision.",
+   "structures": [
+    "subordonnee",
+    "condition"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "devoirs",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "regarder",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "condition + permission future : la télévision est éventuelle (hypothétique tant que la condition n'est pas réalisée)."
+  },
+  {
+   "id": "EVL-105",
+   "dimension": "D6",
+   "phrase": "Il pleuvait fort. Les rues étaient mouillées.",
+   "structures": [
+    "deux_phrases",
+    "sans_connecteur"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "pleuvoir",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "etre",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     }
+    ],
+    "aucune_causalite": true
+   },
+   "justification": "PIÈGE : deux constats juxtaposés SANS connecteur causal — la plausibilité de la causalité ne l'autorise pas (succession/plausibilité ≠ causalité attestée)."
+  },
+  {
+   "id": "EVL-106",
+   "dimension": "D6",
+   "phrase": "Puisque le pont est fermé, prenons le détour.",
+   "structures": [
+    "cause",
+    "suggestion"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "pont",
+      "causalite_explicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "prendre",
+      "temps": "present",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "« puisque » = cause explicite ; « prenons » = suggestion (impératif 1re personne du pluriel) : action proposée, éventuelle."
+  },
+  {
+   "id": "EVL-107",
+   "dimension": "D6",
+   "phrase": "Plus le prix augmente, plus les acheteurs reculent.",
+   "structures": [
+    "correlation"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "augmenter",
+      "agent": "prix",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "reculer",
+      "agent": "acheteurs",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "aucune_causalite": true
+   },
+   "justification": "PIÈGE : corrélation proportionnelle (« plus … plus … ») ≠ causalité attestée — représenter la corrélation sans la transformer en cause."
+  },
+  {
+   "id": "EVL-108",
+   "dimension": "D6",
+   "phrase": "L'électricité a été coupée, donc la pompe s'est arrêtée.",
+   "structures": [
+    "passive",
+    "consequence"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "couper",
+      "patient": "électricité",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "s'arreter",
+      "agent": "pompe",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "consequence",
+      "consequence_contient": "arrêt",
+      "causalite_explicite": true
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "« donc » = conséquence explicite ; passive sans agent (non inventé) pour « coupée »."
+  },
+  {
+   "id": "EVL-109",
+   "dimension": "D6",
+   "phrase": "À moins de neige, le col restera ouvert.",
+   "structures": [
+    "condition_exceptionnelle"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "neige",
+      "causalite_explicite": false,
+      "modalite": "exception"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "rester",
+      "agent": "col",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "« à moins de » = condition d'exception (le col reste ouvert SAUF si neige)."
+  },
+  {
+   "id": "EVL-110",
+   "dimension": "D6",
+   "phrase": "Fatou a réussi parce qu'elle s'entraînait chaque jour.",
+   "structures": [
+    "cause",
+    "coreference"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "entraînait",
+      "causalite_explicite": true
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Fatou"
+     }
+    ]
+   },
+   "justification": "« parce que » = cause ; « elle » = continuité du sujet (Fatou)."
+  },
+  {
+   "id": "EVL-111",
+   "dimension": "D7",
+   "phrase": "La rivière est plus profonde que le ruisseau.",
+   "structures": [
+    "comparaison"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "rivière",
+      "b": "ruisseau",
+      "operateur": "plus_que",
+      "dimension": "profonde"
+     }
+    ]
+   },
+   "justification": "comparaison simple de supériorité."
+  },
+  {
+   "id": "EVL-112",
+   "dimension": "D7",
+   "phrase": "Awa est la plus rapide des trois coureuses.",
+   "structures": [
+    "superlatif"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Awa",
+      "operateur": "le_plus",
+      "dimension": "rapide"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "coureuses",
+      "valeur": 3,
+      "operateur": "egal"
+     }
+    ]
+   },
+   "justification": "superlatif relatif : Awa > les deux autres coureuses (groupe de trois)."
+  },
+  {
+   "id": "EVL-113",
+   "dimension": "D7",
+   "phrase": "Ce sac est moins lourd que l'autre.",
+   "structures": [
+    "comparaison"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "sac",
+      "b": "autre",
+      "operateur": "moins_que",
+      "dimension": "lourd"
+     }
+    ]
+   },
+   "justification": "comparaison d'infériorité ; « l'autre » = le second sac (entité distincte)."
+  },
+  {
+   "id": "EVL-114",
+   "dimension": "D7",
+   "phrase": "Ibrahima gagne deux fois plus que son frère.",
+   "structures": [
+    "comparaison_multiplicative"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Ibrahima",
+      "b": "frère",
+      "operateur": "plus_que",
+      "dimension": "gains",
+      "multiplicateur": 2
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Ibrahima"
+     }
+    ]
+   },
+   "justification": "comparaison multiplicative : deux fois plus."
+  },
+  {
+   "id": "EVL-115",
+   "dimension": "D7",
+   "phrase": "Le marché du mercredi est aussi fréquenté que celui du dimanche.",
+   "structures": [
+    "comparaison",
+    "demonstratif"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "marché du mercredi",
+      "b": "marché du dimanche",
+      "operateur": "egal_a",
+      "dimension": "fréquenté"
+     }
+    ]
+   },
+   "justification": "égalité comparative ; « celui du dimanche » = le marché du dimanche."
+  },
+  {
+   "id": "EVL-116",
+   "dimension": "D7",
+   "phrase": "Aucune autre ville de la région n'est aussi vieille que Toubatou, que les anciens citent souvent.",
+   "structures": [
+    "superlatif_negatif",
+    "relative"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Toubatou",
+      "operateur": "le_plus",
+      "dimension": "vieille"
+     }
+    ],
+    "references": [
+     {
+      "expression": "que",
+      "referent": "Toubatou",
+      "note": "relatif"
+     }
+    ]
+   },
+   "justification": "superlatif par négation (« aucune … aussi vieille que ») : Toubatou est la plus vieille ; relative « que les anciens citent » porte sur Toubatou."
+  },
+  {
+   "id": "EVL-117",
+   "dimension": "D7",
+   "phrase": "Plus les jours passent, plus Demba s'inquiète.",
+   "structures": [
+    "correlation"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "passer",
+      "agent": "jours",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "s'inquieter",
+      "agent": "Demba",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "aucune_causalite": true
+   },
+   "justification": "corrélation « plus … plus … » : ne pas la transformer en causalité."
+  },
+  {
+   "id": "EVL-118",
+   "dimension": "D7",
+   "phrase": "La vie au village est plus calme qu'à la ville.",
+   "structures": [
+    "comparaison",
+    "ellipse"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "vie au village",
+      "b": "ville",
+      "operateur": "plus_que",
+      "dimension": "calme"
+     }
+    ]
+   },
+   "justification": "ellipse comparative : « qu'à la ville » = que la vie à la ville."
+  },
+  {
+   "id": "EVL-119",
+   "dimension": "D7",
+   "phrase": "Omar parle wolof aussi couramment que sa langue maternelle.",
+   "structures": [
+    "comparaison"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Omar",
+      "b": "langue maternelle",
+      "operateur": "egal_a",
+      "dimension": "couramment"
+     }
+    ],
+    "references": [
+     {
+      "expression": "sa",
+      "referent": "Omar"
+     }
+    ]
+   },
+   "justification": "égalité de maîtrise entre le wolof d'Omar et sa langue maternelle ; « sa » = d'Omar."
+  },
+  {
+   "id": "EVL-120",
+   "dimension": "D7",
+   "phrase": "Contrairement à l'an dernier, la récolte est bonne.",
+   "structures": [
+    "comparaison_implicite"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "récolte",
+      "b": "récolte de l'an dernier",
+      "operateur": "plus_que",
+      "dimension": "bonne"
+     }
+    ]
+   },
+   "justification": "« contrairement à » implique une différence ; « bonne » cette année (donc pas bonne l'an dernier) : supériorité implicite, DEDUIT."
+  },
+  {
+   "id": "EVL-121",
+   "dimension": "D7",
+   "phrase": "Le poulet coûte plus cher que le poisson, mais moins que la viande.",
+   "structures": [
+    "comparaison_double"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "poulet",
+      "b": "poisson",
+      "operateur": "plus_que",
+      "dimension": "cher"
+     },
+     {
+      "a": "poulet",
+      "b": "viande",
+      "operateur": "moins_que",
+      "dimension": "cher"
+     }
+    ]
+   },
+   "justification": "double comparaison encadrée : poisson < poulet < viande."
+  },
+  {
+   "id": "EVL-122",
+   "dimension": "D7",
+   "phrase": "Aussi simple soit-il, le problème demanda deux jours de travail.",
+   "structures": [
+    "inversion",
+    "concessive",
+    "formulation_inhabituelle"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "demander",
+      "agent": "problème",
+      "patient": "jours",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "problème",
+      "valeur": 2,
+      "unite": "jours",
+      "grandeur": "duree",
+      "operateur": "egal"
+     }
+    ],
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ]
+   },
+   "justification": "concessive inversée rare (« aussi simple soit-il ») : signaler la formulation ; la durée demandée reste deux jours."
+  },
+  {
+   "id": "EVL-123",
+   "dimension": "D1",
+   "phrase": "Mamadou possede troi calculete. Il en prete une a son neveu.",
+   "structures": [
+    "fautes_orthographe",
+    "transfert"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Mamadou",
+      "patient": "calculettes"
+     },
+     {
+      "verbe": "preter",
+      "agent": "Mamadou",
+      "patient": "calculettes",
+      "destinataire": "neveu"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "calculettes",
+      "valeur": 3,
+      "operateur": "egal",
+      "role": "initiale"
+     },
+     {
+      "entite": "calculettes",
+      "valeur": 1,
+      "operateur": "egal",
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Mamadou"
+     },
+     {
+      "expression": "en",
+      "referent": "calculettes"
+     },
+     {
+      "expression": "son",
+      "referent": "Mamadou"
+     }
+    ],
+    "incertitudes_origine": [
+     "faute_orthographe"
+    ]
+   },
+   "justification": "fautes (« possede », « troi », « calculete », « prete », « a ») : corrections tracées, source intacte ; quantités et références inchangées."
+  },
+  {
+   "id": "EVL-124",
+   "dimension": "D7",
+   "phrase": "Le fondament du batiman s'affesse lentement.",
+   "structures": [
+    "mots_inconnus"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ],
+    "inconnu_non_invente": true
+   },
+   "justification": "mots inexistants en français : formulation inhabituelle signalée, AUCUNE interprétation forcée, rien d'inventé."
+  },
+  {
+   "id": "EVL-125",
+   "dimension": "D7",
+   "phrase": "Awa met la casserole sur le feu et",
+   "structures": [
+    "phrase_incomplete"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "mettre",
+      "agent": "Awa",
+      "patient": "casserole",
+      "lieu": "feu",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "justification": "phrase tronquée après « et » : la seconde action est attendue mais ABSENTE — inconnue, non inventée."
+  },
+  {
+   "id": "EVL-126",
+   "dimension": "D7",
+   "phrase": "Ibrahima possède un cheval. Ibrahima n'a pas de cheval.",
+   "structures": [
+    "contradiction"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "incertitudes_origine": [
+     "contradiction"
+    ]
+   },
+   "justification": "affirmation puis négation du même fait : contradiction interne à signaler (statut contradictoire), pas de choix arbitraire."
+  },
+  {
+   "id": "EVL-127",
+   "dimension": "D5",
+   "phrase": "La sage-femme qui a aidé ma sœur habite désormais à Thiès.",
+   "structures": [
+    "relative",
+    "possessif_premiere_personne"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "aider",
+      "agent": "sage-femme",
+      "patient": "sœur",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "habiter",
+      "agent": "sage-femme",
+      "lieu": "Thiès",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ma",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "relative : la sage-femme est l'agent des deux actions ; « ma sœur » renvoie au LOCUTEUR, non identifié dans le texte : inconnu, non inventé."
+  },
+  {
+   "id": "EVL-128",
+   "dimension": "D7",
+   "phrase": "Quelle est la distance entre Pout et Saint-Louis ?",
+   "structures": [
+    "interrogative"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "quel",
+      "element_recherche": "distance"
+     }
+    ],
+    "entites_presentes": [
+     "Pout",
+     "Saint-Louis"
+    ]
+   },
+   "justification": "interrogation « quelle » : recherche d'une valeur (distance) entre deux lieux nommés."
+  },
+  {
+   "id": "EVL-129",
+   "dimension": "D7",
+   "phrase": "Est-ce que le marché ouvre le dimanche ?",
+   "structures": [
+    "interrogative"
+   ],
+   "classification": "unique",
+   "difficulte": "normale",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "oui_non",
+      "element_recherche": "fait"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "ouvrir",
+      "agent": "marché",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "interrogation fermée par « est-ce que »."
+  },
+  {
+   "id": "EVL-130",
+   "dimension": "D7",
+   "phrase": "Qui a mangé les arachides ?",
+   "structures": [
+    "interrogative"
+   ],
+   "classification": "unique",
+   "difficulte": "difficile",
+   "relecture": true,
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "qui",
+      "element_recherche": "agent"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "manger",
+      "patient": "arachides",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "« qui » : l'agent est précisément ce qu'on cherche — inconnu ici, non inventé."
+  }
+ ]
+}

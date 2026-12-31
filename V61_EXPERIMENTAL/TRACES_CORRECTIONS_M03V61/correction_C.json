@@ -1,0 +1,49 @@
+{
+ "perte_constatee_apres_rewind": {
+  "ok": true,
+  "details": [
+   "F1",
+   "F2"
+  ]
+ },
+ "identifiant_de_reprise_distinct": {
+  "ok": true,
+  "details": {
+   "id_origine": "F3",
+   "nouveau_id": "F3@R1"
+  }
+ },
+ "reference_origine_et_dates_conservees": {
+  "ok": true,
+  "details": {
+   "reprise_de": "F3",
+   "reprise_date": "2026-12-30T19:00:56.189Z",
+   "reprise_session": "T61",
+   "motif_perte": "restauration ancienne (rewind volontaire)"
+  }
+ },
+ "pas_de_doublon_de_contenu": {
+  "ok": true,
+  "details": [
+   "F1",
+   "F2",
+   "F3@R1"
+  ]
+ },
+ "evenements_PERTE_et_REPRISE_consignes": {
+  "ok": true,
+  "details": {
+   "RESTAURATION_TRANSACTION": 1,
+   "SAUVEGARDE": 1,
+   "SAUVEGARDE_V61": 1,
+   "REPRISE": 1,
+   "OUVERTURE_MEMOIRE": 1,
+   "PERTE_CONSTATEE": 1,
+   "AJOUT_CONNAISSANCE": 4
+  }
+ },
+ "reprise_refusee_si_contenu_present": {
+  "ok": true,
+  "details": "DoublonContenuExistant"
+ }
+}

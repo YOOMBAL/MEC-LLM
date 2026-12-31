@@ -1,0 +1,618 @@
+[
+ [
+  1,
+  "2026-12-29T02:42:11.431Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  2,
+  "2026-12-29T02:42:11.453Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "R1-AV (REGLE) statut=ACQUIS doublon=None"
+ ],
+ [
+  3,
+  "2026-12-29T02:42:11.473Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "R2-AV (REGLE) statut=ACQUIS doublon=None"
+ ],
+ [
+  4,
+  "2026-12-29T02:42:11.497Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-ZORGA-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  5,
+  "2026-12-29T02:42:11.522Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-GIBULE-T1 (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  6,
+  "2026-12-29T02:42:11.547Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-T1-SEUIL (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  7,
+  "2026-12-29T02:42:11.615Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle1"
+ ],
+ [
+  8,
+  "2026-12-29T02:42:11.625Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  9,
+  "2026-12-29T02:42:11.676Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  10,
+  "2026-12-29T02:42:11.718Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-BRUNA-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  11,
+  "2026-12-29T02:42:11.742Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-CACTEE-T2 (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  12,
+  "2026-12-29T02:42:11.764Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-T2-SEUIL (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  13,
+  "2026-12-29T02:42:11.820Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle2"
+ ],
+ [
+  14,
+  "2026-12-29T02:42:11.831Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  15,
+  "2026-12-29T02:42:11.884Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  16,
+  "2026-12-29T02:42:11.935Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-COLIM-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  17,
+  "2026-12-29T02:42:11.988Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-ESTURGE-T1 (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  18,
+  "2026-12-29T02:42:12.010Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP3-F-ZORGA-MANGE (FAIT) statut=ACQUIS doublon=F-ZORGA-MANGE"
+ ],
+ [
+  19,
+  "2026-12-29T02:42:12.023Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP3-F-GIBULE-T1 (FAIT) statut=ACQUIS doublon=F-GIBULE-T1"
+ ],
+ [
+  20,
+  "2026-12-29T02:42:12.037Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP3-F-T1-SEUIL (FAIT) statut=ACQUIS doublon=F-T1-SEUIL"
+ ],
+ [
+  21,
+  "2026-12-29T02:42:12.055Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP3-F-BRUNA-MANGE (FAIT) statut=ACQUIS doublon=F-BRUNA-MANGE"
+ ],
+ [
+  22,
+  "2026-12-29T02:42:12.068Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP3-F-CACTEE-T2 (FAIT) statut=ACQUIS doublon=F-CACTEE-T2"
+ ],
+ [
+  23,
+  "2026-12-29T02:42:12.081Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP3-F-T2-SEUIL (FAIT) statut=ACQUIS doublon=F-T2-SEUIL"
+ ],
+ [
+  24,
+  "2026-12-29T02:42:13.115Z",
+  "P9",
+  "RESTAURATION",
+  "depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle3"
+ ],
+ [
+  25,
+  "2026-12-29T02:42:13.138Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  26,
+  "2026-12-29T02:42:13.190Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  27,
+  "2026-12-29T02:42:13.228Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  28,
+  "2026-12-29T02:42:13.260Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  29,
+  "2026-12-29T02:42:13.314Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-ELIK-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  30,
+  "2026-12-29T02:42:13.338Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-RONDELLE-T1 (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  31,
+  "2026-12-29T02:42:13.379Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-ORNE-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  32,
+  "2026-12-29T02:42:13.427Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-PIKO-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  33,
+  "2026-12-29T02:42:13.523Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle7"
+ ],
+ [
+  34,
+  "2026-12-29T02:42:13.534Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  35,
+  "2026-12-29T02:42:13.585Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  36,
+  "2026-12-29T02:42:13.674Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-TADI-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  37,
+  "2026-12-29T02:42:13.697Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-ZORGA-MANGE (FAIT) statut=ACQUIS doublon=F-ZORGA-MANGE"
+ ],
+ [
+  38,
+  "2026-12-29T02:42:13.709Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-GIBULE-T1 (FAIT) statut=ACQUIS doublon=F-GIBULE-T1"
+ ],
+ [
+  39,
+  "2026-12-29T02:42:13.728Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-T1-SEUIL (FAIT) statut=ACQUIS doublon=F-T1-SEUIL"
+ ],
+ [
+  40,
+  "2026-12-29T02:42:13.741Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-BRUNA-MANGE (FAIT) statut=ACQUIS doublon=F-BRUNA-MANGE"
+ ],
+ [
+  41,
+  "2026-12-29T02:42:13.754Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-CACTEE-T2 (FAIT) statut=ACQUIS doublon=F-CACTEE-T2"
+ ],
+ [
+  42,
+  "2026-12-29T02:42:13.766Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-T2-SEUIL (FAIT) statut=ACQUIS doublon=F-T2-SEUIL"
+ ],
+ [
+  43,
+  "2026-12-29T02:42:13.781Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-COLIM-MANGE (FAIT) statut=ACQUIS doublon=F-COLIM-MANGE"
+ ],
+ [
+  44,
+  "2026-12-29T02:42:13.794Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-ESTURGE-T1 (FAIT) statut=ACQUIS doublon=F-ESTURGE-T1"
+ ],
+ [
+  45,
+  "2026-12-29T02:42:13.808Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=F-DORNOR-MANGE"
+ ],
+ [
+  46,
+  "2026-12-29T02:42:13.821Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=F-VULPEE-T2"
+ ],
+ [
+  47,
+  "2026-12-29T02:42:13.833Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-ELIK-MANGE (FAIT) statut=ACQUIS doublon=F-ELIK-MANGE"
+ ],
+ [
+  48,
+  "2026-12-29T02:42:13.846Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-RONDELLE-T1 (FAIT) statut=ACQUIS doublon=F-RONDELLE-T1"
+ ],
+ [
+  49,
+  "2026-12-29T02:42:13.871Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-ORNE-MANGE (FAIT) statut=ACQUIS doublon=F-ORNE-MANGE"
+ ],
+ [
+  50,
+  "2026-12-29T02:42:13.895Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP8-F-PIKO-MANGE (FAIT) statut=ACQUIS doublon=F-PIKO-MANGE"
+ ],
+ [
+  51,
+  "2026-12-29T02:42:13.965Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle8"
+ ],
+ [
+  52,
+  "2026-12-29T02:42:13.977Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  53,
+  "2026-12-29T02:42:14.030Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  54,
+  "2026-12-29T02:42:14.124Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-NOVA-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  55,
+  "2026-12-29T02:42:14.356Z",
+  "P9",
+  "RESTAURATION",
+  "depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle9"
+ ],
+ [
+  56,
+  "2026-12-29T02:42:14.376Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  57,
+  "2026-12-29T02:42:14.436Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  58,
+  "2026-12-29T02:42:14.537Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-LOTO-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  59,
+  "2026-12-29T02:42:14.604Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle10"
+ ],
+ [
+  60,
+  "2026-12-29T02:42:14.617Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  61,
+  "2026-12-29T02:42:14.662Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  62,
+  "2026-12-29T02:42:14.782Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-MIRA-MANGE (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  63,
+  "2026-12-29T02:42:14.805Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "F-BRINDILLE-T2 (FAIT) statut=ACQUIS doublon=None"
+ ],
+ [
+  64,
+  "2026-12-29T02:42:14.828Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-ZORGA-MANGE (FAIT) statut=ACQUIS doublon=F-ZORGA-MANGE"
+ ],
+ [
+  65,
+  "2026-12-29T02:42:14.842Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-GIBULE-T1 (FAIT) statut=ACQUIS doublon=F-GIBULE-T1"
+ ],
+ [
+  66,
+  "2026-12-29T02:42:14.855Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-T1-SEUIL (FAIT) statut=ACQUIS doublon=F-T1-SEUIL"
+ ],
+ [
+  67,
+  "2026-12-29T02:42:14.869Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-BRUNA-MANGE (FAIT) statut=ACQUIS doublon=F-BRUNA-MANGE"
+ ],
+ [
+  68,
+  "2026-12-29T02:42:14.881Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-CACTEE-T2 (FAIT) statut=ACQUIS doublon=F-CACTEE-T2"
+ ],
+ [
+  69,
+  "2026-12-29T02:42:14.894Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-T2-SEUIL (FAIT) statut=ACQUIS doublon=F-T2-SEUIL"
+ ],
+ [
+  70,
+  "2026-12-29T02:42:14.907Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-COLIM-MANGE (FAIT) statut=ACQUIS doublon=F-COLIM-MANGE"
+ ],
+ [
+  71,
+  "2026-12-29T02:42:14.927Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-ESTURGE-T1 (FAIT) statut=ACQUIS doublon=F-ESTURGE-T1"
+ ],
+ [
+  72,
+  "2026-12-29T02:42:14.940Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=F-DORNOR-MANGE"
+ ],
+ [
+  73,
+  "2026-12-29T02:42:14.958Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=F-VULPEE-T2"
+ ],
+ [
+  74,
+  "2026-12-29T02:42:14.973Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-ELIK-MANGE (FAIT) statut=ACQUIS doublon=F-ELIK-MANGE"
+ ],
+ [
+  75,
+  "2026-12-29T02:42:14.986Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-RONDELLE-T1 (FAIT) statut=ACQUIS doublon=F-RONDELLE-T1"
+ ],
+ [
+  76,
+  "2026-12-29T02:42:14.999Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-ORNE-MANGE (FAIT) statut=ACQUIS doublon=F-ORNE-MANGE"
+ ],
+ [
+  77,
+  "2026-12-29T02:42:15.011Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-PIKO-MANGE (FAIT) statut=ACQUIS doublon=F-PIKO-MANGE"
+ ],
+ [
+  78,
+  "2026-12-29T02:42:15.022Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-TADI-MANGE (FAIT) statut=ACQUIS doublon=F-TADI-MANGE"
+ ],
+ [
+  79,
+  "2026-12-29T02:42:15.035Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-NOVA-MANGE (FAIT) statut=ACQUIS doublon=F-NOVA-MANGE"
+ ],
+ [
+  80,
+  "2026-12-29T02:42:15.049Z",
+  "P9",
+  "AJOUT_CONNAISSANCE",
+  "P9-DUP11-F-LOTO-MANGE (FAIT) statut=ACQUIS doublon=F-LOTO-MANGE"
+ ],
+ [
+  81,
+  "2026-12-29T02:42:15.103Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle11"
+ ],
+ [
+  82,
+  "2026-12-29T02:42:15.113Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  83,
+  "2026-12-29T02:42:15.201Z",
+  "P9",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  84,
+  "2026-12-29T02:42:15.368Z",
+  "P9",
+  "SAUVEGARDE",
+  "P9 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/p9_cycle12"
+ ],
+ [
+  85,
+  "2026-12-29T02:42:15.385Z",
+  "P9",
+  "FERMETURE_MEMOIRE",
+  "etiquette=P9"
+ ],
+ [
+  86,
+  "2026-12-29T02:58:51.279Z",
+  "AUDIT",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=AUDIT db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  87,
+  "2026-12-29T02:59:24.804Z",
+  "AUDIT",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=AUDIT db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ],
+ [
+  88,
+  "2026-12-29T02:59:36.154Z",
+  "AUDIT",
+  "OUVERTURE_MEMOIRE",
+  "mode=complet etiquette=AUDIT db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/memoire_persistante_p9/mec_memoire_v60_P9.db"
+ ]
+]

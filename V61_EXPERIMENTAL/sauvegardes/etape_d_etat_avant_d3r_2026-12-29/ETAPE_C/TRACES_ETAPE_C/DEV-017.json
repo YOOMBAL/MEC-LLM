@@ -1,0 +1,177 @@
+{
+ "phrase": "Si Demba plante trois arbres, la cour sera ombragée.",
+ "attendu": {
+  "conditions": [
+   {
+    "type": "condition",
+    "antecedent_contient": "plante",
+    "consequence_contient": "ombragée",
+    "causalite_explicite": false
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-017",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Si Demba plante trois arbres, la cour sera ombragée.",
+   "reprise_textuelle": "Si Demba plante trois arbres, la cour sera ombragée.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "si demba",
+    "forme_originale": "Si Demba",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Si Demba"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "arbres",
+    "forme_originale": "trois arbres",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "trois arbres"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "cour",
+    "forme_originale": "la cour",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "la cour"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   },
+   {
+    "nom": "ombragee",
+    "forme_originale": "ombragée",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "ombragée"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E4"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "planter",
+    "forme_textuelle": "plante",
+    "temps": "present",
+    "etat": "hypothetique",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "etre",
+    "forme_textuelle": "sera",
+    "temps": "futur",
+    "etat": "futur",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E3",
+    "patient": "E4",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [
+   {
+    "type": "condition",
+    "antecedent": "Si Demba plante trois arbres",
+    "consequence": "la cour sera ombragée.",
+    "modalite": "necessaire",
+    "portee": "propositionnelle",
+    "informations_manquantes": [],
+    "causalite_explicite": false,
+    "statut": "EXPLICITE",
+    "identifiant": "C1"
+   }
+  ],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 3,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "plante",
+      "consequence_contient": "ombragée",
+      "causalite_explicite": false
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

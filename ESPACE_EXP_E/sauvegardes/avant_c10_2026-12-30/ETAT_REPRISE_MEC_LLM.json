@@ -1,0 +1,110 @@
+{
+ "protocole": "MASTER-AUTONOMOUS-1.0",
+ "horodatage": "2026-12-30T23:30:00+00:00Z",
+ "version_reference": "V61 (gels : M13 085ba302…, M14 e6b2c0c0…, banc ebd8c2f0…, comparateur 86be7349…, schéma 6d93c156…)",
+ "version_experimentale": "ESPACE_EXP_E (e1 30/30 ; e2 58/58 ; e3 39/39 ; e4 25/25 ; e5 36/36 + intégration 12/12 ; e6 cœur 12/12 — suite 212/212 ; 8 scénarios C08 rejouables ; registre des décisions peuplé)",
+ "dernier_cycle": "C09 (début — e6 cœur)",
+ "cycles_termines": [
+  "C01_etat_des_lieux",
+  "C02_cohérence_v1_0_3",
+  "C03_espace_e_e1_memoire",
+  "C04_persistance_pilotage",
+  "C05_espace_e_e2_relations_typees",
+  "C06_espace_e_e3_questions_hypotheses",
+  "C07_espace_e_e4_autoevaluation",
+  "C08_espace_e_e5_boucle_experimentale",
+  "C09_debut_e6_registre_decisions"
+ ],
+ "tache_suivante": {
+  "cycle": "C10",
+  "objectif": "ESPACE_EXP_E — compléter e6 (intégration au flux de reprise : vérification automatique des empreintes ETAT_REPRISE + registre des décisions au démarrage de session ; enregistrement systématique des décisions de cycle) puis évaluer e7 (mémoire longue inter-cycles)",
+  "prealables": "aucun — autorisé dans l'espace E ; suite complète 212/212"
+ },
+ "taches_en_cours": [],
+ "blocages": {
+  "decisions_decideur_en_attente": [
+   "approbation (ou correction/rejet) de la candidate lexique v1.0.3 — réserves levées par C02, PRÊTE POUR DÉCISION",
+   "ouverture de la phase 1 D3-R (NE PAS auto-ouvrir)",
+   "option : ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4",
+   "option : désignation d'un contrôleur indépendant (sinon qualification NON INDEPENDANTE)"
+  ]
+ },
+ "fichiers_proteges": [
+  "V61_EXPERIMENTAL/modules/ (M11,M12,M13,M14)",
+  "V61_EXPERIMENTAL/tests/",
+  "V61_EXPERIMENTAL/ETAPE_D/banc_evaluation/",
+  "V61_EXPERIMENTAL/ETAPE_D/banc_developpement_d0.json",
+  "V61_EXPERIMENTAL/ETAPE_D/D3_R/BDEV_PHRASES_ATTENDUS.json",
+  "V61_EXPERIMENTAL/ETAPE_D/D3_R/BVAL_PHRASES_ATTENDUS.json",
+  "V61_EXPERIMENTAL/ETAPE_D/comparateur_d3.py",
+  "V61_EXPERIMENTAL/SCHEMA_DONNEES_SEMANTIQUES_V61.json",
+  "V61_EXPERIMENTAL/ETAPE_D/JOURNAL_REGLES_M13M14M15.md",
+  "lexique v1.0.0 / v1.0.1 / v1.0.2 (historiques)"
+ ],
+ "espaces_developpement": {
+  "V61_EXPERIMENTAL/ETAPE_D/D3_R/consolidation_v1_0_3": "preuves d'approbation v1.0.3 (lecture seule)",
+  "V61_EXPERIMENTAL/outils": "outils de vérification ré-exécutables",
+  "ESPACE_EXP_E": "évolutions indépendantes (e1–e5 effectués ; e6 commencé ; C10 suivant)"
+ },
+ "dernieres_validations": {
+  "tests_moteur_integrite": "équivalences 20/20, M13 65/65, M14 39/39 (C01)",
+  "lexique_v1_0_3": "outil indépendant 24/24 PASS (C02)",
+  "espace_e1": "tests unitaires 30/30 OK (C03)",
+  "espace_e2": "tests unitaires 58/58 OK + non-régression e1 30/30 (C05)",
+  "espace_e3": "tests unitaires 39/39 OK + non-régression 127/127 (C06)",
+  "espace_e4": "tests unitaires 25/25 OK ; mesure réelle des 4 suites : 152 tests 0 échec ; non-régression 152/152 (C07)",
+  "espace_e5": "boucle expérimentale intégrée : 36/36 + intégration 12/12 ; 8 scénarios exécutés réellement (3 conclusions provisoires, 5 refus argumentés), rejouage 8/8 ; hypothèse privilégiée invalidée correctement",
+  "espace_e6": "registre des décisions : 12/12 ; 5 décisions peuplées, intégrité OK"
+ },
+ "autorisations_disponibles": [
+  "contrôles documentaires",
+  "corrections dans un espace versionné",
+  "préparation des preuves d'approbation",
+  "développement dans ESPACE_EXP_E (hors moteurs/bancs)",
+  "tests unitaires nouveaux"
+ ],
+ "interdits": [
+  "approuver v1.0.3 moi-même",
+  "modifier M11–M14",
+  "modifier les bancs",
+  "ouvrir la phase 1 D3-R",
+  "modifier le moteur grammatical",
+  "présenter la candidate comme approuvée"
+ ],
+ "evidences": {
+  "coherence_report": "49e3be6a54dd074e8e3e26d1070ac555e3bd04e95da49c1d072006a75aad9ecc",
+  "preuves_coherence": "77fa5281983cb9863e16017d2ad8d4a208312f3548c6fcc3ed581c2ebaaa09cc",
+  "outil_verif_lexique": "965274945d2a5047a0ac62856bdf8d17bf6c5db496f84bffda4933fc6285951c",
+  "memoire_e1": "ed95deae87b15e7bb9a8336bb6a96256f6cf038f780959390abdce4c59cd6ee4",
+  "tests_e1": "1df979a8fe4c2a6c6ff2a0f3eafdf3b6ea51af956bb3ee29cddd3507d3883473",
+  "readme_e": "77fa9b206c41afcca529e244791306fa35cc69b883722b7bfdae57c3e0ba73ec",
+  "lexique_v1_0_3": "e572e18a90647c84556347c75c7b5d09569690c4d4e2ce8a3d2077197a1d78d3",
+  "relations_e2": "886cc786b75bbc9ba39c58312af3244d77a0b8407b74bbb5a691d631163224ac",
+  "tests_e2": "797262ee7d6981005255391127ccd140da55638b0cc096f37e818b2d96f33397",
+  "sauvegarde_avant_e2": "b6773bde5b41141f6c7c969d1945b08c36357a5888afe293471116c34286c106",
+  "questions_e3": "ff219774c848c86e1a4ca2e5c11976c600add7e6547779a519c484d29b7a122b",
+  "tests_e3": "9d91044bfd7f3c5e52afc4265ed631411986b7b782f6331cd39306b094ea1a48",
+  "sauvegarde_avant_e3": "e0e73779a08ec4af4df35cf6616e8abf089bd3eca2cb107f0e137e6067f4b9b5",
+  "autoevaluation_e4": "d4df70f9cae3bce2d5e1aee5166541893c6d92591d036be2f0ac82d8b47f26e2",
+  "tests_e4": "6461e7a823db75b90c19d1bc5e0572055ed4894670b4073a26334e760647d263",
+  "etat_autoevaluation": "b7b25a630780a5685938f51c75f541fbe937d2d822ab7224895299acb4355a44",
+  "sauvegarde_avant_e4": "05c7dc071e5236b91cd1cdea1cb6155b3ed1e1df4b2d0f9514382fa85468a101",
+  "boucle_e5": "50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414",
+  "tests_e5": "1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62",
+  "tests_integration_e1_e5": "5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b",
+  "pilote_c08": "af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a",
+  "jeu_dev": "1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16",
+  "jeu_val": "bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02",
+  "resultats_c08": "6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0",
+  "decisions_e6": "b904eecdae184a407ea06140aa68a92dd8d84397b48e6f3129798b80ebec4b18",
+  "tests_e6": "d032e71385779280246a45076fdafe5a099f2529099990d44eccbd435fc10c49",
+  "registre_decisions": "55297a5d694bcba130e8f100bc8c515ab77ddfa610633fd32f0c8da99819ea6e",
+  "registre_decisions_memoire": "bf7290716b339d8b4dd123544e814e34560fc838d83ca14b6b230e48fa328bf2",
+  "sauvegarde_avant_e5": "1a57d5415cdf14d9e98706d5afca29ce7344512248b2410d02af7616e32fcc21",
+  "sauvegarde_avant_e6": "338543fbe603b331639b90c263fb9dd575cdd9f34978b5aab8294a0282103d62"
+ },
+ "protection_finale": {
+  "fichiers_proteges_verifies": "16/16 inchangés (sauvegarde cloture_lexique_2026-12-29)"
+ },
+ "condition_reprise": "Lire ce fichier + le journal, vérifier les empreintes evidences, exécuter la tache_suivante si les points d'arrêt restent respectés."
+}

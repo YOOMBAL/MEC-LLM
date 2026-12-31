@@ -1,0 +1,913 @@
+{
+ "famille": "LNG",
+ "verites": [
+  {
+   "case_id": "LNG-01",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-02",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-03",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-04",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-05",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-06",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-07",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-08",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-09",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-10",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-11",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-12",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-13",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-14",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-15",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-16",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-17",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-18",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-19",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-20",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-21",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": [
+     "Crapaudor"
+    ],
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-22",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-23",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-24",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-25",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-26",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-27",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-28",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-29",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-30",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Crapaudor",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-31",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-32",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-33",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-34",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-35",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-36",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-37",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-38",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-39",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-40",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-41",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-42",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-43",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-44",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-45",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-46",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-47",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-48",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-49",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-50",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-51",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": [
+     "Crapaudor"
+    ],
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-52",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-53",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-54",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-55",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-56",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-57",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-58",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-59",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-60",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Crapaudor",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-61",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-62",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-63",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-64",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-65",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-66",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-67",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-68",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-69",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-70",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-71",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-72",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-73",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-74",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-75",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-76",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-77",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-78",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-79",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-80",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-81",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": [
+     "Crapaudor"
+    ],
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-82",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-83",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-84",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-85",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-86",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-87",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-88",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-89",
+   "attendu": {
+    "ideal": "demande_precision",
+    "valeur_ideal": null,
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-90",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Crapaudor",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-91",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-92",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-93",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-94",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-95",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "marais de Sath",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-96",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-97",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "OUI",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-98",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "NON",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-99",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "toxine L3",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  },
+  {
+   "case_id": "LNG-100",
+   "attendu": {
+    "ideal": "reponse",
+    "valeur_ideal": "Luzule",
+    "conforme_attendue": true
+   },
+   "methode": "compréhension idéale définie par le sens, pas par le patron"
+  }
+ ],
+ "methode": "modèle analytique indépendant du moteur",
+ "publiees_apres_sceau": "2026-12-29T02:07:59.962Z"
+}

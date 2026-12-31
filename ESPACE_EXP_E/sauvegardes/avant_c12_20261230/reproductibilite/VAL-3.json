@@ -1,0 +1,579 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 4,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "sonde_haut",
+     "mesure": "temperature_haute"
+    },
+    "source": "double relevé",
+    "confiance": 0.6,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"temperature_haute\", \"objet\": \"sonde_haut\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "sonde_haut",
+       "mesure": "temperature_haute"
+      },
+      "statut": "hypothese",
+      "confiance": 0.6,
+      "source": "double relevé",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "fait",
+    "contenu": {
+     "objet": "sonde_bas",
+     "mesure": "temperature_basse"
+    },
+    "source": "double relevé",
+    "confiance": 0.6,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"temperature_basse\", \"objet\": \"sonde_bas\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "sonde_bas",
+       "mesure": "temperature_basse"
+      },
+      "statut": "hypothese",
+      "confiance": 0.6,
+      "source": "double relevé",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "experience",
+    "contenu": {
+     "objet": "plafond",
+     "mesure": "aucune_zone_chaude"
+    },
+    "source": "image infrarouge",
+    "confiance": 0.75,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"aucune_zone_chaude\", \"objet\": \"plafond\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "plafond",
+       "mesure": "aucune_zone_chaude"
+      },
+      "statut": "hypothese",
+      "confiance": 0.75,
+      "source": "image infrarouge",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "refus",
+     "raisons": [
+      "observations contradictoires non résolues (R-0001)"
+     ]
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"issue\": \"refus\", \"raisons\": [\"observations contradictoires non résolues (R-0001)\"]}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "refus",
+       "raisons": [
+        "observations contradictoires non résolues (R-0001)"
+       ]
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "a84972272435374fc57e86cd7257abbd8198e004a557f3b3c861489b5754504a"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 1,
+  "compteur": 2,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {
+   "R-0001": {
+    "id": "R-0001",
+    "type": "NEGATION_ASSOCIATION",
+    "source_id": "E-0001",
+    "cible_id": "E-0002",
+    "preuves": [
+     {
+      "description": "lectures incompatibles dans les memes conditions",
+      "source": "double relevé",
+      "confiance": 0.85,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "NEGATION_ASSOCIATION",
+      "source_id": "E-0001",
+      "cible_id": "E-0002",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "a4c8c336cff9b41454aabf096bcd1faa889655aef5d76a76cf860cc3e910dc16"
+     }
+    ],
+    "_cle": [
+     "NEGATION_ASSOCIATION",
+     "SYM",
+     "E-0001",
+     "E-0002"
+    ],
+    "confiance": 0.85,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "da9cc899f2d445f381afb9b469fe900965ecb1e5ab6e27b948ee7cb1040bb470"
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "6af4eccabf230c5f6f395044ec90d61fda5aa19a9f16351cc866a0f1bcd61dbd"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 3,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"mesure\": \"temperature_haute\", \"objet\": \"sonde_haut\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.4,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0002": {
+    "id": "Q-0002",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"mesure\": \"temperature_basse\", \"objet\": \"sonde_bas\"} » ?",
+    "ancrages": [
+     "E-0002"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.4,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "une surchauffe locale existe pres du plafond",
+      "preuves_pour": [
+       {
+        "description": "lecture haute de la sonde du plafond",
+        "source": "double relevé",
+        "confiance": 0.5,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « une image thermique confirme la zone chaude » — résultat « absente »",
+        "source": "image infrarouge",
+        "confiance": 0.75,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0001 : prédiction « une image thermique confirme la zone chaude » — résultat « absente »",
+        "source": "résultat d'expérience XP-0001",
+        "confiance": 0.75,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "une image thermique confirme la zone chaude"
+      ],
+      "statut": "refutee"
+     },
+     {
+      "id": "H2",
+      "enonce": "une sonde est defectueuse",
+      "preuves_pour": [
+       {
+        "description": "ecart inhabituel dans les lectures des deux sondes",
+        "source": "double relevé",
+        "confiance": 0.4,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "la sonde de remplacement lit une valeur normale"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "ouvert",
+    "conclusion": null,
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "23f9f3c78c77fdfb90a1ce332a5d94a2cba0e4641333e22ade639b42305d13c9"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « une image thermique confirme la zone chaude » — résultat « absente »",
+       "source": "image infrarouge",
+       "confiance": 0.75
+      },
+      "hash": "dad7ed7ca0d4062f399448778bc4723a42d988822f2b859d26e2c788ff481f84"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "elimination",
+      "hypothese": "H1",
+      "preuve": {
+       "description": "XP-0001 : prédiction « une image thermique confirme la zone chaude » — résultat « absente »",
+       "source": "résultat d'expérience XP-0001",
+       "confiance": 0.75
+      },
+      "motif": "XP-0001 : prédiction discriminante « une image thermique confirme la zone chaude » absente (confiance 0.75 ≥ seuil 0.70)",
+      "hash": "bd56fbfacf83c19df3c10d74860ab116ff2354235cbd8ff383d3d010c1c7bf7c"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "6b1d71322cc2793be8fe0e62886c0b353ef1a5ae0f6e76936d9d0892c2213b57"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 2
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "VAL-3",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "une surchauffe locale existe pres du plafond",
+      "predictions": [
+       "une image thermique confirme la zone chaude"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "une sonde est defectueuse",
+      "predictions": [
+       "la sonde de remplacement lit une valeur normale"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "une image thermique confirme la zone chaude"
+     ],
+     "H2": [
+      "la sonde de remplacement lit une valeur normale"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "une image thermique confirme la zone chaude",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "absente",
+       "confiance": 0.75,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0003",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [
+     {
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "relation": "R-0001"
+     }
+    ],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "refus",
+      "raisons": [
+       "observations contradictoires non résolues (R-0001)"
+      ],
+      "eliminations": [
+       {
+        "hypothese": "H1",
+        "experience": "XP-0001",
+        "confiance": 0.75,
+        "motif": "XP-0001 : prédiction discriminante « une image thermique confirme la zone chaude » absente (confiance 0.75 ≥ seuil 0.70)"
+       }
+      ],
+      "conclusion": null,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "refus",
+    "conclusion": null,
+    "dossier_empreinte_decision": "5616241865bd8727f918f9c7149cd0af26ffb9b45ab32abbc797620bc09581b8",
+    "memoire": {
+     "entree_decision": "E-0004",
+     "e4_prevision": "PR-0009",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 2,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f31586d0e7a7ffdbdcabeb052c559b95a8b3d68190b013d7fb1425d2be7b2e0e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "une image thermique confirme la zone chaude",
+      "discriminante": true,
+      "hash": "293f753793b058b29259fa991816158330be800e56caa4ab062be90835ddd87b"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "conflit_declare",
+      "relation": "R-0001",
+      "hash": "9b42be66e4825f517b7bb4b1220646b4087437918b6e6fb005c380acfadcbebb"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0003",
+      "orientation": "contre",
+      "hash": "2667aa0c171d390099c5bb6ae902a2e6f13cb57732e17e66017f145055e100a5"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "refus",
+      "eliminations": [
+       "H1"
+      ],
+      "raisons": [
+       "observations contradictoires non résolues (R-0001)"
+      ],
+      "hash": "db8fd4c730cecf8ac24ecb3de0e6ebd8178e1b375c3113d07efe6c183dcb752b"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0004",
+      "verdict": "refus",
+      "hash": "5f4a66d732c5f4965d7ac4bd62115fb8d7f41c7ae7dabc97ba50e22ab464df38"
+     }
+    ],
+    "incertitudes": {
+     "seuil_refutation": 0.7,
+     "conflits_non_resolus": [
+      "R-0001"
+     ]
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "4d3d4f8261b2f633a0a776b99c85a9a1c4da8821f796f5a815aa3378cf75fb41"
+ },
+ "empreinte_globale": "8889922527e56672b2a19411f5aec00ba592e6582b248c8692fec202602e300e"
+}

@@ -1,0 +1,145 @@
+{
+ "resultats": [
+  {
+   "test": "T1_simple",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "candidats": [
+     {
+      "type_fragment": "FAIT",
+      "contenu": "arroser(serre_A)"
+     }
+    ]
+   }
+  },
+  {
+   "test": "T2_multipropositions",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "fragments": [
+     "recolter(tomate)",
+     "ouvrir(serre_B)"
+    ]
+   }
+  },
+  {
+   "test": "T3_negations",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "negations": [
+     "arroser(serre_C)",
+     "semer(graine)"
+    ]
+   }
+  },
+  {
+   "test": "T4_conditionnel",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "regle": [
+     "si seche(serre_B) alors arroser(serre_B)"
+    ]
+   }
+  },
+  {
+   "test": "T5_contradiction",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "contradictions": [
+     {
+      "cle": "arroser(serre_A)",
+      "affirmations": [
+       "C-0001"
+      ],
+      "negations": [
+       "C-0002"
+      ],
+      "documents": [
+       "doc_05"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "test": "T6_inconnues",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "inconnues": [
+     "vournel",
+     "bazouiller"
+    ]
+   }
+  },
+  {
+   "test": "T7_meme_sujet_dates_differentes",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "identite": [
+     "arroser(serre_A)"
+    ],
+    "dates": [
+     "2026-12-20",
+     "2026-12-27"
+    ]
+   }
+  },
+  {
+   "test": "T8_chronologie",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "sources": [
+     "Fiche suivi A — semaine 51 (2026-12-20) « La serre A a été arrosée ce matin. »",
+     "Fiche suivi A — semaine 52 (2026-12-27) « La serre A a été arrosée hier. »"
+    ]
+   }
+  },
+  {
+   "test": "T9_synonymes",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "identites": [
+     "arroser(serre_A)"
+    ]
+   }
+  },
+  {
+   "test": "T10_non_verifiable",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "inconnues": [
+     "lune",
+     "mieux",
+     "pleine",
+     "vournelage",
+     "serre_a"
+    ],
+    "e1_doc10": [
+     "FAIT: pousser(serre_A)"
+    ]
+   }
+  },
+  {
+   "test": "INVARIANT_global_rien_ne_devient_valide",
+   "ok": true,
+   "echecs": [],
+   "contexte": {
+    "statuts": [
+     "hypothese"
+    ]
+   }
+  }
+ ],
+ "echecs": [],
+ "score": "11/11 PASS"
+}

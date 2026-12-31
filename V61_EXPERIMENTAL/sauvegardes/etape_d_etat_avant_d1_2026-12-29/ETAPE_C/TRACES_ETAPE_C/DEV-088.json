@@ -1,0 +1,102 @@
+{
+ "phrase": "Awa ne parle plus à Bineta.",
+ "attendu": {
+  "negations": [
+   {
+    "verbe": "parler",
+    "polarite": "niee"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-088",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa ne parle plus à Bineta.",
+   "reprise_textuelle": "Awa ne parle plus à Bineta.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "bineta",
+    "forme_originale": "Bineta",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Bineta"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "parler",
+    "forme_textuelle": "parle",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Awa ne parle plus à Bineta.",
+    "agent": "E1",
+    "patient": null,
+    "destinataire": "E2",
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "parler",
+      "polarite": "niee"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

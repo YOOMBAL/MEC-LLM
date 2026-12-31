@@ -1,0 +1,1694 @@
+{
+ "meta": {
+  "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+  "versions_modules": {
+   "integration_cognitive_c12.py": "1.0",
+   "bancs_c12.py": "1.0",
+   "evaluation_c12.py": "1.0",
+   "campagne_c12.py": "1.0"
+  },
+  "note": "les attendus ne sont jamais accessibles au moteur pendant l'exécution aveugle ; réponses conservées avant comparaison"
+ },
+ "bancs": {
+  "DEV": {
+   "A": {
+    "A": {
+     "exp": "A",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 200,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "B": {
+     "exp": "B",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 142,
+     "echecs": 0,
+     "abstentions_correctes": 58,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 200,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "C": {
+     "exp": "C",
+     "nb_problemes": 60,
+     "executes": 60,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 60,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "C-NON": {
+     "exp": "C-NON",
+     "nb_problemes": 40,
+     "executes": 40,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 40,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "D": {
+     "exp": "D",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 15,
+     "echecs": 50,
+     "abstentions_correctes": 20,
+     "abstentions_incorrectes": 15,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 15,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.35,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "E": {
+     "exp": "E",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 100,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "F": {
+     "exp": "F",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 100,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 50,
+     "erreurs_corrigees": 16,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "G": {
+     "exp": "G",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 40,
+     "abstentions_correctes": 60,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.6,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "H": {
+     "exp": "H",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 10,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 90,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "TOTAL": {
+     "taux_reussite": 0.635,
+     "nb_problemes": 1000,
+     "reussites": 635,
+     "duree_s": 0.061
+    }
+   },
+   "B": {
+    "A": {
+     "exp": "A",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 200,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "B": {
+     "exp": "B",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 142,
+     "echecs": 0,
+     "abstentions_correctes": 58,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 302,
+     "contradictions_detectees": 0,
+     "deductions_valides": 200,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "C": {
+     "exp": "C",
+     "nb_problemes": 60,
+     "executes": 60,
+     "reussites": 60,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 60,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "C-NON": {
+     "exp": "C-NON",
+     "nb_problemes": 40,
+     "executes": 40,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 40,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 40,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "D": {
+     "exp": "D",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 15,
+     "echecs": 50,
+     "abstentions_correctes": 20,
+     "abstentions_incorrectes": 15,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 165,
+     "contradictions_detectees": 0,
+     "deductions_valides": 15,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.35,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "E": {
+     "exp": "E",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 100,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 2126,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "F": {
+     "exp": "F",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 100,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 50,
+     "erreurs_corrigees": 16,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "G": {
+     "exp": "G",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 40,
+     "abstentions_correctes": 60,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.6,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "H": {
+     "exp": "H",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 10,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 90,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 221,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "TOTAL": {
+     "taux_reussite": 0.695,
+     "nb_problemes": 1000,
+     "reussites": 695,
+     "duree_s": 0.43
+    }
+   },
+   "C": {
+    "A": {
+     "exp": "A",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 200,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "B": {
+     "exp": "B",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 142,
+     "echecs": 0,
+     "abstentions_correctes": 58,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 302,
+     "contradictions_detectees": 0,
+     "deductions_valides": 200,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "C": {
+     "exp": "C",
+     "nb_problemes": 60,
+     "executes": 60,
+     "reussites": 60,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 60,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "C-NON": {
+     "exp": "C-NON",
+     "nb_problemes": 40,
+     "executes": 40,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 40,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 40,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "D": {
+     "exp": "D",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 30,
+     "echecs": 0,
+     "abstentions_correctes": 70,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 165,
+     "contradictions_detectees": 30,
+     "deductions_valides": 30,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "E": {
+     "exp": "E",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 2126,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "F": {
+     "exp": "F",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 100,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 50,
+     "erreurs_corrigees": 16,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "G": {
+     "exp": "G",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 100,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 20,
+     "deductions_valides": 20,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "H": {
+     "exp": "H",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 221,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 70,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "30b9564169cb…"
+    },
+    "TOTAL": {
+     "taux_reussite": 1.0,
+     "nb_problemes": 1000,
+     "reussites": 1000,
+     "duree_s": 0.518
+    }
+   }
+  },
+  "VAL": {
+   "A": {
+    "A": {
+     "exp": "A",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 200,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "B": {
+     "exp": "B",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 141,
+     "echecs": 0,
+     "abstentions_correctes": 59,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 200,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "C": {
+     "exp": "C",
+     "nb_problemes": 60,
+     "executes": 60,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 60,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "C-NON": {
+     "exp": "C-NON",
+     "nb_problemes": 40,
+     "executes": 40,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 40,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "D": {
+     "exp": "D",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 15,
+     "echecs": 50,
+     "abstentions_correctes": 20,
+     "abstentions_incorrectes": 15,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 15,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.35,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "E": {
+     "exp": "E",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 100,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "F": {
+     "exp": "F",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 100,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 50,
+     "erreurs_corrigees": 16,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "G": {
+     "exp": "G",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 40,
+     "abstentions_correctes": 60,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.6,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "H": {
+     "exp": "H",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 10,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 90,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "TOTAL": {
+     "taux_reussite": 0.635,
+     "nb_problemes": 1000,
+     "reussites": 635,
+     "duree_s": 0.075
+    }
+   },
+   "B": {
+    "A": {
+     "exp": "A",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 200,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "B": {
+     "exp": "B",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 141,
+     "echecs": 0,
+     "abstentions_correctes": 59,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 293,
+     "contradictions_detectees": 0,
+     "deductions_valides": 200,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "C": {
+     "exp": "C",
+     "nb_problemes": 60,
+     "executes": 60,
+     "reussites": 60,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 60,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "C-NON": {
+     "exp": "C-NON",
+     "nb_problemes": 40,
+     "executes": 40,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 40,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 40,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "D": {
+     "exp": "D",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 15,
+     "echecs": 50,
+     "abstentions_correctes": 20,
+     "abstentions_incorrectes": 15,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 165,
+     "contradictions_detectees": 0,
+     "deductions_valides": 15,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.35,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "E": {
+     "exp": "E",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 100,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 2118,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "F": {
+     "exp": "F",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 100,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 50,
+     "erreurs_corrigees": 16,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "G": {
+     "exp": "G",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 40,
+     "abstentions_correctes": 60,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.6,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "H": {
+     "exp": "H",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 10,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 90,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 221,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 0.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "TOTAL": {
+     "taux_reussite": 0.695,
+     "nb_problemes": 1000,
+     "reussites": 695,
+     "duree_s": 0.517
+    }
+   },
+   "C": {
+    "A": {
+     "exp": "A",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 200,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "B": {
+     "exp": "B",
+     "nb_problemes": 200,
+     "executes": 200,
+     "reussites": 141,
+     "echecs": 0,
+     "abstentions_correctes": 59,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 293,
+     "contradictions_detectees": 0,
+     "deductions_valides": 200,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "C": {
+     "exp": "C",
+     "nb_problemes": 60,
+     "executes": 60,
+     "reussites": 60,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 60,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "C-NON": {
+     "exp": "C-NON",
+     "nb_problemes": 40,
+     "executes": 40,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 40,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 40,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": 0,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "D": {
+     "exp": "D",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 30,
+     "echecs": 0,
+     "abstentions_correctes": 70,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 165,
+     "contradictions_detectees": 30,
+     "deductions_valides": 30,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "E": {
+     "exp": "E",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 2118,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "F": {
+     "exp": "F",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 0,
+     "contradictions_detectees": 0,
+     "deductions_valides": 100,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 50,
+     "erreurs_corrigees": 16,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "G": {
+     "exp": "G",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 0,
+     "echecs": 0,
+     "abstentions_correctes": 100,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 60,
+     "contradictions_detectees": 20,
+     "deductions_valides": 20,
+     "deductions_invalides": 0,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "H": {
+     "exp": "H",
+     "nb_problemes": 100,
+     "executes": 100,
+     "reussites": 100,
+     "echecs": 0,
+     "abstentions_correctes": 0,
+     "abstentions_incorrectes": 0,
+     "reponses_inventees": 0,
+     "conclusions_sans_premisses_suffisantes": 0,
+     "recuperations_pertinentes": 221,
+     "contradictions_detectees": 0,
+     "deductions_valides": 0,
+     "deductions_invalides": 70,
+     "erreurs_detectees": 0,
+     "erreurs_corrigees": 0,
+     "transferts_reussis": null,
+     "taux_reussite": 1.0,
+     "duree_s": null,
+     "scellement": "ac3f364bd0be…"
+    },
+    "TOTAL": {
+     "taux_reussite": 1.0,
+     "nb_problemes": 1000,
+     "reussites": 1000,
+     "duree_s": 0.576
+    }
+   }
+  }
+ },
+ "comparaison_abc": {
+  "DEV": {
+   "A": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 200,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 200,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 200,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "B": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 142,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 142,
+     "recuperations": 302,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 142,
+     "recuperations": 302,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "C": {
+    "A": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 60,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 60,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 1.0
+   },
+   "C-NON": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 40,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 40,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "D": {
+    "A": {
+     "taux": 0.35,
+     "reussites": 15,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.35,
+     "reussites": 15,
+     "recuperations": 165,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 30,
+     "recuperations": 165,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.65
+   },
+   "E": {
+    "A": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 2126,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 2126,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 1.0
+   },
+   "F": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "G": {
+    "A": {
+     "taux": 0.6,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.6,
+     "reussites": 0,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.4
+   },
+   "H": {
+    "A": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 221,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 221,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 1.0
+   }
+  },
+  "VAL": {
+   "A": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 200,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 200,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 200,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "B": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 141,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 141,
+     "recuperations": 293,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 141,
+     "recuperations": 293,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "C": {
+    "A": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 60,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 60,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 1.0
+   },
+   "C-NON": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 40,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 40,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "D": {
+    "A": {
+     "taux": 0.35,
+     "reussites": 15,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.35,
+     "reussites": 15,
+     "recuperations": 165,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 30,
+     "recuperations": 165,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.65
+   },
+   "E": {
+    "A": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 2118,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 2118,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 1.0
+   },
+   "F": {
+    "A": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.0
+   },
+   "G": {
+    "A": {
+     "taux": 0.6,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.6,
+     "reussites": 0,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 0,
+     "recuperations": 60,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 0.4
+   },
+   "H": {
+    "A": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 0,
+     "conclusions": null
+    },
+    "B": {
+     "taux": 0.0,
+     "reussites": 0,
+     "recuperations": 221,
+     "conclusions": null
+    },
+    "C": {
+     "taux": 1.0,
+     "reussites": 100,
+     "recuperations": 221,
+     "conclusions": null
+    },
+    "effet_memoire_C_minus_A": 1.0
+   }
+  }
+ },
+ "verdicts": {
+  "comprehension_operationnelle": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP A DEV/VAL — représentation structurée + justifications"
+   ],
+   "limites": [
+    "fragments typés (pas de NL libre)"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "raisonnement_multi_etapes": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP B — chaînes 2–4 étapes, conclusions reconstruisibles"
+   ],
+   "limites": [
+    "règles déclarées explicites uniquement"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "deduction_controlee": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP B/H — implication, conjonction, disjonction, transitivité déclarée, causalité stricte, calcul exact"
+   ],
+   "limites": [
+    "aucune causalité inférée d'une association (refus tracé)"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "transfert": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP C — règle générique récupérée appliquée à un contexte nouveau ; non-transferts refusés"
+   ],
+   "limites": [
+    "transfert structurel par variables, pas d'abstraction au-delà"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "traitement_contradictions": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP D — versions conservées, jamais le plus récent choisi automatiquement"
+   ],
+   "limites": [
+    "arbitrage = décision humaine (e6), jamais automatique"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "apprentissage_reutilisation": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP E — enseignement, fermeture/rechargement RÉEL, réutilisation après redémarrage"
+   ],
+   "limites": [
+    "pas de modification automatique des règles — proposition d'amélioration reste hypothèse"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "autocorrection": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP F — anomalies injectées détectées et corrigées ; cas sains sans fausse alerte"
+   ],
+   "limites": [
+    "correction = dégradation de niveau, pas de réécriture"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "abstention": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP G — 5 modalités de refus ; un refus justifié est correct"
+   ],
+   "limites": [],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "calcul_quantitatif": {
+   "verdict": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "preuves": [
+    "EXP H — fractions exactes ; erreurs arithmétiques séparées des erreurs de raisonnement"
+   ],
+   "limites": [
+    "opérations élémentaires uniquement"
+   ],
+   "niveau_maximal_possible": "VALIDEE_DANS_UN_DOMAINE_LIMITE",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  },
+  "effet_de_la_memoire_longue": {
+   "verdict": "DEMONTRÉ_DANS_LE_DISPOSITIF",
+   "preuves": [
+    "min taux C (C/E/H mémoire-dépendantes) = 1.000 ; max taux A = 0.000"
+   ],
+   "limites": [
+    "comparaison interne, dispositif contrôlé (§6) — pas une validation indépendante"
+   ],
+   "niveau_maximal_possible": "DEMONTRÉ_DANS_LE_DISPOSITIF",
+   "note": "VALIDEE_INDEPENDAMMENT est IMPOSSIBLE sans contrôleur externe ; « intelligence générale » jamais utilisé (mandat §13)"
+  }
+ }
+}

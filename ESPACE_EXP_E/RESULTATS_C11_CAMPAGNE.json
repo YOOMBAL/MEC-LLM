@@ -1,0 +1,254 @@
+{
+ "format": "MEC-LLM-campagne-C11/1.0",
+ "note": "résultats réels ; le jeu VAL n'a jamais servi à adapter le moteur",
+ "campagnes": [
+  {
+   "jeu": "DEV",
+   "seed": 20261231,
+   "volumes": {
+    "connaissances": 1125,
+    "relations": 500,
+    "experiences": 100,
+    "decisions": 100,
+    "recherches_reelles": 369,
+    "sessions_reprise": 5
+   },
+   "statuts": {
+    "hypothese": 538,
+    "validee": 344,
+    "contested": 183,
+    "refutee": 60
+   },
+   "categories": {
+    "decisionnelle": 400,
+    "episodique": 450,
+    "identite": 345,
+    "relationnelle": 500,
+    "semantique": 555,
+    "temporelle": 5,
+    "travail": 0
+   },
+   "recherches": {
+    "termes": 200,
+    "statut": 4,
+    "type": 8,
+    "origine": 12,
+    "periode": 50,
+    "decision": 40,
+    "experience": 30,
+    "sans_resultat_explicite": 25
+   },
+   "contradictions_actives": 30,
+   "versions_concurrentes": 183,
+   "doublons_semantiques": 161,
+   "obsoletes": {
+    "refutees": 60,
+    "remplacees": 20,
+    "non_reverifiees": 896
+   },
+   "index_compact": {
+    "uniques": 1104,
+    "total": 1125
+   },
+   "remplacements": 20,
+   "durees_secondes": {
+    "connaissances": 0.06,
+    "relations": 0.09,
+    "decisions": 0.02,
+    "recherches": 19.42,
+    "sessions": 0.73
+   },
+   "instantanes_sessions": [
+    {
+     "session": 0,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "286c8874972128df886f076deef4add9391ad837658703738057e7e39cc9485c",
+      "relations": "0823990a638bf2f69b7b2f99a57b3df912241bdf3e06c05518932bb0e5f4f94e",
+      "decisions": "674f7e0ede0df8fb3b2af646fba85e3c8664bc107a0fffc8ebac6b7b9882fb07",
+      "memoire_longue": "84c3350f4eb7dedecf03f24e22b96cd4039a76db695c67e1473abfec5cd2c221"
+     }
+    },
+    {
+     "session": 1,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "286c8874972128df886f076deef4add9391ad837658703738057e7e39cc9485c",
+      "relations": "0823990a638bf2f69b7b2f99a57b3df912241bdf3e06c05518932bb0e5f4f94e",
+      "decisions": "674f7e0ede0df8fb3b2af646fba85e3c8664bc107a0fffc8ebac6b7b9882fb07",
+      "memoire_longue": "b7f2b972c2fedbc58a6759e3c539d74d1e16e4444db50c82f30992060e797d4a"
+     }
+    },
+    {
+     "session": 2,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "286c8874972128df886f076deef4add9391ad837658703738057e7e39cc9485c",
+      "relations": "0823990a638bf2f69b7b2f99a57b3df912241bdf3e06c05518932bb0e5f4f94e",
+      "decisions": "674f7e0ede0df8fb3b2af646fba85e3c8664bc107a0fffc8ebac6b7b9882fb07",
+      "memoire_longue": "dd7dc04c58cd14e4407e21b0a8103818ee5e81746dd248f93c18bd8650b17825"
+     }
+    },
+    {
+     "session": 3,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "286c8874972128df886f076deef4add9391ad837658703738057e7e39cc9485c",
+      "relations": "0823990a638bf2f69b7b2f99a57b3df912241bdf3e06c05518932bb0e5f4f94e",
+      "decisions": "674f7e0ede0df8fb3b2af646fba85e3c8664bc107a0fffc8ebac6b7b9882fb07",
+      "memoire_longue": "9ad9aff929ea253af4c063027635f62b380cfe50950d5d1cee7b6ba8dcd7ca3d"
+     }
+    },
+    {
+     "session": 4,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "845cd7a3a6799aa57b89ec7173709d6fed37021c976be42804cfdec0cdd52672",
+      "relations": "63fc5fc60dca97f4b9d42e0fbd3aafa924a5b9220f407e115784966ffdfd7324",
+      "decisions": "6510cf91085d96ca8f451907f20fe4767f8f3b24770d2d483141c3b84bc797d7",
+      "memoire_longue": "b5112598cc19e41027906ae06345309039cfc119242425648decc5eb852325e6"
+     }
+    }
+   ]
+  },
+  {
+   "jeu": "VAL",
+   "seed": 31122026,
+   "volumes": {
+    "connaissances": 1125,
+    "relations": 500,
+    "experiences": 100,
+    "decisions": 100,
+    "recherches_reelles": 369,
+    "sessions_reprise": 5
+   },
+   "statuts": {
+    "hypothese": 563,
+    "validee": 299,
+    "contested": 203,
+    "refutee": 60
+   },
+   "categories": {
+    "decisionnelle": 400,
+    "episodique": 450,
+    "identite": 345,
+    "relationnelle": 500,
+    "semantique": 555,
+    "temporelle": 5,
+    "travail": 0
+   },
+   "recherches": {
+    "termes": 200,
+    "statut": 4,
+    "type": 8,
+    "origine": 12,
+    "periode": 50,
+    "decision": 40,
+    "experience": 30,
+    "sans_resultat_explicite": 25
+   },
+   "contradictions_actives": 30,
+   "versions_concurrentes": 203,
+   "doublons_semantiques": 158,
+   "obsoletes": {
+    "refutees": 60,
+    "remplacees": 20,
+    "non_reverifiees": 892
+   },
+   "index_compact": {
+    "uniques": 1107,
+    "total": 1125
+   },
+   "remplacements": 20,
+   "durees_secondes": {
+    "connaissances": 0.06,
+    "relations": 0.09,
+    "decisions": 0.02,
+    "recherches": 18.44,
+    "sessions": 0.7
+   },
+   "instantanes_sessions": [
+    {
+     "session": 0,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "2c4003c32f0242fc510ee98caf44448ea69630afa1d15aab5136afd0db578803",
+      "relations": "f84db3ce5ce724704bb5b275bc21a7f2b1ae9fdbf40b5c14cfdd6fc9a2efea75",
+      "decisions": "0ff24be2b1758ecf20b8024d129ab0db8ff14b2efb4b4df8222bfb75f59657b6",
+      "memoire_longue": "3d9373a7a0bd120423524482bd5697847c8d370ddd1f2ef06a1beec18a47638f"
+     }
+    },
+    {
+     "session": 1,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "652bcaf5e600ddf9a5844907a2fa88082553314d178dad8e9944677ec4e40907",
+      "relations": "f84db3ce5ce724704bb5b275bc21a7f2b1ae9fdbf40b5c14cfdd6fc9a2efea75",
+      "decisions": "0ff24be2b1758ecf20b8024d129ab0db8ff14b2efb4b4df8222bfb75f59657b6",
+      "memoire_longue": "36bb800be9582b311b30108361773a56c1b07664d0b2dd1697af43db0cd4d61d"
+     }
+    },
+    {
+     "session": 2,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "652bcaf5e600ddf9a5844907a2fa88082553314d178dad8e9944677ec4e40907",
+      "relations": "f84db3ce5ce724704bb5b275bc21a7f2b1ae9fdbf40b5c14cfdd6fc9a2efea75",
+      "decisions": "0ff24be2b1758ecf20b8024d129ab0db8ff14b2efb4b4df8222bfb75f59657b6",
+      "memoire_longue": "60f4daa9aea80910c37c0cffd6d9563c2ffc5cbd1509b779333a42b3b6622193"
+     }
+    },
+    {
+     "session": 3,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "652bcaf5e600ddf9a5844907a2fa88082553314d178dad8e9944677ec4e40907",
+      "relations": "f84db3ce5ce724704bb5b275bc21a7f2b1ae9fdbf40b5c14cfdd6fc9a2efea75",
+      "decisions": "0ff24be2b1758ecf20b8024d129ab0db8ff14b2efb4b4df8222bfb75f59657b6",
+      "memoire_longue": "87069b0f255a1bbcbbfe38a78908def39d71b6d2e7b38caaccb08185fb631a13"
+     }
+    },
+    {
+     "session": 4,
+     "entrees": 1125,
+     "relations": 500,
+     "decisions": 100,
+     "propositions": 40,
+     "empreintes_stables": {
+      "memoire": "652bcaf5e600ddf9a5844907a2fa88082553314d178dad8e9944677ec4e40907",
+      "relations": "f84db3ce5ce724704bb5b275bc21a7f2b1ae9fdbf40b5c14cfdd6fc9a2efea75",
+      "decisions": "0ff24be2b1758ecf20b8024d129ab0db8ff14b2efb4b4df8222bfb75f59657b6",
+      "memoire_longue": "3be2e1bb0c9dedbf7fe7df460407c60a33992cd446913b98e144a7fee036fd33"
+     }
+    }
+   ]
+  }
+ ]
+}

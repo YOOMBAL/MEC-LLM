@@ -1,0 +1,46 @@
+{
+  "cas": [
+    {
+      "cas": "evaluateur jeu simple (calcule a la main)",
+      "resultat": "OK",
+      "detail": "couverture=2 (attendu 2), contre=['C'], precision=0.6667 (attendu 0.6667)"
+    },
+    {
+      "cas": "divergence heritage/direct documentee",
+      "resultat": "OK",
+      "detail": "inducteur: B possede P = DEDUIT (DEDUIT, compte) ; evaluateur: couverture=1 (B non observe directement, non compte). L'evaluateur est plus strict (observation directe seule) : divergence REELLE mais justifiee (pas de preuve deduite comptee)."
+    },
+    {
+      "cas": "jeux V25 : apprentissage et test disjoints",
+      "resultat": "OK",
+      "detail": "aucune observation de test dans l'ensemble d'apprentissage (6 jeux)"
+    },
+    {
+      "cas": "candidates deterministes (deux moteurs neufs)",
+      "resultat": "OK",
+      "detail": "run1=[('K', 'P', 'A_VERIFIER', 2, ('C',))] ; run2=[('K', 'P', 'A_VERIFIER', 2, ('C',))]"
+    },
+    {
+      "cas": "risque latent : tester() contamine la memoire (protocole mono-passe OK)",
+      "resultat": "OK",
+      "detail": "tester() enregistre le test en memoire ; le protocole V25 est mono-passe (proposer AVANT tester), donc les candidates publiees ne sont pas contaminees. Une seconde induction serait contaminee : limite documentee."
+    },
+    {
+      "cas": "evaluateur : sujet contradictoire compte en contre-exemple",
+      "resultat": "OK",
+      "detail": "couverture=2 (attendu 2), contre=['A']"
+    },
+    {
+      "cas": "evaluateur : donnees insuffisantes",
+      "resultat": "OK",
+      "detail": "couverture=1, precision=1.0 (1 seul exemple : precision 1.0 mais support insuffisant, l'inducteur refusera via le seuil)"
+    },
+    {
+      "cas": "inducteur et evaluateur d'accord (jeu simple)",
+      "resultat": "OK",
+      "detail": "inducteur: couverture=2 precision=0.6667 ; evaluateur: {'classe': 'K', 'propriete': 'P', 'membres_observés': ['A', 'B', 'C'], 'support': 2, 'couverture': 2, 'contre_exemples': ['C'], 'precision': 0.6667} ; verdict=CONFORME"
+    }
+  ],
+  "ok": 8,
+  "total": 8
+}

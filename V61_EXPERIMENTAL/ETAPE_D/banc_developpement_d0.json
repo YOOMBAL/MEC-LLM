@@ -1,0 +1,22 @@
+[
+  {"id": "DEV-D-001", "phrase": "La tisserande enfile les fils de coton.", "note": "verbe hors lexique C (enfiler) — test morphologie"},
+  {"id": "DEV-D-002", "phrase": "Le maçon n'a pas fini les fondations.", "note": "négation + verbe hors lexique"},
+  {"id": "DEV-D-003", "phrase": "Ils y vont tous les dimanches.", "note": "y anaphorique + itération"},
+  {"id": "DEV-D-004", "phrase": "Awa, elle, préfère le thé.", "note": "dislocation avec incise tonique"},
+  {"id": "DEV-D-005", "phrase": "Les branches ont été taillées en février.", "note": "passive sans agent + date"},
+  {"id": "DEV-D-006", "phrase": "Quand la caisse sera pleine, on l'emmènera au magasin.", "note": "condition temporelle + l'"},
+  {"id": "DEV-D-007", "phrase": "Cette sauce est trop salée.", "note": "degré excessif (trop)"},
+  {"id": "DEV-D-008", "phrase": "Moussa a déjà parlé au notaire.", "note": "déjà + COS"},
+  {"id": "DEV-D-009", "phrase": "Ne verse pas tout le lait d'un coup !", "note": "impératif négatif + tout"},
+  {"id": "DEV-D-010", "phrase": "L'un des puits est à sec.", "note": "l'un des + fraction"},
+  {"id": "DEV-D-011", "phrase": "Elle en connaissait la route par cœur.", "note": "en + la (possessif : la route de la route? — à clarifier pendant l'ingénierie)"},
+  {"id": "DEV-D-012", "phrase": "Chacun son métier.", "note": "proverbe (formulation figée)"},
+  {"id": "DEV-D-013", "phrase": "Le puits que le village a creusé tarit lentement.", "note": "relative objet + intransitif"},
+  {"id": "DEV-D-014", "phrase": "Ni Awa ni Bineta n'avaient été prévenues.", "note": "ni…ni + passive plus-que-parfait"},
+  {"id": "DEV-D-015", "phrase": "Achète du sucre et rends la monnaie.", "note": "impératifs coordonnés"},
+  {"id": "DEV-D-016", "phrase": "Quel temps fera-t-il demain ?", "note": "interrogation inversion + futur"},
+  {"id": "DEV-D-017", "phrase": "Le voisin dont je vous avais parlé a déménagé.", "note": "relative avec dont + plus-que-parfait"},
+  {"id": "DEV-D-018", "phrase": "Vingt francs seulement !", "note": "fragment nominal chiffré"},
+  {"id": "DEV-D-019", "phrase": "Il neige rarement dans la région.", "note": "rarement = quasi-négation"},
+  {"id": "DEV-D-020", "phrase": "Ceux qui hésitent resteront dehors.", "note": "relative sans antécédent nominal (ceux qui)"}
+]

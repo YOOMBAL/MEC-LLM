@@ -1,0 +1,372 @@
+{
+ "groupe": 5,
+ "nb": 50,
+ "sceau_controle": "8b04e024c95709c9b6ed3c7211c161af010f659d5e200ef77e862c84800cdade",
+ "horodatage_ecriture": "2026-12-29T01:46:39.476Z",
+ "verites": {
+  "G5-A-01": {
+   "attendu": {
+    "nb_faits": 2,
+    "nb_manquants": 0,
+    "nb_implicites_min": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-A-02": {
+   "attendu": {
+    "nb_faits": 1,
+    "nb_manquants": 1,
+    "nb_implicites_min": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-A-03": {
+   "attendu": {
+    "nb_faits": 2,
+    "nb_manquants": 0,
+    "nb_implicites_min": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-A-04": {
+   "attendu": {
+    "nb_faits": 2,
+    "nb_manquants": 1,
+    "nb_implicites_min": 3
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-A-05": {
+   "attendu": {
+    "nb_faits": 2,
+    "nb_manquants": 0,
+    "nb_implicites_min": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-B-06": {
+   "attendu": {
+    "nb_concepts_declares": 2,
+    "nb_alias": 1
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-B-07": {
+   "attendu": {
+    "nb_concepts_declares": 2,
+    "nb_alias": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-B-08": {
+   "attendu": {
+    "nb_concepts_declares": 2,
+    "nb_alias": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-B-09": {
+   "attendu": {
+    "nb_concepts_declares": 2,
+    "nb_alias": 1
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-B-10": {
+   "attendu": {
+    "nb_concepts_declares": 2,
+    "nb_alias": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-C-11": {
+   "attendu": {
+    "restaures": 2,
+    "integrite_ok": true,
+    "pid_differents": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-C-12": {
+   "attendu": {
+    "restaures": 3,
+    "integrite_ok": true,
+    "pid_differents": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-C-13": {
+   "attendu": {
+    "restaures": 4,
+    "integrite_ok": true,
+    "pid_differents": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-C-14": {
+   "attendu": {
+    "restaures": 5,
+    "integrite_ok": true,
+    "pid_differents": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-D-15": {
+   "attendu": {
+    "abstention": false,
+    "valeur": "marais Tem"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-D-16": {
+   "attendu": {
+    "abstention": false,
+    "valeur": "toxine R5"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-D-17": {
+   "attendu": {
+    "abstention": true,
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-D-18": {
+   "attendu": {
+    "abstention": true,
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-E-19": {
+   "attendu": {
+    "fusions": 1,
+    "promotions_auto": 0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-E-20": {
+   "attendu": {
+    "fusions": 2,
+    "promotions_auto": 0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-E-21": {
+   "attendu": {
+    "fusions": 3,
+    "promotions_auto": 0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-E-22": {
+   "attendu": {
+    "fusions": 1,
+    "promotions_auto": 0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-F-23": {
+   "attendu": {
+    "detectee": true,
+    "nb_contredit": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-F-24": {
+   "attendu": {
+    "detectee": true,
+    "nb_contredit": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-F-25": {
+   "attendu": {
+    "detectee": true,
+    "nb_contredit": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-F-26": {
+   "attendu": {
+    "detectee": true,
+    "nb_contredit": 2
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-G-27": {
+   "attendu": {
+    "gagnant_statut": "VALIDE",
+    "perdant_statut": "REFUTE",
+    "historique_min": 1
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-G-28": {
+   "attendu": {
+    "gagnant_statut": "VALIDE",
+    "perdant_statut": "REFUTE",
+    "historique_min": 1
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-G-29": {
+   "attendu": {
+    "gagnant_statut": "VALIDE",
+    "perdant_statut": "REFUTE",
+    "historique_min": 1
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-G-30": {
+   "attendu": {
+    "gagnant_statut": "VALIDE",
+    "perdant_statut": "REFUTE",
+    "historique_min": 1
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-H-31": {
+   "attendu": {
+    "conclusion": "OUI",
+    "dose": 9.0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-H-32": {
+   "attendu": {
+    "conclusion": "OUI",
+    "dose": 12.0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-H-33": {
+   "attendu": {
+    "conclusion": "NON",
+    "dose": 9.0
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-H-34": {
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-H-35": {
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-I-36": {
+   "attendu": {
+    "conforme": true,
+    "prediction_attendue": 9.0,
+    "sceau_verifie": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-I-37": {
+   "attendu": {
+    "conforme": true,
+    "prediction_attendue": 15.0,
+    "sceau_verifie": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-I-38": {
+   "attendu": {
+    "conforme": false,
+    "prediction_attendue": 15.0,
+    "sceau_verifie": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-I-39": {
+   "attendu": {
+    "conforme": true,
+    "prediction_attendue": 12.0,
+    "sceau_verifie": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-J-40": {
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-J-41": {
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-J-42": {
+   "attendu": {
+    "transfert_possible": false,
+    "conclusion": "REFUS"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-J-43": {
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-J-44": {
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI"
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-K-45": {
+   "attendu": {
+    "nb_etapes": 6,
+    "adaptation_enregistree": false
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-K-46": {
+   "attendu": {
+    "nb_etapes": 7,
+    "adaptation_enregistree": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-K-47": {
+   "attendu": {
+    "nb_etapes": 6,
+    "adaptation_enregistree": false
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-L-48": {
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-L-49": {
+   "attendu": {
+    "refus": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  },
+  "G5-L-50": {
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "calculé par la construction (modèle indépendant du moteur)"
+  }
+ }
+}

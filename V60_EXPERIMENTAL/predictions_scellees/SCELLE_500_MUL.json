@@ -1,0 +1,8 @@
+{
+ "famille": "MUL",
+ "fichier_predictions": "/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/predictions500_MUL.json",
+ "sceau": "dcc2cd7d3f31f21842d7bf0021fe484fb442025e93fdb4c674511c4da6541fc6",
+ "horodatage_scellement": "2026-12-29T02:08:00.480Z",
+ "pid": 6062,
+ "garde": "les vérités ne sont publiées qu'après contrôle de ce sceau"
+}

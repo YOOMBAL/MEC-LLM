@@ -1,0 +1,131 @@
+{
+  "controles": [
+    {
+      "controle": "9 modules Python presents",
+      "resultat": "OK",
+      "detail": "9 modules : ['mec_contradictions.py', 'mec_evaluateur_independant.py', 'mec_experiences.py', 'mec_induction.py', 'mec_memoire.py', 'mec_moteur_experimental.py', 'mec_raisonnement.py', 'mec_tests_corrections.py', 'mec_verification.py']"
+    },
+    {
+      "controle": "les 9 modules compilent",
+      "resultat": "OK",
+      "detail": "py_compile OK"
+    },
+    {
+      "controle": "6 jeux de donnees presents",
+      "resultat": "OK",
+      "detail": "['J1_regularites_simples.json', 'J2_exceptions.json', 'J3_contradictoires.json', 'J4_sans_regularite.json', 'J5_insuffisant.json', 'J6_test_generalisation.json']"
+    },
+    {
+      "controle": "jeu J1_regularites_simples.json : JSON valide",
+      "resultat": "OK",
+      "detail": "parse OK"
+    },
+    {
+      "controle": "jeu J2_exceptions.json : JSON valide",
+      "resultat": "OK",
+      "detail": "parse OK"
+    },
+    {
+      "controle": "jeu J3_contradictoires.json : JSON valide",
+      "resultat": "OK",
+      "detail": "parse OK"
+    },
+    {
+      "controle": "jeu J4_sans_regularite.json : JSON valide",
+      "resultat": "OK",
+      "detail": "parse OK"
+    },
+    {
+      "controle": "jeu J5_insuffisant.json : JSON valide",
+      "resultat": "OK",
+      "detail": "parse OK"
+    },
+    {
+      "controle": "jeu J6_test_generalisation.json : JSON valide",
+      "resultat": "OK",
+      "detail": "parse OK"
+    },
+    {
+      "controle": "livrable JOURNAL_EXECUTION.txt present",
+      "resultat": "OK",
+      "detail": "taille=23198"
+    },
+    {
+      "controle": "livrable RESULTATS_V25.json present",
+      "resultat": "OK",
+      "detail": "taille=28016"
+    },
+    {
+      "controle": "livrable RAPPORT_SCIENTIFIQUE_MEC_LLM_V25.md present",
+      "resultat": "OK",
+      "detail": "taille=16219"
+    },
+    {
+      "controle": "livrable EMPREINTES_SHA256.txt present",
+      "resultat": "OK",
+      "detail": "taille=1916"
+    },
+    {
+      "controle": "empreintes SHA-256 conformes",
+      "resultat": "OK",
+      "detail": "21 empreintes verifiees ; 0 ecart"
+    },
+    {
+      "controle": "RESULTATS_V25.json : version V25",
+      "resultat": "OK",
+      "detail": "version=V25"
+    },
+    {
+      "controle": "35 tests de corrections annonces = 35/35",
+      "resultat": "OK",
+      "detail": "{'realises': 35, 'REUSSI': 35, 'ECHOUE': 0, 'NON_CONCLUANT': 0, 'NON_EXECUTE': 0}"
+    },
+    {
+      "controle": "7 experiences reussies annoncees",
+      "resultat": "OK",
+      "detail": "7/7"
+    },
+    {
+      "controle": "evaluateur 11/11 annonce",
+      "resultat": "OK",
+      "detail": "11 conformes, 0 ecarts"
+    },
+    {
+      "controle": "verification 14/14 CONFORME annoncee",
+      "resultat": "OK",
+      "detail": "14/14 CONFORME"
+    },
+    {
+      "controle": "rapport mentionne '35/35'",
+      "resultat": "OK",
+      "detail": "present=True"
+    },
+    {
+      "controle": "rapport mentionne '7/7'",
+      "resultat": "OK",
+      "detail": "present=True"
+    },
+    {
+      "controle": "rapport mentionne '11/11'",
+      "resultat": "OK",
+      "detail": "present=True"
+    },
+    {
+      "controle": "rapport mentionne '14/14'",
+      "resultat": "OK",
+      "detail": "present=True"
+    },
+    {
+      "controle": "rapport mentionne '9 modules'",
+      "resultat": "OK",
+      "detail": "present=True"
+    },
+    {
+      "controle": "journal contient les 35 tests de corrections",
+      "resultat": "OK",
+      "detail": "lignes TEST F/G = 74"
+    }
+  ],
+  "ok": 25,
+  "total": 25
+}

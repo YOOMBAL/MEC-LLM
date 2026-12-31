@@ -1,0 +1,63 @@
+{
+ "connaissances": [
+  {
+   "id": "D1",
+   "type": "FAIT",
+   "sujet": "delta",
+   "predicat": "a",
+   "objet": "b",
+   "negatif": false,
+   "contenu": "delta a b",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-TEST"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-30T00:32:39.608Z",
+   "session": "T61",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "D3",
+   "type": "FAIT",
+   "sujet": "zeta",
+   "predicat": "a",
+   "objet": "b",
+   "negatif": false,
+   "contenu": "zeta a b",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-TEST"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-30T00:32:39.932Z",
+   "session": "T61",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

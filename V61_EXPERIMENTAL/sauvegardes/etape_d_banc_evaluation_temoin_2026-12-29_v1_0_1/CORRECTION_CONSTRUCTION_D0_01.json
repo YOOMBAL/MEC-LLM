@@ -1,0 +1,18 @@
+{
+ "id": "CORRECTION-CONSTRUCTION-D0-01",
+ "date": "2026-12-29",
+ "type": "erreur de construction du banc (couverture), détectée par le contrôle D0 AVANT tout run moteur",
+ "cas": "EVL-079",
+ "ancien": {
+  "expression": "ce dernier"
+ },
+ "nouveau": {
+  "expression": "celui-ci"
+ },
+ "phrase_inchangée": "Le directeur a convoqué le comptable. Ce dernier a présenté ses excuses.",
+ "motif": "la liste obligatoire de pronoms de l'addendum §3 inclut « celui-ci » (masculin) : absent du banc v1.0.0 ; « ce dernier » reste couvert par EVL-093",
+ "justification_attendu": "« celui-ci » = le dernier référent masculin mentionné (le comptable, pas le directeur) — lecture inchangée",
+ "impact_resultats": "AUCUN : aucun run moteur n'a été exécuté sur ce banc (aucun résultat à améliorer rétroactivement)",
+ "ancienne_version": "conservée : sauvegardes/etape_d_banc_evaluation_temoin_2026-12-29/ (v1.0.0 complète) + manifeste d'origine",
+ "nouvelle_version": "v1.0.1"
+}

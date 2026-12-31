@@ -1,0 +1,43 @@
+{
+ "horodatage": "2026-12-30T19:03:41+00:00Z",
+ "preuves": {
+  "csv_tableau_final": {
+   "lignes": 980,
+   "formes_identiques": true,
+   "groupes_identiques": true
+  },
+  "csv_audit_ir": {
+   "lignes": 227,
+   "verbes_mission": {
+    "maudire": "3e",
+    "choisir": "2e",
+    "finir": "2e",
+    "haïr": "2e",
+    "assaillir": "3e",
+    "bouillir": "3e",
+    "faillir": "3e",
+    "tressaillir": "3e"
+   },
+   "conformes": true
+  },
+  "doutre": {
+   "v1.0.0": true,
+   "v1.0.1": true,
+   "v1.0.2": true,
+   "v1.0.3": false
+  },
+  "proteges": {
+   "nb": 16,
+   "tous_inchanges": true
+  },
+  "identite": {
+   "sha256": "e572e18a90647c84556347c75c7b5d09569690c4d4e2ce8a3d2077197a1d78d3",
+   "empreinte_txt_concordante": true
+  }
+ },
+ "outil": {
+  "chemin": "outils/verif_lexique_infinitifs.py",
+  "sha256": "965274945d2a5047a0ac62856bdf8d17bf6c5db496f84bffda4933fc6285951c",
+  "resultat": "22/22 PASS (après correction de 2 bugs du contrôle — données conformes)"
+ }
+}

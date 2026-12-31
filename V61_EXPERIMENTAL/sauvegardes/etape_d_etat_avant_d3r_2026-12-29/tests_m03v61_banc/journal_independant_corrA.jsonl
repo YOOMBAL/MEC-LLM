@@ -1,0 +1,10 @@
+{"details":"mode=complet etiquette=corrA db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrA.db","evenement":"OUVERTURE_MEMOIRE","horodatage":"2026-12-30T00:32:37.111Z","n":1,"prev":null}
+{"details":"A1 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-30T00:32:37.185Z","n":2,"prev":"40e9e811d9cb4b109442c1c9060952252e9ba563d16c9e92d823d103bbd0023b"}
+{"details":"A1 <- SRC-OBS-A (fichier, SOURCE_ACCESSIBLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-30T00:32:37.261Z","n":3,"prev":"63a82f721115b9195d7b1d4a9ccaaa739d494d960344df4277d8e9363c541a2e"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T00:32:37.305Z","n":4,"prev":"0dfa0b1c42b5f43653a570fa838c075bd886940e02c6921b64fc1598a0e3f841"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T00:32:37.448Z","n":5,"prev":"5db7e7c7eeec330366e8f872628289357f92fdcd332cb3535c47273800fd3a6f"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ABSENTE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T00:32:37.497Z","n":6,"prev":"4049983e61b95ed3befbc56e2a899e882704f38646541c17767c755f5cade1c8"}
+{"details":"A1 : SRC-OBS-A=SOURCE_MODIFIEE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T00:32:37.535Z","n":7,"prev":"fe5eb58403f34f1792dcf1561fcbe6fb1b8c039402f056c55a11fe3d6cb28a18"}
+{"details":"A2 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-30T00:32:37.568Z","n":8,"prev":"df677131f1a207484b2d9cefa74b9c76a8e93cf87268eb11e5ffa3b49d3f7cd2"}
+{"details":"A2 <- SRC-INTERNE-9 (interne, SOURCE_NON_VERIFIABLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-30T00:32:37.598Z","n":9,"prev":"104c0d7e5d46a9475dae45685f82d94b331620ea87c89fc642723d97752ede82"}
+{"details":"A2 : SRC-INTERNE-9=SOURCE_NON_VERIFIABLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T00:32:37.636Z","n":10,"prev":"7b5a9dd16dc1470e5153c875e6a614480d17b7096bc20afb5a50221e4c7ad238"}

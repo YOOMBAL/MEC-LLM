@@ -1,0 +1,35 @@
+{
+ "connaissances": [
+  {
+   "id": "SV-1",
+   "type": "FAIT",
+   "sujet": "S",
+   "predicat": "vit_dans",
+   "objet": "O",
+   "negatif": false,
+   "contenu": "S vit_dans O",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T00:53:43.284Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "OBSERVATION",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

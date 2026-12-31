@@ -1,0 +1,210 @@
+{
+ "phrase": "Awa prête sa calculette à Bineta. Elle la rend le lendemain.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "elle",
+    "referent": "Awa"
+   },
+   {
+    "expression": "la",
+    "referent": "calculette"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-028",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa prête sa calculette à Bineta. Elle la rend le lendemain.",
+   "reprise_textuelle": "Awa prête sa calculette à Bineta. Elle la rend le lendemain.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "bineta",
+    "forme_originale": "Bineta",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Bineta"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "calculette",
+    "forme_originale": "sa calculette",
+    "categorie": "objet",
+    "proprietes": {
+     "possesseur_ref": "E1"
+    },
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "sa calculette"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   },
+   {
+    "nom": "lendemain",
+    "forme_originale": "le lendemain",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "le lendemain"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E4"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "preter",
+    "forme_textuelle": "prête",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E3",
+    "destinataire": "E2",
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "rendre",
+    "forme_textuelle": "rend",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E4",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "sa",
+    "forme_pronom": "possessif",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "accord du possessif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "possessif : possesseur = sujet du segment",
+    "ambigu": false,
+    "statut": "EXPLICITE",
+    "identifiant": "REF1"
+   },
+   {
+    "expression": "la",
+    "forme_pronom": "objet",
+    "candidats": [
+     "E3"
+    ],
+    "criteres_resolution": [
+     "objet le plus récent"
+    ],
+    "referent_retenu": "E3",
+    "justification": "anaphore objet : dernier objet compatible",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF2"
+   },
+   {
+    "expression": "Elle",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E1",
+    "justification": "règle du possesseur : le pronom sujet agit sur le bien d'un possesseur identifié (clitique objet + possessif antérieur)",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF3"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "la",
+      "referent": "calculette"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

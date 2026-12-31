@@ -1,0 +1,205 @@
+{
+ "format": "MEC-LLM-autoevaluation-E/1.0",
+ "compteurs": {
+  "P": 5,
+  "AE": 1,
+  "PR": 2,
+  "M": 5
+ },
+ "pretentions": {
+  "P-0001": {
+   "id": "P-0001",
+   "enonce": "mémoire de connaissances traçable : révision sans destruction, réfutation sans effacement, export avec empreinte",
+   "composant": "e1",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0001",
+     "suite": "tests_memoire_e1.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e1",
+     "hash": "b237ee3032528d4abc45e9a597f87aae6bf5588b7a1fe9418d78b5e8dd8d7fe0"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0001",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "8ea59ff165cc56f03279103061e92b0ab6daed71b6cb6ae43da958eff209eb87"
+    }
+   ]
+  },
+  "P-0002": {
+   "id": "P-0002",
+   "enonce": "relations typées : association ≠ dépendance ≠ causalité appliquées par le schéma ; contradictions refusées/tracées ; intégrité par chaîne de hachage",
+   "composant": "e2",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0002",
+     "suite": "tests_relations_e2.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e2",
+     "hash": "14857a5449da6f889e42da2c468b59ca331706472aea09174ed309bee9d14f10"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0002",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "11cfc8ea089b1303af3fe140e73678f45158667883368bf6614eedb705346a64"
+    }
+   ]
+  },
+  "P-0003": {
+   "id": "P-0003",
+   "enonce": "questions/hypothèses : dossiers concurrents obligatoires, conclusion refusée si preuves insuffisantes, conclusion jamais un fait",
+   "composant": "e3",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0003",
+     "suite": "tests_questions_e3.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e3",
+     "hash": "39ecfd8bd24e902951c8a875df240052b8ca3adb6ec26b90a9c8de34ffb5a93a"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0003",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "8f5f1793c81c464660f1c358481cfd74b374db63bc0308e94180a2ceb3dbae46"
+    }
+   ]
+  },
+  "P-0004": {
+   "id": "P-0004",
+   "enonce": "autoévaluation : capacité générale refusée par construction, verdicts calculés, dégradation automatique si une preuve tombe",
+   "composant": "e4",
+   "niveau": "teste",
+   "domaine": null,
+   "preuves": [
+    {
+     "mesure": "M-0004",
+     "suite": "tests_autoevaluation_e4.py",
+     "date": "2026-12-30T19:37:15+00:00Z"
+    }
+   ],
+   "historique": [
+    {
+     "index": 1,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "declaration",
+     "niveau": "non_demontre",
+     "composant": "e4",
+     "hash": "a99fd611c4381ac67808ce2fe9324400613a6e1a209ffe3a1d746b2af2e9764b"
+    },
+    {
+     "index": 2,
+     "horodatage": "2026-12-30T19:37:15+00:00Z",
+     "operation": "avancement",
+     "avant": "non_demontre",
+     "apres": "teste",
+     "preuve": "M-0004",
+     "source": "mesure réelle subprocess (cycle C07)",
+     "hash": "0ae56ad606526f4fa1236e755302ba7602b96312bec95f04023a398802d139e0"
+    }
+   ]
+  }
+ },
+ "erreurs": {},
+ "previsions": {
+  "PR-0001": {
+   "id": "PR-0001",
+   "composant": "ESPACE_EXP_E",
+   "metrique": "tests_passants_suite_complete",
+   "cible": 152,
+   "direction": "min",
+   "description": "non-régression au prochain cycle",
+   "resultat": {
+    "valeur": 152,
+    "source": "somme des 4 suites exécutées réellement (C07)",
+    "date": "2026-12-30T19:37:15+00:00Z",
+    "verdict": "atteinte"
+   },
+   "date": "2026-12-30T19:37:15+00:00Z"
+  }
+ },
+ "mesures": [
+  {
+   "id": "M-0001",
+   "suite": "tests_memoire_e1.py",
+   "nb_tests": 30,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0002",
+   "suite": "tests_relations_e2.py",
+   "nb_tests": 58,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0003",
+   "suite": "tests_questions_e3.py",
+   "nb_tests": 39,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  },
+  {
+   "id": "M-0004",
+   "suite": "tests_autoevaluation_e4.py",
+   "nb_tests": 25,
+   "nb_echecs": 0,
+   "source": "exécution réelle (subprocess)",
+   "mode": "execute",
+   "date": "2026-12-30T19:37:15+00:00Z"
+  }
+ ],
+ "horodatage": "2026-12-30T19:37:15+00:00Z",
+ "empreinte_contenu": "32c5350e6b8f59860d848c5cbc5e8e068a13d1b1348e2c784174e87323877384"
+}

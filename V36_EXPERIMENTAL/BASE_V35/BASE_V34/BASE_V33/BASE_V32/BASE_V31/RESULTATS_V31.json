@@ -1,0 +1,307 @@
+{
+  "ok": 60,
+  "total": 60,
+  "duree_ms": 0.65,
+  "checks": [
+    {
+      "code": "SIMPLE.01",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.02",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.03",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.04",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.05",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.06",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.07",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.08",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.09",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.10",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.11",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.12",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.13",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.14",
+      "resultat": "REUSSI",
+      "detail": "mat=metal sha_ok=True"
+    },
+    {
+      "code": "SIMPLE.15",
+      "resultat": "REUSSI",
+      "detail": "mat=bois sha_ok=True"
+    },
+    {
+      "code": "QACT.01",
+      "resultat": "REUSSI",
+      "detail": "disc=True"
+    },
+    {
+      "code": "QACT.02",
+      "resultat": "REUSSI",
+      "detail": "disc=True"
+    },
+    {
+      "code": "QACT.03",
+      "resultat": "REUSSI",
+      "detail": "disc=True"
+    },
+    {
+      "code": "QACT.04",
+      "resultat": "REUSSI",
+      "detail": "disc=True"
+    },
+    {
+      "code": "QACT.05",
+      "resultat": "REUSSI",
+      "detail": "disc=True"
+    },
+    {
+      "code": "EXC_OBS.01",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=True sortie=False"
+    },
+    {
+      "code": "EXC_OBS.02",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.03",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.04",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=True sortie=False"
+    },
+    {
+      "code": "EXC_OBS.05",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.06",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.07",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=True sortie=False"
+    },
+    {
+      "code": "EXC_OBS.08",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.09",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.10",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=True sortie=False"
+    },
+    {
+      "code": "EXC_OBS.11",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.12",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.13",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=True sortie=False"
+    },
+    {
+      "code": "EXC_OBS.14",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_OBS.15",
+      "resultat": "REUSSI",
+      "detail": "poids_lourd=False sortie=True"
+    },
+    {
+      "code": "EXC_DET.01",
+      "resultat": "REUSSI",
+      "detail": "{'exception_detectee': True, 'cle_exception': 'poids_lourd', 'taux_sans': 1.0, 'taux_avec': 0.0, 'statut': 'EXCEPTION_IDENTIFIEE'}"
+    },
+    {
+      "code": "COND.01",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': True, 'sec': True, 'id': 0}"
+    },
+    {
+      "code": "COND.02",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': False, 'sec': False, 'id': 1}"
+    },
+    {
+      "code": "COND.03",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': True, 'sec': False, 'id': 2}"
+    },
+    {
+      "code": "COND.04",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': False, 'sec': True, 'id': 3}"
+    },
+    {
+      "code": "COND.05",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': True, 'sec': False, 'id': 4}"
+    },
+    {
+      "code": "COND.06",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': False, 'sec': False, 'id': 5}"
+    },
+    {
+      "code": "COND.07",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': True, 'sec': True, 'id': 6}"
+    },
+    {
+      "code": "COND.08",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': False, 'sec': False, 'id': 7}"
+    },
+    {
+      "code": "COND.09",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': True, 'sec': False, 'id': 8}"
+    },
+    {
+      "code": "COND.10",
+      "resultat": "REUSSI",
+      "detail": "ent={'metal': False, 'sec': True, 'id': 9}"
+    },
+    {
+      "code": "TRF.01",
+      "resultat": "REUSSI",
+      "detail": "verdict=TRANSFERT_REFUTE taux=0.0"
+    },
+    {
+      "code": "TRF_REF.01",
+      "resultat": "REUSSI",
+      "detail": "mat=bois"
+    },
+    {
+      "code": "TRF_REF.02",
+      "resultat": "REUSSI",
+      "detail": "mat=liege"
+    },
+    {
+      "code": "TRF_REF.03",
+      "resultat": "REUSSI",
+      "detail": "mat=bois"
+    },
+    {
+      "code": "TRF_REF.04",
+      "resultat": "REUSSI",
+      "detail": "mat=liege"
+    },
+    {
+      "code": "TRF_REF.05",
+      "resultat": "REUSSI",
+      "detail": "mat=bois"
+    },
+    {
+      "code": "TRF_REF.06",
+      "resultat": "REUSSI",
+      "detail": "mat=liege"
+    },
+    {
+      "code": "TRF_REF.07",
+      "resultat": "REUSSI",
+      "detail": "mat=bois"
+    },
+    {
+      "code": "TRF_REF.08",
+      "resultat": "REUSSI",
+      "detail": "mat=liege"
+    },
+    {
+      "code": "TRF_REF.09",
+      "resultat": "REUSSI",
+      "detail": "mat=bois"
+    },
+    {
+      "code": "MEM.01",
+      "resultat": "REUSSI",
+      "detail": "universelle=False"
+    },
+    {
+      "code": "MEM.02",
+      "resultat": "REUSSI",
+      "detail": "nb=15"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "regle_cachee non exposee publiquement"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "appels=15"
+    }
+  ]
+}

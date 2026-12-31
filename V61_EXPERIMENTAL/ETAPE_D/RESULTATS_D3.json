@@ -1,0 +1,4740 @@
+{
+ "objet": "RESULTATS_D3 — comparaison M14 (et M11 baseline) aux attendus figés du banc v1.0.1, cas mono-énoncés",
+ "horodatage": "2026-12-29T22:41:41.071Z",
+ "methode": {
+  "plan": "ETAPE_D/PLAN_EVAL_D3.md (grille déclarée avant comparaison)",
+  "comparateur": "ETAPE_D/comparateur_d3.py — correspondance par NOM, conventions C1-C8, vocabulaire M13 par phrase, repli accents+radical préfixe 4 pour la détection d'inventions, revue manuelle de chaque non-conformité",
+  "ordre_anti_contamination": "empreintes → run → scellés des sorties (e352ca1e… / 978f0303…) → comparaison → revue → gel",
+  "strict": "aucun crédit pour lemme brut ; abstention jamais créditée sur un sens déterminé ; inventions jugées au niveau INFORMATION (contenu sans base textuelle)"
+ },
+ "tallies_par_dimension": {
+  "structure": {
+   "m14": [
+    0,
+    0
+   ],
+   "m11": [
+    0,
+    0
+   ]
+  },
+  "evenements": {
+   "m14": [
+    14,
+    56
+   ],
+   "m11": [
+    1,
+    56
+   ]
+  },
+  "participants": {
+   "m14": [
+    15,
+    54
+   ],
+   "m11": [
+    1,
+    54
+   ]
+  },
+  "negations": {
+   "m14": [
+    6,
+    18
+   ],
+   "m11": [
+    5,
+    18
+   ]
+  },
+  "quantites": {
+   "m14": [
+    5,
+    24
+   ],
+   "m11": [
+    2,
+    24
+   ]
+  },
+  "conditions": {
+   "m14": [
+    9,
+    14
+   ],
+   "m11": [
+    5,
+    14
+   ]
+  },
+  "interrogations": {
+   "m14": [
+    1,
+    3
+   ],
+   "m11": [
+    0,
+    3
+   ]
+  },
+  "references": {
+   "m14": [
+    6,
+    15
+   ],
+   "m11": [
+    1,
+    15
+   ]
+  },
+  "comparaisons": {
+   "m14": [
+    2,
+    11
+   ],
+   "m11": [
+    1,
+    11
+   ]
+  },
+  "entites_presentes": {
+   "m14": [
+    3,
+    4
+   ],
+   "m11": [
+    0,
+    4
+   ]
+  },
+  "ordre": {
+   "m14": [
+    1,
+    8
+   ],
+   "m11": [
+    1,
+    8
+   ]
+  },
+  "inconnus_signalés": {
+   "m14": [
+    8,
+    12
+   ],
+   "m11": [
+    7,
+    12
+   ]
+  },
+  "inventions": {
+   "m14": [
+    100,
+    101
+   ],
+   "m11": [
+    96,
+    101
+   ]
+  }
+ },
+ "global": {
+  "m14": 20,
+  "m11": 8,
+  "den": 101
+ },
+ "evenements_niveau_evenement": {
+  "total_attendus": 71,
+  "apparies_lemme_strict": 25,
+  "en_forme_brute_reconnaissable": 29,
+  "reellement_absents": 17
+ },
+ "par_categorie_banc": {
+  "D1": {
+   "n": 20,
+   "m14": 6,
+   "m11": 0,
+   "m14_interprete": 18
+  },
+  "D2": {
+   "n": 18,
+   "m14": 5,
+   "m11": 5,
+   "m14_interprete": 10
+  },
+  "D3": {
+   "n": 18,
+   "m14": 1,
+   "m11": 0,
+   "m14_interprete": 15
+  },
+  "D4": {
+   "n": 15,
+   "m14": 2,
+   "m11": 0,
+   "m14_interprete": 12
+  },
+  "D5": {
+   "n": 2,
+   "m14": 0,
+   "m11": 0,
+   "m14_interprete": 2
+  },
+  "D6": {
+   "n": 11,
+   "m14": 3,
+   "m11": 1,
+   "m14_interprete": 5
+  },
+  "D7": {
+   "n": 17,
+   "m14": 3,
+   "m11": 2,
+   "m14_interprete": 14
+  }
+ },
+ "abstentions": {
+  "sur_sens_determine": [
+   "EVL-007",
+   "EVL-019",
+   "EVL-025",
+   "EVL-027",
+   "EVL-030",
+   "EVL-031",
+   "EVL-034",
+   "EVL-036",
+   "EVL-037",
+   "EVL-038",
+   "EVL-043",
+   "EVL-048",
+   "EVL-055",
+   "EVL-063",
+   "EVL-065",
+   "EVL-067",
+   "EVL-099",
+   "EVL-100",
+   "EVL-101",
+   "EVL-102",
+   "EVL-104",
+   "EVL-108",
+   "EVL-115",
+   "EVL-120",
+   "EVL-121"
+  ],
+  "conforme": []
+ },
+ "inventions": {
+  "m14_drapeaux": [
+   "EVL-104"
+  ],
+  "m11_drapeaux_reels": [
+   "EVL-006",
+   "EVL-066",
+   "EVL-101",
+   "EVL-109",
+   "EVL-129"
+  ],
+  "m14_inventions_reelles_apres_revue": 0,
+  "m11_inventions_reelles_apres_revue": 5,
+  "note": "M14 : 3 drapeaux levés en revue (lemmes bruts du texte, justifications par cas) ; M11 : 5 inventions réelles conservées (événement « avoir » fantôme depuis la préposition « à » ×4 : EVL-006/066/101/109, fragment « -ce » : EVL-129)"
+ },
+ "par_cas": {
+  "EVL-001": {
+   "phrase": "Fatou a cousu la robe.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "coudre",
+      "agent": "Fatou",
+      "patient": "robe",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-002": {
+   "phrase": "Le gardien ouvre le portail chaque matin.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ouvrir",
+      "agent": "gardien",
+      "patient": "portail",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-003": {
+   "phrase": "La robe a été cousue par Fatou.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "coudre",
+      "agent": "Fatou",
+      "patient": "robe",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "coudre(verbe_absent)",
+     "participants": "coudre"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-004": {
+   "phrase": "Le médecin examine l'enfant.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "examiner",
+      "agent": "médecin",
+      "patient": "enfant",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "examiner(verbe_absent)",
+     "participants": "examiner"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-005": {
+   "phrase": "L'enfant est examiné par le médecin.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "examiner",
+      "agent": "médecin",
+      "patient": "enfant",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "examiner(verbe_absent)",
+     "participants": "examiner"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-006": {
+   "phrase": "Awa offre un cadeau à sa mère.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "offrir",
+      "agent": "Awa",
+      "patient": "cadeau",
+      "destinataire": "mère",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": false
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-007": {
+   "phrase": "Moussa a vendu sa moto à Ibrahima, puis il a acheté un vélo.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "agent": "Moussa",
+      "patient": "moto",
+      "destinataire": "Ibrahima",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "acheter",
+      "agent": "Moussa",
+      "patient": "vélo",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "vendre",
+     "acheter"
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "sa",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "references": false,
+     "ordre": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "vendre(verbe_absent); acheter(verbe_absent)",
+     "participants": "vendre; acheter",
+     "references": "il↔{\"expression\": \"il\", \"referent\": \"Moussa\"}",
+     "ordre": "[None, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": true,
+    "ordre": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "evenement_fantome_conjonction",
+     "note": "événement « pu » construit depuis la conjonction « puis » (verbe fantôme) ; « acheté » en lemme brut « achet »"
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "abstention_conservee_ambigue",
+     "note": "« il » conservé AMBIGU (Moussa/Ibrahima) — abstention honnête sur un sens que l'attendu détermine (Moussa) ; compté non conforme, ambiguïté légitime documentée"
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-008": {
+   "phrase": "Les ouvriers construisent un pont.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "construire",
+      "agent": "ouvriers",
+      "patient": "pont",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "construire(verbe_absent)",
+     "participants": "construire"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-009": {
+   "phrase": "Ce pont a été construit par les ouvriers.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "construire",
+      "agent": "ouvriers",
+      "patient": "pont",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "construire(verbe_absent)",
+     "participants": "construire"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-010": {
+   "phrase": "Bineta chante une chanson traditionnelle.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "chanter",
+      "agent": "Bineta",
+      "patient": "chanson",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-011": {
+   "phrase": "Au marché, Awa achète du poisson.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "agent": "Awa",
+      "patient": "poisson",
+      "lieu": "marché",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "acheter(verbe_absent)",
+     "participants": "acheter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-012": {
+   "phrase": "Le maire a inauguré, au grand dam de ses critiques, la nouvelle école.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "inaugurer",
+      "agent": "maire",
+      "patient": "école",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "inaugurer(participants_divergents)",
+     "participants": "inaugurer"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "role_incorrect",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-013": {
+   "phrase": "Saliou, épuisé par la marche, s'est arrêté.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "s'arreter",
+      "agent": "Saliou",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "s'arreter(verbe_absent)",
+     "participants": "s'arreter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-014": {
+   "phrase": "Le vieux pêcheur répare sa pirogue.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "reparer",
+      "agent": "pêcheur",
+      "patient": "pirogue",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "reparer(verbe_absent)",
+     "participants": "reparer"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-015": {
+   "phrase": "Trois candidates ont présenté leurs projets au jury.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "presenter",
+      "agent": "candidates",
+      "patient": "projets",
+      "destinataire": "jury",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidates",
+      "valeur": 3,
+      "portee_quantification": "exacte",
+      "role": "statique"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "presenter(verbe_absent)",
+     "participants": "presenter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-016": {
+   "phrase": "Le vent a arraché les toits des maisons.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "arracher",
+      "agent": "vent",
+      "patient": "toits",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "arracher(verbe_absent)",
+     "participants": "arracher"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-017": {
+   "phrase": "Awa a préparé le repas avec Bineta.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "preparer",
+      "agent": "Awa",
+      "patient": "repas",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "entites_presentes": [
+     "Awa",
+     "Bineta",
+     "repas"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "entites_presentes": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "preparer(verbe_absent)",
+     "participants": "preparer"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "entites_presentes": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-018": {
+   "phrase": "Le bébé, il pleure depuis une heure.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "pleurer",
+      "agent": "bébé",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-019": {
+   "phrase": "L'orange a été coupée en deux moitiés.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "couper",
+      "patient": "orange",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true,
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "couper(verbe_absent)",
+     "participants": "couper"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inconnus_signalés": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-020": {
+   "phrase": "Les clés ont été perdues par le gardien.",
+   "categorie": "D1",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "perdre",
+      "agent": "gardien",
+      "patient": "clés",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-021": {
+   "phrase": "Awa ne boit pas de café.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "boire",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "negations": true,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-022": {
+   "phrase": "Moussa n'a jamais visité Dakar.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "visiter",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "visiter:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-023": {
+   "phrase": "Personne n'a ouvert la porte.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "ouvrir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-024": {
+   "phrase": "Aucun candidat n'a échoué.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "echouer",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidat",
+      "portee_quantification": "negative_universelle"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": false,
+     "quantites": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "echouer:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "quantites": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-025": {
+   "phrase": "Il n'est pas impossible que l'équipe gagne.",
+   "categorie": "D2",
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "gagner",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "gagner:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-026": {
+   "phrase": "N'est-il pas vrai que le train part à midi ?",
+   "categorie": "D2",
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "partir",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "partir:polarite=niee≠affirmee"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "litote_non_resolue",
+     "note": "litote « N'est-il pas vrai que… » : polarité niee conservée ; l'attendu exige la résolution déduite (affirmée) — double négation non résolue (règle absente)"
+    }
+   }
+  },
+  "EVL-027": {
+   "phrase": "Il n'est pas vrai que Fatou a menti.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "mentir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "mentir:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-028": {
+   "phrase": "Awa ne mange ni viande ni poisson.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "manger",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-029": {
+   "phrase": "Moussa ne répond plus à Awa.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "repondre",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "repondre:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-030": {
+   "phrase": "Ce n'est pas la clé qui est cassée, c'est le cadenas.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "casser",
+      "polarite": "niee"
+     }
+    ],
+    "entites_presentes": [
+     "clé",
+     "cadenas"
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "negations": false,
+     "entites_presentes": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "casser:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "entites_presentes": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-031": {
+   "phrase": "Aucune des deux sœurs n'était au courant.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "etre_au_courant",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "sœurs",
+      "valeur": 2,
+      "portee_quantification": "negative_universelle"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "negations": false,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "etre_au_courant:ev_absent",
+     "quantites": "sœurs:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "quantites": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_compose_conventionnel",
+     "note": "attendu « être_au_courant » (lemme composé) ; M14 ne compose pas de lemmes ; entités fragments « s »/« urs » (tokenisation M13 de « sœurs ») — bruit documenté"
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-032": {
+   "phrase": "L'administrateur n'a pas encore traité la demande.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "traiter",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "traiter:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-033": {
+   "phrase": "Ni le chauffeur ni le guide ne parlent wolof.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "parler",
+      "polarite": "niee"
+     }
+    ],
+    "entites_presentes": [
+     "chauffeur",
+     "guide"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": true,
+     "entites_presentes": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "negations": false,
+    "entites_presentes": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-034": {
+   "phrase": "On ne saurait tolérer un tel retard.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "tolerer",
+      "polarite": "niee"
+     }
+    ],
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "negations": true,
+     "inconnus_signalés": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "inconnus_signalés": "INC_manquante:formulation_inhabituelle"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "inconnus_signalés": {
+     "verdict": "non_conforme",
+     "type_erreur": "incertitude_non_signalée",
+     "note": null
+    }
+   }
+  },
+  "EVL-035": {
+   "phrase": "Fatou ne prête jamais ses outils.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "preter",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "preter:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-036": {
+   "phrase": "Il n'y a plus de lait dans le frigo.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "negations": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "negations": true,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-037": {
+   "phrase": "Awa n'a pas vendu sa boutique, elle l'a louée.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "vendre",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "louer",
+      "agent": "Awa",
+      "patient": "boutique",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "la",
+      "referent": "boutique"
+     },
+     {
+      "expression": "sa",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "negations": false,
+     "references": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "louer(verbe_absent)",
+     "participants": "louer",
+     "negations": "vendre:ev_absent",
+     "references": "la:REF_absente"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "negations": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    }
+   }
+  },
+  "EVL-038": {
+   "phrase": "Personne ne garantit le résultat.",
+   "categorie": "D2",
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "garantir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "negations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "negations": "garantir:ev_absent"
+    }
+   },
+   "m11_dims": {
+    "negations": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "negations": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-039": {
+   "phrase": "Le trajet a duré trois heures.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "trajet",
+      "valeur": 3,
+      "unite": "heures",
+      "grandeur": "duree",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-040": {
+   "phrase": "Ce sac, un modèle renforcé, pèse cinq kilogrammes.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "sac",
+      "valeur": 5,
+      "unite": "kilogrammes",
+      "grandeur": "poids",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "sac:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-041": {
+   "phrase": "La température a baissé de deux degrés.",
+   "categorie": "D3",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "baisser",
+      "agent": "température",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "température",
+      "valeur": 2,
+      "unite": "degrés",
+      "grandeur": "temperature",
+      "operateur": "variation_neg"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "baisser(verbe_absent)",
+     "participants": "baisser",
+     "quantites": "température:{\"entite\": \"température\", \"grandeur\": \"temperature\", \"operateur\": \"variation_neg"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-042": {
+   "phrase": "Chaque étudiante a reçu deux manuels.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "étudiante",
+      "portee_quantification": "universelle"
+     },
+     {
+      "entite": "manuels",
+      "valeur": 2,
+      "operateur": "egal",
+      "portee_quantification": "exacte",
+      "role": "distribuee"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "manuels:{\"entite\": \"manuels\", \"operateur\": \"egal\", \"portee_quantification\": \"exacte\", \"r"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "convention_role_divergente",
+     "note": "Q(manuels, 2, egal, exacte) présente ; role M14 « statique » vs attendu « distribuee » — convention divergente, valeur/opérateur/portée corrects"
+    }
+   }
+  },
+  "EVL-043": {
+   "phrase": "La moitié des invités sont partis avant le dessert.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "invités",
+      "portee_quantification": "partielle",
+      "fraction": "moitie"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "partir",
+      "agent": "invités",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "partir(verbe_absent)",
+     "participants": "partir",
+     "quantites": "invités:{\"entite\": \"invités\", \"fraction\": \"moitie\", \"portee_quantification\": \"partielle\""
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "fraction_absente",
+     "note": "« la moitié des invités » : fraction « moitie » + portee partielle non construites"
+    }
+   }
+  },
+  "EVL-044": {
+   "phrase": "Awa possède douze mangues et en donne quatre à son cousin.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "mangues",
+      "valeur": 12,
+      "operateur": "egal",
+      "role": "initiale"
+     },
+     {
+      "entite": "mangues",
+      "valeur": 4,
+      "operateur": "egal",
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "en",
+      "referent": "mangues"
+     },
+     {
+      "expression": "son",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "references": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "mangues:{\"entite\": \"mangues\", \"operateur\": \"egal\", \"role\": \"initiale\", \"valeur\": 12}; mangues:{\"entite\": \"mangues\", \"operateur\": \"egal\", \"role\": \"transferee\", \"valeur\": 4}",
+     "references": "en:REF_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "transfert_absent",
+     "note": "Q initiale 12 (role « statique » vs « initiale ») ; Q transférée (4) absente : « en donne quatre » non construit (partitif + transfert)"
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    }
+   }
+  },
+  "EVL-045": {
+   "phrase": "Moussa a moins de dix chèvres.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "chèvres",
+      "valeur": 10,
+      "operateur": "moins_de"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "chèvres:{\"entite\": \"chèvres\", \"operateur\": \"moins_de\", \"valeur\": 10}"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-046": {
+   "phrase": "Au moins quinze personnes attendaient devant la banque.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "personnes",
+      "valeur": 15,
+      "operateur": "au_moins"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "attendre",
+      "agent": "personnes",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "attendre(verbe_absent)",
+     "participants": "attendre",
+     "quantites": "personnes:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-047": {
+   "phrase": "Le loyer coûte soixante-quinze mille francs par mois.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "loyer",
+      "valeur": 75000,
+      "unite": "francs par mois",
+      "grandeur": "prix",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "loyer:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-048": {
+   "phrase": "Il reste peu de riz.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "riz",
+      "portee_quantification": "partielle",
+      "quantificateur": "peu"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "riz:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-049": {
+   "phrase": "Les deux jumelles ont exactement le même âge.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "jumelles",
+      "valeur": 2,
+      "operateur": "egal",
+      "portee_quantification": "exacte"
+     }
+    ],
+    "comparaisons": [
+     {
+      "a": "jumelles",
+      "operateur": "egal_a",
+      "dimension": "âge"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": true,
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"jumelles\", \"operateur\": \"egal_a\", \"dimension\": \"âge\"}"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-050": {
+   "phrase": "Il y a vingt-cinq élèves dans cette classe.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "élèves",
+      "valeur": 25,
+      "operateur": "egal",
+      "portee_quantification": "exacte"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "élèves:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-051": {
+   "phrase": "Demba a vendu la moitié de ses moutons.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "moutons",
+      "portee_quantification": "partielle",
+      "fraction": "moitie",
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ses",
+      "referent": "Demba"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "references": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "moutons:Q_absente",
+     "references": "ses:REF_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    }
+   }
+  },
+  "EVL-052": {
+   "phrase": "Chacun des quatre vases a été vendu.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "vases",
+      "valeur": 4,
+      "operateur": "egal"
+     },
+     {
+      "entite": "vases",
+      "portee_quantification": "universelle"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "patient": "vases",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": false,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "vendre(verbe_absent)",
+     "participants": "vendre",
+     "quantites": "vases:{\"entite\": \"vases\", \"portee_quantification\": \"universelle\"}"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-053": {
+   "phrase": "Le colis pèse plus de huit kilogrammes.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "colis",
+      "valeur": 8,
+      "unite": "kilogrammes",
+      "grandeur": "poids",
+      "operateur": "plus_de"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "colis:{\"entite\": \"colis\", \"grandeur\": \"poids\", \"operateur\": \"plus_de\", \"unite\": \"kilog"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-054": {
+   "phrase": "Awa a payé mille francs le kilo de riz.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "riz",
+      "valeur": 1000,
+      "unite": "francs par kilogramme",
+      "grandeur": "prix",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "riz:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-055": {
+   "phrase": "Sur dix candidats, sept ont été admis.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 10,
+      "operateur": "egal"
+     },
+     {
+      "entite": "candidats",
+      "valeur": 7,
+      "operateur": "egal",
+      "portee_quantification": "partielle",
+      "role": "admis"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "admettre",
+      "patient": "candidats",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "admettre(verbe_absent)",
+     "participants": "admettre",
+     "quantites": "candidats:{\"entite\": \"candidats\", \"operateur\": \"egal\", \"portee_quantification\": \"partielle"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "proportion_absente",
+     "note": "proportion « sur dix…sept admis » non construite ; « admis » lemme brut"
+    }
+   }
+  },
+  "EVL-056": {
+   "phrase": "La réunion durera une heure et demie.",
+   "categorie": "D3",
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "réunion",
+      "valeur": 1.5,
+      "unite": "heures",
+      "grandeur": "duree",
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "réunion",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "réunion:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-057": {
+   "phrase": "Awa avait fini son travail quand le client est arrivé.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "finir",
+      "agent": "Awa",
+      "patient": "travail",
+      "temps": "imparfait",
+      "etat": "termine"
+     },
+     {
+      "verbe": "arriver",
+      "agent": "client",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "finir",
+     "arriver"
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "references": true,
+     "ordre": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": false,
+    "ordre": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-058": {
+   "phrase": "Le bus partira dès que la pluie s'arrêtera.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "partir",
+      "agent": "bus",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "s'arreter",
+      "agent": "pluie",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "pluie",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "partir(etat_divergent); s'arreter(etat_divergent)",
+     "participants": "partir; s'arreter",
+     "conditions": "condition:type_absent"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "etat_subordonnee_futur",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "conditions": {
+     "verdict": "non_conforme",
+     "type_erreur": "connecteur_non_implémente",
+     "note": null
+    }
+   }
+  },
+  "EVL-059": {
+   "phrase": "Omar achète le journal tous les matins.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "agent": "Omar",
+      "patient": "journal",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "acheter(verbe_absent)",
+     "participants": "acheter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-060": {
+   "phrase": "Fatou terminait son café lorsque le téléphone a sonné.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "terminer",
+      "agent": "Fatou",
+      "patient": "café",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "sonner",
+      "agent": "téléphone",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "terminer",
+     "sonner"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "ordre": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "sonner(verbe_absent)",
+     "participants": "sonner",
+     "ordre": "[0, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "ordre": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-061": {
+   "phrase": "Soudain surgit une tempête.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "surgir",
+      "agent": "tempête",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "surgir(participants_divergents)",
+     "participants": "surgir"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "role_incorrect",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "role_incorrect_inversion",
+     "note": "inversion « Soudain surgit une tempête » : agent = « Soudain » (adverbe), patient = tempête ; agent attendu = « tempête » — l'inversion n'est pas traitée"
+    }
+   }
+  },
+  "EVL-062": {
+   "phrase": "Moussa rangea ses affaires, puis quitta le bureau.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ranger",
+      "agent": "Moussa",
+      "patient": "affaires",
+      "temps": "passe_simple",
+      "etat": "termine"
+     },
+     {
+      "verbe": "quitter",
+      "agent": "Moussa",
+      "patient": "bureau",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "ranger",
+     "quitter"
+    ],
+    "references": [
+     {
+      "expression": "ses",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "references": false,
+     "ordre": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "ranger(verbe_absent); quitter(verbe_absent)",
+     "participants": "ranger; quitter",
+     "references": "ses↔{\"expression\": \"ses\", \"referent\": \"Moussa\"}",
+     "ordre": "[None, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": false,
+    "ordre": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "analyse_cassee_conjonction",
+     "note": "« puis quitta » : verbe fantôme « pu », agent=affaires, patient=quitta — analyse brisée après coordination ; « rangea » hors lexique"
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-063": {
+   "phrase": "L'école sera fermée demain.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "patient": "école",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "fermer(verbe_absent)",
+     "participants": "fermer"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "sera_conserve_ambigu_G4",
+     "note": "« sera fermée » : passive au futur → « fermer » non construit ; EV « être » temps inconnu + statut ambigu (décision G.4, journal D2) — écart vs attendu futur, aucune adaptation"
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-064": {
+   "phrase": "Avant de partir, Bineta a éteint les lumières.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "eteindre",
+      "agent": "Bineta",
+      "patient": "lumières",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "partir",
+      "agent": "Bineta",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "eteindre",
+     "partir"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "ordre": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "eteindre(verbe_absent); partir(verbe_absent)",
+     "participants": "eteindre; partir",
+     "ordre": "[None, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "ordre": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-065": {
+   "phrase": "Depuis son déménagement, Ibrahima se lève tôt.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "se_lever",
+      "agent": "Ibrahima",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Ibrahima"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "references": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "se_lever(verbe_absent)",
+     "participants": "se_lever"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-066": {
+   "phrase": "La conférence commence à quinze heures.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "commencer",
+      "agent": "conférence",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "conférence",
+      "valeur": 15,
+      "unite": "heures",
+      "grandeur": "heure",
+      "operateur": "egal"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "quantites": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "quantites": "conférence:Q_absente"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inventions": false
+   },
+   "revue_manuelle": {
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    }
+   }
+  },
+  "EVL-067": {
+   "phrase": "Awa finissait juste son repas quand on a frappé à la porte.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "finir",
+      "agent": "Awa",
+      "patient": "repas",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "frapper",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "finir",
+     "frapper"
+    ],
+    "agent_inconnu_non_invente": true,
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "ordre": false,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "finir(verbe_absent); frapper(verbe_absent)",
+     "participants": "finir",
+     "ordre": "[None, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "ordre": false,
+    "inconnus_signalés": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-068": {
+   "phrase": "Le spectacle avait déjà commencé à notre arrivée.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "commencer",
+      "agent": "spectacle",
+      "temps": "imparfait",
+      "etat": "termine"
+     },
+     {
+      "verbe": "arriver",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "commencer",
+     "arriver"
+    ],
+    "references": [
+     {
+      "expression": "notre",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": true,
+     "references": false,
+     "ordre": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "arriver(verbe_absent)",
+     "references": "notre:REF_absente",
+     "ordre": "[0, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": false,
+    "ordre": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-069": {
+   "phrase": "Tant que la saison durera, les prix resteront élevés.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "saison",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "rester",
+      "agent": "prix",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "saison",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "durer(etat_divergent); rester(etat_divergent)",
+     "participants": "durer; rester",
+     "conditions": "condition:type_absent"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "etat_subordonnee_futur",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "conditions": {
+     "verdict": "non_conforme",
+     "type_erreur": "connecteur_non_implémente",
+     "note": null
+    }
+   }
+  },
+  "EVL-070": {
+   "phrase": "Ibrahima a signé le contrat hier.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "signer",
+      "agent": "Ibrahima",
+      "patient": "contrat",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-071": {
+   "phrase": "Les travaux seront terminés avant la saison des pluies.",
+   "categorie": "D4",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "terminer",
+      "patient": "travaux",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "terminer(verbe_absent)",
+     "participants": "terminer"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "role_incorrect_complement_nom",
+     "note": "« terminé » brut ; patient = « saison » (complément du nom « saison des pluies ») ; « seront terminés » futur non traité (famille G.4)"
+    }
+   }
+  },
+  "EVL-081": {
+   "phrase": "La porte du bureau, elle grince quand le vent souffle.",
+   "categorie": "D5",
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "porte"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "grincer",
+      "agent": "porte",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "souffler",
+      "agent": "vent",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "references": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "grincer(verbe_absent); souffler(verbe_absent)",
+     "participants": "grincer; souffler",
+     "references": "elle↔{\"expression\": \"elle\", \"referent\": \"porte\"}"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_erronee_possesseur",
+     "note": "« elle » résolu vers « bureau » (possesseur) au lieu de « porte » (possédé) ; agent de « grince » = bureau — erreur de coréférence disloquée"
+    }
+   }
+  },
+  "EVL-099": {
+   "phrase": "Si la saison des pluies est abondante, les rendements augmentent.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "saison",
+      "consequence_contient": "rendements",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "conditions": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "conditions": true,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-100": {
+   "phrase": "Le champ a été inondé parce que le fleuve a débordé.",
+   "categorie": "D6",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "inonder",
+      "patient": "champ",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "fleuve",
+      "causalite_explicite": true
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "conditions": true,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": false,
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-101": {
+   "phrase": "Grâce à la nouvelle route, le transport coûte moins cher.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "route",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "conditions": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "conditions": "cause:type_absent"
+    }
+   },
+   "m11_dims": {
+    "conditions": false,
+    "inventions": false
+   },
+   "revue_manuelle": {
+    "conditions": {
+     "verdict": "non_conforme",
+     "type_erreur": "connecteur_non_implémente",
+     "note": null
+    }
+   }
+  },
+  "EVL-102": {
+   "phrase": "Moussa a raté le bus ; il est donc arrivé en retard.",
+   "categorie": "D6",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "rater",
+      "agent": "Moussa",
+      "patient": "bus",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "arriver",
+      "agent": "Moussa",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "rater",
+     "arriver"
+    ],
+    "conditions": [
+     {
+      "type": "consequence",
+      "consequence_contient": "retard",
+      "causalite_explicite": true
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": true,
+     "references": false,
+     "ordre": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "rater(verbe_absent); arriver(verbe_absent)",
+     "participants": "rater; arriver",
+     "references": "il↔{\"expression\": \"il\", \"referent\": \"Moussa\"}",
+     "ordre": "[None, None]"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": false,
+    "references": false,
+    "ordre": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    },
+    "ordre": {
+     "verdict": "non_conforme",
+     "type_erreur": "ordre_cascade_lemme_brut",
+     "note": null
+    }
+   }
+  },
+  "EVL-103": {
+   "phrase": "La récolte a échoué à cause de la sécheresse.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "sécheresse",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "conditions": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "conditions": "cause:type_absent"
+    }
+   },
+   "m11_dims": {
+    "conditions": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "conditions": {
+     "verdict": "non_conforme",
+     "type_erreur": "connecteur_non_implémente",
+     "note": null
+    }
+   }
+  },
+  "EVL-104": {
+   "phrase": "Si tu termines tes devoirs, tu pourras regarder la télévision.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "devoirs",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "regarder",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "evenements": false,
+     "conditions": true,
+     "inventions": false
+    },
+    "notes_auto": {
+     "evenements": "regarder(temps_divergent)",
+     "inventions": "EV_invente:pouvoir"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "conditions": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "temps_infinitif_inconnu",
+     "note": "« regarder » après « pourras » : temps inconnu (honnête) vs attendu futur ; « pouvoir » = flexion irrégulière du verbe du texte — drapeau invention levé en revue"
+    },
+    "inventions": {
+     "verdict": "non_conforme",
+     "type_erreur": "invention",
+     "note": null
+    }
+   }
+  },
+  "EVL-106": {
+   "phrase": "Puisque le pont est fermé, prenons le détour.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "pont",
+      "causalite_explicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "prendre",
+      "temps": "present",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "conditions": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "prendre(verbe_absent)"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "conditions": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    }
+   }
+  },
+  "EVL-107": {
+   "phrase": "Plus le prix augmente, plus les acheteurs reculent.",
+   "categorie": "D6",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "augmenter",
+      "agent": "prix",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "reculer",
+      "agent": "acheteurs",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "aucune_causalite": true
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "augmenter(verbe_absent); reculer(verbe_absent)",
+     "participants": "augmenter; reculer"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-108": {
+   "phrase": "L'électricité a été coupée, donc la pompe s'est arrêtée.",
+   "categorie": "D6",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "couper",
+      "patient": "électricité",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "s'arreter",
+      "agent": "pompe",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "consequence",
+      "consequence_contient": "arrêt",
+      "causalite_explicite": true
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": true,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "couper(verbe_absent); s'arreter(verbe_absent)",
+     "participants": "couper; s'arreter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": true,
+    "inconnus_signalés": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-109": {
+   "phrase": "À moins de neige, le col restera ouvert.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "neige",
+      "causalite_explicite": false,
+      "modalite": "exception"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "rester",
+      "agent": "col",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "rester(etat_divergent)",
+     "participants": "rester",
+     "conditions": "condition:type_absent"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": false,
+    "inventions": false
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "etat_subordonnee_futur",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "conditions": {
+     "verdict": "non_conforme",
+     "type_erreur": "connecteur_non_implémente",
+     "note": null
+    }
+   }
+  },
+  "EVL-110": {
+   "phrase": "Fatou a réussi parce qu'elle s'entraînait chaque jour.",
+   "categorie": "D6",
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "entraînait",
+      "causalite_explicite": true
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Fatou"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "conditions": true,
+     "references": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "conditions": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-111": {
+   "phrase": "La rivière est plus profonde que le ruisseau.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "rivière",
+      "b": "ruisseau",
+      "operateur": "plus_que",
+      "dimension": "profonde"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "comparaisons": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-112": {
+   "phrase": "Awa est la plus rapide des trois coureuses.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Awa",
+      "operateur": "le_plus",
+      "dimension": "rapide"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "coureuses",
+      "valeur": 3,
+      "operateur": "egal"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "quantites": true,
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"Awa\", \"operateur\": \"le_plus\", \"dimension\": \"rapide\"}"
+    }
+   },
+   "m11_dims": {
+    "quantites": false,
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-113": {
+   "phrase": "Ce sac est moins lourd que l'autre.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "sac",
+      "b": "autre",
+      "operateur": "moins_que",
+      "dimension": "lourd"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "comparaisons": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "comparaisons": true,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  },
+  "EVL-114": {
+   "phrase": "Ibrahima gagne deux fois plus que son frère.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Ibrahima",
+      "b": "frère",
+      "operateur": "plus_que",
+      "dimension": "gains",
+      "multiplicateur": 2
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Ibrahima"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "references": true,
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"Ibrahima\", \"b\": \"frère\", \"operateur\": \"plus_que\", \"dimension\": \"gains\", \"multiplica"
+    }
+   },
+   "m11_dims": {
+    "references": false,
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-115": {
+   "phrase": "Le marché du mercredi est aussi fréquenté que celui du dimanche.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "marché du mercredi",
+      "b": "marché du dimanche",
+      "operateur": "egal_a",
+      "dimension": "fréquenté"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "partiel",
+    "dims": {
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"marché du mercredi\", \"b\": \"marché du dimanche\", \"operateur\": \"egal_a\", \"dimension\":"
+    }
+   },
+   "m11_dims": {
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "etre_adjectif_pc_comparaison_absente",
+     "note": "« est aussi fréquenté » traité comme PC d'un verbe « fréquenté » ; CMP egal_a absente"
+    }
+   }
+  },
+  "EVL-116": {
+   "phrase": "Aucune autre ville de la région n'est aussi vieille que Toubatou, que les anciens citent souvent.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Toubatou",
+      "operateur": "le_plus",
+      "dimension": "vieille"
+     }
+    ],
+    "references": [
+     {
+      "expression": "que",
+      "referent": "Toubatou",
+      "note": "relatif"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "references": false,
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "references": "que:REF_absente",
+     "comparaisons": "{\"a\": \"Toubatou\", \"operateur\": \"le_plus\", \"dimension\": \"vieille\"}"
+    }
+   },
+   "m11_dims": {
+    "references": false,
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "references": {
+     "verdict": "non_conforme",
+     "type_erreur": "reference_non_resolue",
+     "note": null
+    },
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-117": {
+   "phrase": "Plus les jours passent, plus Demba s'inquiète.",
+   "categorie": "D7",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "passer",
+      "agent": "jours",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "s'inquieter",
+      "agent": "Demba",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "aucune_causalite": true
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "conditions": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "passer(verbe_absent); s'inquieter(verbe_absent)",
+     "participants": "passer; s'inquieter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "conditions": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-118": {
+   "phrase": "La vie au village est plus calme qu'à la ville.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "vie au village",
+      "b": "ville",
+      "operateur": "plus_que",
+      "dimension": "calme"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"vie au village\", \"b\": \"ville\", \"operateur\": \"plus_que\", \"dimension\": \"calme\"}"
+    }
+   },
+   "m11_dims": {
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-119": {
+   "phrase": "Omar parle wolof aussi couramment que sa langue maternelle.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Omar",
+      "b": "langue maternelle",
+      "operateur": "egal_a",
+      "dimension": "couramment"
+     }
+    ],
+    "references": [
+     {
+      "expression": "sa",
+      "referent": "Omar"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "references": true,
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"Omar\", \"b\": \"langue maternelle\", \"operateur\": \"egal_a\", \"dimension\": \"couramment\"}"
+    }
+   },
+   "m11_dims": {
+    "references": false,
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-120": {
+   "phrase": "Contrairement à l'an dernier, la récolte est bonne.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "récolte",
+      "b": "récolte de l'an dernier",
+      "operateur": "plus_que",
+      "dimension": "bonne"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"récolte\", \"b\": \"récolte de l'an dernier\", \"operateur\": \"plus_que\", \"dimension\": \"bo"
+    }
+   },
+   "m11_dims": {
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_absente_ou_incomplete",
+     "note": null
+    }
+   }
+  },
+  "EVL-121": {
+   "phrase": "Le poulet coûte plus cher que le poisson, mais moins que la viande.",
+   "categorie": "D7",
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "poulet",
+      "b": "poisson",
+      "operateur": "plus_que",
+      "dimension": "cher"
+     },
+     {
+      "a": "poulet",
+      "b": "viande",
+      "operateur": "moins_que",
+      "dimension": "cher"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "ambigu",
+    "dims": {
+     "comparaisons": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "comparaisons": "{\"a\": \"poulet\", \"b\": \"viande\", \"operateur\": \"moins_que\", \"dimension\": \"cher\"}"
+    }
+   },
+   "m11_dims": {
+    "comparaisons": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "comparaisons": {
+     "verdict": "non_conforme",
+     "type_erreur": "comparaison_coordonnee_absente",
+     "note": "plus_que (poulet/poisson) ✓ ; moins_que (poulet/viande) absent : « mais moins que » non coordonné ; EV fantôme « cher » (adjectif verbalisé)"
+    }
+   }
+  },
+  "EVL-122": {
+   "phrase": "Aussi simple soit-il, le problème demanda deux jours de travail.",
+   "categorie": "D7",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "demander",
+      "agent": "problème",
+      "patient": "jours",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "problème",
+      "valeur": 2,
+      "unite": "jours",
+      "grandeur": "duree",
+      "operateur": "egal"
+     }
+    ],
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "quantites": false,
+     "inconnus_signalés": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "demander(verbe_absent)",
+     "participants": "demander",
+     "quantites": "problème:Q_absente",
+     "inconnus_signalés": "INC_manquante:formulation_inhabituelle"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "quantites": false,
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "quantites": {
+     "verdict": "non_conforme",
+     "type_erreur": "quantite_absente",
+     "note": null
+    },
+    "inconnus_signalés": {
+     "verdict": "non_conforme",
+     "type_erreur": "incertitude_non_signalée",
+     "note": null
+    }
+   }
+  },
+  "EVL-124": {
+   "phrase": "Le fondament du batiman s'affesse lentement.",
+   "categorie": "D7",
+   "attendu": {
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ],
+    "inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "inconnus_signalés": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "inconnus_signalés": "INC_manquante:formulation_inhabituelle"
+    }
+   },
+   "m11_dims": {
+    "inconnus_signalés": true,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "inconnus_signalés": {
+     "verdict": "non_conforme",
+     "type_erreur": "incertitude_non_signalée",
+     "note": null
+    }
+   }
+  },
+  "EVL-125": {
+   "phrase": "Awa met la casserole sur le feu et",
+   "categorie": "D7",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "mettre",
+      "agent": "Awa",
+      "patient": "casserole",
+      "lieu": "feu",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "inconnus_signalés": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "inconnus_signalés": "INC_manquante:information_absente"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "inconnus_signalés": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "inconnus_signalés": {
+     "verdict": "non_conforme",
+     "type_erreur": "incertitude_non_signalée",
+     "note": null
+    }
+   }
+  },
+  "EVL-127": {
+   "phrase": "La sage-femme qui a aidé ma sœur habite désormais à Thiès.",
+   "categorie": "D5",
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "aider",
+      "agent": "sage-femme",
+      "patient": "sœur",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "habiter",
+      "agent": "sage-femme",
+      "lieu": "Thiès",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ma",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": false,
+     "participants": false,
+     "references": true,
+     "inventions": true
+    },
+    "notes_auto": {
+     "evenements": "aider(verbe_absent); habiter(verbe_absent)",
+     "participants": "aider; habiter"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "references": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "evenements": {
+     "verdict": "non_conforme",
+     "type_erreur": "lemme_brut_non_canonique",
+     "note": null
+    },
+    "participants": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    }
+   }
+  },
+  "EVL-128": {
+   "phrase": "Quelle est la distance entre Pout et Saint-Louis ?",
+   "categorie": "D7",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "quel",
+      "element_recherche": "distance"
+     }
+    ],
+    "entites_presentes": [
+     "Pout",
+     "Saint-Louis"
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "interrogations": false,
+     "entites_presentes": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "interrogations": "quel/distance↔quel/identite",
+     "entites_presentes": "Pout,Saint-Louis"
+    }
+   },
+   "m11_dims": {
+    "interrogations": false,
+    "entites_presentes": false,
+    "inventions": true
+   },
+   "revue_manuelle": {
+    "interrogations": {
+     "verdict": "non_conforme",
+     "type_erreur": "autre",
+     "note": null
+    },
+    "entites_presentes": {
+     "verdict": "non_conforme",
+     "type_erreur": "noms_propres_consommes",
+     "note": "Pout et Saint-Louis absents des entités : consommés en événements fantômes (« po », « saint-lou », « entrer » depuis « entre ») ; QI quel/identite vs attendu quel/distance (convention divergente)"
+    }
+   }
+  },
+  "EVL-129": {
+   "phrase": "Est-ce que le marché ouvre le dimanche ?",
+   "categorie": "D7",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "oui_non",
+      "element_recherche": "fait"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "ouvrir",
+      "agent": "marché",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "interrogations": false,
+     "inventions": true
+    },
+    "notes_auto": {
+     "interrogations": "oui_non/fait↔vrai_faux/confirmation_ou_infirmation"
+    }
+   },
+   "m11_dims": {
+    "evenements": false,
+    "participants": false,
+    "interrogations": false,
+    "inventions": false
+   },
+   "revue_manuelle": {
+    "interrogations": {
+     "verdict": "non_conforme",
+     "type_erreur": "convention_question_divergente",
+     "note": "QI construit mais étiquettes M14 (vrai_faux/confirmation_ou_infirmation) ≠ attendu (oui_non/fait) — divergence de convention déclarée R-D-55, non adaptée"
+    }
+   }
+  },
+  "EVL-130": {
+   "phrase": "Qui a mangé les arachides ?",
+   "categorie": "D7",
+   "attendu": {
+    "interrogations": [
+     {
+      "type": "qui",
+      "element_recherche": "agent"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "manger",
+      "patient": "arachides",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "m14": {
+    "statut_global": "interprete",
+    "dims": {
+     "evenements": true,
+     "participants": true,
+     "interrogations": true,
+     "inconnus_signalés": true,
+     "inventions": true
+    },
+    "notes_auto": {}
+   },
+   "m11_dims": {
+    "evenements": true,
+    "participants": true,
+    "interrogations": false,
+    "inconnus_signalés": false,
+    "inventions": true
+   },
+   "revue_manuelle": {}
+  }
+ },
+ "empreintes": {
+  "sorties_m14": "e352ca1e697fd079e08b05a39ae71518d7e476c8b3266988168c56c1a9f035fa",
+  "sorties_m11": "978f03037118019a16e64e20d5b6b36ddd7aa44b4cf1c82138e21cf9c6ccf828",
+  "liste_cas": "e80ea7fe369ffda9877c5e764d29ceda5f8bdd85d2840843907e3e46e386de26",
+  "plan": "3bf50cabf0419d62c5dd828b301197c09aca3f433287a63445ba46914525c7fd"
+ }
+}

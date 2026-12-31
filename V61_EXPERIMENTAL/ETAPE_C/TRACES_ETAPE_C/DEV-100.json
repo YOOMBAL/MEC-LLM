@@ -1,0 +1,129 @@
+{
+ "phrase": "Ce cahier est moins épais que celui-ci.",
+ "attendu": {
+  "comparaisons": [
+   {
+    "a": "cahier",
+    "b": "celui-ci",
+    "operateur": "moins_que",
+    "dimension": "epais"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-100",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Ce cahier est moins épais que celui-ci.",
+   "reprise_textuelle": "Ce cahier est moins épais que celui-ci.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "cahier",
+    "forme_originale": "Ce cahier",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Ce cahier"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "moins epais",
+    "forme_originale": "moins épais que celui-ci",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "moins épais que celui-ci"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "celui-ci",
+    "forme_originale": "celui-ci",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "celui-ci"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "etre",
+    "forme_textuelle": "est",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [
+   {
+    "a": "E1",
+    "b": "E3",
+    "operateur": "moins_que",
+    "dimension": "epais",
+    "statut": "EXPLICITE",
+    "identifiant": "CMP1"
+   }
+  ],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D7": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "cahier",
+      "b": "celui-ci",
+      "operateur": "moins_que",
+      "dimension": "epais"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

@@ -1,0 +1,131 @@
+{
+ "phrase": "N'est-il pas vrai que les marchandes vendent des mangues mures ?",
+ "attendu": {
+  "double_negations": [
+   {
+    "verbe": "vendre",
+    "polarite_finale": "affirmee",
+    "deduit_requis": true
+   }
+  ],
+  "incertitudes_origine": [
+   "double_negation"
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-074",
+   "version_schema": "1.0.0",
+   "phrase_originale": "N'est-il pas vrai que les marchandes vendent des mangues mures ?",
+   "reprise_textuelle": "N'est-il pas vrai que les marchandes vendent des mangues mures ?",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "n'est-il pas vrai",
+    "forme_originale": "N'est-il pas vrai que les marchandes",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "N'est-il pas vrai que les marchandes"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "mangues mures",
+    "forme_originale": "des mangues mures ",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "des mangues mures "
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "vendre",
+    "forme_textuelle": "vendent",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "DEDUIT",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [
+   {
+    "element": "quantité de 'mangues mures' non spécifiée (transfert)",
+    "origine": "information_absente",
+    "hypotheses_possibles": [],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "INCONNU",
+    "identifiant": "INC1"
+   },
+   {
+    "element": "N'est-il pas vrai que les marchandes vendent des mangues mures ?",
+    "origine": "double_negation",
+    "hypotheses_possibles": [
+     "polarité finale : affirmee"
+    ],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "DEDUIT",
+    "identifiant": "INC2"
+   }
+  ],
+  "statut_global": "partiel"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "double_negations": [
+     {
+      "verbe": "vendre",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ],
+    "incertitudes_origine": [
+     "double_negation"
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

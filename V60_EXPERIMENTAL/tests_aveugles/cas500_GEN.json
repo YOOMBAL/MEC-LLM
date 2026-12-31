@@ -1,0 +1,1166 @@
+{
+ "famille": "GEN",
+ "nb": 100,
+ "cas": [
+  {
+   "case_id": "GEN-A-01",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|"
+   }
+  },
+  {
+   "case_id": "GEN-A-02",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|"
+   }
+  },
+  {
+   "case_id": "GEN-A-03",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|"
+   }
+  },
+  {
+   "case_id": "GEN-A-04",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|"
+   }
+  },
+  {
+   "case_id": "GEN-A-05",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-06",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "passe_commission"
+   }
+  },
+  {
+   "case_id": "GEN-A-07",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m77",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-08",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m65",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-09",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "GEN-A-10",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m77",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "GEN-A-11",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "GEN-A-12",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "contient_unites"
+   }
+  },
+  {
+   "case_id": "GEN-A-13",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XA-1|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui SAUF X possede_derogation oui|PROCEDURE-STOCK|2026-01-06|\nXA-2|RELATION|lot_ex contient_unites 900|ANALYSE-DE-STOCK|2026-01-10|\nXA-3|RELATION|lot_ex depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nXA-4|RELATION|lot_ex possede_derogation oui|COMMISSION|2026-01-12|",
+    "sujet": "lot_ex",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-14",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XA-1|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui SAUF X possede_derogation oui|PROCEDURE-STOCK|2026-01-06|\nXA-2|RELATION|lot_ex contient_unites 900|ANALYSE-DE-STOCK|2026-01-10|\nXA-3|RELATION|lot_ex depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nXA-4|RELATION|lot_ex possede_derogation oui|COMMISSION|2026-01-12|",
+    "sujet": "lot_ex",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-15",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XA-1|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui SAUF X possede_derogation oui|PROCEDURE-STOCK|2026-01-06|\nXA-2|RELATION|lot_ex contient_unites 900|ANALYSE-DE-STOCK|2026-01-10|\nXA-3|RELATION|lot_ex depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nXA-4|RELATION|lot_ex possede_derogation oui|COMMISSION|2026-01-12|",
+    "sujet": "lot_ex",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-16",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "GEN-A-17",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "GEN-A-18",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "GEN-A-19",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "entite_absente_A",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-A-20",
+   "famille": "GEN",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "entite_absente_A",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "GEN-B-01",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|"
+   }
+  },
+  {
+   "case_id": "GEN-B-02",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|"
+   }
+  },
+  {
+   "case_id": "GEN-B-03",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|"
+   }
+  },
+  {
+   "case_id": "GEN-B-04",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|"
+   }
+  },
+  {
+   "case_id": "GEN-B-05",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-06",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "GEN-B-07",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r7",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-08",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r7",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "GEN-B-09",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "sonde_t1",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-10",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r9",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-11",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "contient_court_circuit"
+   }
+  },
+  {
+   "case_id": "GEN-B-12",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "mesure_tension"
+   }
+  },
+  {
+   "case_id": "GEN-B-13",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XB-1|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui SAUF X possede_surge oui|MANUEL-ELEC|2026-01-21|\nXB-2|RELATION|circuit_ex contient_court_circuit oui|RAPPORT-ELEC|2026-02-06|\nXB-3|RELATION|circuit_ex possede_surge oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_ex",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-14",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XB-1|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui SAUF X possede_surge oui|MANUEL-ELEC|2026-01-21|\nXB-2|RELATION|circuit_ex contient_court_circuit oui|RAPPORT-ELEC|2026-02-06|\nXB-3|RELATION|circuit_ex possede_surge oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_ex",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-15",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XB-1|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui SAUF X possede_surge oui|MANUEL-ELEC|2026-01-21|\nXB-2|RELATION|circuit_ex contient_court_circuit oui|RAPPORT-ELEC|2026-02-06|\nXB-3|RELATION|circuit_ex possede_surge oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_ex",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-16",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "GEN-B-17",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "GEN-B-18",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "GEN-B-19",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "entite_absente_B",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-B-20",
+   "famille": "GEN",
+   "domaine": "B_physique",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "entite_absente_B",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "GEN-C-01",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|"
+   }
+  },
+  {
+   "case_id": "GEN-C-02",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|"
+   }
+  },
+  {
+   "case_id": "GEN-C-03",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|"
+   }
+  },
+  {
+   "case_id": "GEN-C-04",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|"
+   }
+  },
+  {
+   "case_id": "GEN-C-05",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-06",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "est_cultivable"
+   }
+  },
+  {
+   "case_id": "GEN-C-07",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-08",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v4",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-09",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "est_cultivable"
+   }
+  },
+  {
+   "case_id": "GEN-C-10",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "tolere_gel"
+   }
+  },
+  {
+   "case_id": "GEN-C-11",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "pousse_zone"
+   }
+  },
+  {
+   "case_id": "GEN-C-12",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v4",
+    "predicat": "est_cultivable"
+   }
+  },
+  {
+   "case_id": "GEN-C-13",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XC-1|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute SAUF X possede_mutation sensible|FICHE-AGRO|2026-03-02|\nXC-2|RELATION|variete_ex tolere_gel oui|FICHE-AGRO|2026-03-06|\nXC-3|RELATION|variete_ex possede_mutation sensible|LABO|2026-03-07|",
+    "sujet": "variete_ex",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-14",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XC-1|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute SAUF X possede_mutation sensible|FICHE-AGRO|2026-03-02|\nXC-2|RELATION|variete_ex tolere_gel oui|FICHE-AGRO|2026-03-06|\nXC-3|RELATION|variete_ex possede_mutation sensible|LABO|2026-03-07|",
+    "sujet": "variete_ex",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-15",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XC-1|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute SAUF X possede_mutation sensible|FICHE-AGRO|2026-03-02|\nXC-2|RELATION|variete_ex tolere_gel oui|FICHE-AGRO|2026-03-06|\nXC-3|RELATION|variete_ex possede_mutation sensible|LABO|2026-03-07|",
+    "sujet": "variete_ex",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-16",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "tolere_gel"
+   }
+  },
+  {
+   "case_id": "GEN-C-17",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "tolere_gel"
+   }
+  },
+  {
+   "case_id": "GEN-C-18",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "tolere_gel"
+   }
+  },
+  {
+   "case_id": "GEN-C-19",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "entite_absente_C",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-C-20",
+   "famille": "GEN",
+   "domaine": "C_biologie",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "entite_absente_C",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "GEN-D-01",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|"
+   }
+  },
+  {
+   "case_id": "GEN-D-02",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|"
+   }
+  },
+  {
+   "case_id": "GEN-D-03",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|"
+   }
+  },
+  {
+   "case_id": "GEN-D-04",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|"
+   }
+  },
+  {
+   "case_id": "GEN-D-05",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "GEN-D-06",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "GEN-D-07",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "recoit_subvention"
+   }
+  },
+  {
+   "case_id": "GEN-D-08",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_215",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "GEN-D-09",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "complete_pieces"
+   }
+  },
+  {
+   "case_id": "GEN-D-10",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "signe"
+   }
+  },
+  {
+   "case_id": "GEN-D-11",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "GEN-D-12",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "GEN-D-13",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XD-1|REGLE|SI X est_recevable oui ALORS X est_valide oui SAUF X possede_litige oui|REGLEMENT|2026-04-02|\nXD-2|RELATION|dossier_ex est_recevable oui|GUICHET|2026-04-05|\nXD-3|RELATION|dossier_ex possede_litige oui|TRIBUNAL|2026-04-06|",
+    "sujet": "dossier_ex",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "GEN-D-14",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XD-1|REGLE|SI X est_recevable oui ALORS X est_valide oui SAUF X possede_litige oui|REGLEMENT|2026-04-02|\nXD-2|RELATION|dossier_ex est_recevable oui|GUICHET|2026-04-05|\nXD-3|RELATION|dossier_ex possede_litige oui|TRIBUNAL|2026-04-06|",
+    "sujet": "dossier_ex",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "GEN-D-15",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XD-1|REGLE|SI X est_recevable oui ALORS X est_valide oui SAUF X possede_litige oui|REGLEMENT|2026-04-02|\nXD-2|RELATION|dossier_ex est_recevable oui|GUICHET|2026-04-05|\nXD-3|RELATION|dossier_ex possede_litige oui|TRIBUNAL|2026-04-06|",
+    "sujet": "dossier_ex",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "GEN-D-16",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "controle_effectue"
+   }
+  },
+  {
+   "case_id": "GEN-D-17",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "controle_effectue"
+   }
+  },
+  {
+   "case_id": "GEN-D-18",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "controle_effectue"
+   }
+  },
+  {
+   "case_id": "GEN-D-19",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "entite_absente_D",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "GEN-D-20",
+   "famille": "GEN",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "entite_absente_D",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "GEN-E-01",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|"
+   }
+  },
+  {
+   "case_id": "GEN-E-02",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|"
+   }
+  },
+  {
+   "case_id": "GEN-E-03",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|"
+   }
+  },
+  {
+   "case_id": "GEN-E-04",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "extraction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|"
+   }
+  },
+  {
+   "case_id": "GEN-E-05",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-06",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "GEN-E-07",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-08",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "GEN-E-09",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s3",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-10",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "possede_mode_defaillance"
+   }
+  },
+  {
+   "case_id": "GEN-E-11",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "possede_mode_defaillance"
+   }
+  },
+  {
+   "case_id": "GEN-E-12",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "GEN-E-13",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XE-1|REGLE|SI X exige_redondance oui ALORS X est_non_sure oui SAUF X possede_certification oui|NORME-SYS|2026-05-02|\nXE-2|RELATION|systeme_ex exige_redondance oui|ANALYSE-SYS|2026-05-08|\nXE-3|RELATION|systeme_ex possede_certification oui|CERTIFICATEUR|2026-05-09|",
+    "sujet": "systeme_ex",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "GEN-E-14",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XE-1|REGLE|SI X exige_redondance oui ALORS X est_non_sure oui SAUF X possede_certification oui|NORME-SYS|2026-05-02|\nXE-2|RELATION|systeme_ex exige_redondance oui|ANALYSE-SYS|2026-05-08|\nXE-3|RELATION|systeme_ex possede_certification oui|CERTIFICATEUR|2026-05-09|",
+    "sujet": "systeme_ex",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "GEN-E-15",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XE-1|REGLE|SI X exige_redondance oui ALORS X est_non_sure oui SAUF X possede_certification oui|NORME-SYS|2026-05-02|\nXE-2|RELATION|systeme_ex exige_redondance oui|ANALYSE-SYS|2026-05-08|\nXE-3|RELATION|systeme_ex possede_certification oui|CERTIFICATEUR|2026-05-09|",
+    "sujet": "systeme_ex",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "GEN-E-16",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-17",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-18",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-19",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "entite_absente_E",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "GEN-E-20",
+   "famille": "GEN",
+   "domaine": "E_logique",
+   "difficulte": 1,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "entite_absente_E",
+    "predicat": "exige_redondance"
+   }
+  }
+ ]
+}

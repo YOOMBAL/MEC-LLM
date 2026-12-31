@@ -1,0 +1,120 @@
+{
+ "phrase": "Mamadou met la clef dans",
+ "attendu": {
+  "incertitudes_origine": [
+   "information_absente"
+  ],
+  "inconnu_non_invente": true,
+  "champs_inconnus": [
+   {
+    "section": "evenements",
+    "champ": "lieu"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-067",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Mamadou met la clef dans",
+   "reprise_textuelle": "Mamadou met la clef dans",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "mamadou",
+    "forme_originale": "Mamadou",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Mamadou"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "clef dans",
+    "forme_originale": "la clef dans",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "la clef dans"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "mettre",
+    "forme_textuelle": "met",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [
+   {
+    "element": "complément attendu après 'dans' : phrase incomplète",
+    "origine": "information_absente",
+    "hypotheses_possibles": [],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "INCONNU",
+    "identifiant": "INC1"
+   }
+  ],
+  "statut_global": "partiel"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D7": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "incertitudes_origine": [
+     "information_absente"
+    ],
+    "inconnu_non_invente": true,
+    "champs_inconnus": [
+     {
+      "section": "evenements",
+      "champ": "lieu"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

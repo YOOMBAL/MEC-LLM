@@ -1,0 +1,457 @@
+{
+  "ok": 90,
+  "total": 90,
+  "duree_ms": 2.07,
+  "checks": [
+    {
+      "code": "MEM.01",
+      "resultat": "REUSSI",
+      "detail": "doublon fusionne sans perte"
+    },
+    {
+      "code": "MEM.02",
+      "resultat": "REUSSI",
+      "detail": "ajout 2"
+    },
+    {
+      "code": "MEM.03",
+      "resultat": "REUSSI",
+      "detail": "ajout 3"
+    },
+    {
+      "code": "MEM.04",
+      "resultat": "REUSSI",
+      "detail": "ajout 4"
+    },
+    {
+      "code": "MEM.05",
+      "resultat": "REUSSI",
+      "detail": "ajout 5"
+    },
+    {
+      "code": "MEM.06",
+      "resultat": "REUSSI",
+      "detail": "ajout 6"
+    },
+    {
+      "code": "MEM.07",
+      "resultat": "REUSSI",
+      "detail": "ajout 7"
+    },
+    {
+      "code": "MEM.08",
+      "resultat": "REUSSI",
+      "detail": "ajout 8"
+    },
+    {
+      "code": "MEM.09",
+      "resultat": "REUSSI",
+      "detail": "ajout 9"
+    },
+    {
+      "code": "MEM.10",
+      "resultat": "REUSSI",
+      "detail": "ajout 10"
+    },
+    {
+      "code": "CON.01",
+      "resultat": "REUSSI",
+      "detail": "conso 1"
+    },
+    {
+      "code": "CON.02",
+      "resultat": "REUSSI",
+      "detail": "conso 2"
+    },
+    {
+      "code": "CON.03",
+      "resultat": "REUSSI",
+      "detail": "conso 3"
+    },
+    {
+      "code": "CON.04",
+      "resultat": "REUSSI",
+      "detail": "conso 4"
+    },
+    {
+      "code": "CON.05",
+      "resultat": "REUSSI",
+      "detail": "conso 5"
+    },
+    {
+      "code": "CON.06",
+      "resultat": "REUSSI",
+      "detail": "conso 6"
+    },
+    {
+      "code": "CON.07",
+      "resultat": "REUSSI",
+      "detail": "conso 7"
+    },
+    {
+      "code": "CON.08",
+      "resultat": "REUSSI",
+      "detail": "conso 8"
+    },
+    {
+      "code": "CON.09",
+      "resultat": "REUSSI",
+      "detail": "conso 9"
+    },
+    {
+      "code": "CON.10",
+      "resultat": "REUSSI",
+      "detail": "conso 10"
+    },
+    {
+      "code": "APP.01",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.02",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.03",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.04",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.05",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.06",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.07",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.08",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.09",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "APP.10",
+      "resultat": "REUSSI",
+      "detail": "conservation=1.0"
+    },
+    {
+      "code": "CTR.01",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=1"
+    },
+    {
+      "code": "CTR.02",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=2"
+    },
+    {
+      "code": "CTR.03",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=3"
+    },
+    {
+      "code": "CTR.04",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=4"
+    },
+    {
+      "code": "CTR.05",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=5"
+    },
+    {
+      "code": "CTR.06",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=6"
+    },
+    {
+      "code": "CTR.07",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=7"
+    },
+    {
+      "code": "CTR.08",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=8"
+    },
+    {
+      "code": "CTR.09",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=9"
+    },
+    {
+      "code": "CTR.10",
+      "resultat": "REUSSI",
+      "detail": "nb_contradictions=10"
+    },
+    {
+      "code": "REV.01",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 1"
+    },
+    {
+      "code": "REV.02",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 2"
+    },
+    {
+      "code": "REV.03",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 3"
+    },
+    {
+      "code": "REV.04",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 4"
+    },
+    {
+      "code": "REV.05",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 5"
+    },
+    {
+      "code": "REV.06",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 6"
+    },
+    {
+      "code": "REV.07",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 7"
+    },
+    {
+      "code": "REV.08",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 8"
+    },
+    {
+      "code": "REV.09",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 9"
+    },
+    {
+      "code": "REV.10",
+      "resultat": "REUSSI",
+      "detail": "propagation propre 10"
+    },
+    {
+      "code": "COG.01",
+      "resultat": "REUSSI",
+      "detail": "compose 1"
+    },
+    {
+      "code": "COG.02",
+      "resultat": "REUSSI",
+      "detail": "compose 2"
+    },
+    {
+      "code": "COG.03",
+      "resultat": "REUSSI",
+      "detail": "compose 3"
+    },
+    {
+      "code": "COG.04",
+      "resultat": "REUSSI",
+      "detail": "compose 4"
+    },
+    {
+      "code": "COG.05",
+      "resultat": "REUSSI",
+      "detail": "compose 5"
+    },
+    {
+      "code": "COG.06",
+      "resultat": "REUSSI",
+      "detail": "compose 6"
+    },
+    {
+      "code": "COG.07",
+      "resultat": "REUSSI",
+      "detail": "compose 7"
+    },
+    {
+      "code": "COG.08",
+      "resultat": "REUSSI",
+      "detail": "compose 8"
+    },
+    {
+      "code": "COG.09",
+      "resultat": "REUSSI",
+      "detail": "compose 9"
+    },
+    {
+      "code": "COG.10",
+      "resultat": "REUSSI",
+      "detail": "compose 10"
+    },
+    {
+      "code": "REU.01",
+      "resultat": "REUSSI",
+      "detail": "reutilise 1"
+    },
+    {
+      "code": "REU.02",
+      "resultat": "REUSSI",
+      "detail": "reutilise 2"
+    },
+    {
+      "code": "REU.03",
+      "resultat": "REUSSI",
+      "detail": "reutilise 3"
+    },
+    {
+      "code": "REU.04",
+      "resultat": "REUSSI",
+      "detail": "reutilise 4"
+    },
+    {
+      "code": "REU.05",
+      "resultat": "REUSSI",
+      "detail": "reutilise 5"
+    },
+    {
+      "code": "REU.06",
+      "resultat": "REUSSI",
+      "detail": "refus perimetre 6"
+    },
+    {
+      "code": "REU.07",
+      "resultat": "REUSSI",
+      "detail": "refus perimetre 7"
+    },
+    {
+      "code": "REU.08",
+      "resultat": "REUSSI",
+      "detail": "refus perimetre 8"
+    },
+    {
+      "code": "REU.09",
+      "resultat": "REUSSI",
+      "detail": "refus perimetre 9"
+    },
+    {
+      "code": "REU.10",
+      "resultat": "REUSSI",
+      "detail": "refus perimetre 10"
+    },
+    {
+      "code": "OUB.01",
+      "resultat": "REUSSI",
+      "detail": "archive 1"
+    },
+    {
+      "code": "OUB.02",
+      "resultat": "REUSSI",
+      "detail": "archive 2"
+    },
+    {
+      "code": "OUB.03",
+      "resultat": "REUSSI",
+      "detail": "archive 3"
+    },
+    {
+      "code": "OUB.04",
+      "resultat": "REUSSI",
+      "detail": "archive 4"
+    },
+    {
+      "code": "OUB.05",
+      "resultat": "REUSSI",
+      "detail": "archive 5"
+    },
+    {
+      "code": "OUB.06",
+      "resultat": "REUSSI",
+      "detail": "restaure 6"
+    },
+    {
+      "code": "OUB.07",
+      "resultat": "REUSSI",
+      "detail": "restaure 7"
+    },
+    {
+      "code": "OUB.08",
+      "resultat": "REUSSI",
+      "detail": "restaure 8"
+    },
+    {
+      "code": "OUB.09",
+      "resultat": "REUSSI",
+      "detail": "restaure 9"
+    },
+    {
+      "code": "OUB.10",
+      "resultat": "REUSSI",
+      "detail": "restaure 10"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "audit 1"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "audit 2"
+    },
+    {
+      "code": "AUD.03",
+      "resultat": "REUSSI",
+      "detail": "audit 3"
+    },
+    {
+      "code": "AUD.04",
+      "resultat": "REUSSI",
+      "detail": "audit 4"
+    },
+    {
+      "code": "AUD.05",
+      "resultat": "REUSSI",
+      "detail": "audit 5"
+    },
+    {
+      "code": "AUD.06",
+      "resultat": "REUSSI",
+      "detail": "audit 6"
+    },
+    {
+      "code": "AUD.07",
+      "resultat": "REUSSI",
+      "detail": "audit 7"
+    },
+    {
+      "code": "AUD.08",
+      "resultat": "REUSSI",
+      "detail": "audit 8"
+    },
+    {
+      "code": "AUD.09",
+      "resultat": "REUSSI",
+      "detail": "audit 9"
+    },
+    {
+      "code": "AUD.10",
+      "resultat": "REUSSI",
+      "detail": "detecte absence provenance"
+    }
+  ]
+}

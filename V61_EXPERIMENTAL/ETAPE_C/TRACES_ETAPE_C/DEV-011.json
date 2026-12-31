@@ -1,0 +1,120 @@
+{
+ "phrase": "Saliou ne vend pas ses tapis.",
+ "attendu": {
+  "negations": [
+   {
+    "verbe": "vendre",
+    "polarite": "niee"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-011",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Saliou ne vend pas ses tapis.",
+   "reprise_textuelle": "Saliou ne vend pas ses tapis.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "saliou",
+    "forme_originale": "Saliou",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Saliou"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "tapis",
+    "forme_originale": "ses tapis",
+    "categorie": "objet",
+    "proprietes": {
+     "possesseur_ref": "E1"
+    },
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "ses tapis"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "vendre",
+    "forme_textuelle": "vend",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Saliou ne vend pas ses tapis.",
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "ses",
+    "forme_pronom": "possessif",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "accord du possessif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "possessif : possesseur = sujet du segment",
+    "ambigu": false,
+    "statut": "EXPLICITE",
+    "identifiant": "REF1"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "vendre",
+      "polarite": "niee"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

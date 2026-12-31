@@ -1,0 +1,150 @@
+{
+ "phrase": "Parce qu'il pleuvait, la terre était mouillée.",
+ "attendu": {
+  "conditions": [
+   {
+    "type": "cause",
+    "antecedent_contient": "pleuvait",
+    "consequence_contient": "mouillée",
+    "causalite_explicite": true
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-020",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Parce qu'il pleuvait, la terre était mouillée.",
+   "reprise_textuelle": "Parce qu'il pleuvait, la terre était mouillée.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "parce qu'il",
+    "forme_originale": "Parce qu'il",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Parce qu'il"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "terre",
+    "forme_originale": "la terre",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "la terre"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "mouillee",
+    "forme_originale": "mouillée",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "mouillée"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "pleuvoir",
+    "forme_textuelle": "pleuvait",
+    "temps": "imparfait",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "etre",
+    "forme_textuelle": "était",
+    "temps": "imparfait",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E2",
+    "patient": "E3",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [
+   {
+    "type": "cause",
+    "antecedent": "Parce qu'il pleuvait",
+    "consequence": "la terre était mouillée.",
+    "modalite": "necessaire",
+    "portee": "propositionnelle",
+    "informations_manquantes": [],
+    "causalite_explicite": true,
+    "statut": "EXPLICITE",
+    "identifiant": "C1"
+   }
+  ],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "pleuvait",
+      "consequence_contient": "mouillée",
+      "causalite_explicite": true
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

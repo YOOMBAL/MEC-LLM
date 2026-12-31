@@ -1,0 +1,132 @@
+{
+ "phrase": "Demba dormait quand l'enfant a pleuré.",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "dormir",
+    "temps": "imparfait",
+    "etat": "en_cours"
+   },
+   {
+    "verbe": "pleurer",
+    "temps": "passe_compose",
+    "etat": "termine"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-093",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Demba dormait quand l'enfant a pleuré.",
+   "reprise_textuelle": "Demba dormait quand l'enfant a pleuré.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "demba",
+    "forme_originale": "Demba",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Demba"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "l'enfant",
+    "forme_originale": "l'enfant",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "l'enfant"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "dormir",
+    "forme_textuelle": "dormait",
+    "temps": "imparfait",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "pleurer",
+    "forme_textuelle": "a pleuré",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E2",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D4": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "dormir",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "pleurer",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

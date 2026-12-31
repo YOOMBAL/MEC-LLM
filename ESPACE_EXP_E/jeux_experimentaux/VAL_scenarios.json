@@ -1,0 +1,81 @@
+{
+ "commentaire": "JEU DE VALIDATION INDÉPENDANT C08 — scénarios NOMBREUX DISTINCTS du jeu de développement, jamais utilisés pour construire e5. Les verdicts attendus (« attendu ») ne sont JAMAIS passés au moteur : seul le test les lit. Domaines, formulations et structure d'expériences différents de DEV.",
+ "scenarios": [
+  {
+   "id": "VAL-1",
+   "domaine": "electricite",
+   "description": "Lampe éteinte : pile épuisée contre fil sectionné. Inclut une relation de DÉPENDANCE validée et une relation CAUSALE avec mécanisme explicite validée (2 preuves, 2 sources).",
+   "attendu": {"verdict": "conclusion_provisoire", "eliminees": ["H1"], "vivante": "H2", "dependance_validee": true, "causalite_validee": true},
+   "observations": [
+    {"ref": "lampe", "type": "fait", "contenu": {"objet": "lampe_bureau", "etat": "eclat_absent"}, "source": "signalement usager", "confiance": 0.95},
+    {"ref": "fil", "type": "fait", "contenu": {"objet": "fil_alimentation", "etat": "suspect_pince"}, "source": "inspection visuelle", "confiance": 0.5}
+   ],
+   "hypotheses": [
+    {"enonce": "la pile est epuisee", "predictions": ["la tension de la pile est sous sa limite d'exploitation"], "preuves_pour": [{"description": "pile ancienne selon l'etiquette datee", "source": "etiquette datee", "confiance": 0.5}]},
+    {"enonce": "le fil est sectionne", "predictions": ["la continuite electrique du fil est interrompue", "la lampe s'allume une fois le fil repare"], "preuves_pour": [{"description": "fil pince sous le pied de meuble", "source": "inspection visuelle", "confiance": 0.5}]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "la tension de la pile est sous sa limite d'exploitation"},
+    {"prediction": "la continuite electrique du fil est interrompue"},
+    {"prediction": "la lampe s'allume une fois le fil repare"}
+   ],
+   "conflits": [],
+   "resultats": [
+    {"ref": "res_tension", "prediction": "la tension de la pile est sous sa limite d'exploitation", "observation": {"contenu": {"objet": "pile", "mesure": "tension_nominale"}, "source": "mesure voltmètre", "confiance": 0.92}, "resultat": "absente"},
+    {"ref": "res_continuite", "prediction": "la continuite electrique du fil est interrompue", "observation": {"contenu": {"objet": "fil_alimentation", "mesure": "continuite_interrompue"}, "source": "mesure ohmmètre", "confiance": 0.9}, "resultat": "observee"},
+    {"ref": "res_reparation", "prediction": "la lampe s'allume une fois le fil repare", "observation": {"contenu": {"objet": "lampe_bureau", "mesure": "eclat_present"}, "source": "essai reparation", "confiance": 0.9}, "resultat": "observee"}
+   ],
+   "relations": [
+    {"type": "DEPENDANCE", "source": "lampe", "cible": "res_tension", "preuves": [{"description": "l'eclat requiert une tension disponible", "source": "principe electrique", "confiance": 0.9}, {"description": "tension mesurée a la pile", "source": "mesure voltmètre", "confiance": 0.92}], "valider": {"motif": "2 preuves sourcées de la dépendance", "source": "pilote C08"}},
+    {"type": "CAUSALITE", "source": "res_tension", "cible": "res_reparation", "mecanisme": "courant traversant le filament", "preuves": [{"description": "tension nominale mesurée", "source": "mesure voltmètre", "confiance": 0.92}, {"description": "eclat present apres restauration du circuit", "source": "essai reparation", "confiance": 0.9}], "valider": {"motif": "2 preuves, 2 sources, mécanisme explicite", "source": "pilote C08"}}
+   ]
+  },
+  {
+   "id": "VAL-2",
+   "domaine": "informatique",
+   "description": "Fichiers absents : résultat infirmant SOUS le seuil → pas d'élimination → deux concurrentes vivantes → refus (impossible de conclure).",
+   "attendu": {"verdict": "refus", "eliminees": [], "raisons_contiennent": ["vivantes"]},
+   "observations": [
+    {"ref": "fichiers", "type": "fait", "contenu": {"objet": "serveur_3", "etat": "fichiers_absents_lundi"}, "source": "constat exploitation", "confiance": 0.85}
+   ],
+   "hypotheses": [
+    {"enonce": "la copie de surete nocturne a echoue", "predictions": ["le registre de copie montre une erreur nocturne", "la disparition des fichiers est anterieure au week-end"]},
+    {"enonce": "une suppression manuelle a eu lieu", "predictions": ["le registre d'audit montre une suppression manuelle", "la disparition des fichiers est anterieure au week-end"]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "le registre de copie montre une erreur nocturne"},
+    {"prediction": "la disparition des fichiers est anterieure au week-end"}
+   ],
+   "conflits": [],
+   "resultats": [
+    {"ref": "res_registre", "prediction": "le registre de copie montre une erreur nocturne", "observation": {"contenu": {"objet": "registre_copie", "mesure": "aucune_erreur"}, "source": "lecture registre", "confiance": 0.6}, "resultat": "absente"},
+    {"ref": "res_dates", "prediction": "la disparition des fichiers est anterieure au week-end", "observation": {"contenu": {"objet": "horodatages", "mesure": "dates_weekend"}, "source": "examen horodatages", "confiance": 0.75}, "resultat": "observee"}
+   ],
+   "relations": []
+  },
+  {
+   "id": "VAL-3",
+   "domaine": "climatisation",
+   "description": "Sondes incompatibles (conflit e2 déclaré) + une seule expérience planifiée : H1 éliminée, H2 vivante sans preuve → refus multiple (contradiction + préuves insuffisantes).",
+   "attendu": {"verdict": "refus", "eliminees": ["H1"], "raisons_contiennent": ["contradictoires"]},
+   "observations": [
+    {"ref": "sonde_haut", "type": "fait", "contenu": {"objet": "sonde_haut", "mesure": "temperature_haute"}, "source": "double relevé", "confiance": 0.6},
+    {"ref": "sonde_bas", "type": "fait", "contenu": {"objet": "sonde_bas", "mesure": "temperature_basse"}, "source": "double relevé", "confiance": 0.6}
+   ],
+   "hypotheses": [
+    {"enonce": "une surchauffe locale existe pres du plafond", "predictions": ["une image thermique confirme la zone chaude"], "preuves_pour": [{"description": "lecture haute de la sonde du plafond", "source": "double relevé", "confiance": 0.5}]},
+    {"enonce": "une sonde est defectueuse", "predictions": ["la sonde de remplacement lit une valeur normale"], "preuves_pour": [{"description": "ecart inhabituel dans les lectures des deux sondes", "source": "double relevé", "confiance": 0.4}]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "une image thermique confirme la zone chaude"}
+   ],
+   "conflits": [
+    {"a": "sonde_haut", "b": "sonde_bas", "preuve": {"description": "lectures incompatibles dans les memes conditions", "source": "double relevé", "confiance": 0.85}}
+   ],
+   "resultats": [
+    {"ref": "res_thermique", "prediction": "une image thermique confirme la zone chaude", "observation": {"contenu": {"objet": "plafond", "mesure": "aucune_zone_chaude"}, "source": "image infrarouge", "confiance": 0.75}, "resultat": "absente"}
+   ],
+   "relations": []
+  }
+ ]
+}

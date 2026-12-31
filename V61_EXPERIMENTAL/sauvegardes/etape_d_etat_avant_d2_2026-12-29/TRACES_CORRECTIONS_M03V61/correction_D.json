@@ -1,0 +1,77 @@
+{
+ "restauration_exacte_v1": {
+  "ok": true,
+  "details": {
+   "integrite_avant": {
+    "ok": true,
+    "anomalies": [],
+    "etiquette": "corrD",
+    "mode": "complet"
+   },
+   "integrite_apres": {
+    "ok": true,
+    "anomalies": [],
+    "etiquette": "corrD",
+    "mode": "complet"
+   },
+   "journal": {
+    "ok": true,
+    "anomalies": [],
+    "entrees": 5
+   },
+   "manifeste_regeneré": true
+  }
+ },
+ "manifeste_regeneré_conforme": {
+  "ok": true,
+  "details": {
+   "integrite": true
+  }
+ },
+ "journal_RESTAURATION_TRANSACTION": {
+  "ok": true,
+  "details": {
+   "RESTAURATION_TRANSACTION": 1,
+   "SAUVEGARDE_V61": 1
+  }
+ },
+ "interruption_p0_detectee_et_resolue": {
+  "ok": true,
+  "details": {
+   "etat": "contenu canonique inchangé",
+   "integrite": true,
+   "staging": [],
+   "journal": true,
+   "enfant": [],
+   "rc": -9,
+   "note": "les octets du db peuvent changer (lignes journal légitimes) ; le CONTENU canonique, lui, ne change pas"
+  }
+ },
+ "interruption_p1_detectee_et_resolue": {
+  "ok": true,
+  "details": {
+   "etat": "originaux intacts (D4 toujours présent) + staging détecté",
+   "staging_trouve": true,
+   "staging_liste": [
+    "/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrD.db.staging"
+   ],
+   "enfant": [
+    "STAGING_DB_OK"
+   ],
+   "rc": -9,
+   "integrite": true,
+   "journal": true,
+   "apres_nettoyage": {
+    "staging": [],
+    "integrite": true
+   }
+  }
+ },
+ "interruption_p2_detectee_et_resolue": {
+  "ok": true,
+  "details": {
+   "etat": "divergence réelle : db restaurée (D4 perdu par rewind), état mixte DÉTECTÉ, manifeste régénéré de façon contrôlée",
+   "integrite_apres_reprise": true
+  }
+ }
+}

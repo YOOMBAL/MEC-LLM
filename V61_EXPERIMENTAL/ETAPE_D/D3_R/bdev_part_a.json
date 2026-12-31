@@ -1,0 +1,1417 @@
+{
+ "objet": "B-DEV part A (lemmatisation + participants/rôles)",
+ "items": [
+  {
+   "id": "BDEV-L01",
+   "dimension": "lemmatisation",
+   "phrase": "Le charpentier a raboté la planche ce matin.",
+   "structures": [
+    "phrase_simple",
+    "passe_compose"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "raboter",
+      "agent": "charpentier",
+      "patient": "planche",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "PC actif sur verbe -er hors tables."
+  },
+  {
+   "id": "BDEV-L02",
+   "dimension": "lemmatisation",
+   "phrase": "Khady cueillera les œufs de la basse-cour à l'aube.",
+   "structures": [
+    "futur",
+    "ligature_oe"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "cueillir",
+      "agent": "Khady",
+      "patient": "œufs",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "justification": "futur irrégulier + œ."
+  },
+  {
+   "id": "BDEV-L03",
+   "dimension": "lemmatisation",
+   "phrase": "Les inspecteurs ont permis le passage du cortège.",
+   "structures": [
+    "passe_compose"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "permettre",
+      "agent": "inspecteurs",
+      "patient": "passage",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "PP irrégulier permis."
+  },
+  {
+   "id": "BDEV-L04",
+   "dimension": "lemmatisation",
+   "phrase": "N'Diaye remettra son rapport avant vendredi.",
+   "structures": [
+    "futur",
+    "nom_propre"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "remettre",
+      "agent": "N'Diaye",
+      "patient": "rapport",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "N'Diaye"
+     }
+    ]
+   },
+   "justification": "futur de mettre + possessif → sujet."
+  },
+  {
+   "id": "BDEV-L05",
+   "dimension": "lemmatisation",
+   "phrase": "Les manifestants attendaient devant l'hôtel de ville depuis l'aube.",
+   "structures": [
+    "imparfait"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "attendre",
+      "agent": "manifestants",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "imparfait 3e groupe (attendre)."
+  },
+  {
+   "id": "BDEV-L06",
+   "dimension": "lemmatisation",
+   "phrase": "La casserole bouillait quand la coupure d'électricité est survenue.",
+   "structures": [
+    "subordonnee"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "bouillir",
+      "agent": "casserole",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "survenir",
+      "agent": "coupure",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "2e groupe bouillir + survenir."
+  },
+  {
+   "id": "BDEV-L07",
+   "dimension": "lemmatisation",
+   "phrase": "Il a tenu sa parole malgré les moqueries.",
+   "structures": [
+    "passe_compose",
+    "pronom"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "tenir",
+      "patient": "parole",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "sa",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "sujet pronom sans antécédent → agent null ; possessif → INCONNU."
+  },
+  {
+   "id": "BDEV-L08",
+   "dimension": "lemmatisation",
+   "phrase": "La courge pourrit depuis les dernières pluies.",
+   "structures": [
+    "present"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "pourrir",
+      "agent": "courge",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "2e groupe au présent."
+  },
+  {
+   "id": "BDEV-L09",
+   "dimension": "lemmatisation",
+   "phrase": "Elle n'est pas insensible à vos arguments.",
+   "structures": [
+    "double_negation"
+   ],
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "être",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ]
+   },
+   "justification": "litote → affirmée déduite."
+  },
+  {
+   "id": "BDEV-L10",
+   "dimension": "negations",
+   "phrase": "Ni le directeur ni le trésorier n'ont signé le protocole.",
+   "structures": [
+    "negation",
+    "coordonnees"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "signer",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "justification": "ni…ni → négation sur signer."
+  },
+  {
+   "id": "BDEV-L11",
+   "dimension": "negations",
+   "phrase": "Il ne cesse de réclamer son dû.",
+   "structures": [
+    "negation_lexicale"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "cesser",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "réclamer",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "cesser de + infinitif."
+  },
+  {
+   "id": "BDEV-L12",
+   "dimension": "lemmatisation",
+   "phrase": "À peine rentré, Modou ralluma la lampe.",
+   "structures": [
+    "passe_simple"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "rallumer",
+      "agent": "Modou",
+      "patient": "lampe",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passe simple."
+  },
+  {
+   "id": "BDEV-L13",
+   "dimension": "connecteurs",
+   "phrase": "Dès que la marée baissera, les pirogues sortiront.",
+   "structures": [
+    "subordonnee",
+    "futur"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "marée",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "baisser",
+      "agent": "marée",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "sortir",
+      "agent": "pirogues",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "dès que ; futurs conditionnés → eventuel (convention recommandée CV-05)."
+  },
+  {
+   "id": "BDEV-L14",
+   "dimension": "connecteurs",
+   "phrase": "Tant que la queue débordera, le guichet restera fermé.",
+   "structures": [
+    "subordonnee"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "queue",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "déborder",
+      "agent": "queue",
+      "temps": "futur",
+      "etat": "eventuel"
+     },
+     {
+      "verbe": "rester",
+      "agent": "guichet",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ]
+   },
+   "justification": "tant que."
+  },
+  {
+   "id": "BDEV-L15",
+   "dimension": "connecteurs",
+   "phrase": "À moins d'un miracle, la récolte sera perdue.",
+   "structures": [
+    "condition"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "miracle",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "perdre",
+      "patient": "récolte",
+      "temps": "futur",
+      "etat": "eventuel"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "à moins de + passive futur."
+  },
+  {
+   "id": "BDEV-L16",
+   "dimension": "connecteurs",
+   "phrase": "Grâce aux réserves, le village a survécu à la soudure.",
+   "structures": [
+    "cause"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "réserves",
+      "causalite_explicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "survivre",
+      "agent": "village",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "grâce à = cause explicite."
+  },
+  {
+   "id": "BDEV-L17",
+   "dimension": "connecteurs",
+   "phrase": "Le marché a fermé plus tôt à cause de la tempête.",
+   "structures": [
+    "cause"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "tempête",
+      "causalite_explicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "agent": "marché",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "à cause de = cause."
+  },
+  {
+   "id": "BDEV-L18",
+   "dimension": "connecteurs",
+   "phrase": "Avant d'embarquer, Fatou salue sa grand-mère.",
+   "structures": [
+    "temporelle",
+    "infinitif"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "embarquer",
+      "causalite_explicite": false
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "embarquer",
+      "agent": "Fatou",
+      "temps": "inconnu"
+     },
+     {
+      "verbe": "saluer",
+      "agent": "Fatou",
+      "destinataire": "grand-mère",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "ordre": [
+     "embarquer",
+     "saluer"
+    ],
+    "references": [
+     {
+      "expression": "sa",
+      "referent": "Fatou"
+     }
+    ]
+   },
+   "justification": "avant de + infinitif ; ordre textuel."
+  },
+  {
+   "id": "BDEV-L19",
+   "dimension": "quantites",
+   "phrase": "Il a vendu la moitié de son bétail et donné le tiers au fermier.",
+   "structures": [
+    "fraction",
+    "transfert"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "bétail",
+      "fraction": "moitie",
+      "portee_quantification": "partielle"
+     },
+     {
+      "entite": "bétail",
+      "fraction": "tiers",
+      "portee_quantification": "partielle",
+      "role": "transferee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "patient": "bétail",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "donner",
+      "destinataire": "fermier",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "fractions + coordination PP."
+  },
+  {
+   "id": "BDEV-L20",
+   "dimension": "quantites",
+   "phrase": "Sur quarante inscrits, trente et un ont été retenus.",
+   "structures": [
+    "proportion",
+    "passive"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "inscrits",
+      "valeur": 40,
+      "operateur": "egal"
+     },
+     {
+      "entite": "inscrits",
+      "valeur": 31,
+      "operateur": "egal",
+      "portee_quantification": "partielle",
+      "role": "retenus"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "retenir",
+      "patient": "inscrits",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "proportion 40/31 + passive sans agent."
+  },
+  {
+   "id": "BDEV-L21",
+   "dimension": "quantites",
+   "phrase": "Au moins vingt-cinq paniers de poisson ont été vendus ce matin.",
+   "structures": [
+    "passive",
+    "operateur"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "paniers",
+      "valeur": 25,
+      "operateur": "au_moins"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "patient": "paniers",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "au_moins + passive."
+  },
+  {
+   "id": "BDEV-L22",
+   "dimension": "quantites",
+   "phrase": "Le fût contient moins de quarante litres.",
+   "structures": [
+    "operateur",
+    "unite"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "fût",
+      "valeur": 40,
+      "operateur": "moins_de",
+      "unite": "litres"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "contenir",
+      "agent": "fût",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "moins_de + litres."
+  },
+  {
+   "id": "BDEV-L23",
+   "dimension": "quantites",
+   "phrase": "Chaque comptable garde ses registres à jour.",
+   "structures": [
+    "quantificateur"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "comptable",
+      "portee_quantification": "universelle"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "garder",
+      "agent": "comptable",
+      "patient": "registres",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ses",
+      "referent": "comptable"
+     }
+    ]
+   },
+   "justification": "chaque → universelle."
+  },
+  {
+   "id": "BDEV-L24",
+   "dimension": "quantites",
+   "phrase": "La moitié des oranges étaient pourries.",
+   "structures": [
+    "fraction"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "oranges",
+      "fraction": "moitie",
+      "portee_quantification": "partielle"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "être",
+      "agent": "oranges",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "fraction + attribut."
+  },
+  {
+   "id": "BDEV-L25",
+   "dimension": "references",
+   "phrase": "Elle prête sa machine à coudre à sa voisine.",
+   "structures": [
+    "pronom",
+    "possession"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "prêter",
+      "patient": "machine",
+      "destinataire": "voisine",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "sa",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "sujet pronom → possessifs INCONNUS."
+  },
+  {
+   "id": "BDEV-L26",
+   "dimension": "participants",
+   "phrase": "Le bulletin a été distribué aux électeurs par le président.",
+   "structures": [
+    "passive"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "distribuer",
+      "agent": "président",
+      "patient": "bulletin",
+      "destinataire": "électeurs",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passive + destinataire + agent."
+  },
+  {
+   "id": "BDEV-L27",
+   "dimension": "participants",
+   "phrase": "Senghor est cité par les professeurs.",
+   "structures": [
+    "passive",
+    "nom_propre"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "citer",
+      "agent": "professeurs",
+      "patient": "Senghor",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passive + nom propre patient."
+  },
+  {
+   "id": "BDEV-L28",
+   "dimension": "lemmatisation",
+   "phrase": "La pirogue s'est brisée sur les récifs.",
+   "structures": [
+    "pronominal",
+    "passe_compose"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "se briser",
+      "agent": "pirogue",
+      "lieu": "récifs",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "pronominal PC."
+  },
+  {
+   "id": "BDEV-L29",
+   "dimension": "passive",
+   "phrase": "Les œufs ont été cassés par le chat.",
+   "structures": [
+    "passive",
+    "ligature_oe"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "casser",
+      "agent": "chat",
+      "patient": "œufs",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "passive + œ."
+  },
+  {
+   "id": "BDEV-L30",
+   "dimension": "passive",
+   "phrase": "Le sous-sol a été inondé.",
+   "structures": [
+    "passive"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "inonder",
+      "patient": "sous-sol",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "passive sans agent."
+  },
+  {
+   "id": "BDEV-L31",
+   "dimension": "lemmatisation",
+   "phrase": "Le forgeron forgeait les lames quand le soufflet s'est cassé.",
+   "structures": [
+    "imparfait",
+    "subordonnee"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "forger",
+      "agent": "forgeron",
+      "patient": "lames",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "se casser",
+      "agent": "soufflet",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "soufflet",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "justification": "forger (g1 en -er irrégulier orthographe) + quand."
+  },
+  {
+   "id": "BDEV-L32",
+   "dimension": "lemmatisation",
+   "phrase": "Les maçons bâtissent l'école depuis trois mois.",
+   "structures": [
+    "present"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "bâtir",
+      "agent": "maçons",
+      "patient": "école",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "bâtissent (2e groupe, -iss-)."
+  },
+  {
+   "id": "BDEV-L33",
+   "dimension": "impersonnel",
+   "phrase": "Il a gelé cette nuit sur le plateau.",
+   "structures": [
+    "impersonnel"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "geler",
+      "lieu": "plateau",
+      "temps": "passe_compose",
+      "etat": "termine",
+      "impersonnel": true
+     }
+    ]
+   },
+   "justification": "il a gelé : impersonnel."
+  },
+  {
+   "id": "BDEV-L34",
+   "dimension": "relations",
+   "phrase": "La rizière a besoin d'eau.",
+   "structures": [
+    "dependance"
+   ],
+   "attendu": {
+    "relations": [
+     {
+      "type": "dependance",
+      "sujet": "rizière",
+      "objet": "eau"
+     }
+    ]
+   },
+   "justification": "a besoin de → dépendance."
+  },
+  {
+   "id": "BDEV-L35",
+   "dimension": "passive",
+   "phrase": "Le village a été électrifié l'an dernier.",
+   "structures": [
+    "passive"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "électrifier",
+      "patient": "village",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "participe -fié."
+  },
+  {
+   "id": "BDEV-L36",
+   "dimension": "quantites",
+   "phrase": "Les spectateurs ont tous applaudi.",
+   "structures": [
+    "quantificateur"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "applaudir",
+      "agent": "spectateurs",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "spectateurs",
+      "portee_quantification": "universelle"
+     }
+    ]
+   },
+   "justification": "tous → universelle."
+  },
+  {
+   "id": "BDEV-L37",
+   "dimension": "lemmatisation",
+   "phrase": "La pêche a diminué depuis la tempête.",
+   "structures": [
+    "passe_compose"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "diminuer",
+      "agent": "pêche",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "diminué."
+  },
+  {
+   "id": "BDEV-G01",
+   "dimension": "inversion",
+   "phrase": "Soudain jaillit une fontaine au milieu de la cour.",
+   "structures": [
+    "inversion"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "jaillir",
+      "agent": "fontaine",
+      "lieu": "cour",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "inversion : agent = GN post-verbal ; Soudain = adverbe."
+  },
+  {
+   "id": "BDEV-G02",
+   "dimension": "dislocation",
+   "phrase": "La porte du hangar, elle grince dès que le vent se lève.",
+   "structures": [
+    "dislocation",
+    "subordonnee"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "grincer",
+      "agent": "porte",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "se lever",
+      "agent": "vent",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent_contient": "vent",
+      "causalite_explicite": false
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "porte"
+     }
+    ]
+   },
+   "justification": "dislocation GN complexe : tête = porte (pas hangar)."
+  },
+  {
+   "id": "BDEV-G03",
+   "dimension": "dislocation",
+   "phrase": "Le toit de l'église, il fuit à chaque saison des pluies.",
+   "structures": [
+    "dislocation"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fuir",
+      "agent": "toit",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "toit"
+     }
+    ]
+   },
+   "justification": "tête du GN = toit."
+  },
+  {
+   "id": "BDEV-G04",
+   "dimension": "participants",
+   "phrase": "Aliénor, épuisée par le voyage, s'endormit.",
+   "structures": [
+    "apposition",
+    "passe_simple"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "s'endormir",
+      "agent": "Aliénor",
+      "temps": "passe_simple",
+      "etat": "termine"
+     },
+     {
+      "verbe": "épuiser",
+      "agent": "voyage",
+      "patient": "Aliénor",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "apposition participiale passive."
+  },
+  {
+   "id": "BDEV-G05",
+   "dimension": "references",
+   "phrase": "Je m'occupe de ma petite sœur.",
+   "structures": [
+    "pronom",
+    "ligature_oe"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "s'occuper",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "ma",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "1re personne jamais déduite ; sœur avec œ."
+  },
+  {
+   "id": "BDEV-G06",
+   "dimension": "coordinations",
+   "phrase": "Le gérant convoqua les intéressés puis quitta la salle.",
+   "structures": [
+    "passe_simple",
+    "coordonnees"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "convoquer",
+      "agent": "gérant",
+      "patient": "intéressés",
+      "temps": "passe_simple",
+      "etat": "termine"
+     },
+     {
+      "verbe": "quitter",
+      "agent": "gérant",
+      "patient": "salle",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "convoquer",
+     "quitter"
+    ]
+   },
+   "justification": "puis : deux passe-simple, aucun verbe fantôme."
+  },
+  {
+   "id": "BDEV-G07",
+   "dimension": "quantites",
+   "phrase": "La conférence durera une heure et quart.",
+   "structures": [
+    "duree"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "conférence",
+      "valeur": 1.25,
+      "unite": "heures",
+      "operateur": "egal",
+      "grandeur": "durée"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "durer",
+      "agent": "conférence",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "justification": "une heure et quart = 1,25 h."
+  },
+  {
+   "id": "BDEV-G08",
+   "dimension": "comparaisons",
+   "phrase": "Le sac coûte trois fois plus cher que le panier.",
+   "structures": [
+    "comparaison",
+    "multiplicateur"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "sac",
+      "b": "panier",
+      "operateur": "plus_que",
+      "dimension": "cher",
+      "multiplicateur": 3
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "coûter",
+      "agent": "sac",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "multiplicateur 3."
+  },
+  {
+   "id": "BDEV-G09",
+   "dimension": "comparaisons",
+   "phrase": "Cissé gagne deux fois moins que son associé.",
+   "structures": [
+    "comparaison",
+    "multiplicateur"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Cissé",
+      "b": "associé",
+      "operateur": "moins_que",
+      "multiplicateur": 2
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "gagner",
+      "agent": "Cissé",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Cissé"
+     }
+    ]
+   },
+   "justification": "moins + multiplicateur."
+  },
+  {
+   "id": "BDEV-G10",
+   "dimension": "comparaisons",
+   "phrase": "La lagune est aussi large que le chenal.",
+   "structures": [
+    "comparaison"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "lagune",
+      "b": "chenal",
+      "operateur": "egal_a",
+      "dimension": "large"
+     }
+    ]
+   },
+   "justification": "aussi…que."
+  },
+  {
+   "id": "BDEV-G11",
+   "dimension": "comparaisons",
+   "phrase": "Le plus lent des trois ânes porte le plus de charges.",
+   "structures": [
+    "superlatif"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "âne",
+      "operateur": "le_plus",
+      "dimension": "lent"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "ânes",
+      "valeur": 3,
+      "operateur": "egal"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "porter",
+      "agent": "âne",
+      "patient": "charges",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "superlatif + le plus de."
+  },
+  {
+   "id": "BDEV-G12",
+   "dimension": "comparaisons",
+   "phrase": "Contrairement au riz, le mil supporte la sécheresse.",
+   "structures": [
+    "comparaison_implicite"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "mil",
+      "b": "riz",
+      "operateur": "plus_que",
+      "implicite": true
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "supporter",
+      "agent": "mil",
+      "patient": "sécheresse",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "implicite DEDUIT."
+  },
+  {
+   "id": "BDEV-G13",
+   "dimension": "comparaisons",
+   "phrase": "La vie à Thiès est moins chère qu'à Dakar.",
+   "structures": [
+    "comparaison",
+    "nom_propre"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "vie",
+      "b": "Dakar",
+      "operateur": "moins_que",
+      "dimension": "chère"
+     }
+    ]
+   },
+   "justification": "ellipse qu'à."
+  },
+  {
+   "id": "BDEV-G14",
+   "dimension": "comparaisons",
+   "phrase": "Le rouge-gorge chante plus tôt que le corbeau.",
+   "structures": [
+    "comparaison",
+    "hyphene"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "rouge-gorge",
+      "b": "corbeau",
+      "operateur": "plus_que",
+      "dimension": "tôt"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "chanter",
+      "agent": "rouge-gorge",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "justification": "comparaison temporelle tôt."
+  },
+  {
+   "id": "BDEV-G15",
+   "dimension": "participants",
+   "phrase": "Le maire a inauguré la médiathèque de Bignona.",
+   "structures": [
+    "passe_compose",
+    "nom_propre"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "inaugurer",
+      "agent": "maire",
+      "patient": "médiathèque",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "complément du nom = complément, pas patient."
+  },
+  {
+   "id": "BDEV-G16",
+   "dimension": "passive",
+   "phrase": "Les hameaux sont raccordés au réseau depuis janvier.",
+   "structures": [
+    "passive"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "raccorder",
+      "patient": "hameaux",
+      "destinataire": "réseau",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "agent_inconnu_non_invente": true
+   },
+   "justification": "participe -dé : PC passive."
+  },
+  {
+   "id": "BDEV-G17",
+   "dimension": "negations",
+   "phrase": "Elle ne répond plus depuis son déménagement à Guédiawaye.",
+   "structures": [
+    "negation",
+    "nom_propre"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "répondre",
+      "polarite": "niee"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "répondre",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent_retenu": null,
+      "statut": "INCONNU"
+     }
+    ]
+   },
+   "justification": "répond plus (M13: rend-family) ; possessif INCONNU."
+  },
+  {
+   "id": "BDEV-G18",
+   "dimension": "participants",
+   "phrase": "Le grondement du tonnerre épouvanta les agneaux.",
+   "structures": [
+    "passe_simple"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "épouvanter",
+      "agent": "grondement",
+      "patient": "agneaux",
+      "temps": "passe_simple",
+      "etat": "termine"
+     }
+    ]
+   },
+   "justification": "agent = GN déverbal (grondement), pas tonnerre."
+  }
+ ]
+}

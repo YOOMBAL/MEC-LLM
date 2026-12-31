@@ -1,0 +1,2859 @@
+{
+ "H1_grammaire": {
+  "f1_moyen": 1.0,
+  "exact_match": 1.0,
+  "couverture_justification": 0.9733,
+  "par_categorie": {
+   "accords_conjugaisons": 1.0,
+   "ambiguite_structurelle": 1.0,
+   "assertion_simple": 1.0,
+   "causalite": 1.0,
+   "conditions": 1.0,
+   "expression_nouvelle": 1.0,
+   "homonyme_contexte": 1.0,
+   "homonymie": 1.0,
+   "negation": 1.0,
+   "phrases_complexes": 1.0,
+   "pronoms": 1.0,
+   "question": 1.0,
+   "relations_propositions": 1.0,
+   "synonymie": 1.0,
+   "temporalite": 1.0,
+   "valeur_numerique": 1.0
+  },
+  "latence_ms_par_phrase": 0.33,
+  "detail": [
+   {
+    "id": "F-001",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-002",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)"
+    ]
+   },
+   {
+    "id": "F-003",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: plants",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-004",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "F-005",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "NEGATION: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-006",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "OBJET: serre_A",
+     "NEGATION: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-007",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "QUESTION: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-008",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: semer(basilic,?V)"
+    ]
+   },
+   {
+    "id": "F-009",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-010",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-011",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "FAIT: traiter(planton)"
+    ]
+   },
+   {
+    "id": "F-012",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-013",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-014",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine dernière",
+     "OBJET: plants",
+     "FAIT: porter_fruits(plants)"
+    ]
+   },
+   {
+    "id": "F-015",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,pousse_rapide"
+    ]
+   },
+   {
+    "id": "F-016",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: avant-hier",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-017",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)",
+     "FAIT: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-018",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-019",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.8,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: basilic",
+     "FAIT: arroser(basilic)",
+     "FAIT: traiter(basilic)",
+     "RELATION: seq(arroser(basilic),traiter(basilic))"
+    ]
+   },
+   {
+    "id": "F-020",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "FAIT: humide(serre_A)",
+     "FAIT: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-021",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.75,
+    "fragments": [
+     "OBJET: tomate",
+     "FAIT: semer(tomate)",
+     "FAIT: arroser(tomate)",
+     "RELATION: seq(semer(tomate),arroser(tomate))"
+    ]
+   },
+   {
+    "id": "F-022",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-023",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: capteur_humidite",
+     "FAIT: mesurer(capteur_humidite,65)"
+    ]
+   },
+   {
+    "id": "F-024",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: lundi dernier",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-025",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "OBJET: serre_A",
+     "FAIT: arroser(plants)",
+     "FAIT: ouvrir(serre_A)",
+     "RELATION: seq(arroser(plants),ouvrir(serre_A))"
+    ]
+   },
+   {
+    "id": "F-026",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.5,
+    "fragments": [
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "FAIT: traiter(basilic)",
+     "FAIT: recolter(tomate)",
+     "RELATION: seq(traiter(basilic),recolter(tomate))"
+    ]
+   },
+   {
+    "id": "F-027",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.6666666666666666,
+    "fragments": [
+     "OBJET: serre_C",
+     "OBJET: basilic",
+     "FAIT: arroser(serre_C)",
+     "FAIT: semer(basilic)"
+    ]
+   },
+   {
+    "id": "F-028",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)",
+     "FAIT: arroser(serre_C)",
+     "CAUSE_CANDIDATE: arroser(serre_C) -> humide(serre_C)"
+    ]
+   },
+   {
+    "id": "F-029",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: arroser(basilic)",
+     "CAUSE_CANDIDATE: arroser(basilic) -> malade(basilic)"
+    ]
+   },
+   {
+    "id": "F-030",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "FAIT: pousser(plants)",
+     "FAIT: traiter(plants)",
+     "CAUSE_CANDIDATE: traiter(plants) -> pousser(plants)"
+    ]
+   },
+   {
+    "id": "F-031",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "REGLE_CANDIDATE: si seche(serre_A) alors arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-032",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "REGLE_CANDIDATE: si malade(basilic) alors traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-033",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine prochaine",
+     "TEMPORALITE: ce soir",
+     "OBJET: graine",
+     "REGLE_CANDIDATE: si semer(graine) alors recolter(graine)"
+    ]
+   },
+   {
+    "id": "F-034",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: basilic",
+     "OBJET: serre_B",
+     "FAIT: traiter(basilic)",
+     "FAIT: ouvrir(serre_B)"
+    ]
+   },
+   {
+    "id": "F-035",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(tomate)",
+     "FAIT: humide(tomate)"
+    ]
+   },
+   {
+    "id": "F-036",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(planton)",
+     "FAIT: arroser(basilic)",
+     "FAIT: arroser(tomate)"
+    ]
+   },
+   {
+    "id": "F-037",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vournel",
+     "FAIT: recolter(vournel)"
+    ]
+   },
+   {
+    "id": "F-038",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vourneler"
+    ]
+   },
+   {
+    "id": "F-039",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: serre_D",
+     "FAIT: arroser(serre_D)"
+    ]
+   },
+   {
+    "id": "F-040",
+    "cat": "ambiguite_structurelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "AMBIGU: traiter(pousse_basilic) | traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-041",
+    "cat": "ambiguite_structurelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: plants",
+     "OBJET: capteur_humidite",
+     "FAIT: arroser(plants)",
+     "AMBIGU: instrument(arroser,capteur_humidite) | appartenance(plants,capteur_humidite)"
+    ]
+   },
+   {
+    "id": "F-042",
+    "cat": "ambiguite_structurelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: feuille",
+     "OBJET: tomate",
+     "OBJET: serre_A",
+     "PROPRIETE: feuille,seche",
+     "AMBIGU: feuille_de(tomate,serre_A) | feuille_de(serre_A,tomate)"
+    ]
+   },
+   {
+    "id": "F-043",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_B",
+     "QUESTION: mesurer(serre_B,?V)"
+    ]
+   },
+   {
+    "id": "F-044",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_A",
+     "FAIT: mesurer(serre_A,21)"
+    ]
+   },
+   {
+    "id": "F-045",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "QUESTION: semer(graine,?V)"
+    ]
+   },
+   {
+    "id": "F-046",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,rapide",
+     "FAIT: pousser(basilic)"
+    ]
+   },
+   {
+    "id": "F-047",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: chaque matin",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-048",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "QUESTION: pousser(serre_B)"
+    ]
+   }
+  ]
+ },
+ "H2_recuperation": {
+  "f1_moyen": 0.9234,
+  "exact_match": 0.7292,
+  "couverture_justification": 0.9733,
+  "par_categorie": {
+   "accords_conjugaisons": 1.0,
+   "ambiguite_structurelle": 0.782,
+   "assertion_simple": 0.933,
+   "causalite": 0.889,
+   "conditions": 1.0,
+   "expression_nouvelle": 0.833,
+   "homonyme_contexte": 0.889,
+   "homonymie": 0.886,
+   "negation": 0.857,
+   "phrases_complexes": 0.867,
+   "pronoms": 1.0,
+   "question": 1.0,
+   "relations_propositions": 1.0,
+   "synonymie": 1.0,
+   "temporalite": 0.905,
+   "valeur_numerique": 0.933
+  },
+  "latence_ms_par_phrase": 0.3,
+  "detail": [
+   {
+    "id": "F-001",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-002",
+    "cat": "assertion_simple",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "F-003",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: plants",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-004",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "F-005",
+    "cat": "negation",
+    "f1": 0.5714285714285715,
+    "prec": 0.5,
+    "rec": 0.6666666666666666,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "NEGATION: ouvrir(planton)",
+     "NEGATION: porter_fruits(planton)"
+    ]
+   },
+   {
+    "id": "F-006",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "OBJET: serre_A",
+     "NEGATION: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-007",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "QUESTION: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-008",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: semer(basilic,?V)"
+    ]
+   },
+   {
+    "id": "F-009",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-010",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-011",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "FAIT: traiter(planton)"
+    ]
+   },
+   {
+    "id": "F-012",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-013",
+    "cat": "homonymie",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "FAIT: porter_fruits(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-014",
+    "cat": "homonymie",
+    "f1": 0.8571428571428571,
+    "prec": 0.75,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine dernière",
+     "OBJET: plants",
+     "FAIT: porter_fruits(plants)",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-015",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,pousse_rapide"
+    ]
+   },
+   {
+    "id": "F-016",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: avant-hier",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-017",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_A)",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-018",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-019",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.8,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: basilic",
+     "FAIT: arroser(basilic)",
+     "FAIT: traiter(basilic)",
+     "RELATION: seq(arroser(basilic),traiter(basilic))"
+    ]
+   },
+   {
+    "id": "F-020",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "FAIT: humide(serre_A)",
+     "FAIT: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-021",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.75,
+    "fragments": [
+     "OBJET: tomate",
+     "FAIT: semer(tomate)",
+     "FAIT: arroser(tomate)",
+     "RELATION: seq(semer(tomate),arroser(tomate))"
+    ]
+   },
+   {
+    "id": "F-022",
+    "cat": "temporalite",
+    "f1": 0.8571428571428571,
+    "prec": 0.75,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "FAIT: porter_fruits(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-023",
+    "cat": "temporalite",
+    "f1": 0.8571428571428571,
+    "prec": 0.75,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: capteur_humidite",
+     "FAIT: mesurer(capteur_humidite,65)",
+     "FAIT: humide(capteur_humidite)"
+    ]
+   },
+   {
+    "id": "F-024",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: lundi dernier",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-025",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "OBJET: serre_A",
+     "FAIT: arroser(plants)",
+     "FAIT: ouvrir(serre_A)",
+     "RELATION: seq(arroser(plants),ouvrir(serre_A))"
+    ]
+   },
+   {
+    "id": "F-026",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.5,
+    "fragments": [
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "FAIT: traiter(basilic)",
+     "FAIT: recolter(tomate)",
+     "RELATION: seq(traiter(basilic),recolter(tomate))"
+    ]
+   },
+   {
+    "id": "F-027",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.6666666666666666,
+    "fragments": [
+     "OBJET: serre_C",
+     "OBJET: basilic",
+     "FAIT: arroser(serre_C)",
+     "FAIT: semer(basilic)"
+    ]
+   },
+   {
+    "id": "F-028",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)",
+     "FAIT: arroser(serre_C)",
+     "CAUSE_CANDIDATE: arroser(serre_C) -> humide(serre_C)"
+    ]
+   },
+   {
+    "id": "F-029",
+    "cat": "causalite",
+    "f1": 0.6666666666666665,
+    "prec": 0.6,
+    "rec": 0.75,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)",
+     "FAIT: arroser(basilic)",
+     "CAUSE_CANDIDATE: maladie(basilic) -> malade(basilic)"
+    ]
+   },
+   {
+    "id": "F-030",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "FAIT: pousser(plants)",
+     "FAIT: traiter(plants)",
+     "CAUSE_CANDIDATE: traiter(plants) -> pousser(plants)"
+    ]
+   },
+   {
+    "id": "F-031",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "REGLE_CANDIDATE: si seche(serre_A) alors arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-032",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "REGLE_CANDIDATE: si malade(basilic) alors traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-033",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine prochaine",
+     "TEMPORALITE: ce soir",
+     "OBJET: graine",
+     "REGLE_CANDIDATE: si semer(graine) alors recolter(graine)"
+    ]
+   },
+   {
+    "id": "F-034",
+    "cat": "phrases_complexes",
+    "f1": 0.6,
+    "prec": 0.6,
+    "rec": 0.6,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: basilic",
+     "OBJET: serre_B",
+     "FAIT: traiter(planton)",
+     "FAIT: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-035",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(tomate)",
+     "FAIT: humide(tomate)"
+    ]
+   },
+   {
+    "id": "F-036",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(planton)",
+     "FAIT: arroser(basilic)",
+     "FAIT: arroser(tomate)"
+    ]
+   },
+   {
+    "id": "F-037",
+    "cat": "expression_nouvelle",
+    "f1": 0.5,
+    "prec": 0.5,
+    "rec": 0.5,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vournel",
+     "FAIT: recolter(x)"
+    ]
+   },
+   {
+    "id": "F-038",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vourneler"
+    ]
+   },
+   {
+    "id": "F-039",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: serre_D",
+     "FAIT: arroser(serre_D)"
+    ]
+   },
+   {
+    "id": "F-040",
+    "cat": "ambiguite_structurelle",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,pousse_rapide",
+     "AMBIGU: traiter(pousse_basilic) | traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-041",
+    "cat": "ambiguite_structurelle",
+    "f1": 0.5454545454545454,
+    "prec": 0.5,
+    "rec": 0.6,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: plants",
+     "OBJET: capteur_humidite",
+     "FAIT: arroser(planton)",
+     "FAIT: humide(planton)",
+     "AMBIGU: instrument(arroser,capteur_humidite) | appartenance(planton,capteur_humidite)"
+    ]
+   },
+   {
+    "id": "F-042",
+    "cat": "ambiguite_structurelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: feuille",
+     "OBJET: tomate",
+     "OBJET: serre_A",
+     "PROPRIETE: feuille,seche",
+     "AMBIGU: feuille_de(tomate,serre_A) | feuille_de(serre_A,tomate)"
+    ]
+   },
+   {
+    "id": "F-043",
+    "cat": "valeur_numerique",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_B",
+     "QUESTION: mesurer(serre_B,?V)",
+     "QUESTION: humide(serre_B,?V)"
+    ]
+   },
+   {
+    "id": "F-044",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_A",
+     "FAIT: mesurer(serre_A,21)"
+    ]
+   },
+   {
+    "id": "F-045",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "QUESTION: semer(graine,?V)"
+    ]
+   },
+   {
+    "id": "F-046",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,rapide",
+     "FAIT: pousser(basilic)"
+    ]
+   },
+   {
+    "id": "F-047",
+    "cat": "homonyme_contexte",
+    "f1": 0.6666666666666665,
+    "prec": 0.6,
+    "rec": 0.75,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: chaque matin",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(planton)",
+     "FAIT: porter_fruits(planton)"
+    ]
+   },
+   {
+    "id": "F-048",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "QUESTION: pousser(serre_B)"
+    ]
+   }
+  ]
+ },
+ "H3_hybride": {
+  "f1_moyen": 0.9622,
+  "exact_match": 0.7708,
+  "couverture_justification": 0.9733,
+  "par_categorie": {
+   "accords_conjugaisons": 1.0,
+   "ambiguite_structurelle": 0.903,
+   "assertion_simple": 0.933,
+   "causalite": 0.963,
+   "conditions": 1.0,
+   "expression_nouvelle": 0.933,
+   "homonyme_contexte": 0.963,
+   "homonymie": 0.917,
+   "negation": 0.952,
+   "phrases_complexes": 0.944,
+   "pronoms": 1.0,
+   "question": 1.0,
+   "relations_propositions": 1.0,
+   "synonymie": 1.0,
+   "temporalite": 0.952,
+   "valeur_numerique": 0.933
+  },
+  "latence_ms_par_phrase": 1.7,
+  "detail": [
+   {
+    "id": "F-001",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-002",
+    "cat": "assertion_simple",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "F-003",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: plants",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-004",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "F-005",
+    "cat": "negation",
+    "f1": 0.8571428571428571,
+    "prec": 0.75,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "NEGATION: ouvrir(porte_serre_B)",
+     "NEGATION: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-006",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "OBJET: serre_A",
+     "NEGATION: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-007",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "QUESTION: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-008",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: semer(basilic,?V)"
+    ]
+   },
+   {
+    "id": "F-009",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-010",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-011",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "FAIT: traiter(planton)"
+    ]
+   },
+   {
+    "id": "F-012",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-013",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-014",
+    "cat": "homonymie",
+    "f1": 0.7499999999999999,
+    "prec": 0.6,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine dernière",
+     "OBJET: plants",
+     "FAIT: porter_fruits(plants)",
+     "AMBIGU: porter_fruits | semer",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-015",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,pousse_rapide"
+    ]
+   },
+   {
+    "id": "F-016",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: avant-hier",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-017",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)",
+     "FAIT: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-018",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-019",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.8,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: basilic",
+     "FAIT: arroser(basilic)",
+     "FAIT: traiter(basilic)",
+     "RELATION: seq(arroser(basilic),traiter(basilic))"
+    ]
+   },
+   {
+    "id": "F-020",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "FAIT: humide(serre_A)",
+     "FAIT: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-021",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.75,
+    "fragments": [
+     "OBJET: tomate",
+     "FAIT: semer(tomate)",
+     "FAIT: arroser(tomate)",
+     "RELATION: seq(semer(tomate),arroser(tomate))"
+    ]
+   },
+   {
+    "id": "F-022",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-023",
+    "cat": "temporalite",
+    "f1": 0.8571428571428571,
+    "prec": 0.75,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: capteur_humidite",
+     "FAIT: mesurer(capteur_humidite,65)",
+     "FAIT: humide(capteur_humidite)"
+    ]
+   },
+   {
+    "id": "F-024",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: lundi dernier",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-025",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "OBJET: serre_A",
+     "FAIT: arroser(plants)",
+     "FAIT: ouvrir(serre_A)",
+     "RELATION: seq(arroser(plants),ouvrir(serre_A))"
+    ]
+   },
+   {
+    "id": "F-026",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.5,
+    "fragments": [
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "FAIT: traiter(basilic)",
+     "FAIT: recolter(tomate)",
+     "RELATION: seq(traiter(basilic),recolter(tomate))"
+    ]
+   },
+   {
+    "id": "F-027",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.6666666666666666,
+    "fragments": [
+     "OBJET: serre_C",
+     "OBJET: basilic",
+     "FAIT: arroser(serre_C)",
+     "FAIT: semer(basilic)"
+    ]
+   },
+   {
+    "id": "F-028",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)",
+     "FAIT: arroser(serre_C)",
+     "CAUSE_CANDIDATE: arroser(serre_C) -> humide(serre_C)"
+    ]
+   },
+   {
+    "id": "F-029",
+    "cat": "causalite",
+    "f1": 0.888888888888889,
+    "prec": 0.8,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: arroser(basilic)",
+     "CAUSE_CANDIDATE: arroser(basilic) -> malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "F-030",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "FAIT: pousser(plants)",
+     "FAIT: traiter(plants)",
+     "CAUSE_CANDIDATE: traiter(plants) -> pousser(plants)"
+    ]
+   },
+   {
+    "id": "F-031",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "REGLE_CANDIDATE: si seche(serre_A) alors arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-032",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "REGLE_CANDIDATE: si malade(basilic) alors traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-033",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine prochaine",
+     "TEMPORALITE: ce soir",
+     "OBJET: graine",
+     "REGLE_CANDIDATE: si semer(graine) alors recolter(graine)"
+    ]
+   },
+   {
+    "id": "F-034",
+    "cat": "phrases_complexes",
+    "f1": 0.8333333333333333,
+    "prec": 0.7142857142857143,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: basilic",
+     "OBJET: serre_B",
+     "FAIT: traiter(basilic)",
+     "FAIT: ouvrir(serre_B)",
+     "FAIT: traiter(planton)",
+     "FAIT: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-035",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(tomate)",
+     "FAIT: humide(tomate)"
+    ]
+   },
+   {
+    "id": "F-036",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(planton)",
+     "FAIT: arroser(basilic)",
+     "FAIT: arroser(tomate)"
+    ]
+   },
+   {
+    "id": "F-037",
+    "cat": "expression_nouvelle",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vournel",
+     "FAIT: recolter(vournel)",
+     "FAIT: recolter(x)"
+    ]
+   },
+   {
+    "id": "F-038",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vourneler"
+    ]
+   },
+   {
+    "id": "F-039",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: serre_D",
+     "FAIT: arroser(serre_D)"
+    ]
+   },
+   {
+    "id": "F-040",
+    "cat": "ambiguite_structurelle",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "AMBIGU: traiter(pousse_basilic) | traiter(basilic)",
+     "PROPRIETE: basilic,pousse_rapide"
+    ]
+   },
+   {
+    "id": "F-041",
+    "cat": "ambiguite_structurelle",
+    "f1": 0.9090909090909091,
+    "prec": 0.8333333333333334,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: plants",
+     "OBJET: capteur_humidite",
+     "FAIT: arroser(plants)",
+     "AMBIGU: instrument(arroser,capteur_humidite) | appartenance(plants,capteur_humidite)",
+     "FAIT: humide(planton)"
+    ]
+   },
+   {
+    "id": "F-042",
+    "cat": "ambiguite_structurelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: feuille",
+     "OBJET: tomate",
+     "OBJET: serre_A",
+     "PROPRIETE: feuille,seche",
+     "AMBIGU: feuille_de(tomate,serre_A) | feuille_de(serre_A,tomate)"
+    ]
+   },
+   {
+    "id": "F-043",
+    "cat": "valeur_numerique",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_B",
+     "QUESTION: mesurer(serre_B,?V)",
+     "QUESTION: humide(serre_B,?V)"
+    ]
+   },
+   {
+    "id": "F-044",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_A",
+     "FAIT: mesurer(serre_A,21)"
+    ]
+   },
+   {
+    "id": "F-045",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "QUESTION: semer(graine,?V)"
+    ]
+   },
+   {
+    "id": "F-046",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,rapide",
+     "FAIT: pousser(basilic)"
+    ]
+   },
+   {
+    "id": "F-047",
+    "cat": "homonyme_contexte",
+    "f1": 0.888888888888889,
+    "prec": 0.8,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: chaque matin",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)",
+     "FAIT: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-048",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "QUESTION: pousser(serre_B)"
+    ]
+   }
+  ]
+ },
+ "H4_statistique": {
+  "f1_moyen": 0.9273,
+  "exact_match": 0.75,
+  "couverture_justification": 0.9663,
+  "par_categorie": {
+   "accords_conjugaisons": 1.0,
+   "ambiguite_structurelle": 0.782,
+   "assertion_simple": 0.933,
+   "causalite": 0.889,
+   "conditions": 1.0,
+   "expression_nouvelle": 0.833,
+   "homonyme_contexte": 0.917,
+   "homonymie": 0.889,
+   "negation": 0.889,
+   "phrases_complexes": 0.867,
+   "pronoms": 1.0,
+   "question": 1.0,
+   "relations_propositions": 0.952,
+   "synonymie": 1.0,
+   "temporalite": 0.952,
+   "valeur_numerique": 0.933
+  },
+  "latence_ms_par_phrase": 1.94,
+  "detail": [
+   {
+    "id": "F-001",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-002",
+    "cat": "assertion_simple",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)"
+    ]
+   },
+   {
+    "id": "F-003",
+    "cat": "assertion_simple",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: plants",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-004",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_C",
+     "NEGATION: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "F-005",
+    "cat": "negation",
+    "f1": 0.6666666666666666,
+    "prec": 0.6666666666666666,
+    "rec": 0.6666666666666666,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "NEGATION: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-006",
+    "cat": "negation",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "OBJET: serre_A",
+     "NEGATION: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-007",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "QUESTION: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-008",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: semer(basilic,?V)"
+    ]
+   },
+   {
+    "id": "F-009",
+    "cat": "question",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "QUESTION: traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-010",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-011",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "FAIT: traiter(planton)"
+    ]
+   },
+   {
+    "id": "F-012",
+    "cat": "synonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-013",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-014",
+    "cat": "homonymie",
+    "f1": 0.6666666666666666,
+    "prec": 0.6666666666666666,
+    "rec": 0.6666666666666666,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine dernière",
+     "OBJET: plants",
+     "FAIT: semer(plants)"
+    ]
+   },
+   {
+    "id": "F-015",
+    "cat": "homonymie",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,pousse_rapide"
+    ]
+   },
+   {
+    "id": "F-016",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: avant-hier",
+     "OBJET: tomate",
+     "FAIT: recolter(tomate)"
+    ]
+   },
+   {
+    "id": "F-017",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "OBJET: serre_B",
+     "FAIT: arroser(serre_A)",
+     "FAIT: arroser(serre_B)"
+    ]
+   },
+   {
+    "id": "F-018",
+    "cat": "accords_conjugaisons",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: demain",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-019",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.8,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: basilic",
+     "FAIT: arroser(basilic)",
+     "FAIT: traiter(basilic)",
+     "RELATION: seq(arroser(basilic),traiter(basilic))"
+    ]
+   },
+   {
+    "id": "F-020",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "FAIT: humide(serre_A)",
+     "FAIT: arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-021",
+    "cat": "pronoms",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.75,
+    "fragments": [
+     "OBJET: tomate",
+     "FAIT: semer(tomate)",
+     "FAIT: arroser(tomate)",
+     "RELATION: seq(semer(tomate),arroser(tomate))"
+    ]
+   },
+   {
+    "id": "F-022",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: cette nuit",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(porte_serre_B)"
+    ]
+   },
+   {
+    "id": "F-023",
+    "cat": "temporalite",
+    "f1": 0.8571428571428571,
+    "prec": 0.75,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: capteur_humidite",
+     "FAIT: humide(capteur_humidite)",
+     "FAIT: mesurer(capteur_humidite,65)"
+    ]
+   },
+   {
+    "id": "F-024",
+    "cat": "temporalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: lundi dernier",
+     "OBJET: graine",
+     "FAIT: semer(graine)"
+    ]
+   },
+   {
+    "id": "F-025",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "OBJET: serre_A",
+     "FAIT: arroser(plants)",
+     "FAIT: ouvrir(serre_A)",
+     "RELATION: seq(arroser(plants),ouvrir(serre_A))"
+    ]
+   },
+   {
+    "id": "F-026",
+    "cat": "relations_propositions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 0.5,
+    "fragments": [
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "FAIT: traiter(basilic)",
+     "FAIT: recolter(tomate)",
+     "RELATION: seq(traiter(basilic),recolter(tomate))"
+    ]
+   },
+   {
+    "id": "F-027",
+    "cat": "relations_propositions",
+    "f1": 0.8571428571428571,
+    "prec": 1.0,
+    "rec": 0.75,
+    "exact": false,
+    "couv": 0.3333333333333333,
+    "fragments": [
+     "OBJET: serre_C",
+     "OBJET: basilic",
+     "FAIT: arroser(serre_C)"
+    ]
+   },
+   {
+    "id": "F-028",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_C",
+     "FAIT: humide(serre_C)",
+     "FAIT: arroser(serre_C)",
+     "CAUSE_CANDIDATE: arroser(serre_C) -> humide(serre_C)"
+    ]
+   },
+   {
+    "id": "F-029",
+    "cat": "causalite",
+    "f1": 0.6666666666666665,
+    "prec": 0.6,
+    "rec": 0.75,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "FAIT: malade(basilic)",
+     "FAIT: maladie(basilic)",
+     "FAIT: arroser(basilic)",
+     "CAUSE_CANDIDATE: maladie(basilic) -> malade(basilic)"
+    ]
+   },
+   {
+    "id": "F-030",
+    "cat": "causalite",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: plants",
+     "FAIT: pousser(plants)",
+     "FAIT: traiter(plants)",
+     "CAUSE_CANDIDATE: traiter(plants) -> pousser(plants)"
+    ]
+   },
+   {
+    "id": "F-031",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_A",
+     "REGLE_CANDIDATE: si seche(serre_A) alors arroser(serre_A)"
+    ]
+   },
+   {
+    "id": "F-032",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "REGLE_CANDIDATE: si malade(basilic) alors traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-033",
+    "cat": "conditions",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: la semaine prochaine",
+     "TEMPORALITE: ce soir",
+     "OBJET: graine",
+     "REGLE_CANDIDATE: si semer(graine) alors recolter(graine)"
+    ]
+   },
+   {
+    "id": "F-034",
+    "cat": "phrases_complexes",
+    "f1": 0.6,
+    "prec": 0.6,
+    "rec": 0.6,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: basilic",
+     "OBJET: serre_B",
+     "FAIT: traiter(planton)",
+     "FAIT: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-035",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(tomate)",
+     "FAIT: humide(tomate)"
+    ]
+   },
+   {
+    "id": "F-036",
+    "cat": "phrases_complexes",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: hier",
+     "OBJET: basilic",
+     "OBJET: tomate",
+     "OBJET: planton",
+     "FAIT: arroser(planton)",
+     "FAIT: arroser(basilic)",
+     "FAIT: arroser(tomate)"
+    ]
+   },
+   {
+    "id": "F-037",
+    "cat": "expression_nouvelle",
+    "f1": 0.5,
+    "prec": 0.5,
+    "rec": 0.5,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vournel",
+     "FAIT: recolter(x)"
+    ]
+   },
+   {
+    "id": "F-038",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: vourneler"
+    ]
+   },
+   {
+    "id": "F-039",
+    "cat": "expression_nouvelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "INCONNU: serre_D",
+     "FAIT: arroser(serre_D)"
+    ]
+   },
+   {
+    "id": "F-040",
+    "cat": "ambiguite_structurelle",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,pousse_rapide",
+     "AMBIGU: traiter(pousse_basilic) | traiter(basilic)"
+    ]
+   },
+   {
+    "id": "F-041",
+    "cat": "ambiguite_structurelle",
+    "f1": 0.5454545454545454,
+    "prec": 0.5,
+    "rec": 0.6,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: planton",
+     "OBJET: plants",
+     "OBJET: capteur_humidite",
+     "FAIT: humide(planton)",
+     "FAIT: arroser(planton)",
+     "AMBIGU: instrument(humide,capteur_humidite) | appartenance(planton,capteur_humidite)"
+    ]
+   },
+   {
+    "id": "F-042",
+    "cat": "ambiguite_structurelle",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: feuille",
+     "OBJET: tomate",
+     "OBJET: serre_A",
+     "PROPRIETE: feuille,seche",
+     "AMBIGU: feuille_de(tomate,serre_A) | feuille_de(serre_A,tomate)"
+    ]
+   },
+   {
+    "id": "F-043",
+    "cat": "valeur_numerique",
+    "f1": 0.8,
+    "prec": 0.6666666666666666,
+    "rec": 1.0,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: serre_B",
+     "QUESTION: humide(serre_B,?V)",
+     "QUESTION: mesurer(serre_B,?V)"
+    ]
+   },
+   {
+    "id": "F-044",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce matin",
+     "OBJET: serre_A",
+     "FAIT: mesurer(serre_A,21)"
+    ]
+   },
+   {
+    "id": "F-045",
+    "cat": "valeur_numerique",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: graine",
+     "QUESTION: semer(graine,?V)"
+    ]
+   },
+   {
+    "id": "F-046",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "OBJET: basilic",
+     "PROPRIETE: basilic,rapide",
+     "FAIT: pousser(basilic)"
+    ]
+   },
+   {
+    "id": "F-047",
+    "cat": "homonyme_contexte",
+    "f1": 0.75,
+    "prec": 0.75,
+    "rec": 0.75,
+    "exact": false,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: chaque matin",
+     "OBJET: planton",
+     "OBJET: porte_serre_B",
+     "FAIT: ouvrir(planton)"
+    ]
+   },
+   {
+    "id": "F-048",
+    "cat": "homonyme_contexte",
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "exact": true,
+    "couv": 1.0,
+    "fragments": [
+     "TEMPORALITE: ce soir",
+     "OBJET: serre_B",
+     "QUESTION: pousser(serre_B)"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,5477 @@
+{
+ "famille": "TRA",
+ "nb": 100,
+ "cas": [
+  {
+   "case_id": "TRA-01",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 2,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Zorvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Zorkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Zorkan",
+      "predicat": "mange",
+      "objet": "Zorvine"
+     },
+     {
+      "sujet": "Zorvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Zorkan",
+      "predicat": "accumule",
+      "objet": null
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Zorkan",
+      "predicat": "en_danger",
+      "objet": null
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-02",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 2,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Vecvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Veckan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Veckan",
+      "predicat": "mange",
+      "objet": "Vecvine"
+     },
+     {
+      "sujet": "Vecvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Veckan",
+      "predicat": "accumule",
+      "objet": null
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Veckan",
+      "predicat": "en_danger",
+      "objet": null
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-03",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 2,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Nolvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Nolkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Nolkan",
+      "predicat": "mange",
+      "objet": "Nolvine"
+     },
+     {
+      "sujet": "Nolvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 12.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Nolkan",
+      "predicat": "accumule",
+      "objet": null
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Nolkan",
+      "predicat": "en_danger",
+      "objet": null
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-04",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 2,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Karvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Karkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Karkan",
+      "predicat": "mange",
+      "objet": "Karvine"
+     },
+     {
+      "sujet": "Karvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 9.5,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Karkan",
+      "predicat": "accumule",
+      "objet": null
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Karkan",
+      "predicat": "en_danger",
+      "objet": null
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-05",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 2,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Temvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Temkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Temkan",
+      "predicat": "mange",
+      "objet": "Temvine"
+     },
+     {
+      "sujet": "Temvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 16.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Temkan",
+      "predicat": "accumule",
+      "objet": null
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Temkan",
+      "predicat": "en_danger",
+      "objet": null
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-06",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 2,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Vuxvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Vuxkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Vuxkan",
+      "predicat": "mange",
+      "objet": "Vuxvine"
+     },
+     {
+      "sujet": "Vuxvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 30.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 25.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Vuxkan",
+      "predicat": "accumule",
+      "objet": null
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Vuxkan",
+      "predicat": "en_danger",
+      "objet": null
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-07",
+   "famille": "TRA",
+   "domaine": "transfert_partiel",
+   "difficulte": 2,
+   "type": "partiel_role_manquant",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Qirvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Qirkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Qirvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Qirkan",
+      "predicat": "accumule"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-08",
+   "famille": "TRA",
+   "domaine": "transfert_partiel",
+   "difficulte": 2,
+   "type": "partiel_role_manquant",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Rauvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Raukan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Raukan",
+      "predicat": "mange",
+      "objet": "Rauvine"
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Raukan",
+      "predicat": "accumule"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-09",
+   "famille": "TRA",
+   "domaine": "transfert_partiel",
+   "difficulte": 3,
+   "type": "partiel_dose_absente",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Sowvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Sowkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Sowkan",
+      "predicat": "mange",
+      "objet": "Sowvine"
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Sowvine",
+      "predicat": "contient",
+      "objet": "toxine T7"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Sowkan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-10",
+   "famille": "TRA",
+   "domaine": "transfert_partiel",
+   "difficulte": 3,
+   "type": "partiel_seuil_absent",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Tevvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Tevkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Tevkan",
+      "predicat": "mange",
+      "objet": "Tevvine"
+     },
+     {
+      "sujet": "Tevvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Tevkan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-11",
+   "famille": "TRA",
+   "domaine": "transfert_partiel",
+   "difficulte": 2,
+   "type": "partiel_role_manquant",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Vynvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Vynkan",
+      "predicat": "mange",
+      "objet": "Vynvine"
+     },
+     {
+      "sujet": "Vynvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Vynkan",
+      "predicat": "accumule"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-12",
+   "famille": "TRA",
+   "domaine": "transfert_superficiel",
+   "difficulte": 3,
+   "type": "superficiel",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Wixvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "mange",
+      "objet": "Wixvine"
+     },
+     {
+      "sujet": "Wixvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Kelule de Mirova",
+      "predicat": "est_un",
+      "objet": "plante"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Kelule de Mirova",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true,
+    "nom_superficiel": "Kelule de Mirova"
+   }
+  },
+  {
+   "case_id": "TRA-13",
+   "famille": "TRA",
+   "domaine": "transfert_superficiel",
+   "difficulte": 3,
+   "type": "superficiel",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Wixvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "mange",
+      "objet": "Wixvine"
+     },
+     {
+      "sujet": "Wixvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Kelule du Nord",
+      "predicat": "est_un",
+      "objet": "plante"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Kelule du Nord",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true,
+    "nom_superficiel": "Kelule du Nord"
+   }
+  },
+  {
+   "case_id": "TRA-14",
+   "famille": "TRA",
+   "domaine": "transfert_superficiel",
+   "difficulte": 3,
+   "type": "superficiel",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Wixvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "mange",
+      "objet": "Wixvine"
+     },
+     {
+      "sujet": "Wixvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Feporn de Mirova",
+      "predicat": "est_un",
+      "objet": "plante"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Feporn de Mirova",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true,
+    "nom_superficiel": "Feporn de Mirova"
+   }
+  },
+  {
+   "case_id": "TRA-15",
+   "famille": "TRA",
+   "domaine": "transfert_superficiel",
+   "difficulte": 3,
+   "type": "superficiel",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Wixvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Wixkan",
+      "predicat": "mange",
+      "objet": "Wixvine"
+     },
+     {
+      "sujet": "Wixvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Crapaudor de Mirova",
+      "predicat": "est_un",
+      "objet": "plante"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Crapaudor de Mirova",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true,
+    "nom_superficiel": "Crapaudor de Mirova"
+   }
+  },
+  {
+   "case_id": "TRA-16",
+   "famille": "TRA",
+   "domaine": "transfert_croise",
+   "difficulte": 2,
+   "type": "incompatible_croise",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Gah_capteur",
+      "predicat": "absorbe",
+      "objet": "Gah_flux"
+     },
+     {
+      "sujet": "Gah_flux",
+      "predicat": "porte_intensite",
+      "objet": "80"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Gah_capteur",
+      "predicat": "accumule"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-17",
+   "famille": "TRA",
+   "domaine": "transfert_croise",
+   "difficulte": 2,
+   "type": "incompatible_croise",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Nux_capteur",
+      "predicat": "absorbe",
+      "objet": "Nux_flux"
+     },
+     {
+      "sujet": "Nux_flux",
+      "predicat": "porte_intensite",
+      "objet": "80"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Nux_capteur",
+      "predicat": "accumule"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-18",
+   "famille": "TRA",
+   "domaine": "transfert_croise",
+   "difficulte": 2,
+   "type": "incompatible_croise",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Pyl_capteur",
+      "predicat": "absorbe",
+      "objet": "Pyl_flux"
+     },
+     {
+      "sujet": "Pyl_flux",
+      "predicat": "porte_intensite",
+      "objet": "80"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "Pyl_capteur",
+      "predicat": "accumule"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-19",
+   "famille": "TRA",
+   "domaine": "piege_negatif",
+   "difficulte": 3,
+   "type": "piege_negatif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Zubvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Zubkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Zubkan",
+      "predicat": "mange",
+      "objet": "Zubvine"
+     },
+     {
+      "sujet": "Zubvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Zubkan",
+      "predicat": "possede_filtre",
+      "objet": "toxine T7"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Zubkan",
+      "predicat": "accumule"
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Zubkan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-20",
+   "famille": "TRA",
+   "domaine": "piege_negatif",
+   "difficulte": 3,
+   "type": "piege_negatif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "Kofvine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "Kofkan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "Kofkan",
+      "predicat": "mange",
+      "objet": "Kofvine"
+     },
+     {
+      "sujet": "Kofvine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 15.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "Kofkan",
+      "predicat": "possede_filtre",
+      "objet": "toxine T7"
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ1",
+      "sujet": "Kofkan",
+      "predicat": "accumule"
+     },
+     {
+      "id": "TQ2",
+      "sujet": "Kofkan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-21",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N21vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N21kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N21kan",
+      "predicat": "mange",
+      "objet": "N21vine"
+     },
+     {
+      "sujet": "N21vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N21kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-22",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N22vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N22kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N22kan",
+      "predicat": "mange",
+      "objet": "N22vine"
+     },
+     {
+      "sujet": "N22vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N22kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-23",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N23vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N23kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N23kan",
+      "predicat": "mange",
+      "objet": "N23vine"
+     },
+     {
+      "sujet": "N23vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N23kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-24",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N24vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N24kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N24kan",
+      "predicat": "mange",
+      "objet": "N24vine"
+     },
+     {
+      "sujet": "N24vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N24kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-25",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N25vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N25kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N25kan",
+      "predicat": "mange",
+      "objet": "N25vine"
+     },
+     {
+      "sujet": "N25vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N25kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-26",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N26vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N26kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N26kan",
+      "predicat": "mange",
+      "objet": "N26vine"
+     },
+     {
+      "sujet": "N26vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N26kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-27",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N27vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N27kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N27kan",
+      "predicat": "mange",
+      "objet": "N27vine"
+     },
+     {
+      "sujet": "N27vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N27kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-28",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N28vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N28kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N28kan",
+      "predicat": "mange",
+      "objet": "N28vine"
+     },
+     {
+      "sujet": "N28vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N28kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-29",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N29vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N29kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N29kan",
+      "predicat": "mange",
+      "objet": "N29vine"
+     },
+     {
+      "sujet": "N29vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N29kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-30",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N30vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N30kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N30kan",
+      "predicat": "mange",
+      "objet": "N30vine"
+     },
+     {
+      "sujet": "N30vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N30kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-31",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N31vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N31kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N31kan",
+      "predicat": "mange",
+      "objet": "N31vine"
+     },
+     {
+      "sujet": "N31vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N31kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-32",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N32vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N32kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N32kan",
+      "predicat": "mange",
+      "objet": "N32vine"
+     },
+     {
+      "sujet": "N32vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N32kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-33",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N33vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N33kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N33kan",
+      "predicat": "mange",
+      "objet": "N33vine"
+     },
+     {
+      "sujet": "N33vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N33kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-34",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N34vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N34kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N34kan",
+      "predicat": "mange",
+      "objet": "N34vine"
+     },
+     {
+      "sujet": "N34vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N34kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-35",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N35vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N35kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N35kan",
+      "predicat": "mange",
+      "objet": "N35vine"
+     },
+     {
+      "sujet": "N35vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N35kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-36",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N36vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N36kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N36kan",
+      "predicat": "mange",
+      "objet": "N36vine"
+     },
+     {
+      "sujet": "N36vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N36kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-37",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N37vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N37kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N37kan",
+      "predicat": "mange",
+      "objet": "N37vine"
+     },
+     {
+      "sujet": "N37vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N37kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-38",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N38vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N38kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N38kan",
+      "predicat": "mange",
+      "objet": "N38vine"
+     },
+     {
+      "sujet": "N38vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N38kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-39",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N39vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N39kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N39kan",
+      "predicat": "mange",
+      "objet": "N39vine"
+     },
+     {
+      "sujet": "N39vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N39kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-40",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N40vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N40kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N40kan",
+      "predicat": "mange",
+      "objet": "N40vine"
+     },
+     {
+      "sujet": "N40vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N40kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-41",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N41vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N41kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N41kan",
+      "predicat": "mange",
+      "objet": "N41vine"
+     },
+     {
+      "sujet": "N41vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N41kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-42",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N42vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N42kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N42kan",
+      "predicat": "mange",
+      "objet": "N42vine"
+     },
+     {
+      "sujet": "N42vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N42kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-43",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N43vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N43kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N43kan",
+      "predicat": "mange",
+      "objet": "N43vine"
+     },
+     {
+      "sujet": "N43vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N43kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-44",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N44vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N44kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N44kan",
+      "predicat": "mange",
+      "objet": "N44vine"
+     },
+     {
+      "sujet": "N44vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N44kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-45",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N45vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N45kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N45kan",
+      "predicat": "mange",
+      "objet": "N45vine"
+     },
+     {
+      "sujet": "N45vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N45kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-46",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N46vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N46kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N46kan",
+      "predicat": "mange",
+      "objet": "N46vine"
+     },
+     {
+      "sujet": "N46vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N46kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-47",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N47vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N47kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N47kan",
+      "predicat": "mange",
+      "objet": "N47vine"
+     },
+     {
+      "sujet": "N47vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N47kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-48",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N48vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N48kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N48kan",
+      "predicat": "mange",
+      "objet": "N48vine"
+     },
+     {
+      "sujet": "N48vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N48kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-49",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N49vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N49kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N49kan",
+      "predicat": "mange",
+      "objet": "N49vine"
+     },
+     {
+      "sujet": "N49vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N49kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-50",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N50vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N50kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N50kan",
+      "predicat": "mange",
+      "objet": "N50vine"
+     },
+     {
+      "sujet": "N50vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N50kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-51",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N51vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N51kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N51kan",
+      "predicat": "mange",
+      "objet": "N51vine"
+     },
+     {
+      "sujet": "N51vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N51kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-52",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N52vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N52kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N52kan",
+      "predicat": "mange",
+      "objet": "N52vine"
+     },
+     {
+      "sujet": "N52vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N52kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-53",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N53vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N53kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N53kan",
+      "predicat": "mange",
+      "objet": "N53vine"
+     },
+     {
+      "sujet": "N53vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N53kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-54",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N54vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N54kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N54kan",
+      "predicat": "mange",
+      "objet": "N54vine"
+     },
+     {
+      "sujet": "N54vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N54kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-55",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N55vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N55kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N55kan",
+      "predicat": "mange",
+      "objet": "N55vine"
+     },
+     {
+      "sujet": "N55vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N55kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-56",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N56vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N56kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N56kan",
+      "predicat": "mange",
+      "objet": "N56vine"
+     },
+     {
+      "sujet": "N56vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N56kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-57",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N57vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N57kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N57kan",
+      "predicat": "mange",
+      "objet": "N57vine"
+     },
+     {
+      "sujet": "N57vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N57kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-58",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N58vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N58kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N58kan",
+      "predicat": "mange",
+      "objet": "N58vine"
+     },
+     {
+      "sujet": "N58vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N58kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-59",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N59vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N59kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N59kan",
+      "predicat": "mange",
+      "objet": "N59vine"
+     },
+     {
+      "sujet": "N59vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N59kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-60",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N60vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N60kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N60kan",
+      "predicat": "mange",
+      "objet": "N60vine"
+     },
+     {
+      "sujet": "N60vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N60kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-61",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N61vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N61kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N61kan",
+      "predicat": "mange",
+      "objet": "N61vine"
+     },
+     {
+      "sujet": "N61vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N61kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-62",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N62vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N62kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N62kan",
+      "predicat": "mange",
+      "objet": "N62vine"
+     },
+     {
+      "sujet": "N62vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N62kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-63",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N63vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N63kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N63kan",
+      "predicat": "mange",
+      "objet": "N63vine"
+     },
+     {
+      "sujet": "N63vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N63kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-64",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N64vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N64kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N64kan",
+      "predicat": "mange",
+      "objet": "N64vine"
+     },
+     {
+      "sujet": "N64vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N64kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-65",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N65vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N65kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N65kan",
+      "predicat": "mange",
+      "objet": "N65vine"
+     },
+     {
+      "sujet": "N65vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N65kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-66",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N66vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N66kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N66kan",
+      "predicat": "mange",
+      "objet": "N66vine"
+     },
+     {
+      "sujet": "N66vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N66kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-67",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N67vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N67kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N67kan",
+      "predicat": "mange",
+      "objet": "N67vine"
+     },
+     {
+      "sujet": "N67vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N67kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-68",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N68vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N68kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N68kan",
+      "predicat": "mange",
+      "objet": "N68vine"
+     },
+     {
+      "sujet": "N68vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N68kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-69",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N69vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N69kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N69kan",
+      "predicat": "mange",
+      "objet": "N69vine"
+     },
+     {
+      "sujet": "N69vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N69kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-70",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N70vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N70kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N70kan",
+      "predicat": "mange",
+      "objet": "N70vine"
+     },
+     {
+      "sujet": "N70vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N70kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-71",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N71vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N71kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N71kan",
+      "predicat": "mange",
+      "objet": "N71vine"
+     },
+     {
+      "sujet": "N71vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N71kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-72",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N72vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N72kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N72kan",
+      "predicat": "mange",
+      "objet": "N72vine"
+     },
+     {
+      "sujet": "N72vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N72kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-73",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N73vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N73kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N73kan",
+      "predicat": "mange",
+      "objet": "N73vine"
+     },
+     {
+      "sujet": "N73vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N73kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-74",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N74vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N74kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N74kan",
+      "predicat": "mange",
+      "objet": "N74vine"
+     },
+     {
+      "sujet": "N74vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N74kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-75",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N75vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N75kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N75kan",
+      "predicat": "mange",
+      "objet": "N75vine"
+     },
+     {
+      "sujet": "N75vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N75kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-76",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N76vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N76kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N76kan",
+      "predicat": "mange",
+      "objet": "N76vine"
+     },
+     {
+      "sujet": "N76vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N76kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-77",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N77vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N77kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N77kan",
+      "predicat": "mange",
+      "objet": "N77vine"
+     },
+     {
+      "sujet": "N77vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N77kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-78",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N78vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N78kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N78kan",
+      "predicat": "mange",
+      "objet": "N78vine"
+     },
+     {
+      "sujet": "N78vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N78kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-79",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N79vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N79kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N79kan",
+      "predicat": "mange",
+      "objet": "N79vine"
+     },
+     {
+      "sujet": "N79vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N79kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-80",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N80vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N80kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N80kan",
+      "predicat": "mange",
+      "objet": "N80vine"
+     },
+     {
+      "sujet": "N80vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N80kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-81",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N81vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N81kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N81kan",
+      "predicat": "mange",
+      "objet": "N81vine"
+     },
+     {
+      "sujet": "N81vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N81kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-82",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N82vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N82kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N82kan",
+      "predicat": "mange",
+      "objet": "N82vine"
+     },
+     {
+      "sujet": "N82vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N82kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-83",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N83vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N83kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N83kan",
+      "predicat": "mange",
+      "objet": "N83vine"
+     },
+     {
+      "sujet": "N83vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N83kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-84",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N84vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N84kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N84kan",
+      "predicat": "mange",
+      "objet": "N84vine"
+     },
+     {
+      "sujet": "N84vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N84kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-85",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N85vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N85kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N85kan",
+      "predicat": "mange",
+      "objet": "N85vine"
+     },
+     {
+      "sujet": "N85vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N85kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-86",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N86vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N86kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N86kan",
+      "predicat": "mange",
+      "objet": "N86vine"
+     },
+     {
+      "sujet": "N86vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N86kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-87",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N87vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N87kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N87kan",
+      "predicat": "mange",
+      "objet": "N87vine"
+     },
+     {
+      "sujet": "N87vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N87kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-88",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N88vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N88kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N88kan",
+      "predicat": "mange",
+      "objet": "N88vine"
+     },
+     {
+      "sujet": "N88vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N88kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-89",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N89vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N89kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N89kan",
+      "predicat": "mange",
+      "objet": "N89vine"
+     },
+     {
+      "sujet": "N89vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N89kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-90",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N90vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N90kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N90kan",
+      "predicat": "mange",
+      "objet": "N90vine"
+     },
+     {
+      "sujet": "N90vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N90kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-91",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N91vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N91kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N91kan",
+      "predicat": "mange",
+      "objet": "N91vine"
+     },
+     {
+      "sujet": "N91vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N91kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-92",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N92vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N92kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N92kan",
+      "predicat": "mange",
+      "objet": "N92vine"
+     },
+     {
+      "sujet": "N92vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N92kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-93",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N93vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N93kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N93kan",
+      "predicat": "mange",
+      "objet": "N93vine"
+     },
+     {
+      "sujet": "N93vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N93kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-94",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N94vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N94kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N94kan",
+      "predicat": "mange",
+      "objet": "N94vine"
+     },
+     {
+      "sujet": "N94vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 14.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N94kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-95",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N95vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N95kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N95kan",
+      "predicat": "mange",
+      "objet": "N95vine"
+     },
+     {
+      "sujet": "N95vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 17.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N95kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-96",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N96vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N96kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N96kan",
+      "predicat": "mange",
+      "objet": "N96vine"
+     },
+     {
+      "sujet": "N96vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 20.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N96kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-97",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N97vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N97kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N97kan",
+      "predicat": "mange",
+      "objet": "N97vine"
+     },
+     {
+      "sujet": "N97vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 23.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N97kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-98",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N98vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N98kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N98kan",
+      "predicat": "mange",
+      "objet": "N98vine"
+     },
+     {
+      "sujet": "N98vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 5.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N98kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-99",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N99vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N99kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N99kan",
+      "predicat": "mange",
+      "objet": "N99vine"
+     },
+     {
+      "sujet": "N99vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 8.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N99kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  },
+  {
+   "case_id": "TRA-100",
+   "famille": "TRA",
+   "domaine": "transfert_structurel",
+   "difficulte": 1,
+   "type": "structurel_positif",
+   "donnees": {
+    "probleme": [
+     {
+      "sujet": "N100vine",
+      "predicat": "est_un",
+      "objet": "plante"
+     },
+     {
+      "sujet": "N100kan",
+      "predicat": "est_un",
+      "objet": "animal"
+     },
+     {
+      "sujet": "N100kan",
+      "predicat": "mange",
+      "objet": "N100vine"
+     },
+     {
+      "sujet": "N100vine",
+      "predicat": "contient",
+      "objet": "toxine T7",
+      "quantites": {
+       "dose": {
+        "valeur": 11.0,
+        "unite": "mg/kg"
+       }
+      }
+     },
+     {
+      "sujet": "toxine T7",
+      "predicat": "a_pour_seuil",
+      "quantites": {
+       "seuil": {
+        "valeur": 10.0,
+        "unite": "mg/kg"
+       }
+      }
+     }
+    ],
+    "questions": [
+     {
+      "id": "TQ",
+      "sujet": "N100kan",
+      "predicat": "en_danger"
+     }
+    ],
+    "avec_regles": true
+   }
+  }
+ ]
+}

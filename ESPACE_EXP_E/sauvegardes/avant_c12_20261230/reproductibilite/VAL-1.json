@@ -1,0 +1,946 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 6,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "lampe_bureau",
+     "etat": "eclat_absent"
+    },
+    "source": "signalement usager",
+    "confiance": 0.95,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"eclat_absent\", \"objet\": \"lampe_bureau\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "lampe_bureau",
+       "etat": "eclat_absent"
+      },
+      "statut": "hypothese",
+      "confiance": 0.95,
+      "source": "signalement usager",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "fait",
+    "contenu": {
+     "objet": "fil_alimentation",
+     "etat": "suspect_pince"
+    },
+    "source": "inspection visuelle",
+    "confiance": 0.5,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"suspect_pince\", \"objet\": \"fil_alimentation\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "fil_alimentation",
+       "etat": "suspect_pince"
+      },
+      "statut": "hypothese",
+      "confiance": 0.5,
+      "source": "inspection visuelle",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "experience",
+    "contenu": {
+     "objet": "pile",
+     "mesure": "tension_nominale"
+    },
+    "source": "mesure voltmètre",
+    "confiance": 0.92,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"tension_nominale\", \"objet\": \"pile\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "pile",
+       "mesure": "tension_nominale"
+      },
+      "statut": "hypothese",
+      "confiance": 0.92,
+      "source": "mesure voltmètre",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "experience",
+    "contenu": {
+     "objet": "fil_alimentation",
+     "mesure": "continuite_interrompue"
+    },
+    "source": "mesure ohmmètre",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"continuite_interrompue\", \"objet\": \"fil_alimentation\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "fil_alimentation",
+       "mesure": "continuite_interrompue"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "mesure ohmmètre",
+      "motif": null
+     }
+    ]
+   },
+   "E-0005": {
+    "id": "E-0005",
+    "type": "experience",
+    "contenu": {
+     "objet": "lampe_bureau",
+     "mesure": "eclat_present"
+    },
+    "source": "essai reparation",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"eclat_present\", \"objet\": \"lampe_bureau\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "lampe_bureau",
+       "mesure": "eclat_present"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "essai reparation",
+      "motif": null
+     }
+    ]
+   },
+   "E-0006": {
+    "id": "E-0006",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "conclusion_provisoire",
+     "enonce": "« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade",
+     "statut_epistemique": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "soutien": 2.3
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.73,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"enonce\": \"« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade\", \"issue\": \"conclusion_provisoire\", \"niveau\": \"provisoire\", \"soutien\": 2.3, \"statut_epistemique\": \"hypothese_mieux_soutenue\"}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "conclusion_provisoire",
+       "enonce": "« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade",
+       "statut_epistemique": "hypothese_mieux_soutenue",
+       "niveau": "provisoire",
+       "soutien": 2.3
+      },
+      "statut": "hypothese",
+      "confiance": 0.73,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "4e2d51135eea3dca96e1862fab8600704737741809ccc708b6df9c647b9f0ebc"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 4,
+  "compteur": 5,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {
+   "R-0001": {
+    "id": "R-0001",
+    "type": "DEPENDANCE",
+    "source_id": "E-0001",
+    "cible_id": "E-0003",
+    "preuves": [
+     {
+      "description": "l'eclat requiert une tension disponible",
+      "source": "principe electrique",
+      "confiance": 0.9,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "description": "tension mesurée a la pile",
+      "source": "mesure voltmètre",
+      "confiance": 0.92,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "validee",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "DEPENDANCE",
+      "source_id": "E-0001",
+      "cible_id": "E-0003",
+      "nb_preuves": 2,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "6609d0b076ffcdc49a0c092a3e785de70cc9fd815374acda86e488eb3a196a1e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "validation",
+      "motif": "2 preuves sourcées de la dépendance",
+      "source": "pilote C08",
+      "hash": "eb7b29aebc31b59405b2afa610827819e87944232731d7aa8b9844dbda431172"
+     }
+    ],
+    "_cle": [
+     "DEPENDANCE",
+     "DIR",
+     "E-0001",
+     "E-0003"
+    ],
+    "confiance": 0.91,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "a578b93bec54b59f10ab0253caeb47766a66531326d608a018a6aeecbf8cef73"
+   },
+   "R-0002": {
+    "id": "R-0002",
+    "type": "CAUSALITE",
+    "source_id": "E-0003",
+    "cible_id": "E-0005",
+    "preuves": [
+     {
+      "description": "tension nominale mesurée",
+      "source": "mesure voltmètre",
+      "confiance": 0.92,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "description": "eclat present apres restauration du circuit",
+      "source": "essai reparation",
+      "confiance": 0.9,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": "courant traversant le filament",
+    "note": null,
+    "statut": "validee",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "CAUSALITE",
+      "source_id": "E-0003",
+      "cible_id": "E-0005",
+      "nb_preuves": 2,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "6502652a30bf33883dacb7c057649f48a1b251ab140f2facd368f407af623f59"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "validation",
+      "motif": "2 preuves, 2 sources, mécanisme explicite",
+      "source": "pilote C08",
+      "hash": "bff69d0585e1f4df5dcf07cd97063818cdc995193fab73bee51a159f699fecfe"
+     }
+    ],
+    "_cle": [
+     "CAUSALITE",
+     "DIR",
+     "E-0003",
+     "E-0005"
+    ],
+    "confiance": 0.91,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "6142166b3e547e55762ac1e0ee5ce71326989e63b38dec021b37d7e8a560648f"
+   },
+   "R-0003": {
+    "id": "R-0003",
+    "type": "ASSOCIATION",
+    "source_id": "E-0006",
+    "cible_id": "E-0001",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0006",
+      "cible_id": "E-0001",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "38f07288ca16758a7fef2484953b456c687f9c296868d5df56bdcef5443e1f60"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0001",
+     "E-0006"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "2ad9a84eecf3119c15332f96334f6ce13e29978de24e05cca51fc0999d497102"
+   },
+   "R-0004": {
+    "id": "R-0004",
+    "type": "ASSOCIATION",
+    "source_id": "E-0006",
+    "cible_id": "E-0002",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0006",
+      "cible_id": "E-0002",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "cdca18ecb6565e3befafb0d1ecb825efcf1a1d8f8dd621f4f0396f69e8c38796"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0002",
+     "E-0006"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "27ed0e07a6f0244e1359ae35f61a5676d1d08499ecab799eae2d7ea0404f71bf"
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "b9eec137962a53d0218e1773dd6ad3bb8fca15fe1e0b18a81d759284abab3216"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 3,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"eclat_absent\", \"objet\": \"lampe_bureau\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.05,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0002": {
+    "id": "Q-0002",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"suspect_pince\", \"objet\": \"fil_alimentation\"} » ?",
+    "ancrages": [
+     "E-0002"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.5,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "la pile est epuisee",
+      "preuves_pour": [
+       {
+        "description": "pile ancienne selon l'etiquette datee",
+        "source": "etiquette datee",
+        "confiance": 0.5,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « la tension de la pile est sous sa limite d'exploitation » — résultat « absente »",
+        "source": "mesure voltmètre",
+        "confiance": 0.92,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0001 : prédiction « la tension de la pile est sous sa limite d'exploitation » — résultat « absente »",
+        "source": "résultat d'expérience XP-0001",
+        "confiance": 0.92,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "la tension de la pile est sous sa limite d'exploitation"
+      ],
+      "statut": "refutee"
+     },
+     {
+      "id": "H2",
+      "enonce": "le fil est sectionne",
+      "preuves_pour": [
+       {
+        "description": "fil pince sous le pied de meuble",
+        "source": "inspection visuelle",
+        "confiance": 0.5,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0002 : prédiction « la continuite electrique du fil est interrompue » — résultat « observee »",
+        "source": "mesure ohmmètre",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0003 : prédiction « la lampe s'allume une fois le fil repare » — résultat « observee »",
+        "source": "essai reparation",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "la continuite electrique du fil est interrompue",
+       "la lampe s'allume une fois le fil repare"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "conclu",
+    "conclusion": {
+     "enonce": "« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade",
+     "hypothese": "H2",
+     "statut": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "jamais_un_fait": true,
+     "soutien": 2.3,
+     "concurrentes_eliminees": [
+      "H1"
+     ]
+    },
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "23f9f3c78c77fdfb90a1ce332a5d94a2cba0e4641333e22ade639b42305d13c9"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « la tension de la pile est sous sa limite d'exploitation » — résultat « absente »",
+       "source": "mesure voltmètre",
+       "confiance": 0.92
+      },
+      "hash": "102f4b9f2056b02d2df17e6a12f4b5f8eb7a2810c8169a13d512c53e5fd9e990"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0002 : prédiction « la continuite electrique du fil est interrompue » — résultat « observee »",
+       "source": "mesure ohmmètre",
+       "confiance": 0.9
+      },
+      "hash": "44b5b02d111f75c5472d808192d08d244a3bee9b4c2f98ece69417a0a071052a"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0003 : prédiction « la lampe s'allume une fois le fil repare » — résultat « observee »",
+       "source": "essai reparation",
+       "confiance": 0.9
+      },
+      "hash": "86633770c74b96ae153c2744b7b22f6dee73a7f7b0617c2bb0678e381c602a25"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "elimination",
+      "hypothese": "H1",
+      "preuve": {
+       "description": "XP-0001 : prédiction « la tension de la pile est sous sa limite d'exploitation » — résultat « absente »",
+       "source": "résultat d'expérience XP-0001",
+       "confiance": 0.92
+      },
+      "motif": "XP-0001 : prédiction discriminante « la tension de la pile est sous sa limite d'exploitation » absente (confiance 0.92 ≥ seuil 0.70)",
+      "hash": "c5e2bbd8d3007ba4879e28b67d59ecaff18a8069f4024c95456e0b366d548c2f"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "conclusion",
+      "hypothese": "H2",
+      "soutien": 2.3,
+      "hash": "9ec1bbddefcb0d47e4cd402d647de0ff646c8794525ec28fd72b67f868207c30"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "6f6cae96d798a3bc862a195ed798340831fc61654367863e45cac6508e170e59"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 4
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "VAL-1",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "la pile est epuisee",
+      "predictions": [
+       "la tension de la pile est sous sa limite d'exploitation"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "le fil est sectionne",
+      "predictions": [
+       "la continuite electrique du fil est interrompue",
+       "la lampe s'allume une fois le fil repare"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "la tension de la pile est sous sa limite d'exploitation"
+     ],
+     "H2": [
+      "la continuite electrique du fil est interrompue",
+      "la lampe s'allume une fois le fil repare"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "la tension de la pile est sous sa limite d'exploitation",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "absente",
+       "confiance": 0.92,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0002",
+      "prediction": "la continuite electrique du fil est interrompue",
+      "porteurs": [
+       "H2"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0004",
+       "resultat": "observee",
+       "confiance": 0.9,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0003",
+      "prediction": "la lampe s'allume une fois le fil repare",
+      "porteurs": [
+       "H2"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0005",
+       "resultat": "observee",
+       "confiance": 0.9,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0003",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0002",
+      "observation_id": "E-0004",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H2"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0003",
+      "observation_id": "E-0005",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H2"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "conclusion_provisoire",
+      "raisons": [],
+      "eliminations": [
+       {
+        "hypothese": "H1",
+        "experience": "XP-0001",
+        "confiance": 0.92,
+        "motif": "XP-0001 : prédiction discriminante « la tension de la pile est sous sa limite d'exploitation » absente (confiance 0.92 ≥ seuil 0.70)"
+       }
+      ],
+      "conclusion": {
+       "enonce": "« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade",
+       "hypothese": "H2",
+       "statut": "hypothese_mieux_soutenue",
+       "niveau": "provisoire",
+       "jamais_un_fait": true,
+       "soutien": 2.3,
+       "concurrentes_eliminees": [
+        "H1"
+       ]
+      },
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "conclusion_provisoire",
+    "conclusion": {
+     "enonce": "« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade",
+     "hypothese": "H2",
+     "statut": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "jamais_un_fait": true,
+     "soutien": 2.3,
+     "concurrentes_eliminees": [
+      "H1"
+     ]
+    },
+    "dossier_empreinte_decision": "5cf92b7ab0aa5e1f6de6f13f06b2cd35c0700ad1b2f738beaa58bb21fcee3b7a",
+    "memoire": {
+     "entree_decision": "E-0006",
+     "associations": 2,
+     "e4_prevision": "PR-0007",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 2,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f31586d0e7a7ffdbdcabeb052c559b95a8b3d68190b013d7fb1425d2be7b2e0e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "la tension de la pile est sous sa limite d'exploitation",
+      "discriminante": true,
+      "hash": "1771cf70a9eef7d0759eae04964e62dd68a5e327670b0c799f416b0a60b244fd"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0002",
+      "prediction": "la continuite electrique du fil est interrompue",
+      "discriminante": true,
+      "hash": "cdb996e6e4d5fcc21ca3d56dc55d333d806fe3d6e6cad7ada559e6867f4520ce"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0003",
+      "prediction": "la lampe s'allume une fois le fil repare",
+      "discriminante": true,
+      "hash": "dec2bffa1499a88d3cd935ba83cad3018aab62c645fe6d826e838a57ccaed04d"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0003",
+      "orientation": "contre",
+      "hash": "f51d3b8f150d10f9d8e605bc2bc7eb322624f8acd4888ccf5d3c26451bf443a5"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0002",
+      "resultat": "observee",
+      "observation": "E-0004",
+      "orientation": "pour",
+      "hash": "3329cc2e3a106f370b46d4da08ecafbd0dac995e0b09d31525b539a78f093a6a"
+     },
+     {
+      "index": 7,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0003",
+      "resultat": "observee",
+      "observation": "E-0005",
+      "orientation": "pour",
+      "hash": "9e4b3da364c261a9f9fe0f8826adfae7d20ae1e2d1a756295999342f5951acf6"
+     },
+     {
+      "index": 8,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "conclusion_provisoire",
+      "eliminations": [
+       "H1"
+      ],
+      "raisons": [],
+      "hash": "924c4a86d8c65a612020ceaae8212b9d3a847236885d05a602c564024395e8c3"
+     },
+     {
+      "index": 9,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0006",
+      "verdict": "conclusion_provisoire",
+      "hash": "bb91ba1d0488111e86b4623830db647fad38b04f349814dc9373385dfacffe18"
+     }
+    ],
+    "incertitudes": {
+     "soutien_leader": 2.3,
+     "sources_pour": 3,
+     "seuil_refutation": 0.7,
+     "concurrentes_eliminees": 1,
+     "conflits_non_resolus": []
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "c30dbf84e8e97f5fcadb49b7be870eb8f2f90b7e0f071c0547fa6a573c733577"
+ },
+ "empreinte_globale": "f6618243bfa36bb849cd468a75ffe4891e3ffda76c32193057248e1e225adf6b"
+}

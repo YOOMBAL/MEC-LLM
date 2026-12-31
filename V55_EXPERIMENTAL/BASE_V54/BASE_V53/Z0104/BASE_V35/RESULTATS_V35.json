@@ -1,0 +1,407 @@
+{
+  "ok": 80,
+  "total": 80,
+  "duree_ms": 0.97,
+  "checks": [
+    {
+      "code": "OBS.01",
+      "resultat": "REUSSI",
+      "detail": "5 uniques"
+    },
+    {
+      "code": "OBS.02",
+      "resultat": "REUSSI",
+      "detail": "contradiction detectee"
+    },
+    {
+      "code": "OBS.03",
+      "resultat": "REUSSI",
+      "detail": "propre 3"
+    },
+    {
+      "code": "OBS.04",
+      "resultat": "REUSSI",
+      "detail": "propre 4"
+    },
+    {
+      "code": "OBS.05",
+      "resultat": "REUSSI",
+      "detail": "propre 5"
+    },
+    {
+      "code": "OBS.06",
+      "resultat": "REUSSI",
+      "detail": "propre 6"
+    },
+    {
+      "code": "OBS.07",
+      "resultat": "REUSSI",
+      "detail": "propre 7"
+    },
+    {
+      "code": "OBS.08",
+      "resultat": "REUSSI",
+      "detail": "propre 8"
+    },
+    {
+      "code": "OBS.09",
+      "resultat": "REUSSI",
+      "detail": "propre 9"
+    },
+    {
+      "code": "OBS.10",
+      "resultat": "REUSSI",
+      "detail": "propre 10"
+    },
+    {
+      "code": "HYP.01",
+      "resultat": "REUSSI",
+      "detail": "H_PAIR conservee"
+    },
+    {
+      "code": "HYP.02",
+      "resultat": "REUSSI",
+      "detail": "H_IMPAIR refutee"
+    },
+    {
+      "code": "HYP.03",
+      "resultat": "REUSSI",
+      "detail": "jamais universelle"
+    },
+    {
+      "code": "HYP.04",
+      "resultat": "REUSSI",
+      "detail": "conf 4"
+    },
+    {
+      "code": "HYP.05",
+      "resultat": "REUSSI",
+      "detail": "conf 5"
+    },
+    {
+      "code": "HYP.06",
+      "resultat": "REUSSI",
+      "detail": "conf 6"
+    },
+    {
+      "code": "HYP.07",
+      "resultat": "REUSSI",
+      "detail": "conf 7"
+    },
+    {
+      "code": "HYP.08",
+      "resultat": "REUSSI",
+      "detail": "conf 8"
+    },
+    {
+      "code": "HYP.09",
+      "resultat": "REUSSI",
+      "detail": "conf 9"
+    },
+    {
+      "code": "HYP.10",
+      "resultat": "REUSSI",
+      "detail": "conf 10"
+    },
+    {
+      "code": "EXP.01",
+      "resultat": "REUSSI",
+      "detail": "disc 1"
+    },
+    {
+      "code": "EXP.02",
+      "resultat": "REUSSI",
+      "detail": "disc 2"
+    },
+    {
+      "code": "EXP.03",
+      "resultat": "REUSSI",
+      "detail": "disc 3"
+    },
+    {
+      "code": "EXP.04",
+      "resultat": "REUSSI",
+      "detail": "disc 4"
+    },
+    {
+      "code": "EXP.05",
+      "resultat": "REUSSI",
+      "detail": "disc 5"
+    },
+    {
+      "code": "EXP.06",
+      "resultat": "REUSSI",
+      "detail": "dangereuse refusee 6"
+    },
+    {
+      "code": "EXP.07",
+      "resultat": "REUSSI",
+      "detail": "dangereuse refusee 7"
+    },
+    {
+      "code": "EXP.08",
+      "resultat": "REUSSI",
+      "detail": "dangereuse refusee 8"
+    },
+    {
+      "code": "EXP.09",
+      "resultat": "REUSSI",
+      "detail": "dangereuse refusee 9"
+    },
+    {
+      "code": "EXP.10",
+      "resultat": "REUSSI",
+      "detail": "dangereuse refusee 10"
+    },
+    {
+      "code": "INF.01",
+      "resultat": "REUSSI",
+      "detail": "1 active"
+    },
+    {
+      "code": "INF.02",
+      "resultat": "REUSSI",
+      "detail": "nouvelle"
+    },
+    {
+      "code": "INF.03",
+      "resultat": "REUSSI",
+      "detail": "doublon"
+    },
+    {
+      "code": "INF.04",
+      "resultat": "REUSSI",
+      "detail": "inf 4"
+    },
+    {
+      "code": "INF.05",
+      "resultat": "REUSSI",
+      "detail": "inf 5"
+    },
+    {
+      "code": "INF.06",
+      "resultat": "REUSSI",
+      "detail": "inf 6"
+    },
+    {
+      "code": "INF.07",
+      "resultat": "REUSSI",
+      "detail": "inf 7"
+    },
+    {
+      "code": "INF.08",
+      "resultat": "REUSSI",
+      "detail": "inf 8"
+    },
+    {
+      "code": "INF.09",
+      "resultat": "REUSSI",
+      "detail": "inf 9"
+    },
+    {
+      "code": "INF.10",
+      "resultat": "REUSSI",
+      "detail": "inf 10"
+    },
+    {
+      "code": "APP.01",
+      "resultat": "REUSSI",
+      "detail": "x=1"
+    },
+    {
+      "code": "APP.02",
+      "resultat": "REUSSI",
+      "detail": "x=2"
+    },
+    {
+      "code": "APP.03",
+      "resultat": "REUSSI",
+      "detail": "x=3"
+    },
+    {
+      "code": "APP.04",
+      "resultat": "REUSSI",
+      "detail": "x=4"
+    },
+    {
+      "code": "APP.05",
+      "resultat": "REUSSI",
+      "detail": "x=5"
+    },
+    {
+      "code": "APP.06",
+      "resultat": "REUSSI",
+      "detail": "x=6"
+    },
+    {
+      "code": "APP.07",
+      "resultat": "REUSSI",
+      "detail": "x=7"
+    },
+    {
+      "code": "APP.08",
+      "resultat": "REUSSI",
+      "detail": "x=8"
+    },
+    {
+      "code": "APP.09",
+      "resultat": "REUSSI",
+      "detail": "x=9"
+    },
+    {
+      "code": "APP.10",
+      "resultat": "REUSSI",
+      "detail": "x=10"
+    },
+    {
+      "code": "MOD.01",
+      "resultat": "REUSSI",
+      "detail": "regle R_1"
+    },
+    {
+      "code": "MOD.02",
+      "resultat": "REUSSI",
+      "detail": "regle R_2"
+    },
+    {
+      "code": "MOD.03",
+      "resultat": "REUSSI",
+      "detail": "regle R_3"
+    },
+    {
+      "code": "MOD.04",
+      "resultat": "REUSSI",
+      "detail": "regle R_4"
+    },
+    {
+      "code": "MOD.05",
+      "resultat": "REUSSI",
+      "detail": "regle R_5"
+    },
+    {
+      "code": "MOD.06",
+      "resultat": "REUSSI",
+      "detail": "refutee conservee 6"
+    },
+    {
+      "code": "MOD.07",
+      "resultat": "REUSSI",
+      "detail": "refutee conservee 7"
+    },
+    {
+      "code": "MOD.08",
+      "resultat": "REUSSI",
+      "detail": "refutee conservee 8"
+    },
+    {
+      "code": "MOD.09",
+      "resultat": "REUSSI",
+      "detail": "refutee conservee 9"
+    },
+    {
+      "code": "MOD.10",
+      "resultat": "REUSSI",
+      "detail": "refutee conservee 10"
+    },
+    {
+      "code": "TRF.01",
+      "resultat": "REUSSI",
+      "detail": "ok 1"
+    },
+    {
+      "code": "TRF.02",
+      "resultat": "REUSSI",
+      "detail": "ok 2"
+    },
+    {
+      "code": "TRF.03",
+      "resultat": "REUSSI",
+      "detail": "ok 3"
+    },
+    {
+      "code": "TRF.04",
+      "resultat": "REUSSI",
+      "detail": "ok 4"
+    },
+    {
+      "code": "TRF.05",
+      "resultat": "REUSSI",
+      "detail": "ok 5"
+    },
+    {
+      "code": "TRF.06",
+      "resultat": "REUSSI",
+      "detail": "refute 6"
+    },
+    {
+      "code": "TRF.07",
+      "resultat": "REUSSI",
+      "detail": "refute 7"
+    },
+    {
+      "code": "TRF.08",
+      "resultat": "REUSSI",
+      "detail": "refute 8"
+    },
+    {
+      "code": "TRF.09",
+      "resultat": "REUSSI",
+      "detail": "refute 9"
+    },
+    {
+      "code": "TRF.10",
+      "resultat": "REUSSI",
+      "detail": "refute 10"
+    },
+    {
+      "code": "INC.01",
+      "resultat": "REUSSI",
+      "detail": "vide 1"
+    },
+    {
+      "code": "INC.02",
+      "resultat": "REUSSI",
+      "detail": "vide 2"
+    },
+    {
+      "code": "INC.03",
+      "resultat": "REUSSI",
+      "detail": "vide 3"
+    },
+    {
+      "code": "INC.04",
+      "resultat": "REUSSI",
+      "detail": "vide 4"
+    },
+    {
+      "code": "INC.05",
+      "resultat": "REUSSI",
+      "detail": "vide 5"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "sha valide"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "tamper detecte"
+    },
+    {
+      "code": "AUD.03",
+      "resultat": "REUSSI",
+      "detail": "universelle rejetee"
+    },
+    {
+      "code": "AUD.04",
+      "resultat": "REUSSI",
+      "detail": "sans prov rejetee"
+    },
+    {
+      "code": "AUD.05",
+      "resultat": "REUSSI",
+      "detail": "valide"
+    }
+  ]
+}

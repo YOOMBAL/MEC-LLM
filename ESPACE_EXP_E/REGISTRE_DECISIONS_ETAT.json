@@ -1,0 +1,75 @@
+{
+ "format": "MEC-LLM-decisions-E/2.0",
+ "compteur": 8,
+ "decisions": {
+  "D-0001": {
+   "id": "D-0001",
+   "id_entree": "E-0001",
+   "statut": "appliquee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0002": {
+   "id": "D-0002",
+   "id_entree": "E-0002",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0003": {
+   "id": "D-0003",
+   "id_entree": "E-0003",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0004": {
+   "id": "D-0004",
+   "id_entree": "E-0004",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0005": {
+   "id": "D-0005",
+   "id_entree": "E-0005",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0006": {
+   "id": "D-0006",
+   "id_entree": "E-0006",
+   "statut": "appliquee",
+   "version": 1,
+   "date": "2026-12-30T20:41:34+00:00Z"
+  },
+  "D-0007": {
+   "id": "D-0007",
+   "id_entree": "E-0007",
+   "statut": "appliquee",
+   "version": 1,
+   "date": "2026-12-30T21:15:31+00:00Z"
+  }
+ },
+ "cycles_exec": {
+  "C10": [
+   {
+    "resume": "e6 v2 (décisions complètes, 7 statuts, versioning, remplacement non destructif, liens+cycles, journal d'exécution) ; contrôleur de reprise (diagnostic 10 étapes, corruption≠décalage) ; campagnes §4/§5/§6 ; 246/246",
+    "empreinte": "1b755fe9b516b0080278279065f980162d66d55fe0fb8bcc3f45a71a72fec8d9",
+    "date": "2026-12-30T20:41:34+00:00Z"
+   }
+  ],
+  "C11": [
+   {
+    "resume": "C11 : e7 mémoire longue interconnectée (catégories A–F, 12 principes) ; suite 269/269 sur 9 suites ; campagne DEV 20261231 / VAL 31122026 (1125/500/100/100, 369 recherches, 5 sessions) ; P-0011/P-0012 teste, P-0013 valide_domaine_limite ; PR-0013 ≥269 → atteinte",
+    "empreinte": "04bd88f6539185cf0ae4cb89b6b4d4640ab3e4c7e97db5f5bd40465986bc9f22",
+    "date": "2026-12-30T21:15:31+00:00Z"
+   }
+  ],
+  "C12": [
+   {
+    "resume": "C12 : intégration cognitive — compréhension de situations (représentation structurée, inconnu conservé), récupération anti-confirmatoire via e7, raisonnement traçable rejouable, déduction contrôlée (hypothèse ≠ fait), travail avec incomplet/contradictoire (refus justifié = résultat correct), apprentissage post-problème, autocorrection ; 8 expériences A–H ; conditions A/B/C ; phase 1 aveugle DEV/VAL scellés (1000+1000 problèmes) ; évaluateur séparé ; 1re passe 0.432/0.492/0.534 avec échecs réels documentés et causes racines corrigées ; passe finale C=1.000 (DEV+VAL) ; verdicts §13 : 9 capacités VALIDEE_DANS_UN_DOMAINE_LIMITE, effet mémoire DÉMONTRÉ_DANS_LE_DISPOSITIF ; qualification NON INDEPENDANTE — ÉVALUATION INTERNE ; 58 tests C12 (42+16) ; intégration e1–e7 réelle testée",
+    "empreinte": "a49f2fcbcd33215b3f867e671bdaf7bbe90ba9e9047a2d5825e6650d88d2774b",
+    "date": "2026-12-30T22:10:47+00:00Z"
+   }
+  ]
+ },
+ "horodatage": "2026-12-30T22:10:47+00:00Z",
+ "empreinte_contenu": "0cbb8a88378d6a56b6782afeb514df97cf4ec477f918622c31aef9d3c179a03b"
+}

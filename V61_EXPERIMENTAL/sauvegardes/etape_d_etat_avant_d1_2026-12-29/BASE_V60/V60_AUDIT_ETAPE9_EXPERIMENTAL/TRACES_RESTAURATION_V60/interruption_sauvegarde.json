@@ -1,0 +1,10 @@
+{
+ "sortie_enfant": [
+  "DB_COPIEE"
+ ],
+ "returncode": -9,
+ "fichiers_backup": [
+  "mec_memoire_v60_int_sauv.db"
+ ],
+ "restauration": "IncidentIntegrite: SAUVEGARDE_PARTIELLE: /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/"
+}

@@ -1,0 +1,94 @@
+{
+ "source_accessible_avec_empreinte": {
+  "ok": true,
+  "details": {
+   "sources": {
+    "SRC-OBS-A": {
+     "statut": "SOURCE_ACCESSIBLE",
+     "controles_enregistres": 2
+    }
+   },
+   "connaissance_conservee": true,
+   "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+  }
+ },
+ "connaissance_utilisable_independamment": {
+  "ok": true,
+  "details": {
+   "abstention": false,
+   "conclusion": "Luzule contient toxine L3",
+   "valeur": "toxine L3",
+   "negatif": false,
+   "quantites": {},
+   "statut": "ACQUIS",
+   "nature": "fait_source",
+   "preuves": [
+    "A1"
+   ],
+   "chemin": [],
+   "confiance": 0.5,
+   "regle": null,
+   "limites": []
+  }
+ },
+ "statut_source_ne_modifie_pas_la_connaissance": {
+  "ok": true,
+  "details": "comparaison avant/après"
+ },
+ "source_absente": {
+  "ok": true,
+  "details": {
+   "sources": {
+    "SRC-OBS-A": {
+     "statut": "SOURCE_ABSENTE",
+     "controles_enregistres": 4
+    }
+   },
+   "connaissance_conservee": true,
+   "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+  }
+ },
+ "connaissance_conservee_apres_absence": {
+  "ok": true,
+  "details": {
+   "sources": {
+    "SRC-OBS-A": {
+     "statut": "SOURCE_ABSENTE",
+     "controles_enregistres": 4
+    }
+   },
+   "connaissance_conservee": true,
+   "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+  }
+ },
+ "source_modifiee": {
+  "ok": true,
+  "details": {
+   "sources": {
+    "SRC-OBS-A": {
+     "statut": "SOURCE_MODIFIEE",
+     "controles_enregistres": 5
+    }
+   },
+   "connaissance_conservee": true,
+   "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+  }
+ },
+ "source_non_verifiable": {
+  "ok": true,
+  "details": {
+   "sources": {
+    "SRC-INTERNE-9": {
+     "statut": "SOURCE_NON_VERIFIABLE",
+     "controles_enregistres": 2
+    }
+   },
+   "connaissance_conservee": true,
+   "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+  }
+ },
+ "historique_des_controles": {
+  "ok": true,
+  "details": "contrôles enregistrés : 5 (acquisition, accessible, absence, modification, recontrôle)"
+ }
+}

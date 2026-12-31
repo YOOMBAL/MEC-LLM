@@ -1,0 +1,108 @@
+{
+ "evenement_cycle10_json": {
+  "cycle": 10,
+  "evenement": "CORRUPTION_BASE",
+  "ouverture_ok": true,
+  "corruption_detectee": true,
+  "anomalies_detectees": [
+   "OUVERTURE_IMPOSSIBLE:database disk image is malformed"
+  ],
+  "integrite_apres_rest": true,
+  "rappel": {
+   "attendus": 16,
+   "trouves": 16,
+   "taux": 100.0,
+   "manquants": []
+  }
+ },
+ "detour": "au run final, la base corrompue est restée OUVRABLE (sqlite paresseux) : la corruption a été détectée par verifier_integrite et la restauration est passée par M03 (restaurer_sauvegarde, journalisée) — le run 02:40 antérieur avait lui eu une ouverture impossible (restauration fichier). Les deux voies sont validées",
+ "wal_shm": "aucun fichier -wal/-shm ; journal_mode=delete (rollback journal supprimé au commit)",
+ "transactions_non_terminees": "aucune : journal_mode=delete garantit qu'un crash laisse un rollback journal qui annule les écritures non committées",
+ "coherence_generations": [
+  {
+   "cycle": 1,
+   "db_lisible": true,
+   "connaissances": 5,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 2,
+   "db_lisible": true,
+   "connaissances": 8,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 3,
+   "db_lisible": true,
+   "connaissances": 10,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 4,
+   "db_lisible": true,
+   "connaissances": 12,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 5,
+   "db_lisible": true,
+   "connaissances": 14,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 6,
+   "db_lisible": true,
+   "connaissances": 15,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 7,
+   "db_lisible": true,
+   "connaissances": 16,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 8,
+   "db_lisible": true,
+   "connaissances": 17,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 9,
+   "db_lisible": true,
+   "connaissances": 18,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 10,
+   "db_lisible": true,
+   "connaissances": 19,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 11,
+   "db_lisible": true,
+   "connaissances": 21,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  },
+  {
+   "cycle": 12,
+   "db_lisible": true,
+   "connaissances": 21,
+   "coherence_db_export": true,
+   "manifeste_dossier": false
+  }
+ ],
+ "melange_generations": "aucun : pour chaque sauvegarde, empreinte canonique(db) == empreinte canonique(export) -> db et export d'une même génération"
+}

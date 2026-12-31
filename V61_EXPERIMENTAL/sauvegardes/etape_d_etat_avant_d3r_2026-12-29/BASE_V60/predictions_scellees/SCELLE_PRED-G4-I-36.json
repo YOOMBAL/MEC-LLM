@@ -1,0 +1,20 @@
+{
+ "prediction_id": "PRED-G4-I-36",
+ "contenu": {
+  "experience_id": "G4-I-36",
+  "prediction": 9.0,
+  "unite": "mg/kg",
+  "mode_de_calcul": "propagation R1",
+  "preuves_utilisees": [
+   "R1-AV",
+   "AV-002",
+   "AV-001"
+  ],
+  "incertitudes": [],
+  "branche_hypothese": null
+ },
+ "sceau": "87cb41e6d209a4b338d4e2dea2d2b409c9b206db4109662b1bd125e2d069dc62",
+ "horodatage_scellement": "2026-12-29T01:46:36.825Z",
+ "session": "AVEUGLE",
+ "pid": 5549
+}

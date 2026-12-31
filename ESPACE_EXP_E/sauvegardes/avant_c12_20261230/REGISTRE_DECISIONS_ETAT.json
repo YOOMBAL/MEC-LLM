@@ -1,0 +1,68 @@
+{
+ "format": "MEC-LLM-decisions-E/2.0",
+ "compteur": 8,
+ "decisions": {
+  "D-0001": {
+   "id": "D-0001",
+   "id_entree": "E-0001",
+   "statut": "appliquee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0002": {
+   "id": "D-0002",
+   "id_entree": "E-0002",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0003": {
+   "id": "D-0003",
+   "id_entree": "E-0003",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0004": {
+   "id": "D-0004",
+   "id_entree": "E-0004",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0005": {
+   "id": "D-0005",
+   "id_entree": "E-0005",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0006": {
+   "id": "D-0006",
+   "id_entree": "E-0006",
+   "statut": "appliquee",
+   "version": 1,
+   "date": "2026-12-30T20:41:34+00:00Z"
+  },
+  "D-0007": {
+   "id": "D-0007",
+   "id_entree": "E-0007",
+   "statut": "appliquee",
+   "version": 1,
+   "date": "2026-12-30T21:15:31+00:00Z"
+  }
+ },
+ "cycles_exec": {
+  "C10": [
+   {
+    "resume": "e6 v2 (décisions complètes, 7 statuts, versioning, remplacement non destructif, liens+cycles, journal d'exécution) ; contrôleur de reprise (diagnostic 10 étapes, corruption≠décalage) ; campagnes §4/§5/§6 ; 246/246",
+    "empreinte": "1b755fe9b516b0080278279065f980162d66d55fe0fb8bcc3f45a71a72fec8d9",
+    "date": "2026-12-30T20:41:34+00:00Z"
+   }
+  ],
+  "C11": [
+   {
+    "resume": "C11 : e7 mémoire longue interconnectée (catégories A–F, 12 principes) ; suite 269/269 sur 9 suites ; campagne DEV 20261231 / VAL 31122026 (1125/500/100/100, 369 recherches, 5 sessions) ; P-0011/P-0012 teste, P-0013 valide_domaine_limite ; PR-0013 ≥269 → atteinte",
+    "empreinte": "04bd88f6539185cf0ae4cb89b6b4d4640ab3e4c7e97db5f5bd40465986bc9f22",
+    "date": "2026-12-30T21:15:31+00:00Z"
+   }
+  ]
+ },
+ "horodatage": "2026-12-30T21:15:31+00:00Z",
+ "empreinte_contenu": "2be91cc3ab4e3cf6d58d6f17fecc28d2ba95d0e3310e23bce8b3c3ae750b7b2f"
+}

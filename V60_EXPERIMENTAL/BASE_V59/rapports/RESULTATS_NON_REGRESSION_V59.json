@@ -1,0 +1,1250 @@
+{
+ "protocole": "3 cycles x 34 versions (V25.1→V58), copies exécutées hors historique",
+ "baseline_avant": {
+  "ok": true,
+  "modifies": 0,
+  "manquants": 0
+ },
+ "baseline_apres": {
+  "ok": true,
+  "modifies": [],
+  "manquants": [],
+  "nb_fichiers_baseline": 6621
+ },
+ "versions": [
+  {
+   "version": "V25_1",
+   "testeur": "mec_tests_corrections.py",
+   "empreinte_testeur_source": "afc02c2b3f1078bd4df4669fc2b9867adf3031f733ba6198d33c5ad47d988072",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 27,
+     "total": 27,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.25
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 27,
+     "total": 27,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.25
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 27,
+     "total": 27,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.26
+    }
+   ],
+   "empreinte_testeur_copie": "afc02c2b3f1078bd4df4669fc2b9867adf3031f733ba6198d33c5ad47d988072",
+   "copie_identique": true
+  },
+  {
+   "version": "V26",
+   "testeur": "mec_tests_v26.py",
+   "empreinte_testeur_source": "6d5a87b4f73f237e61bdaa29ee48437fdedcbda83b03ddf291c8af327301d9c2",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 17,
+     "total": 17,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.1
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 17,
+     "total": 17,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.1
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 17,
+     "total": 17,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.1
+    }
+   ],
+   "empreinte_testeur_copie": "6d5a87b4f73f237e61bdaa29ee48437fdedcbda83b03ddf291c8af327301d9c2",
+   "copie_identique": true
+  },
+  {
+   "version": "V27",
+   "testeur": "mec_tests_v27.py",
+   "empreinte_testeur_source": "f756e6596721863b8cf256ee858d1204bd6f31be772aa06e8f90f9449bb787d3",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 14,
+     "total": 14,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 14,
+     "total": 14,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 14,
+     "total": 14,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "f756e6596721863b8cf256ee858d1204bd6f31be772aa06e8f90f9449bb787d3",
+   "copie_identique": true
+  },
+  {
+   "version": "V28",
+   "testeur": "mec_tests_v28.py",
+   "empreinte_testeur_source": "c2d85d9ea291a25ce0ef1c1fef4bdccda5f8ab9f13c7e7ac79f3db83e78da7a6",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 14,
+     "total": 14,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 14,
+     "total": 14,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.07
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 14,
+     "total": 14,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "c2d85d9ea291a25ce0ef1c1fef4bdccda5f8ab9f13c7e7ac79f3db83e78da7a6",
+   "copie_identique": true
+  },
+  {
+   "version": "V29",
+   "testeur": "mec_tests_v29.py",
+   "empreinte_testeur_source": "81cf396c224cbb6a435a54a275e20276735ba0febdc9085021e693b4f1d6b7d7",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 40,
+     "total": 40,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 40,
+     "total": 40,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 40,
+     "total": 40,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "81cf396c224cbb6a435a54a275e20276735ba0febdc9085021e693b4f1d6b7d7",
+   "copie_identique": true
+  },
+  {
+   "version": "V30",
+   "testeur": "mec_tests_v30.py",
+   "empreinte_testeur_source": "7f538d17bb5aa0f5b9f3bf209bf95d82a72fe8a5e5d6c1f8fe6f692bfe8194e6",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 50,
+     "total": 50,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 50,
+     "total": 50,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 50,
+     "total": 50,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "7f538d17bb5aa0f5b9f3bf209bf95d82a72fe8a5e5d6c1f8fe6f692bfe8194e6",
+   "copie_identique": true
+  },
+  {
+   "version": "V31",
+   "testeur": "mec_tests_v31.py",
+   "empreinte_testeur_source": "5012b5e6bc4890be6e9eaa42e3ee1ffd8a1f90d8d02e9c58082b2fdacfbffd78",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 60,
+     "total": 60,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 60,
+     "total": 60,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 60,
+     "total": 60,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "5012b5e6bc4890be6e9eaa42e3ee1ffd8a1f90d8d02e9c58082b2fdacfbffd78",
+   "copie_identique": true
+  },
+  {
+   "version": "V32",
+   "testeur": "mec_tests_v32.py",
+   "empreinte_testeur_source": "2216dd191bc8b4e7b06d7fa669519788f951d4f6bc8945ed3bfe19412e6aa23e",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 70,
+     "total": 70,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 70,
+     "total": 70,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 70,
+     "total": 70,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "2216dd191bc8b4e7b06d7fa669519788f951d4f6bc8945ed3bfe19412e6aa23e",
+   "copie_identique": true
+  },
+  {
+   "version": "V33",
+   "testeur": "mec_tests_v33.py",
+   "empreinte_testeur_source": "06b12c9fff2fb3063d93fdd782d01b4de3fd492533089adce604992448e10ab4",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "06b12c9fff2fb3063d93fdd782d01b4de3fd492533089adce604992448e10ab4",
+   "copie_identique": true
+  },
+  {
+   "version": "V34",
+   "testeur": "mec_tests_v34.py",
+   "empreinte_testeur_source": "3be99a1f33435e10368cfa56210034ce593e5d8a7d6a94e3fe8d845d7f8107cd",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "3be99a1f33435e10368cfa56210034ce593e5d8a7d6a94e3fe8d845d7f8107cd",
+   "copie_identique": true
+  },
+  {
+   "version": "V35",
+   "testeur": "mec_tests_v35.py",
+   "empreinte_testeur_source": "bd3c6c4f97f54af2999c4a0c1f3703d5d98a841cdc04222782a553e9b370d8b0",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 80,
+     "total": 80,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.04
+    }
+   ],
+   "empreinte_testeur_copie": "bd3c6c4f97f54af2999c4a0c1f3703d5d98a841cdc04222782a553e9b370d8b0",
+   "copie_identique": true
+  },
+  {
+   "version": "V36",
+   "testeur": "mec_tests_v36.py",
+   "empreinte_testeur_source": "bd3f708a41336bd955dc443f031c3bac37121c48116ab6bde59c527cb95613bd",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 90,
+     "total": 90,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 90,
+     "total": 90,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 90,
+     "total": 90,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "bd3f708a41336bd955dc443f031c3bac37121c48116ab6bde59c527cb95613bd",
+   "copie_identique": true
+  },
+  {
+   "version": "V37",
+   "testeur": "mec_tests_v37.py",
+   "empreinte_testeur_source": "4437e9713a61fd7aa44b14adbf58cdbe624fe552df46bb489e014183ac309b43",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.1
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "4437e9713a61fd7aa44b14adbf58cdbe624fe552df46bb489e014183ac309b43",
+   "copie_identique": true
+  },
+  {
+   "version": "V38",
+   "testeur": "mec_tests_v38.py",
+   "empreinte_testeur_source": "f90f83acb601af4100a786edbdd5254b74d7f22ed8e5ce86ff25cb237b8ea299",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "f90f83acb601af4100a786edbdd5254b74d7f22ed8e5ce86ff25cb237b8ea299",
+   "copie_identique": true
+  },
+  {
+   "version": "V39",
+   "testeur": "mec_tests_integres_v39.py",
+   "empreinte_testeur_source": "d7790a8d585b6c6c46d8fcf97bd394441153f86472e2bd5476fee417e343cb24",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "d7790a8d585b6c6c46d8fcf97bd394441153f86472e2bd5476fee417e343cb24",
+   "copie_identique": true
+  },
+  {
+   "version": "V40",
+   "testeur": "mec_tests_v40.py",
+   "empreinte_testeur_source": "f9bb76e4813e6ca8df9fd73f5619300cc21acb2c00d0cbec506c6c637393eee6",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "f9bb76e4813e6ca8df9fd73f5619300cc21acb2c00d0cbec506c6c637393eee6",
+   "copie_identique": true
+  },
+  {
+   "version": "V41",
+   "testeur": "mec_tests_v41.py",
+   "empreinte_testeur_source": "12a4ce8b7b4222434532e813876cf173bc650221226bcf29c3754e82c35a9047",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "12a4ce8b7b4222434532e813876cf173bc650221226bcf29c3754e82c35a9047",
+   "copie_identique": true
+  },
+  {
+   "version": "V42",
+   "testeur": "mec_tests_connaissances_v42.py",
+   "empreinte_testeur_source": "31b2babd26e7114f0520e3436e424c527540ff12e4f34644785e96dc62d6b990",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.04
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "31b2babd26e7114f0520e3436e424c527540ff12e4f34644785e96dc62d6b990",
+   "copie_identique": true
+  },
+  {
+   "version": "V43",
+   "testeur": "mec_tests_v43.py",
+   "empreinte_testeur_source": "cd3bab4207ee0cfdc2d9c0915824f38beac716583bfa32387279a255ce91fa07",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 100,
+     "total": 100,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "cd3bab4207ee0cfdc2d9c0915824f38beac716583bfa32387279a255ce91fa07",
+   "copie_identique": true
+  },
+  {
+   "version": "V44",
+   "testeur": "mec_tests_v44.py",
+   "empreinte_testeur_source": "eead8d9d44e2900fd61de258fab91f95908a0ca93f05afe3d4fa39a6856eb407",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.07
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "eead8d9d44e2900fd61de258fab91f95908a0ca93f05afe3d4fa39a6856eb407",
+   "copie_identique": true
+  },
+  {
+   "version": "V45",
+   "testeur": "mec_tests_v45.py",
+   "empreinte_testeur_source": "b6d4bc9602193bc7bfc02c2120056d79d1b5fcc37c9a02cb98dd7aca7347f313",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "b6d4bc9602193bc7bfc02c2120056d79d1b5fcc37c9a02cb98dd7aca7347f313",
+   "copie_identique": true
+  },
+  {
+   "version": "V46",
+   "testeur": "mec_tests_v46.py",
+   "empreinte_testeur_source": "1f630ffe5d9e38ab9a47c6f8ff4d4871500bda967a816971544b4d39aa52b146",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "1f630ffe5d9e38ab9a47c6f8ff4d4871500bda967a816971544b4d39aa52b146",
+   "copie_identique": true
+  },
+  {
+   "version": "V47",
+   "testeur": "mec_tests_v47.py",
+   "empreinte_testeur_source": "39eb7b052ada2a933363a13ced30a4615359cb31bc715f3e9045398f108ff91c",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "39eb7b052ada2a933363a13ced30a4615359cb31bc715f3e9045398f108ff91c",
+   "copie_identique": true
+  },
+  {
+   "version": "V48",
+   "testeur": "mec_tests_v48.py",
+   "empreinte_testeur_source": "44d1e2fd46f7c97e2de8c1604ab6f96a9768ddcd2472c17e9aa45c83fd1c09d2",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "44d1e2fd46f7c97e2de8c1604ab6f96a9768ddcd2472c17e9aa45c83fd1c09d2",
+   "copie_identique": true
+  },
+  {
+   "version": "V49",
+   "testeur": "mec_tests_v49.py",
+   "empreinte_testeur_source": "2321b159f245f8c3102d8e773a178bb61e74b88d9f70605220799900ffe9bbc3",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "2321b159f245f8c3102d8e773a178bb61e74b88d9f70605220799900ffe9bbc3",
+   "copie_identique": true
+  },
+  {
+   "version": "V50",
+   "testeur": "mec_tests_v50.py",
+   "empreinte_testeur_source": "4af0c802bf5a40e758606f5ce0eae6868360bdd4fc70b33931925795a0158ba6",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.04
+    }
+   ],
+   "empreinte_testeur_copie": "4af0c802bf5a40e758606f5ce0eae6868360bdd4fc70b33931925795a0158ba6",
+   "copie_identique": true
+  },
+  {
+   "version": "V51",
+   "testeur": "mec_tests_v51.py",
+   "empreinte_testeur_source": "44a08ad9972ceddd1346d9e77e0766aa27f5b374825345a6a9ff65cf22b835c4",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "44a08ad9972ceddd1346d9e77e0766aa27f5b374825345a6a9ff65cf22b835c4",
+   "copie_identique": true
+  },
+  {
+   "version": "V52",
+   "testeur": "mec_tests_v52.py",
+   "empreinte_testeur_source": "7562d2e66410a9103473c422b5c1459807ed893538a0ddaf7907a3f7c2d1b5a6",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.08
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.07
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.07
+    }
+   ],
+   "empreinte_testeur_copie": "7562d2e66410a9103473c422b5c1459807ed893538a0ddaf7907a3f7c2d1b5a6",
+   "copie_identique": true
+  },
+  {
+   "version": "V53",
+   "testeur": "mec_tests_v53.py",
+   "empreinte_testeur_source": "96c5fdbfcbe201b2be4e384288a15fc6842ae6c84a9eea1973d3aeaddac27baf",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.07
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "96c5fdbfcbe201b2be4e384288a15fc6842ae6c84a9eea1973d3aeaddac27baf",
+   "copie_identique": true
+  },
+  {
+   "version": "V54",
+   "testeur": "mec_tests_v54.py",
+   "empreinte_testeur_source": "0a9952ee432b5c816049ab8a64c94e754d45eaa04c055034fb5b9d90e0fc8988",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.1
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.08
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "0a9952ee432b5c816049ab8a64c94e754d45eaa04c055034fb5b9d90e0fc8988",
+   "copie_identique": true
+  },
+  {
+   "version": "V55",
+   "testeur": "mec_tests_v55.py",
+   "empreinte_testeur_source": "b588891c60f48fd657f355274c526f4ec707d3a97632d208914ceb5519998bd2",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.07
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "b588891c60f48fd657f355274c526f4ec707d3a97632d208914ceb5519998bd2",
+   "copie_identique": true
+  },
+  {
+   "version": "V56",
+   "testeur": "mec_tests_v56.py",
+   "empreinte_testeur_source": "ba87aa92edb0c4f687b51df04868787c0799164957b9d8d2c4b37ae1fae9d019",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "ba87aa92edb0c4f687b51df04868787c0799164957b9d8d2c4b37ae1fae9d019",
+   "copie_identique": true
+  },
+  {
+   "version": "V57",
+   "testeur": "mec_tests_v57.py",
+   "empreinte_testeur_source": "525ff7a53e7562ffb6462035e0b395968f0e849bfe2701d2f4143c1524e07b6e",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 120,
+     "total": 120,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.06
+    }
+   ],
+   "empreinte_testeur_copie": "525ff7a53e7562ffb6462035e0b395968f0e849bfe2701d2f4143c1524e07b6e",
+   "copie_identique": true
+  },
+  {
+   "version": "V58",
+   "testeur": "mec_tests_v58.py",
+   "empreinte_testeur_source": "6f5149e3c96493502b28889e3b0ac51ee8a872346d05ed5dad4eb3dcf8c0ab25",
+   "cycles": [
+    {
+     "cycle": 1,
+     "returncode": 0,
+     "reussis": 180,
+     "total": 180,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 2,
+     "returncode": 0,
+     "reussis": 180,
+     "total": 180,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    },
+    {
+     "cycle": 3,
+     "returncode": 0,
+     "reussis": 180,
+     "total": 180,
+     "echecs": 0,
+     "anomalie": null,
+     "duree_s": 0.05
+    }
+   ],
+   "empreinte_testeur_copie": "6f5149e3c96493502b28889e3b0ac51ee8a872346d05ed5dad4eb3dcf8c0ab25",
+   "copie_identique": true
+  }
+ ],
+ "horodatage_debut": "2026-12-29T01:15:42.719Z",
+ "duree_totale_s": 42.1,
+ "horodatage_fin": "2026-12-29T01:16:24.821Z",
+ "bilan": {
+  "versions": 34,
+  "cycles_par_version": 3,
+  "runs_totaux": 102,
+  "anomalies_execution": 0,
+  "historique_intact": true
+ }
+}

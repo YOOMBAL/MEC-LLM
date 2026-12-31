@@ -1,0 +1,10 @@
+{"details":"mode=complet etiquette=corrA db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrA.db","evenement":"OUVERTURE_MEMOIRE","horodatage":"2026-12-29T20:19:25.546Z","n":1,"prev":null}
+{"details":"A1 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-29T20:19:25.579Z","n":2,"prev":"472015d51aabd78fa53802811e72d23d5efa5c3354bfbd9bc1d28bb7d22eda4e"}
+{"details":"A1 <- SRC-OBS-A (fichier, SOURCE_ACCESSIBLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-29T20:19:25.603Z","n":3,"prev":"2be1a91ab0022c0dfd0c21ae2278616e09a5e31044cdb570070eebcd161fa338"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T20:19:25.629Z","n":4,"prev":"2028ce7279ee715beb8244764cc8e54a6bfe475d1f7d8c0e1b69f0880f5d64f2"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T20:19:25.663Z","n":5,"prev":"711017916ab132dda7acfe0a451a8a2706462bf3499cbc6f00cc669e6fbe6927"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ABSENTE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T20:19:25.704Z","n":6,"prev":"bea026d3da4c920f76bf501ba11e2132a1fe9111aa5c942251c4d6e71f13328a"}
+{"details":"A1 : SRC-OBS-A=SOURCE_MODIFIEE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T20:19:25.737Z","n":7,"prev":"fc8b64b494dd322be7a997947d50c87fb337676deddf158cc9364f7d0736e758"}
+{"details":"A2 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-29T20:19:25.788Z","n":8,"prev":"b846a6eabcf43adfc04415666a4af86ecab7d058aad096e13c835553ac733779"}
+{"details":"A2 <- SRC-INTERNE-9 (interne, SOURCE_NON_VERIFIABLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-29T20:19:25.812Z","n":9,"prev":"21a18f7fca01e07097243c152b1da919b1b2423231322acef4c5ee6a6f4e7626"}
+{"details":"A2 : SRC-INTERNE-9=SOURCE_NON_VERIFIABLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T20:19:25.833Z","n":10,"prev":"f398b3e3793898c54a3065211c13aa418aabe4ff533aa38a3081c75a099635f9"}

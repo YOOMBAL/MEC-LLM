@@ -1,0 +1,208 @@
+{
+  "ok": 40,
+  "total": 40,
+  "duree_ms": 0.83,
+  "empreinte_predictions_sha256": "1069183d96fc8d1900fa159b478b0352c7212ce71c591b2582d90134defde0c3",
+  "checks": [
+    {
+      "code": "MOD.1 FAIT",
+      "resultat": "REUSSI",
+      "detail": "obtenu=FAIT prov=DOC1_P1_S1"
+    },
+    {
+      "code": "MOD.2 OPINION",
+      "resultat": "REUSSI",
+      "detail": "obtenu=OPINION prov=DOC1_P1_S2"
+    },
+    {
+      "code": "MOD.3 HYPOTHESE",
+      "resultat": "REUSSI",
+      "detail": "obtenu=HYPOTHESE prov=DOC1_P1_S3"
+    },
+    {
+      "code": "MOD.4 ARGUMENT",
+      "resultat": "REUSSI",
+      "detail": "obtenu=ARGUMENT prov=DOC1_P1_S4"
+    },
+    {
+      "code": "MOD.5 CONCLUSION",
+      "resultat": "REUSSI",
+      "detail": "obtenu=CONCLUSION prov=DOC1_P1_S5"
+    },
+    {
+      "code": "SYN.1 point commun conserve sources",
+      "resultat": "REUSSI",
+      "detail": "[{'sujet': 'station', 'propriete': 'active', 'valeur': True, 'docs': ['DOC1', 'DOC2'], 'sources': ['DOC1_P1_S1', 'DOC2_P1_S1']}]"
+    },
+    {
+      "code": "SYN.2 info unique isolee",
+      "resultat": "REUSSI",
+      "detail": "[{'sujet': 'capteur_sud', 'propriete': 'ok', 'doc': 'DOC3', 'sources': ['DOC3_P1_S1']}]"
+    },
+    {
+      "code": "SYN.3 divergence opinion/hypothese",
+      "resultat": "REUSSI",
+      "detail": "[{'sujet': 'pluie', 'propriete': 'forte', 'reason': 'modalite non factuelle (opinion/hypothese)', 'docs': ['DOC1', 'DOC2'], 'sources': ['DOC1_P2_S1', 'DOC2_P2_S1']}]"
+    },
+    {
+      "code": "SYN.4 evolution temporelle complementaire",
+      "resultat": "REUSSI",
+      "detail": "[{'sujet': 'bus', 'propriete': 'electrique', 'type': 'evolution_temporelle', 'docs': ['DOC1', 'DOC3'], 'sources': ['DOC1_P3_S1', 'DOC3_P2_S1']}]"
+    },
+    {
+      "code": "SYN.5 pas de fausse contradiction",
+      "resultat": "REUSSI",
+      "detail": "contradictions=[]"
+    },
+    {
+      "code": "CTR.1 contradiction detectee",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P1_S1', 'DOC2_P1_S1']"
+    },
+    {
+      "code": "CTR.2 contradiction detectee",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P2_S1', 'DOC2_P2_S1']"
+    },
+    {
+      "code": "CTR.3 contradiction detectee",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P3_S1', 'DOC2_P3_S1']"
+    },
+    {
+      "code": "CTR.4 contradiction detectee",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P4_S1', 'DOC2_P4_S1']"
+    },
+    {
+      "code": "CTR.5 contradiction detectee",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P5_S1', 'DOC2_P5_S1']"
+    },
+    {
+      "code": "RES.1 resolu",
+      "resultat": "REUSSI",
+      "detail": "solution=OPT_A (attendu OPT_A)"
+    },
+    {
+      "code": "RES.2 resolu",
+      "resultat": "REUSSI",
+      "detail": "solution=OPT_B (attendu OPT_B)"
+    },
+    {
+      "code": "RES.3 resolu",
+      "resultat": "REUSSI",
+      "detail": "solution=OPT_C (attendu OPT_C)"
+    },
+    {
+      "code": "RES.4 resolu",
+      "resultat": "REUSSI",
+      "detail": "solution=OPT_A (attendu OPT_A)"
+    },
+    {
+      "code": "RES.5 resolu",
+      "resultat": "REUSSI",
+      "detail": "solution=OPT_B (attendu OPT_B)"
+    },
+    {
+      "code": "INS.1 INSUFFISANT",
+      "resultat": "REUSSI",
+      "detail": "statut=INSUFFISANT"
+    },
+    {
+      "code": "INS.2 INSOLUBLE",
+      "resultat": "REUSSI",
+      "detail": "statut=INSOLUBLE"
+    },
+    {
+      "code": "INS.3 INSOLUBLE",
+      "resultat": "REUSSI",
+      "detail": "statut=INSOLUBLE"
+    },
+    {
+      "code": "INS.4 INSOLUBLE",
+      "resultat": "REUSSI",
+      "detail": "statut=INSOLUBLE"
+    },
+    {
+      "code": "INS.5 AMBIGU",
+      "resultat": "REUSSI",
+      "detail": "statut=AMBIGU"
+    },
+    {
+      "code": "TRF.1 logistique",
+      "resultat": "REUSSI",
+      "detail": "res=AUTORISE"
+    },
+    {
+      "code": "TRF.2 logistique",
+      "resultat": "REUSSI",
+      "detail": "res=BLOQUE"
+    },
+    {
+      "code": "TRF.3 hopital",
+      "resultat": "REUSSI",
+      "detail": "res=AUTORISE"
+    },
+    {
+      "code": "TRF.4 aviation",
+      "resultat": "REUSSI",
+      "detail": "res=BLOQUE"
+    },
+    {
+      "code": "TRF.5 informatique",
+      "resultat": "REUSSI",
+      "detail": "res=AUTORISE"
+    },
+    {
+      "code": "TRN.1 transfert negatif refuse",
+      "resultat": "REUSSI",
+      "detail": "raison=structure abstraite incompatible (transfert negatif evite)"
+    },
+    {
+      "code": "TRN.2 transfert negatif refuse",
+      "resultat": "REUSSI",
+      "detail": "raison=structure abstraite incompatible (transfert negatif evite)"
+    },
+    {
+      "code": "TRN.3 transfert negatif refuse",
+      "resultat": "REUSSI",
+      "detail": "raison=structure abstraite incompatible (transfert negatif evite)"
+    },
+    {
+      "code": "TRN.4 transfert negatif refuse",
+      "resultat": "REUSSI",
+      "detail": "raison=schema inconnu: schema_inconnu"
+    },
+    {
+      "code": "TRN.5 transfert negatif refuse",
+      "resultat": "REUSSI",
+      "detail": "raison=structure abstraite incompatible (transfert negatif evite)"
+    },
+    {
+      "code": "QTR.1 provenance DOCk_Pi_Sj",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P1_S1', 'DOC2_P1_S1']"
+    },
+    {
+      "code": "QTR.2 provenance DOCk_Pi_Sj",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC3_P1_S1']"
+    },
+    {
+      "code": "QTR.3 provenance DOCk_Pi_Sj",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P2_S1', 'DOC2_P2_S1']"
+    },
+    {
+      "code": "QTR.4 provenance DOCk_Pi_Sj",
+      "resultat": "REUSSI",
+      "detail": "sources=['DOC1_P3_S1', 'DOC3_P2_S1']"
+    },
+    {
+      "code": "QTR.5 provenance DOCk_Pi_Sj",
+      "resultat": "REUSSI",
+      "detail": "sources=[]"
+    }
+  ]
+}

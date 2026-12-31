@@ -1,0 +1,10 @@
+# MANIFESTE MEMOIRE PERSISTANTE — MEC-LLM V59 (sauv_ancienne)
+horodatage=2026-12-29T03:00:39.772Z
+contenu_connaissances_sha256=c3c0f7883ab8fb4ee974739a9bf0c795c2056f1638e28ee741ec352afe2c757a
+export=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_sauv_ancienne.json f3e20218f431b218940d01a263c78e40f6cf68aead4ee991f4132b57168a15b0
+db_octets=57344
+connaissances=1
+historique=0
+contradictions=0
+predictions_scellees=0
+resultats=0

@@ -1,0 +1,36 @@
+{
+  "ok": 200,
+  "total": 200,
+  "jeux": [
+    {
+      "seed": 601,
+      "ok": 40,
+      "total": 40,
+      "empreinte_sha256": "aa68996fe503827b"
+    },
+    {
+      "seed": 602,
+      "ok": 40,
+      "total": 40,
+      "empreinte_sha256": "4bab55f3651b2770"
+    },
+    {
+      "seed": 603,
+      "ok": 40,
+      "total": 40,
+      "empreinte_sha256": "71334e2c453f1160"
+    },
+    {
+      "seed": 604,
+      "ok": 40,
+      "total": 40,
+      "empreinte_sha256": "97b810bd0316a0b6"
+    },
+    {
+      "seed": 605,
+      "ok": 40,
+      "total": 40,
+      "empreinte_sha256": "18c2986edfe293fb"
+    }
+  ]
+}

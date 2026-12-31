@@ -1,0 +1,14 @@
+{
+ "format": "MEC-LLM-memoire-longue-E/1.0",
+ "sessions": [],
+ "cycles_episodiques": [],
+ "types_relationnels_e7": [
+  "APPARTENANCE",
+  "COMPOSITION",
+  "EQUIVALENCE",
+  "HIERARCHIE",
+  "RELATION_TEMPORELLE"
+ ],
+ "horodatage": "2026-12-30T22:04:33+00:00Z",
+ "empreinte_contenu": "55a139b4b9e3d9d0843a0e2175a841ea28a180ce069b66c9fb3f6bea9c6c56a4"
+}

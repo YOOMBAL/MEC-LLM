@@ -1,0 +1,21 @@
+{
+ "prediction_id": "PRED-S3-2",
+ "contenu": {
+  "experience_id": "S3-2",
+  "prediction": 0.5,
+  "unite": "mg/kg",
+  "mode_de_calcul": "exception filtre (OBS-026, VALIDE) : charge attendue très inférieure au seuil 8 mg/kg",
+  "preuves_utilisees": [
+   "OBS-026",
+   "OBS-024"
+  ],
+  "incertitudes": [
+   "valeur indicative, ordre de grandeur"
+  ],
+  "branche_hypothese": "exception E1 filtre"
+ },
+ "sceau": "64256e18ad23adcff6ef9b167f583b1913c389e71122c2529c2430c749b8e68a",
+ "horodatage_scellement": "2026-12-29T01:46:21.032Z",
+ "session": "S3",
+ "pid": 5505
+}

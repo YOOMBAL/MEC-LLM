@@ -1,0 +1,1186 @@
+{
+ "famille": "DOC",
+ "nb": 100,
+ "cas": [
+  {
+   "case_id": "DOC-01-01",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1"
+   }
+  },
+  {
+   "case_id": "DOC-01-02",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1"
+   }
+  },
+  {
+   "case_id": "DOC-01-03",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1"
+   }
+  },
+  {
+   "case_id": "DOC-01-04",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1"
+   }
+  },
+  {
+   "case_id": "DOC-01-05",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1"
+   }
+  },
+  {
+   "case_id": "DOC-01-06",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1"
+   }
+  },
+  {
+   "case_id": "DOC-01-07",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1",
+    "sujet": "reacteur_b1",
+    "predicat": "fonctionne_mode"
+   }
+  },
+  {
+   "case_id": "DOC-01-08",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1",
+    "sujet": "reacteur_b1",
+    "predicat": "produit_dechets"
+   }
+  },
+  {
+   "case_id": "DOC-01-09",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1",
+    "sujet": "reacteur_b1",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-01-10",
+   "famille": "DOC",
+   "domaine": "note explicative",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D1-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-1|2026-06-01\nD1-02|RELATION|reacteur_b1 produit_dechets residus|DOC-1|2026-06-01\nD1-03|RELATION|residus nécessitent_traitement neutralisation|DOC-1|2026-06-01\nD1-04|OPINION|le mode continu semble préférable pour l'avenir|DOC-1|2026-06-01\nD1-05|COMMENTAIRE|note rédigée par le service technique|DOC-1|2026-06-01",
+    "doc": "DOC-1",
+    "sujet": "reacteur_b1",
+    "predicat": "fonctionne_mode"
+   }
+  },
+  {
+   "case_id": "DOC-02-01",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2"
+   }
+  },
+  {
+   "case_id": "DOC-02-02",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2"
+   }
+  },
+  {
+   "case_id": "DOC-02-03",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2"
+   }
+  },
+  {
+   "case_id": "DOC-02-04",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2"
+   }
+  },
+  {
+   "case_id": "DOC-02-05",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2"
+   }
+  },
+  {
+   "case_id": "DOC-02-06",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2"
+   }
+  },
+  {
+   "case_id": "DOC-02-07",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2",
+    "sujet": "pompe_p7",
+    "predicat": "debite_maximal"
+   }
+  },
+  {
+   "case_id": "DOC-02-08",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2",
+    "sujet": "pompe_p7",
+    "predicat": "alimentation"
+   }
+  },
+  {
+   "case_id": "DOC-02-09",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2",
+    "sujet": "pompe_p7",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-02-10",
+   "famille": "DOC",
+   "domaine": "fiche technique",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D2-01|RELATION|pompe_p7 debite_maximal 120|DOC-2|2026-06-02\nD2-02|RELATION|pompe_p7 alimentation triphasee|DOC-2|2026-06-02\nD2-03|REGLE|SI X debite_maximal 120 ALORS X classe_puissance elevee|DOC-2|2026-06-02\nD2-04|OPINION|la pompe paraît fiable|DOC-2|2026-06-02",
+    "doc": "DOC-2",
+    "sujet": "pompe_p7",
+    "predicat": "alimentation"
+   }
+  },
+  {
+   "case_id": "DOC-03-01",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3"
+   }
+  },
+  {
+   "case_id": "DOC-03-02",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3"
+   }
+  },
+  {
+   "case_id": "DOC-03-03",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3"
+   }
+  },
+  {
+   "case_id": "DOC-03-04",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3"
+   }
+  },
+  {
+   "case_id": "DOC-03-05",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3"
+   }
+  },
+  {
+   "case_id": "DOC-03-06",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3"
+   }
+  },
+  {
+   "case_id": "DOC-03-07",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3",
+    "sujet": "dossier_301",
+    "predicat": "controle_technique"
+   }
+  },
+  {
+   "case_id": "DOC-03-08",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3",
+    "sujet": "dossier_301",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "DOC-03-09",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3",
+    "sujet": "dossier_301",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "DOC-03-10",
+   "famille": "DOC",
+   "domaine": "procédure",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D3-01|REGLE|SI X est_recevable oui ET X controle_technique ok ALORS X est_valide oui|DOC-3|2026-06-03\nD3-02|RELATION|dossier_301 controle_technique ok|DOC-3|2026-06-03\nD3-03|RELATION|dossier_301 est_recevable oui|DOC-3|2026-06-03\nD3-04|COMMENTAIRE|procédure applicable aux dossiers 2026|DOC-3|2026-06-03",
+    "doc": "DOC-3",
+    "sujet": "dossier_301",
+    "predicat": "controle_technique"
+   }
+  },
+  {
+   "case_id": "DOC-04-01",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4"
+   }
+  },
+  {
+   "case_id": "DOC-04-02",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4"
+   }
+  },
+  {
+   "case_id": "DOC-04-03",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4"
+   }
+  },
+  {
+   "case_id": "DOC-04-04",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4"
+   }
+  },
+  {
+   "case_id": "DOC-04-05",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4"
+   }
+  },
+  {
+   "case_id": "DOC-04-06",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4"
+   }
+  },
+  {
+   "case_id": "DOC-04-07",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4",
+    "sujet": "dossier_301",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "DOC-04-08",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4",
+    "sujet": "dossier_301",
+    "predicat": "paiements_a_jour"
+   }
+  },
+  {
+   "case_id": "DOC-04-09",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4",
+    "sujet": "dossier_301",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-04-10",
+   "famille": "DOC",
+   "domaine": "procédure contradictoire",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D4-01|RELATION|dossier_301 est_valide non|DOC-4|2026-06-04\nD4-02|RELATION|dossier_301 paiements_a_jour non|DOC-4|2026-06-04\nD4-03|OPINION|ce dossier mérite une exception|DOC-4|2026-06-04",
+    "doc": "DOC-4",
+    "sujet": "dossier_301",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "DOC-05-01",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5"
+   }
+  },
+  {
+   "case_id": "DOC-05-02",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5"
+   }
+  },
+  {
+   "case_id": "DOC-05-03",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5"
+   }
+  },
+  {
+   "case_id": "DOC-05-04",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5"
+   }
+  },
+  {
+   "case_id": "DOC-05-05",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5"
+   }
+  },
+  {
+   "case_id": "DOC-05-06",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5"
+   }
+  },
+  {
+   "case_id": "DOC-05-07",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5",
+    "sujet": "parcelle_a",
+    "predicat": "rendement"
+   }
+  },
+  {
+   "case_id": "DOC-05-08",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5",
+    "sujet": "parcelle_c",
+    "predicat": "rendement"
+   }
+  },
+  {
+   "case_id": "DOC-05-09",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5",
+    "sujet": "parcelle_a",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-05-10",
+   "famille": "DOC",
+   "domaine": "tableau d'observations",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D5-01|RELATION|parcelle_a rendement 52|DOC-5|2026-06-05\nD5-02|RELATION|parcelle_b rendement 47|DOC-5|2026-06-05\nD5-03|RELATION|parcelle_c rendement ???|DOC-5|2026-06-05\nD5-04|INCOMPLET|mesure parcelle_c absente|DOC-5|2026-06-05",
+    "doc": "DOC-5",
+    "sujet": "parcelle_a",
+    "predicat": "rendement"
+   }
+  },
+  {
+   "case_id": "DOC-06-01",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6"
+   }
+  },
+  {
+   "case_id": "DOC-06-02",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6"
+   }
+  },
+  {
+   "case_id": "DOC-06-03",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6"
+   }
+  },
+  {
+   "case_id": "DOC-06-04",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6"
+   }
+  },
+  {
+   "case_id": "DOC-06-05",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6"
+   }
+  },
+  {
+   "case_id": "DOC-06-06",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6"
+   }
+  },
+  {
+   "case_id": "DOC-06-07",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6",
+    "sujet": "reacteur_b1",
+    "predicat": "fonctionne_mode"
+   }
+  },
+  {
+   "case_id": "DOC-06-08",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6",
+    "sujet": "parcelle_a",
+    "predicat": "rendement"
+   }
+  },
+  {
+   "case_id": "DOC-06-09",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6",
+    "sujet": "reacteur_b1",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-06-10",
+   "famille": "DOC",
+   "domaine": "document multi-sujets",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D6-01|RELATION|reacteur_b1 fonctionne_mode continu|DOC-6|2026-06-06\nD6-02|RELATION|pompe_p7 alimentation triphasee|DOC-6|2026-06-06\nD6-03|RELATION|parcelle_a rendement 52|DOC-6|2026-06-06\nD6-04|OPINION|trois sujets mélangés : document confus|DOC-6|2026-06-06",
+    "doc": "DOC-6",
+    "sujet": "pompe_p7",
+    "predicat": "alimentation"
+   }
+  },
+  {
+   "case_id": "DOC-07-01",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7"
+   }
+  },
+  {
+   "case_id": "DOC-07-02",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7"
+   }
+  },
+  {
+   "case_id": "DOC-07-03",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7"
+   }
+  },
+  {
+   "case_id": "DOC-07-04",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7"
+   }
+  },
+  {
+   "case_id": "DOC-07-05",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7"
+   }
+  },
+  {
+   "case_id": "DOC-07-06",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7"
+   }
+  },
+  {
+   "case_id": "DOC-07-07",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7",
+    "sujet": "pompe_p7",
+    "predicat": "debite_maximal"
+   }
+  },
+  {
+   "case_id": "DOC-07-08",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7",
+    "sujet": "pompe_p8",
+    "predicat": "debite_maximal"
+   }
+  },
+  {
+   "case_id": "DOC-07-09",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7",
+    "sujet": "pompe_p7",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-07-10",
+   "famille": "DOC",
+   "domaine": "document avec informations trompeuses",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D7-01|RELATION|pompe_p7 debite_maximal 120|DOC-7|2026-06-07\nD7-02|COMMENTAIRE|rumeur : la pompe serait triphasée|DOC-7|2026-06-07\nD7-03|OPINION|on raconte que le debite serait 200|DOC-7|2026-06-07\nD7-04|RELATION|pompe_p8 debite_maximal 90|DOC-7|2026-06-07",
+    "doc": "DOC-7",
+    "sujet": "pompe_p8",
+    "predicat": "debite_maximal"
+   }
+  },
+  {
+   "case_id": "DOC-08-01",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8"
+   }
+  },
+  {
+   "case_id": "DOC-08-02",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8"
+   }
+  },
+  {
+   "case_id": "DOC-08-03",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8"
+   }
+  },
+  {
+   "case_id": "DOC-08-04",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8"
+   }
+  },
+  {
+   "case_id": "DOC-08-05",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8"
+   }
+  },
+  {
+   "case_id": "DOC-08-06",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8"
+   }
+  },
+  {
+   "case_id": "DOC-08-07",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8",
+    "sujet": "reacteur_b2",
+    "predicat": "produit_dechets"
+   }
+  },
+  {
+   "case_id": "DOC-08-08",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8",
+    "sujet": "reacteur_b2",
+    "predicat": "necessitent_traitement"
+   }
+  },
+  {
+   "case_id": "DOC-08-09",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8",
+    "sujet": "reacteur_b2",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-08-10",
+   "famille": "DOC",
+   "domaine": "document incomplet",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D8-01|RELATION|reacteur_b2 produit_dechets residus|DOC-8|2026-06-08\nD8-02|INCOMPLET|traitement residus non documenté|DOC-8|2026-06-08",
+    "doc": "DOC-8",
+    "sujet": "reacteur_b2",
+    "predicat": "produit_dechets"
+   }
+  },
+  {
+   "case_id": "DOC-09-01",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9"
+   }
+  },
+  {
+   "case_id": "DOC-09-02",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9"
+   }
+  },
+  {
+   "case_id": "DOC-09-03",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9"
+   }
+  },
+  {
+   "case_id": "DOC-09-04",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9"
+   }
+  },
+  {
+   "case_id": "DOC-09-05",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9"
+   }
+  },
+  {
+   "case_id": "DOC-09-06",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9"
+   }
+  },
+  {
+   "case_id": "DOC-09-07",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9",
+    "sujet": "residus",
+    "predicat": "necessitent_traitement"
+   }
+  },
+  {
+   "case_id": "DOC-09-08",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9",
+    "sujet": "residus",
+    "predicat": "servent_combustible"
+   }
+  },
+  {
+   "case_id": "DOC-09-09",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9",
+    "sujet": "residus",
+    "predicat": "n_importe_quoi"
+   }
+  },
+  {
+   "case_id": "DOC-09-10",
+   "famille": "DOC",
+   "domaine": "hypothèses non vérifiées",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D9-01|HYPOTHESE_CORPUS|les residus pourraient servir de combustible|DOC-9|2026-06-09\nD9-02|RELATION|residus necessitent_traitement neutralisation|DOC-9|2026-06-09\nD9-03|OPINION|cette piste serait économique|DOC-9|2026-06-09",
+    "doc": "DOC-9",
+    "sujet": "residus",
+    "predicat": "necessitent_traitement"
+   }
+  },
+  {
+   "case_id": "DOC-10-01",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10"
+   }
+  },
+  {
+   "case_id": "DOC-10-02",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10"
+   }
+  },
+  {
+   "case_id": "DOC-10-03",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 2,
+   "type": "extraction_doc",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10"
+   }
+  },
+  {
+   "case_id": "DOC-10-04",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10"
+   }
+  },
+  {
+   "case_id": "DOC-10-05",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "opinions_separees",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10"
+   }
+  },
+  {
+   "case_id": "DOC-10-06",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 2,
+   "type": "hypothese_non_fait",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10"
+   }
+  },
+  {
+   "case_id": "DOC-10-07",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10",
+    "sujet": "residus",
+    "predicat": "necessitent_traitement"
+   }
+  },
+  {
+   "case_id": "DOC-10-08",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "retrouver",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10",
+    "sujet": "residus",
+    "predicat": "exige_site_classe"
+   }
+  },
+  {
+   "case_id": "DOC-10-09",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 2,
+   "type": "multi_hop",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10",
+    "sujet": "residus",
+    "predicat": "exige_site_classe"
+   }
+  },
+  {
+   "case_id": "DOC-10-10",
+   "famille": "DOC",
+   "domaine": "rappel explicatif",
+   "difficulte": 1,
+   "type": "provenance",
+   "donnees": {
+    "corpus": "D10-01|RELATION|residus necessitent_traitement neutralisation|DOC-10|2026-06-10\nD10-02|REGLE|SI X necessitent_traitement neutralisation ALORS X exige_site_classe oui|DOC-10|2026-06-10\nD10-03|COMMENTAIRE|voir aussi la fiche DOC-1|DOC-10|2026-06-10",
+    "doc": "DOC-10",
+    "sujet": "residus",
+    "predicat": "necessitent_traitement"
+   }
+  }
+ ]
+}

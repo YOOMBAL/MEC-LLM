@@ -1,0 +1,332 @@
+{
+ "session": "S1",
+ "pid": 5503,
+ "debut": 1798508780.0364938,
+ "domaine": "biotop de Kel-Doran (inédit, fictif)",
+ "acquisition": {
+  "corpus": "/home/user/MEC-LLM/V60_EXPERIMENTAL/donnees_experimentales/corpus_session1.txt",
+  "explicites": 27,
+  "implicites": 11,
+  "manquants": [
+   {
+    "id": "OBS-013",
+    "manquant": "milieu de vie"
+   },
+   {
+    "id": "OBS-025",
+    "manquant": "champ ??? non renseigné"
+   }
+  ],
+  "ambigus": [
+   {
+    "genre": "CONTRADICTION_SOURCES",
+    "id": "OBS-016",
+    "contenu": "SRC-A rapporte Feporn mange Luzule ; SRC-E rapporte Feporn ne mange pas Luzule",
+    "sources": "SRC-A+SRC-E"
+   }
+  ],
+  "concepts": [
+   {
+    "nom": "Feporn",
+    "id": "C-001",
+    "action": "IDENTIFIE",
+    "categorie": "animal"
+   },
+   {
+    "nom": "Luzule",
+    "id": "C-002",
+    "action": "IDENTIFIE",
+    "categorie": "plante"
+   },
+   {
+    "nom": "Moussom",
+    "id": "C-003",
+    "action": "IDENTIFIE",
+    "categorie": "plante"
+   },
+   {
+    "nom": "Crapaudor",
+    "id": "C-004",
+    "action": "IDENTIFIE",
+    "categorie": "animal"
+   },
+   {
+    "nom": "Vanth",
+    "id": "C-005",
+    "action": "IDENTIFIE",
+    "categorie": "animal"
+   },
+   {
+    "nom": "marais de Sath",
+    "id": "C-006",
+    "action": "DECOUVERT"
+   },
+   {
+    "nom": "cote de Brume",
+    "id": "C-007",
+    "action": "DECOUVERT"
+   }
+  ],
+  "elements_ajoutes": {
+   "ajoutees": [
+    {
+     "ref": "OBS-006",
+     "type": "FAIT",
+     "contenu": "Feporn vit dans marais de Sath",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-007",
+     "type": "FAIT",
+     "contenu": "Luzule pousse dans marais de Sath",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-008",
+     "type": "FAIT",
+     "contenu": "Luzule contient toxine L3 dose=12 mg/kg",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-009",
+     "type": "FAIT",
+     "contenu": "Moussom pousse dans cote de Brume",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-010",
+     "type": "FAIT",
+     "contenu": "Moussom ne contient pas toxine L3",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-011",
+     "type": "FAIT",
+     "contenu": "Crapaudor vit dans marais de Sath",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-012",
+     "type": "FAIT",
+     "contenu": "Crapaudor possede organe filtre",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-013",
+     "type": "FAIT",
+     "contenu": "Vanth vit dans ???",
+     "statut": "OBSERVATION"
+    },
+    {
+     "ref": "OBS-014",
+     "type": "RELATION",
+     "contenu": "Feporn mange Luzule",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-015",
+     "type": "RELATION",
+     "contenu": "Crapaudor mange Feporn",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-016",
+     "type": "CONTRADICTION_DECLAREE",
+     "contenu": "SRC-A rapporte Feporn mange Luzule ; SRC-E rapporte Feporn ne mange pas Luzule"
+    },
+    {
+     "ref": "OBS-017",
+     "type": "FAIT",
+     "contenu": "Feporn ne mange pas Luzule",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-018",
+     "type": "FAIT",
+     "contenu": "seuil toxine L3 = 8 mg/kg",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-019",
+     "type": "REGLE",
+     "contenu": "SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-020",
+     "type": "REGLE",
+     "contenu": "SI X accumule T ALORS X en_danger T",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-021",
+     "type": "REGLE",
+     "contenu": "SI X mange Y ET Y accumule T ALORS X accumule T SAUF X possede_filtre T",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-022",
+     "type": "REGLE",
+     "contenu": "SI X vit dans M ET M contient T ALORS X expose T",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-023",
+     "type": "FAIT",
+     "contenu": "marais de Sath contient toxine L3 [trace=faible]",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-024",
+     "type": "FAIT",
+     "contenu": "Crapaudor contient toxine L3 dose=0.4 mg/kg",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-025",
+     "type": "FAIT",
+     "contenu": "Vanth mange ???",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-026",
+     "type": "FAIT",
+     "contenu": "Crapaudor possede filtre pour toxine L3",
+     "statut": "ACQUIS"
+    },
+    {
+     "ref": "OBS-027",
+     "type": "REGLE",
+     "contenu": "SI X est_un animal ET X contient T ALORS X accumule T",
+     "statut": "ACQUIS"
+    }
+   ],
+   "refusees": [],
+   "doublons": [],
+   "sans_source": []
+  }
+ },
+ "contradictions": [
+  {
+   "id": "X-CON-01",
+   "description": "opposition sur ['Feporn', 'mange', 'Luzule'] : ['OBS-014'] vs ['OBS-017'] (sources : SRC-A vs SRC-E)"
+  }
+ ],
+ "consolidation": {
+  "ok": true,
+  "rapport": {
+   "doublons_fusionnes": [],
+   "relations_recurrentes": [
+    {
+     "predicat": "vit_dans",
+     "occurrences": 3
+    },
+    {
+     "predicat": "contient",
+     "occurrences": 4
+    },
+    {
+     "predicat": "mange",
+     "occurrences": 4
+    }
+   ],
+   "principes_produits": [
+    {
+     "id": "PRIN-01",
+     "regle": "OBS-019",
+     "statut": "ACQUIS"
+    },
+    {
+     "id": "PRIN-02",
+     "regle": "OBS-020",
+     "statut": "ACQUIS"
+    },
+    {
+     "id": "PRIN-03",
+     "regle": "OBS-021",
+     "statut": "ACQUIS"
+    },
+    {
+     "id": "PRIN-04",
+     "regle": "OBS-022",
+     "statut": "ACQUIS"
+    },
+    {
+     "id": "PRIN-05",
+     "regle": "OBS-027",
+     "statut": "ACQUIS"
+    }
+   ],
+   "incertaines_conservees": [
+    {
+     "id": "H-REC-CONTIENT",
+     "statut": "A_VERIFIER"
+    },
+    {
+     "id": "H-REC-MANGE",
+     "statut": "A_VERIFIER"
+    },
+    {
+     "id": "H-REC-VIT_DANS",
+     "statut": "A_VERIFIER"
+    }
+   ],
+   "promotions_auto": [],
+   "regles_vs_observations": {
+    "regles": 5,
+    "observations": 3,
+    "note": "une REGLE ne peut provenir que d'une source explicite (ACQUIS) ou d'une validation expérimentale ; jamais d'une seule observation"
+   },
+   "garde_anti_promotion": "OK"
+  }
+ },
+ "modeles": {
+  "liste": [
+   "MOD-A",
+   "MOD-B"
+  ],
+  "comparaison": {
+   "comparaison": [
+    {
+     "modele": "MOD-A",
+     "nom": "bioaccumulation_alimentaire",
+     "preuves": 0,
+     "regles_mecanisme_declare": 3,
+     "regles_correlation_observationnelle": 0,
+     "nature_causale": "MECANISME_DECLARE"
+    },
+    {
+     "modele": "MOD-B",
+     "nom": "exposition_par_milieu",
+     "preuves": 0,
+     "regles_mecanisme_declare": 1,
+     "regles_correlation_observationnelle": 0,
+     "nature_causale": "MECANISME_DECLARE"
+    }
+   ],
+   "verdict": {
+    "modele_prefere": "MOD-A",
+    "exaequo": [],
+    "note": "si ex æquo, incertitude déclarée — aucune décision arbitraire"
+   }
+  }
+ },
+ "memoire": {
+  "connaissances": 36,
+  "historique": 2,
+  "contradictions": 1,
+  "predictions": 0,
+  "resultats": 0,
+  "journal": 42,
+  "taille_db_octets": 77824,
+  "taille_export_octets": 29502,
+  "memoire_processus_ko": 19744
+ },
+ "sauvegarde": "/home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/apres_S1",
+ "empreintes_sha256": {
+  "db": "1c17da30c615ba6d1fa76c659df8568ec2ea0acda0e58163c581c00bad51b1a0",
+  "export": "38719f87371d6dec9b1db7438b98f013e8860cc5cd2b8d5e85aed8fdfad7acaa",
+  "contenu": "59b5dc9e0e2cb5475e33d8c7c8d9ef2bf83ba0228e485d50de0758ecd79b89bb"
+ },
+ "memoire_processus_ko": 19744
+}

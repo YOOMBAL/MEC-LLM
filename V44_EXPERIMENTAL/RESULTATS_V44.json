@@ -1,0 +1,607 @@
+{
+  "ok": 120,
+  "total": 120,
+  "duree_ms": 0.67,
+  "checks": [
+    {
+      "code": "B01.01",
+      "resultat": "REUSSI",
+      "detail": "b01 1"
+    },
+    {
+      "code": "B01.02",
+      "resultat": "REUSSI",
+      "detail": "b01 2"
+    },
+    {
+      "code": "B01.03",
+      "resultat": "REUSSI",
+      "detail": "b01 3"
+    },
+    {
+      "code": "B01.04",
+      "resultat": "REUSSI",
+      "detail": "b01 4"
+    },
+    {
+      "code": "B01.05",
+      "resultat": "REUSSI",
+      "detail": "b01 5"
+    },
+    {
+      "code": "B01.06",
+      "resultat": "REUSSI",
+      "detail": "b01 6"
+    },
+    {
+      "code": "B01.07",
+      "resultat": "REUSSI",
+      "detail": "b01 7"
+    },
+    {
+      "code": "B01.08",
+      "resultat": "REUSSI",
+      "detail": "b01 8"
+    },
+    {
+      "code": "B01.09",
+      "resultat": "REUSSI",
+      "detail": "b01 9"
+    },
+    {
+      "code": "B01.10",
+      "resultat": "REUSSI",
+      "detail": "b01 10"
+    },
+    {
+      "code": "B02.01",
+      "resultat": "REUSSI",
+      "detail": "b02 1"
+    },
+    {
+      "code": "B02.02",
+      "resultat": "REUSSI",
+      "detail": "b02 2"
+    },
+    {
+      "code": "B02.03",
+      "resultat": "REUSSI",
+      "detail": "b02 3"
+    },
+    {
+      "code": "B02.04",
+      "resultat": "REUSSI",
+      "detail": "b02 4"
+    },
+    {
+      "code": "B02.05",
+      "resultat": "REUSSI",
+      "detail": "b02 5"
+    },
+    {
+      "code": "B02.06",
+      "resultat": "REUSSI",
+      "detail": "b02 6"
+    },
+    {
+      "code": "B02.07",
+      "resultat": "REUSSI",
+      "detail": "b02 7"
+    },
+    {
+      "code": "B02.08",
+      "resultat": "REUSSI",
+      "detail": "b02 8"
+    },
+    {
+      "code": "B02.09",
+      "resultat": "REUSSI",
+      "detail": "b02 9"
+    },
+    {
+      "code": "B02.10",
+      "resultat": "REUSSI",
+      "detail": "b02 10"
+    },
+    {
+      "code": "B03.01",
+      "resultat": "REUSSI",
+      "detail": "b03 1"
+    },
+    {
+      "code": "B03.02",
+      "resultat": "REUSSI",
+      "detail": "b03 2"
+    },
+    {
+      "code": "B03.03",
+      "resultat": "REUSSI",
+      "detail": "b03 3"
+    },
+    {
+      "code": "B03.04",
+      "resultat": "REUSSI",
+      "detail": "b03 4"
+    },
+    {
+      "code": "B03.05",
+      "resultat": "REUSSI",
+      "detail": "b03 5"
+    },
+    {
+      "code": "B03.06",
+      "resultat": "REUSSI",
+      "detail": "b03 6"
+    },
+    {
+      "code": "B03.07",
+      "resultat": "REUSSI",
+      "detail": "b03 7"
+    },
+    {
+      "code": "B03.08",
+      "resultat": "REUSSI",
+      "detail": "b03 8"
+    },
+    {
+      "code": "B03.09",
+      "resultat": "REUSSI",
+      "detail": "b03 9"
+    },
+    {
+      "code": "B03.10",
+      "resultat": "REUSSI",
+      "detail": "b03 10"
+    },
+    {
+      "code": "B04.01",
+      "resultat": "REUSSI",
+      "detail": "b04 1"
+    },
+    {
+      "code": "B04.02",
+      "resultat": "REUSSI",
+      "detail": "b04 2"
+    },
+    {
+      "code": "B04.03",
+      "resultat": "REUSSI",
+      "detail": "b04 3"
+    },
+    {
+      "code": "B04.04",
+      "resultat": "REUSSI",
+      "detail": "b04 4"
+    },
+    {
+      "code": "B04.05",
+      "resultat": "REUSSI",
+      "detail": "b04 5"
+    },
+    {
+      "code": "B04.06",
+      "resultat": "REUSSI",
+      "detail": "b04 6"
+    },
+    {
+      "code": "B04.07",
+      "resultat": "REUSSI",
+      "detail": "b04 7"
+    },
+    {
+      "code": "B04.08",
+      "resultat": "REUSSI",
+      "detail": "b04 8"
+    },
+    {
+      "code": "B04.09",
+      "resultat": "REUSSI",
+      "detail": "b04 9"
+    },
+    {
+      "code": "B04.10",
+      "resultat": "REUSSI",
+      "detail": "b04 10"
+    },
+    {
+      "code": "B05.01",
+      "resultat": "REUSSI",
+      "detail": "b05 1"
+    },
+    {
+      "code": "B05.02",
+      "resultat": "REUSSI",
+      "detail": "b05 2"
+    },
+    {
+      "code": "B05.03",
+      "resultat": "REUSSI",
+      "detail": "b05 3"
+    },
+    {
+      "code": "B05.04",
+      "resultat": "REUSSI",
+      "detail": "b05 4"
+    },
+    {
+      "code": "B05.05",
+      "resultat": "REUSSI",
+      "detail": "b05 5"
+    },
+    {
+      "code": "B05.06",
+      "resultat": "REUSSI",
+      "detail": "b05 6"
+    },
+    {
+      "code": "B05.07",
+      "resultat": "REUSSI",
+      "detail": "b05 7"
+    },
+    {
+      "code": "B05.08",
+      "resultat": "REUSSI",
+      "detail": "b05 8"
+    },
+    {
+      "code": "B05.09",
+      "resultat": "REUSSI",
+      "detail": "b05 9"
+    },
+    {
+      "code": "B05.10",
+      "resultat": "REUSSI",
+      "detail": "b05 10"
+    },
+    {
+      "code": "B06.01",
+      "resultat": "REUSSI",
+      "detail": "b06 1"
+    },
+    {
+      "code": "B06.02",
+      "resultat": "REUSSI",
+      "detail": "b06 2"
+    },
+    {
+      "code": "B06.03",
+      "resultat": "REUSSI",
+      "detail": "b06 3"
+    },
+    {
+      "code": "B06.04",
+      "resultat": "REUSSI",
+      "detail": "b06 4"
+    },
+    {
+      "code": "B06.05",
+      "resultat": "REUSSI",
+      "detail": "b06 5"
+    },
+    {
+      "code": "B06.06",
+      "resultat": "REUSSI",
+      "detail": "b06 6"
+    },
+    {
+      "code": "B06.07",
+      "resultat": "REUSSI",
+      "detail": "b06 7"
+    },
+    {
+      "code": "B06.08",
+      "resultat": "REUSSI",
+      "detail": "b06 8"
+    },
+    {
+      "code": "B06.09",
+      "resultat": "REUSSI",
+      "detail": "b06 9"
+    },
+    {
+      "code": "B06.10",
+      "resultat": "REUSSI",
+      "detail": "b06 10"
+    },
+    {
+      "code": "B07.01",
+      "resultat": "REUSSI",
+      "detail": "b07 pos 1"
+    },
+    {
+      "code": "B07.02",
+      "resultat": "REUSSI",
+      "detail": "b07 pos 2"
+    },
+    {
+      "code": "B07.03",
+      "resultat": "REUSSI",
+      "detail": "b07 pos 3"
+    },
+    {
+      "code": "B07.04",
+      "resultat": "REUSSI",
+      "detail": "b07 pos 4"
+    },
+    {
+      "code": "B07.05",
+      "resultat": "REUSSI",
+      "detail": "b07 pos 5"
+    },
+    {
+      "code": "B07.06",
+      "resultat": "REUSSI",
+      "detail": "b07 ce 6"
+    },
+    {
+      "code": "B07.07",
+      "resultat": "REUSSI",
+      "detail": "b07 ce 7"
+    },
+    {
+      "code": "B07.08",
+      "resultat": "REUSSI",
+      "detail": "b07 ce 8"
+    },
+    {
+      "code": "B07.09",
+      "resultat": "REUSSI",
+      "detail": "b07 ce 9"
+    },
+    {
+      "code": "B07.10",
+      "resultat": "REUSSI",
+      "detail": "b07 ce 10"
+    },
+    {
+      "code": "B08.01",
+      "resultat": "REUSSI",
+      "detail": "b08 pos 1"
+    },
+    {
+      "code": "B08.02",
+      "resultat": "REUSSI",
+      "detail": "b08 pos 2"
+    },
+    {
+      "code": "B08.03",
+      "resultat": "REUSSI",
+      "detail": "b08 pos 3"
+    },
+    {
+      "code": "B08.04",
+      "resultat": "REUSSI",
+      "detail": "b08 pos 4"
+    },
+    {
+      "code": "B08.05",
+      "resultat": "REUSSI",
+      "detail": "b08 pos 5"
+    },
+    {
+      "code": "B08.06",
+      "resultat": "REUSSI",
+      "detail": "b08 neg 6"
+    },
+    {
+      "code": "B08.07",
+      "resultat": "REUSSI",
+      "detail": "b08 neg 7"
+    },
+    {
+      "code": "B08.08",
+      "resultat": "REUSSI",
+      "detail": "b08 neg 8"
+    },
+    {
+      "code": "B08.09",
+      "resultat": "REUSSI",
+      "detail": "b08 neg 9"
+    },
+    {
+      "code": "B08.10",
+      "resultat": "REUSSI",
+      "detail": "b08 neg 10"
+    },
+    {
+      "code": "B09.01",
+      "resultat": "REUSSI",
+      "detail": "b09 1"
+    },
+    {
+      "code": "B09.02",
+      "resultat": "REUSSI",
+      "detail": "b09 2"
+    },
+    {
+      "code": "B09.03",
+      "resultat": "REUSSI",
+      "detail": "b09 3"
+    },
+    {
+      "code": "B09.04",
+      "resultat": "REUSSI",
+      "detail": "b09 4"
+    },
+    {
+      "code": "B09.05",
+      "resultat": "REUSSI",
+      "detail": "b09 5"
+    },
+    {
+      "code": "B09.06",
+      "resultat": "REUSSI",
+      "detail": "b09 6"
+    },
+    {
+      "code": "B09.07",
+      "resultat": "REUSSI",
+      "detail": "b09 7"
+    },
+    {
+      "code": "B09.08",
+      "resultat": "REUSSI",
+      "detail": "b09 8"
+    },
+    {
+      "code": "B09.09",
+      "resultat": "REUSSI",
+      "detail": "b09 9"
+    },
+    {
+      "code": "B09.10",
+      "resultat": "REUSSI",
+      "detail": "b09 10"
+    },
+    {
+      "code": "B10.01",
+      "resultat": "REUSSI",
+      "detail": "b10 1"
+    },
+    {
+      "code": "B10.02",
+      "resultat": "REUSSI",
+      "detail": "b10 2"
+    },
+    {
+      "code": "B10.03",
+      "resultat": "REUSSI",
+      "detail": "b10 3"
+    },
+    {
+      "code": "B10.04",
+      "resultat": "REUSSI",
+      "detail": "b10 4"
+    },
+    {
+      "code": "B10.05",
+      "resultat": "REUSSI",
+      "detail": "b10 5"
+    },
+    {
+      "code": "B10.06",
+      "resultat": "REUSSI",
+      "detail": "b10 6"
+    },
+    {
+      "code": "B10.07",
+      "resultat": "REUSSI",
+      "detail": "b10 7"
+    },
+    {
+      "code": "B10.08",
+      "resultat": "REUSSI",
+      "detail": "b10 8"
+    },
+    {
+      "code": "B10.09",
+      "resultat": "REUSSI",
+      "detail": "b10 9"
+    },
+    {
+      "code": "B10.10",
+      "resultat": "REUSSI",
+      "detail": "b10 10"
+    },
+    {
+      "code": "B11.01",
+      "resultat": "REUSSI",
+      "detail": "b11 1"
+    },
+    {
+      "code": "B11.02",
+      "resultat": "REUSSI",
+      "detail": "b11 2"
+    },
+    {
+      "code": "B11.03",
+      "resultat": "REUSSI",
+      "detail": "b11 3"
+    },
+    {
+      "code": "B11.04",
+      "resultat": "REUSSI",
+      "detail": "b11 4"
+    },
+    {
+      "code": "B11.05",
+      "resultat": "REUSSI",
+      "detail": "b11 5"
+    },
+    {
+      "code": "B11.06",
+      "resultat": "REUSSI",
+      "detail": "b11 6"
+    },
+    {
+      "code": "B11.07",
+      "resultat": "REUSSI",
+      "detail": "b11 7"
+    },
+    {
+      "code": "B11.08",
+      "resultat": "REUSSI",
+      "detail": "b11 8"
+    },
+    {
+      "code": "B11.09",
+      "resultat": "REUSSI",
+      "detail": "b11 9"
+    },
+    {
+      "code": "B11.10",
+      "resultat": "REUSSI",
+      "detail": "b11 10"
+    },
+    {
+      "code": "B12.01",
+      "resultat": "REUSSI",
+      "detail": "b12 1"
+    },
+    {
+      "code": "B12.02",
+      "resultat": "REUSSI",
+      "detail": "b12 2"
+    },
+    {
+      "code": "B12.03",
+      "resultat": "REUSSI",
+      "detail": "b12 3"
+    },
+    {
+      "code": "B12.04",
+      "resultat": "REUSSI",
+      "detail": "b12 4"
+    },
+    {
+      "code": "B12.05",
+      "resultat": "REUSSI",
+      "detail": "b12 5"
+    },
+    {
+      "code": "B12.06",
+      "resultat": "REUSSI",
+      "detail": "b12 6"
+    },
+    {
+      "code": "B12.07",
+      "resultat": "REUSSI",
+      "detail": "b12 7"
+    },
+    {
+      "code": "B12.08",
+      "resultat": "REUSSI",
+      "detail": "b12 8"
+    },
+    {
+      "code": "B12.09",
+      "resultat": "REUSSI",
+      "detail": "b12 9"
+    },
+    {
+      "code": "B12.10",
+      "resultat": "REUSSI",
+      "detail": "b12 10"
+    }
+  ]
+}

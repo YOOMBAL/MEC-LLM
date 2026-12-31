@@ -1,0 +1,4231 @@
+{
+ "objet": "TRACES_REPRODUCTIBLES_M13_D1",
+ "module": "modules/mec_m13_perception_v61.py",
+ "module_sha256": "085ba302b5a18d9abd19cf52ab7a0520bb1ca66f5a954bf1e6073f6cb6396672",
+ "horodatage": "2026-12-29T20:14:42.909Z",
+ "principe": "position grammaticale ≠ fonction sémantique ; toutes sorties = statuts _probable ; aucune décision sémantique par M13",
+ "reserve": "résultats rapportés par Arena AI, non reproduits indépendamment par l'utilisateur ; absence de relecture humaine indépendante du banc",
+ "perimetre": "banc de développement D0 (20 phrases) uniquement ; banc d'évaluation 130 NON consulté, NON exécuté (interdit pendant D1)",
+ "traces_banc_developpement": {
+  "DEV-D-001": {
+   "phrase": "La tisserande enfile les fils de coton.",
+   "sortie": {
+    "identifiant": "DEV-D-001",
+    "module": "M13_perception",
+    "texte_source": "La tisserande enfile les fils de coton.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "La tisserande enfile les fils de coton.",
+      "tokens": [
+       {
+        "forme": "La",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "tisserande",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "enfile",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "enfil",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "les",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "fils",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": "de",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "coton",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "enfile",
+        "temps_probable": "present",
+        "lemme_probable": "enfil"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-002": {
+   "phrase": "Le maçon n'a pas fini les fondations.",
+   "sortie": {
+    "identifiant": "DEV-D-002",
+    "module": "M13_perception",
+    "texte_source": "Le maçon n'a pas fini les fondations.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le maçon n'a pas fini les fondations.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "maçon",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "n'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "ne"
+       },
+       {
+        "forme": "a",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "pas",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "fini",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "les",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "fondations",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "imparfait",
+         "personne_nombre_probable": "1p",
+         "lemme_probable": "fondater",
+         "methode": "suffixe_ions"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "a",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "fondations",
+        "temps_probable": "imparfait",
+        "lemme_probable": "fondater"
+       }
+      ],
+      "negations": [
+       {
+        "noyau": "n'",
+        "porteur_probable": "a",
+        "seconde_partie": "pas",
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 9,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-003": {
+   "phrase": "Ils y vont tous les dimanches.",
+   "sortie": {
+    "identifiant": "DEV-D-003",
+    "module": "M13_perception",
+    "texte_source": "Ils y vont tous les dimanches.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Ils y vont tous les dimanches.",
+      "tokens": [
+       {
+        "forme": "Ils",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "y",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "vont",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "aller",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "tous",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "les",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "dimanches",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "vont",
+        "temps_probable": "present",
+        "lemme_probable": "aller"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-004": {
+   "phrase": "Awa, elle, préfère le thé.",
+   "sortie": {
+    "identifiant": "DEV-D-004",
+    "module": "M13_perception",
+    "texte_source": "Awa, elle, préfère le thé.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Awa, elle, préfère le thé.",
+      "tokens": [
+       {
+        "forme": "Awa",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "elle",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "préfère",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "thé",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "apposition",
+       "dislocation_gauche"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-005": {
+   "phrase": "Les branches ont été taillées en février.",
+   "sortie": {
+    "identifiant": "DEV-D-005",
+    "module": "M13_perception",
+    "texte_source": "Les branches ont été taillées en février.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Les branches ont été taillées en février.",
+      "tokens": [
+       {
+        "forme": "Les",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "branches",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "ont",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "été",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "taillées",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "taill",
+         "methode": "suffixe_ées",
+         "ambigu": true,
+         "suffixe": "ées",
+         "resolution": "auxiliaire:ont"
+        }
+       },
+       {
+        "forme": "en",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "février",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "infinitif",
+         "personne_nombre_probable": null,
+         "lemme_probable": "fevrier",
+         "methode": "suffixe_infinitif"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "ont",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "été",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "taillées",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "taill"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "passive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-006": {
+   "phrase": "Quand la caisse sera pleine, on l'emmènera au magasin.",
+   "sortie": {
+    "identifiant": "DEV-D-006",
+    "module": "M13_perception",
+    "texte_source": "Quand la caisse sera pleine, on l'emmènera au magasin.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Quand la caisse sera pleine, on l'emmènera au magasin.",
+      "tokens": [
+       {
+        "forme": "Quand",
+        "categorie_probable": "conjonction_subordination"
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "caisse",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "sera",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present_ou_imparfait",
+         "personne_nombre_probable": null,
+         "lemme_probable": "être",
+         "methode": "table_etre"
+        }
+       },
+       {
+        "forme": "pleine",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "plein",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "auxiliaire:sera"
+        }
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "on",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "l'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "le/la (déterminant)"
+       },
+       {
+        "forme": "emmènera",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "emmener",
+         "methode": "suffixe_ra"
+        }
+       },
+       {
+        "forme": "au",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "magasin",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "pleine",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "plein"
+       },
+       {
+        "forme": "emmènera",
+        "temps_probable": "futur",
+        "lemme_probable": "emmener"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_participants_probable",
+       "passive",
+       "subordonnee"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 12,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-007": {
+   "phrase": "Cette sauce est trop salée.",
+   "sortie": {
+    "identifiant": "DEV-D-007",
+    "module": "M13_perception",
+    "texte_source": "Cette sauce est trop salée.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Cette sauce est trop salée.",
+      "tokens": [
+       {
+        "forme": "Cette",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "sauce",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "trop",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "salée",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "sal",
+         "methode": "suffixe_ée",
+         "ambigu": true,
+         "suffixe": "ée",
+         "resolution": "auxiliaire:est"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "salée",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "sal"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "passive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 6,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-008": {
+   "phrase": "Moussa a déjà parlé au notaire.",
+   "sortie": {
+    "identifiant": "DEV-D-008",
+    "module": "M13_perception",
+    "texte_source": "Moussa a déjà parlé au notaire.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Moussa a déjà parlé au notaire.",
+      "tokens": [
+       {
+        "forme": "Moussa",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "a",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "déjà",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "parlé",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "parl",
+         "methode": "suffixe_é",
+         "ambigu": true,
+         "suffixe": "é",
+         "resolution": "auxiliaire:a"
+        }
+       },
+       {
+        "forme": "au",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "notaire",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "a",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "parlé",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "parl"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_participants_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-009": {
+   "phrase": "Ne verse pas tout le lait d'un coup !",
+   "sortie": {
+    "identifiant": "DEV-D-009",
+    "module": "M13_perception",
+    "texte_source": "Ne verse pas tout le lait d'un coup !",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Ne verse pas tout le lait d'un coup !",
+      "tokens": [
+       {
+        "forme": "Ne",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "verse",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "pas",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "tout",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "lait",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "d'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "de",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "un",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "coup",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "!",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [],
+      "negations": [
+       {
+        "noyau": "Ne",
+        "porteur_probable": null,
+        "seconde_partie": "pas",
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 10,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-010": {
+   "phrase": "L'un des puits est à sec.",
+   "sortie": {
+    "identifiant": "DEV-D-010",
+    "module": "M13_perception",
+    "texte_source": "L'un des puits est à sec.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "L'un des puits est à sec.",
+      "tokens": [
+       {
+        "forme": "l'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "le/la (déterminant)"
+       },
+       {
+        "forme": "un",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "des",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "puits",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "à",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "sec",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_participants_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-011": {
+   "phrase": "Elle en connaissait la route par cœur.",
+   "sortie": {
+    "identifiant": "DEV-D-011",
+    "module": "M13_perception",
+    "texte_source": "Elle en connaissait la route par cœur.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Elle en connaissait la route par cœur.",
+      "tokens": [
+       {
+        "forme": "Elle",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "en",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "connaissait",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "imparfait",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "connaisser",
+         "methode": "suffixe_ait"
+        }
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "route",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "par",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "c",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "ur",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "connaissait",
+        "temps_probable": "imparfait",
+        "lemme_probable": "connaisser"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 9,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-012": {
+   "phrase": "Chacun son métier.",
+   "sortie": {
+    "identifiant": "DEV-D-012",
+    "module": "M13_perception",
+    "texte_source": "Chacun son métier.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Chacun son métier.",
+      "tokens": [
+       {
+        "forme": "Chacun",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "son",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "métier",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "infinitif",
+         "personne_nombre_probable": null,
+         "lemme_probable": "metier",
+         "methode": "suffixe_infinitif"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 4,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-013": {
+   "phrase": "Le puits que le village a creusé tarit lentement.",
+   "sortie": {
+    "identifiant": "DEV-D-013",
+    "module": "M13_perception",
+    "texte_source": "Le puits que le village a creusé tarit lentement.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le puits que le village a creusé tarit lentement.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "puits",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": "que",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "village",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "a",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "creusé",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "creus",
+         "methode": "suffixe_é",
+         "ambigu": true,
+         "suffixe": "é",
+         "resolution": "auxiliaire:a"
+        }
+       },
+       {
+        "forme": "tarit",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "tar",
+         "methode": "suffixe_it",
+         "ambigu": true,
+         "suffixe": "it",
+         "resolution": "auxiliaire:a"
+        }
+       },
+       {
+        "forme": "lentement",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "lentem",
+         "methode": "suffixe_ent",
+         "ambigu": true,
+         "suffixe": "ent",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "a",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "creusé",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "creus"
+       },
+       {
+        "forme": "tarit",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "tar"
+       },
+       {
+        "forme": "lentement",
+        "temps_probable": "present",
+        "lemme_probable": "lentem"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable",
+       "relative",
+       "subordonnee"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 2,
+        "type": "principale_ou_precedente"
+       },
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-014": {
+   "phrase": "Ni Awa ni Bineta n'avaient été prévenues.",
+   "sortie": {
+    "identifiant": "DEV-D-014",
+    "module": "M13_perception",
+    "texte_source": "Ni Awa ni Bineta n'avaient été prévenues.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Ni Awa ni Bineta n'avaient été prévenues.",
+      "tokens": [
+       {
+        "forme": "Ni",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "Awa",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "ni",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "Bineta",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "n'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "ne"
+       },
+       {
+        "forme": "avaient",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "avoir",
+         "methode": "table_avoir"
+        }
+       },
+       {
+        "forme": "été",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "prévenues",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "prevenu",
+         "methode": "suffixe_es",
+         "ambigu": true,
+         "suffixe": "es",
+         "resolution": "auxiliaire:avaient"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "avaient",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "été",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "prévenues",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "prevenu"
+       }
+      ],
+      "negations": [
+       {
+        "noyau": "n'",
+        "porteur_probable": "avaient",
+        "seconde_partie": null,
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [
+       "multi_participants_probable",
+       "negation_portee_complexe",
+       "passive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 9,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-015": {
+   "phrase": "Achète du sucre et rends la monnaie.",
+   "sortie": {
+    "identifiant": "DEV-D-015",
+    "module": "M13_perception",
+    "texte_source": "Achète du sucre et rends la monnaie.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Achète du sucre et rends la monnaie.",
+      "tokens": [
+       {
+        "forme": "Achète",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "du",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "sucre",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "et",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "rends",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "monnaie",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-016": {
+   "phrase": "Quel temps fera-t-il demain ?",
+   "sortie": {
+    "identifiant": "DEV-D-016",
+    "module": "M13_perception",
+    "texte_source": "Quel temps fera-t-il demain ?",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Quel temps fera-t-il demain ?",
+      "tokens": [
+       {
+        "forme": "Quel",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "temps",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": "fera",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "fer",
+         "methode": "suffixe_ra"
+        }
+       },
+       {
+        "forme": "-t-",
+        "categorie_probable": "liaison",
+        "liaison": true
+       },
+       {
+        "forme": "il",
+        "categorie_probable": "pronom",
+        "pronom_inversé": true
+       },
+       {
+        "forme": "demain",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "?",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "fera",
+        "temps_probable": "futur",
+        "lemme_probable": "fer"
+       }
+      ],
+      "negations": [],
+      "interrogation": {
+       "type": "inversion_pronom"
+      },
+      "structures": [
+       "inversion_sujet_verbe"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-017": {
+   "phrase": "Le voisin dont je vous avais parlé a déménagé.",
+   "sortie": {
+    "identifiant": "DEV-D-017",
+    "module": "M13_perception",
+    "texte_source": "Le voisin dont je vous avais parlé a déménagé.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le voisin dont je vous avais parlé a déménagé.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "voisin",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "dont",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "je",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "vous",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "avais",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "avoir",
+         "methode": "table_avoir"
+        }
+       },
+       {
+        "forme": "parlé",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "parl",
+         "methode": "suffixe_é",
+         "ambigu": true,
+         "suffixe": "é",
+         "resolution": "auxiliaire:avais"
+        }
+       },
+       {
+        "forme": "a",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "déménagé",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "déménag",
+         "methode": "suffixe_é",
+         "ambigu": true,
+         "suffixe": "é",
+         "resolution": "auxiliaire:a"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "avais",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "parlé",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "parl"
+       },
+       {
+        "forme": "a",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "déménagé",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "déménag"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable",
+       "relative"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 10,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "DEV-D-018": {
+   "phrase": "Vingt francs seulement !",
+   "sortie": {
+    "identifiant": "DEV-D-018",
+    "module": "M13_perception",
+    "texte_source": "Vingt francs seulement !",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Vingt francs seulement !",
+      "tokens": [
+       {
+        "forme": "Vingt",
+        "categorie_probable": "nombre",
+        "valeur_probable": 20
+       },
+       {
+        "forme": "francs",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": "seulement",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "seulem",
+         "methode": "suffixe_ent",
+         "ambigu": true,
+         "suffixe": "ent",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "!",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "seulement",
+        "temps_probable": "present",
+        "lemme_probable": "seulem"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 4,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-019": {
+   "phrase": "Il neige rarement dans la région.",
+   "sortie": {
+    "identifiant": "DEV-D-019",
+    "module": "M13_perception",
+    "texte_source": "Il neige rarement dans la région.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il neige rarement dans la région.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "neige",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "neig",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "pronom_sujet:il"
+        }
+       },
+       {
+        "forme": "rarement",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "dans",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "région",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "neige",
+        "temps_probable": "present",
+        "lemme_probable": "neig"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "DEV-D-020": {
+   "phrase": "Ceux qui hésitent resteront dehors.",
+   "sortie": {
+    "identifiant": "DEV-D-020",
+    "module": "M13_perception",
+    "texte_source": "Ceux qui hésitent resteront dehors.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Ceux qui hésitent resteront dehors.",
+      "tokens": [
+       {
+        "forme": "Ceux",
+        "categorie_probable": "pronom_demonstratif"
+       },
+       {
+        "forme": "qui",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "hésitent",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "resteront",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "rester",
+         "methode": "suffixe_ront"
+        }
+       },
+       {
+        "forme": "dehors",
+        "categorie_probable": "nom_adjectif_probable_pluriel",
+        "nombre": "pluriel"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "resteront",
+        "temps_probable": "futur",
+        "lemme_probable": "rester"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 6,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  }
+ },
+ "traces_suite_structures": {
+  "S01": {
+   "phrase": "Les clés ont été perdues par le gardien.",
+   "sortie": {
+    "identifiant": "S01",
+    "module": "M13_perception",
+    "texte_source": "Les clés ont été perdues par le gardien.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Les clés ont été perdues par le gardien.",
+      "tokens": [
+       {
+        "forme": "Les",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "clés",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "ont",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "été",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "perdues",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "perdu",
+         "methode": "suffixe_es",
+         "ambigu": true,
+         "suffixe": "es",
+         "resolution": "auxiliaire:ont"
+        }
+       },
+       {
+        "forme": "par",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "gardien",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "ont",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "été",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "perdues",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "perdu"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "complement_agent_par",
+       "passive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 9,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S02": {
+   "phrase": "La porte a été fermée.",
+   "sortie": {
+    "identifiant": "S02",
+    "module": "M13_perception",
+    "texte_source": "La porte a été fermée.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "La porte a été fermée.",
+      "tokens": [
+       {
+        "forme": "La",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "porte",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "a",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "été",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "fermée",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "ferm",
+         "methode": "suffixe_ée",
+         "ambigu": true,
+         "suffixe": "ée",
+         "resolution": "auxiliaire:a"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "a",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "été",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "fermée",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "ferm"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "passive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 6,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S03": {
+   "phrase": "Où va-t-il ?",
+   "sortie": {
+    "identifiant": "S03",
+    "module": "M13_perception",
+    "texte_source": "Où va-t-il ?",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Où va-t-il ?",
+      "tokens": [
+       {
+        "forme": "Où",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "va",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "aller",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "-t-",
+        "categorie_probable": "liaison",
+        "liaison": true
+       },
+       {
+        "forme": "il",
+        "categorie_probable": "pronom",
+        "pronom_inversé": true
+       },
+       {
+        "forme": "?",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "va",
+        "temps_probable": "present",
+        "lemme_probable": "aller"
+       }
+      ],
+      "negations": [],
+      "interrogation": {
+       "type": "inversion_pronom"
+      },
+      "structures": [
+       "inversion_sujet_verbe"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 5,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S04": {
+   "phrase": "Est-ce que tu viens ?",
+   "sortie": {
+    "identifiant": "S04",
+    "module": "M13_perception",
+    "texte_source": "Est-ce que tu viens ?",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Est-ce que tu viens ?",
+      "tokens": [
+       {
+        "forme": "Est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        },
+        "note": "marqueur_interrogatif_est_ce_que"
+       },
+       {
+        "forme": "ce",
+        "categorie_probable": "determinant",
+        "pronom_inversé": true
+       },
+       {
+        "forme": "que",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "tu",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "viens",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "1s",
+         "lemme_probable": "venir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "?",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "viens",
+        "temps_probable": "present",
+        "lemme_probable": "venir"
+       }
+      ],
+      "negations": [],
+      "interrogation": {
+       "type": "est_ce_que"
+      },
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 2,
+        "type": "principale_ou_precedente"
+       },
+       {
+        "tokens": 4,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S05": {
+   "phrase": "Quand partirons-nous ?",
+   "sortie": {
+    "identifiant": "S05",
+    "module": "M13_perception",
+    "texte_source": "Quand partirons-nous ?",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Quand partirons-nous ?",
+      "tokens": [
+       {
+        "forme": "Quand",
+        "categorie_probable": "conjonction_subordination"
+       },
+       {
+        "forme": "partirons",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "1p",
+         "lemme_probable": "partir",
+         "methode": "suffixe_rons"
+        }
+       },
+       {
+        "forme": "nous",
+        "categorie_probable": "pronom",
+        "pronom_inversé": true
+       },
+       {
+        "forme": "?",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "partirons",
+        "temps_probable": "futur",
+        "lemme_probable": "partir"
+       }
+      ],
+      "negations": [],
+      "interrogation": {
+       "type": "mot_interrogatif",
+       "mot": "quand"
+      },
+      "structures": [
+       "inversion_sujet_verbe"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 4,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S06": {
+   "phrase": "Le bébé, il pleure.",
+   "sortie": {
+    "identifiant": "S06",
+    "module": "M13_perception",
+    "texte_source": "Le bébé, il pleure.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le bébé, il pleure.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "bébé",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "pleure",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "pleur",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "pronom_sujet:il"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "pleure",
+        "temps_probable": "present",
+        "lemme_probable": "pleur"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "dislocation_gauche"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 6,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S07": {
+   "phrase": "Paris, la capitale, est grand.",
+   "sortie": {
+    "identifiant": "S07",
+    "module": "M13_perception",
+    "texte_source": "Paris, la capitale, est grand.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Paris, la capitale, est grand.",
+      "tokens": [
+       {
+        "forme": "Paris",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "capitale",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "grand",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "apposition_groupe_nominal"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S08": {
+   "phrase": "Le chercheur, après des années de travail, publie son livre.",
+   "sortie": {
+    "identifiant": "S08",
+    "module": "M13_perception",
+    "texte_source": "Le chercheur, après des années de travail, publie son livre.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le chercheur, après des années de travail, publie son livre.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "chercheur",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "après",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "des",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "années",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "de",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "travail",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "publie",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "publi",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "son",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "livre",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "publie",
+        "temps_probable": "present",
+        "lemme_probable": "publi"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "incise_disruptive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 13,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S09": {
+   "phrase": "Ni le bruit ni la lumière ne le réveillent.",
+   "sortie": {
+    "identifiant": "S09",
+    "module": "M13_perception",
+    "texte_source": "Ni le bruit ni la lumière ne le réveillent.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Ni le bruit ni la lumière ne le réveillent.",
+      "tokens": [
+       {
+        "forme": "Ni",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "bruit",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "ni",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "lumière",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "ne",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "réveillent",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "reveill",
+         "methode": "suffixe_ent",
+         "ambigu": true,
+         "suffixe": "ent",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "réveillent",
+        "temps_probable": "present",
+        "lemme_probable": "reveill"
+       }
+      ],
+      "negations": [
+       {
+        "noyau": "ne",
+        "porteur_probable": "réveillent",
+        "seconde_partie": null,
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [
+       "negation_portee_complexe"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 10,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S10": {
+   "phrase": "Il dit qu'il viendra.",
+   "sortie": {
+    "identifiant": "S10",
+    "module": "M13_perception",
+    "texte_source": "Il dit qu'il viendra.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il dit qu'il viendra.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "dit",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "dire",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "qu'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "que"
+       },
+       {
+        "forme": "il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "viendra",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "viendr",
+         "methode": "suffixe_ra"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "dit",
+        "temps_probable": "present",
+        "lemme_probable": "dire"
+       },
+       {
+        "forme": "viendra",
+        "temps_probable": "futur",
+        "lemme_probable": "viendr"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable",
+       "subordonnee"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 2,
+        "type": "principale_ou_precedente"
+       },
+       {
+        "tokens": 4,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S11": {
+   "phrase": "Elle court plus vite que son frère.",
+   "sortie": {
+    "identifiant": "S11",
+    "module": "M13_perception",
+    "texte_source": "Elle court plus vite que son frère.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Elle court plus vite que son frère.",
+      "tokens": [
+       {
+        "forme": "Elle",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "court",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "plus",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "vite",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "vit",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "pronom_sujet:elle"
+        }
+       },
+       {
+        "forme": "que",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "son",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "frère",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "vite",
+        "temps_probable": "present",
+        "lemme_probable": "vit"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 4,
+        "type": "principale_ou_precedente"
+       },
+       {
+        "tokens": 4,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S12": {
+   "phrase": "Elle ne fait que travailler.",
+   "sortie": {
+    "identifiant": "S12",
+    "module": "M13_perception",
+    "texte_source": "Elle ne fait que travailler.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Elle ne fait que travailler.",
+      "tokens": [
+       {
+        "forme": "Elle",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "ne",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "fait",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "faire",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "que",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "travailler",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "infinitif",
+         "personne_nombre_probable": null,
+         "lemme_probable": "travailler",
+         "methode": "suffixe_infinitif"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "fait",
+        "temps_probable": "present",
+        "lemme_probable": "faire"
+       }
+      ],
+      "negations": [
+       {
+        "noyau": "ne",
+        "porteur_probable": "fait",
+        "seconde_partie": null,
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [
+       "negation_portee_complexe"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 3,
+        "type": "principale_ou_precedente"
+       },
+       {
+        "tokens": 3,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S13": {
+   "phrase": "Le gardien donne la clef au visiteur.",
+   "sortie": {
+    "identifiant": "S13",
+    "module": "M13_perception",
+    "texte_source": "Le gardien donne la clef au visiteur.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le gardien donne la clef au visiteur.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "gardien",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "donne",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "donn",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "clef",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "au",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "visiteur",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "donne",
+        "temps_probable": "present",
+        "lemme_probable": "donn"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_participants_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S14": {
+   "phrase": "Il s'est arrêté net.",
+   "sortie": {
+    "identifiant": "S14",
+    "module": "M13_perception",
+    "texte_source": "Il s'est arrêté net.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il s'est arrêté net.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "s'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "se/si",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "arrêté",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "arrêt",
+         "methode": "suffixe_é",
+         "ambigu": true,
+         "suffixe": "é",
+         "resolution": "auxiliaire:est"
+        }
+       },
+       {
+        "forme": "net",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "arrêté",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "arrêt"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 6,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S15": {
+   "phrase": "Le colis pèse cinq kilogrammes.",
+   "sortie": {
+    "identifiant": "S15",
+    "module": "M13_perception",
+    "texte_source": "Le colis pèse cinq kilogrammes.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le colis pèse cinq kilogrammes.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "colis",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "pèse",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "pes",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "cinq",
+        "categorie_probable": "nombre",
+        "valeur_probable": 5
+       },
+       {
+        "forme": "kilogrammes",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "pèse",
+        "temps_probable": "present",
+        "lemme_probable": "pes"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 6,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S16": {
+   "phrase": "Il allume la lampe, ouvre le dossier et commence sa lettre.",
+   "sortie": {
+    "identifiant": "S16",
+    "module": "M13_perception",
+    "texte_source": "Il allume la lampe, ouvre le dossier et commence sa lettre.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il allume la lampe, ouvre le dossier et commence sa lettre.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "allume",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "allum",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "pronom_sujet:il"
+        }
+       },
+       {
+        "forme": "la",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "lampe",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "ouvre",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "ouvrir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "dossier",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "infinitif",
+         "personne_nombre_probable": null,
+         "lemme_probable": "dossier",
+         "methode": "suffixe_infinitif"
+        }
+       },
+       {
+        "forme": "et",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "commence",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "commenc",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "coordination_verbiale"
+        }
+       },
+       {
+        "forme": "sa",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "lettre",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "allume",
+        "temps_probable": "present",
+        "lemme_probable": "allum"
+       },
+       {
+        "forme": "ouvre",
+        "temps_probable": "present",
+        "lemme_probable": "ouvrir"
+       },
+       {
+        "forme": "commence",
+        "temps_probable": "present",
+        "lemme_probable": "commenc"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "coordonnees_propositions",
+       "multi_evenements_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 13,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S17": {
+   "phrase": "Le vin et le fromage suffiront.",
+   "sortie": {
+    "identifiant": "S17",
+    "module": "M13_perception",
+    "texte_source": "Le vin et le fromage suffiront.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le vin et le fromage suffiront.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "vin",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "et",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "fromage",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "suffiront",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "suffir",
+         "methode": "suffixe_ront"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "suffiront",
+        "temps_probable": "futur",
+        "lemme_probable": "suffir"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_participants_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S18": {
+   "phrase": "Le bébé est né à l'aube.",
+   "sortie": {
+    "identifiant": "S18",
+    "module": "M13_perception",
+    "texte_source": "Le bébé est né à l'aube.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le bébé est né à l'aube.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "bébé",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "né",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "naître",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "à",
+        "categorie_probable": "preposition"
+       },
+       {
+        "forme": "l'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "le/la (déterminant)"
+       },
+       {
+        "forme": "aube",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       },
+       {
+        "forme": "né",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "naître"
+       }
+      ],
+      "negations": [
+       {
+        "noyau": "né",
+        "porteur_probable": null,
+        "seconde_partie": null,
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [
+       "passive"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S19": {
+   "phrase": "La robe est rouge.",
+   "sortie": {
+    "identifiant": "S19",
+    "module": "M13_perception",
+    "texte_source": "La robe est rouge.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "La robe est rouge.",
+      "tokens": [
+       {
+        "forme": "La",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "robe",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "rouge",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 5,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S20": {
+   "phrase": "L'idée est bonne.",
+   "sortie": {
+    "identifiant": "S20",
+    "module": "M13_perception",
+    "texte_source": "L'idée est bonne.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "L'idée est bonne.",
+      "tokens": [
+       {
+        "forme": "l'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "le/la (déterminant)"
+       },
+       {
+        "forme": "idée",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "bonne",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 5,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S21": {
+   "phrase": "Le maire a inauguré le pont.",
+   "sortie": {
+    "identifiant": "S21",
+    "module": "M13_perception",
+    "texte_source": "Le maire a inauguré le pont.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Le maire a inauguré le pont.",
+      "tokens": [
+       {
+        "forme": "Le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "maire",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": "a",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "avoir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "inauguré",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "participe_passe",
+         "personne_nombre_probable": null,
+         "lemme_probable": "inaugur",
+         "methode": "suffixe_é",
+         "ambigu": true,
+         "suffixe": "é",
+         "resolution": "auxiliaire:a"
+        }
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "pont",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "a",
+        "temps_probable": "present",
+        "lemme_probable": "avoir"
+       },
+       {
+        "forme": "inauguré",
+        "temps_probable": "participe_passe",
+        "lemme_probable": "inaugur"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S22": {
+   "phrase": "Ils mangeront tôt et partiront vite.",
+   "sortie": {
+    "identifiant": "S22",
+    "module": "M13_perception",
+    "texte_source": "Ils mangeront tôt et partiront vite.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Ils mangeront tôt et partiront vite.",
+      "tokens": [
+       {
+        "forme": "Ils",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "mangeront",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "manger",
+         "methode": "suffixe_ront"
+        }
+       },
+       {
+        "forme": "tôt",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "et",
+        "categorie_probable": "conjonction_coordination"
+       },
+       {
+        "forme": "partiront",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "futur",
+         "personne_nombre_probable": "3p",
+         "lemme_probable": "partir",
+         "methode": "suffixe_ront"
+        }
+       },
+       {
+        "forme": "vite",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "mangeront",
+        "temps_probable": "futur",
+        "lemme_probable": "manger"
+       },
+       {
+        "forme": "partiront",
+        "temps_probable": "futur",
+        "lemme_probable": "partir"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "coordonnees_propositions",
+       "multi_evenements_probable",
+       "multi_participants_probable"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S23": {
+   "phrase": "Quand il pleuvait, nous restions là.",
+   "sortie": {
+    "identifiant": "S23",
+    "module": "M13_perception",
+    "texte_source": "Quand il pleuvait, nous restions là.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Quand il pleuvait, nous restions là.",
+      "tokens": [
+       {
+        "forme": "Quand",
+        "categorie_probable": "conjonction_subordination"
+       },
+       {
+        "forme": "il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "pleuvait",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "imparfait",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "pleuver",
+         "methode": "suffixe_ait"
+        }
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "nous",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "restions",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "imparfait",
+         "personne_nombre_probable": "1p",
+         "lemme_probable": "rester",
+         "methode": "suffixe_ions"
+        }
+       },
+       {
+        "forme": "là",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "pleuvait",
+        "temps_probable": "imparfait",
+        "lemme_probable": "pleuver"
+       },
+       {
+        "forme": "restions",
+        "temps_probable": "imparfait",
+        "lemme_probable": "rester"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable",
+       "subordonnee"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 8,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S24": {
+   "phrase": "Elle viendrait si tu l'invitais.",
+   "sortie": {
+    "identifiant": "S24",
+    "module": "M13_perception",
+    "texte_source": "Elle viendrait si tu l'invitais.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Elle viendrait si tu l'invitais.",
+      "tokens": [
+       {
+        "forme": "Elle",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "viendrait",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "imparfait",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "viendrer",
+         "methode": "suffixe_ait"
+        }
+       },
+       {
+        "forme": "si",
+        "categorie_probable": "conjonction_subordination"
+       },
+       {
+        "forme": "tu",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "l'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "le/la (déterminant)"
+       },
+       {
+        "forme": "invitais",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "imparfait",
+         "personne_nombre_probable": "1s/2s",
+         "lemme_probable": "inviter",
+         "methode": "suffixe_ais"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "viendrait",
+        "temps_probable": "imparfait",
+        "lemme_probable": "viendrer"
+       },
+       {
+        "forme": "invitais",
+        "temps_probable": "imparfait",
+        "lemme_probable": "inviter"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable",
+       "subordonnee"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 2,
+        "type": "principale_ou_precedente"
+       },
+       {
+        "tokens": 5,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S25": {
+   "phrase": "Il est têtu, mon frère.",
+   "sortie": {
+    "identifiant": "S25",
+    "module": "M13_perception",
+    "texte_source": "Il est têtu, mon frère.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il est têtu, mon frère.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "est",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "être",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "têtu",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ",",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       },
+       {
+        "forme": "mon",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "frère",
+        "categorie_probable": "nom_adjectif_probable"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "est",
+        "temps_probable": "present",
+        "lemme_probable": "être"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "apposition_groupe_nominal",
+       "dislocation_incise_tonique"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 7,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S26": {
+   "phrase": "L'ingénieur qui construit le pont arrive demain.",
+   "sortie": {
+    "identifiant": "S26",
+    "module": "M13_perception",
+    "texte_source": "L'ingénieur qui construit le pont arrive demain.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "L'ingénieur qui construit le pont arrive demain.",
+      "tokens": [
+       {
+        "forme": "l'",
+        "categorie_probable": "elision",
+        "elision": true,
+        "expansion_probable": "le/la (déterminant)"
+       },
+       {
+        "forme": "ingénieur",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "qui",
+        "categorie_probable": "pronom_relatif"
+       },
+       {
+        "forme": "construit",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "constru",
+         "methode": "suffixe_it",
+         "ambigu": true,
+         "suffixe": "it",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "le",
+        "categorie_probable": "determinant"
+       },
+       {
+        "forme": "pont",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": "arrive",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "arriv",
+         "methode": "suffixe_e",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "sujet_nominal_probable"
+        }
+       },
+       {
+        "forme": "demain",
+        "categorie_probable": "nom_adjectif_probable",
+        "nombre": "singulier"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "construit",
+        "temps_probable": "present",
+        "lemme_probable": "constru"
+       },
+       {
+        "forme": "arrive",
+        "temps_probable": "present",
+        "lemme_probable": "arriv"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [
+       "multi_evenements_probable",
+       "relative"
+      ],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 9,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  },
+  "S27": {
+   "phrase": "Il ne dort pas.",
+   "sortie": {
+    "identifiant": "S27",
+    "module": "M13_perception",
+    "texte_source": "Il ne dort pas.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il ne dort pas.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "ne",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": "dort",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "dormir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "pas",
+        "categorie_probable": "negation"
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "dort",
+        "temps_probable": "present",
+        "lemme_probable": "dormir"
+       }
+      ],
+      "negations": [
+       {
+        "noyau": "ne",
+        "porteur_probable": "dort",
+        "seconde_partie": "pas",
+        "portee": "proposition_verbale"
+       }
+      ],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 5,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S28": {
+   "phrase": "Tu viens ?",
+   "sortie": {
+    "identifiant": "S28",
+    "module": "M13_perception",
+    "texte_source": "Tu viens ?",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Tu viens ?",
+      "tokens": [
+       {
+        "forme": "Tu",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "viens",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "1s",
+         "lemme_probable": "venir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": "?",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "viens",
+        "temps_probable": "present",
+        "lemme_probable": "venir"
+       }
+      ],
+      "negations": [],
+      "interrogation": {
+       "type": "oui_non_inversion_ou_intonation"
+      },
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 3,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": []
+   }
+  },
+  "S29": {
+   "phrase": "Il entre. Elle sort.",
+   "sortie": {
+    "identifiant": "S29",
+    "module": "M13_perception",
+    "texte_source": "Il entre. Elle sort.",
+    "langue": "fr",
+    "phrases": [
+     {
+      "numero": "P1",
+      "texte": "Il entre.",
+      "tokens": [
+       {
+        "forme": "Il",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "entre",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": null,
+         "lemme_probable": "entrer",
+         "methode": "homographe_preposition_verbale",
+         "ambigu": true,
+         "suffixe": "e",
+         "resolution": "pronom_sujet:il"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "entre",
+        "temps_probable": "present",
+        "lemme_probable": "entrer"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 3,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     },
+     {
+      "numero": "P2",
+      "texte": "Elle sort.",
+      "tokens": [
+       {
+        "forme": "Elle",
+        "categorie_probable": "pronom"
+       },
+       {
+        "forme": "sort",
+        "categorie_probable": "forme_verbale",
+        "forme_verbale": {
+         "temps_probable": "present",
+         "personne_nombre_probable": "3s",
+         "lemme_probable": "sortir",
+         "methode": "table_irreguliers"
+        }
+       },
+       {
+        "forme": ".",
+        "categorie": "ponctuation",
+        "categorie_probable": "ponctuation"
+       }
+      ],
+      "formes_verbales_conjuguees": [
+       {
+        "forme": "sort",
+        "temps_probable": "present",
+        "lemme_probable": "sortir"
+       }
+      ],
+      "negations": [],
+      "interrogation": null,
+      "structures": [],
+      "propositions_syntaxiques": [
+       {
+        "tokens": 3,
+        "type": "principale_ou_subordonnee"
+       }
+      ]
+     }
+    ],
+    "elements_inconnus": [],
+    "notes": [],
+    "structures_globales": [
+     "multi_evenements_ou_multi_phrases"
+    ]
+   }
+  }
+ }
+}

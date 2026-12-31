@@ -1,0 +1,367 @@
+{
+  "stats": {
+    "enregistrees": 15,
+    "doublons": 1,
+    "ambiguites": 1,
+    "contradictions": 1,
+    "refusees": 1,
+    "hypotheses": 1,
+    "incompletes": 1
+  },
+  "sens_par_mot": {
+    "avocat": [
+      "avocat_metier",
+      "avocat_fruit"
+    ]
+  },
+  "connaissances": {
+    "ACQ_0001": {
+      "id": "ACQ_0001",
+      "type": "mot_sens",
+      "mot": "avocat",
+      "concept": "avocat_metier",
+      "categorie": "nom",
+      "definition": "professionnel du droit",
+      "contenu": "avocat (nom) -> avocat_metier: professionnel du droit",
+      "provenance": "lexique_fr",
+      "statut": "ACQUIS",
+      "ambigue": false,
+      "date_acquisition": "2026-12-28T06:10:31.481543+00:00",
+      "justification": "declaration explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481543+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "lexique_fr"
+        },
+        {
+          "date": "2026-12-28T06:10:31.481594+00:00",
+          "action": "DOUBLON_IGNORE",
+          "provenance": "lexique_fr_dup"
+        }
+      ]
+    },
+    "ACQ_0002": {
+      "id": "ACQ_0002",
+      "type": "mot_sens",
+      "mot": "avocat",
+      "concept": "avocat_fruit",
+      "categorie": "nom",
+      "definition": "fruit tropical comestible",
+      "contenu": "avocat (nom) -> avocat_fruit: fruit tropical comestible",
+      "provenance": "lexique_fr",
+      "statut": "ACQUIS",
+      "ambigue": true,
+      "date_acquisition": "2026-12-28T06:10:31.481583+00:00",
+      "justification": "declaration explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481583+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "lexique_fr"
+        }
+      ]
+    },
+    "ACQ_0003": {
+      "id": "ACQ_0003",
+      "id_memoire": "FAIT_0001",
+      "type": "fait",
+      "sujet": "chat",
+      "relation": "est_un",
+      "objet": "felin",
+      "contenu": "chat est_un felin",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481640+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481640+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0001"
+        }
+      ]
+    },
+    "ACQ_0004": {
+      "id": "ACQ_0004",
+      "id_memoire": "FAIT_0002",
+      "type": "fait",
+      "sujet": "felin",
+      "relation": "est_un",
+      "objet": "mammifere",
+      "contenu": "felin est_un mammifere",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481667+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481667+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0002"
+        }
+      ]
+    },
+    "ACQ_0005": {
+      "id": "ACQ_0005",
+      "id_memoire": "FAIT_0003",
+      "type": "fait",
+      "sujet": "mammifere",
+      "relation": "possede_propriete",
+      "objet": "sang_chaud",
+      "contenu": "mammifere possede_propriete sang_chaud",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481690+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481690+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0003"
+        }
+      ]
+    },
+    "ACQ_0006": {
+      "id": "ACQ_0006",
+      "id_memoire": "FAIT_0004",
+      "type": "fait",
+      "sujet": "tigre",
+      "relation": "est_un",
+      "objet": "felin",
+      "contenu": "tigre est_un felin",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481705+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481705+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0004"
+        }
+      ]
+    },
+    "ACQ_0007": {
+      "id": "ACQ_0007",
+      "id_memoire": "FAIT_0005",
+      "type": "fait",
+      "sujet": "tigre",
+      "relation": "possede_propriete",
+      "objet": "rayures",
+      "contenu": "tigre possede_propriete rayures",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481720+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481720+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0005"
+        }
+      ]
+    },
+    "ACQ_0008": {
+      "id": "ACQ_0008",
+      "id_memoire": "FAIT_0006",
+      "type": "fait",
+      "sujet": "chauve_souris",
+      "relation": "est_un",
+      "objet": "mammifere",
+      "contenu": "chauve_souris est_un mammifere",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481734+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481734+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0006"
+        }
+      ]
+    },
+    "ACQ_0009": {
+      "id": "ACQ_0009",
+      "id_memoire": "FAIT_0007",
+      "type": "fait",
+      "sujet": "chauve_souris",
+      "relation": "possede_propriete",
+      "objet": "vole",
+      "contenu": "chauve_souris possede_propriete vole",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481769+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481769+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0007"
+        }
+      ]
+    },
+    "ACQ_0010": {
+      "id": "ACQ_0010",
+      "id_memoire": "FAIT_0008",
+      "type": "fait",
+      "sujet": "baleine",
+      "relation": "est_un",
+      "objet": "mammifere",
+      "contenu": "baleine est_un mammifere",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481790+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481790+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0008"
+        }
+      ]
+    },
+    "ACQ_0011": {
+      "id": "ACQ_0011",
+      "id_memoire": "FAIT_0009",
+      "type": "fait",
+      "sujet": "baleine",
+      "relation": "ne_possede_pas_propriete",
+      "objet": "poils_abondants",
+      "contenu": "baleine ne_possede_pas_propriete poils_abondants",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481805+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481805+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0009"
+        }
+      ]
+    },
+    "ACQ_0012": {
+      "id": "ACQ_0012",
+      "id_memoire": "FAIT_0010",
+      "type": "fait",
+      "sujet": "mammifere",
+      "relation": "possede_propriete",
+      "objet": "poils_abondants",
+      "contenu": "mammifere possede_propriete poils_abondants",
+      "provenance": "corpus_fr",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481819+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481819+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "corpus_fr",
+          "id_memoire": "FAIT_0010"
+        }
+      ]
+    },
+    "ACQ_0013": {
+      "id": "ACQ_0013",
+      "id_memoire": "FAIT_0011",
+      "type": "fait",
+      "sujet": "licorne",
+      "relation": "est_un",
+      "objet": "mammifere",
+      "contenu": "licorne est_un mammifere",
+      "provenance": "hypothese_fr",
+      "statut": "HYPOTHESE",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481831+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481831+00:00",
+          "action": "ACQUISITION",
+          "statut": "HYPOTHESE",
+          "provenance": "hypothese_fr",
+          "id_memoire": "FAIT_0011"
+        }
+      ]
+    },
+    "ACQ_0014": {
+      "id": "ACQ_0014",
+      "id_memoire": "FAIT_0012",
+      "type": "fait",
+      "sujet": "pingouin",
+      "relation": "possede_propriete",
+      "objet": "vole",
+      "contenu": "pingouin possede_propriete vole",
+      "provenance": "src1",
+      "statut": "ACQUIS",
+      "contradiction_detectee": false,
+      "date_acquisition": "2026-12-28T06:10:31.481848+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.481848+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "src1",
+          "id_memoire": "FAIT_0012"
+        }
+      ]
+    },
+    "ACQ_0015": {
+      "id": "ACQ_0015",
+      "id_memoire": "FAIT_0013",
+      "type": "fait",
+      "sujet": "pingouin",
+      "relation": "ne_possede_pas_propriete",
+      "objet": "vole",
+      "contenu": "pingouin ne_possede_pas_propriete vole",
+      "provenance": "src2",
+      "statut": "ACQUIS",
+      "contradiction_detectee": true,
+      "date_acquisition": "2026-12-28T06:10:31.482137+00:00",
+      "justification": "observation explicite",
+      "historique": [
+        {
+          "date": "2026-12-28T06:10:31.482137+00:00",
+          "action": "ACQUISITION",
+          "statut": "ACQUIS",
+          "provenance": "src2",
+          "id_memoire": "FAIT_0013"
+        }
+      ]
+    }
+  }
+}

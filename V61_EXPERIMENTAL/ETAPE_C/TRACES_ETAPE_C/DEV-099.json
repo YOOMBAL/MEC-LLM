@@ -1,0 +1,115 @@
+{
+ "phrase": "La moto est plus rapide que le vélo.",
+ "attendu": {
+  "comparaisons": [
+   {
+    "a": "moto",
+    "b": "vélo",
+    "operateur": "plus_que",
+    "dimension": "rapide"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-099",
+   "version_schema": "1.0.0",
+   "phrase_originale": "La moto est plus rapide que le vélo.",
+   "reprise_textuelle": "La moto est plus rapide que le vélo.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "moto",
+    "forme_originale": "La moto",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "La moto"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "velo",
+    "forme_originale": "le velo",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "le velo"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "etre",
+    "forme_textuelle": "est",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [
+   {
+    "a": "E1",
+    "b": "E2",
+    "operateur": "plus_que",
+    "dimension": "rapide",
+    "statut": "EXPLICITE",
+    "identifiant": "CMP1"
+   }
+  ],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D7": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "moto",
+      "b": "vélo",
+      "operateur": "plus_que",
+      "dimension": "rapide"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

@@ -1,0 +1,120 @@
+{
+ "phrase": "Omar appelle sa sœur.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "sa",
+    "referent": "Omar"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-031",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Omar appelle sa sœur.",
+   "reprise_textuelle": "Omar appelle sa sœur.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "omar",
+    "forme_originale": "Omar",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Omar"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "sœur",
+    "forme_originale": "sa sœur",
+    "categorie": "objet",
+    "proprietes": {
+     "possesseur_ref": "E1"
+    },
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "sa sœur"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "appeler",
+    "forme_textuelle": "appelle",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "sa",
+    "forme_pronom": "possessif",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "accord du possessif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "possessif : possesseur = sujet du segment",
+    "ambigu": false,
+    "statut": "EXPLICITE",
+    "identifiant": "REF1"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "sa",
+      "referent": "Omar"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

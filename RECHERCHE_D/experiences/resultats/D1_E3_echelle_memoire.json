@@ -1,0 +1,21 @@
+{
+ "experiment": "D1-E3 échelle mémoire",
+ "environnement": "sandbox 2 vCPU (borne haute relative à la machine cible 16 Go)",
+ "5k": {
+  "n": 5000,
+  "insertion_s": 0.736,
+  "insertion_par_item_ms": 0.1472,
+  "recup_moyenne_ms": 67.949,
+  "recup_p95_ms": 69.804,
+  "recup_extrapolee_100k_ms": 1359.0
+ },
+ "20k": {
+  "n": 20000,
+  "insertion_s": 10.913,
+  "insertion_par_item_ms": 0.5457,
+  "recup_moyenne_ms": 277.98,
+  "recup_p95_ms": 309.186,
+  "recup_extrapolee_100k_ms": 1389.9
+ },
+ "conclusion": "récupération O(n) par balayage de termes → l'échelle locale 10^5 exige un INDEX (inversé statistique ou embeddings+ANN) ; l'insertion est O(n²) au total (anti-doublon par balayage) → verrou V3 confirmé"
+}

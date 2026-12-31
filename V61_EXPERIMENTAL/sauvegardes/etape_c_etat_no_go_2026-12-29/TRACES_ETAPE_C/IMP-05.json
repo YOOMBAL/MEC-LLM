@@ -1,0 +1,125 @@
+{
+ "phrase": "Tous les élèves ont réussi sauf deux.",
+ "attendu": {
+  "quantites": [
+   {
+    "entite": "élèves",
+    "portee": "universelle"
+   },
+   {
+    "entite": "élèves",
+    "valeur": 2,
+    "portee": "exceptionnelle"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-IMP-05",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Tous les élèves ont réussi sauf deux.",
+   "reprise_textuelle": "Tous les élèves ont réussi sauf deux.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "eleves",
+    "forme_originale": "Tous les élèves",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Tous les élèves"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "reussir",
+    "forme_textuelle": "réussi",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": null,
+    "unite": null,
+    "operateur": "au_moins",
+    "entite_ref": "E1",
+    "portee_quantification": "universelle",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   },
+   {
+    "grandeur": "nombre",
+    "valeur": 2,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E1",
+    "portee_quantification": "exceptionnelle",
+    "role": "exceptionnelle",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q2"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "élèves",
+      "portee": "universelle"
+     },
+     {
+      "entite": "élèves",
+      "valeur": 2,
+      "portee": "exceptionnelle"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

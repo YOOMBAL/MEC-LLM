@@ -1,0 +1,1000 @@
+2026-12-29T02:02:04.128Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.130Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.132Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.133Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.135Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.136Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.138Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.140Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.141Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.143Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.144Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.146Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.147Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.148Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.150Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.152Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.153Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.155Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.156Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.158Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.159Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.162Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.163Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.165Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.166Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.167Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.169Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.171Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.172Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.173Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.175Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.176Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.178Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.179Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.180Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.182Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.183Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.185Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.187Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.189Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.190Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.198Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.199Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.201Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.204Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.205Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.206Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.208Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.210Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.212Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.213Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.215Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.216Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.217Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.219Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.221Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.222Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.223Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.225Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.227Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.229Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.232Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.233Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.235Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.236Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.238Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.239Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.241Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.242Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.244Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.245Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.247Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.248Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.250Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.251Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.253Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.254Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.256Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.257Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.259Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.260Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.262Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.263Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.265Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.266Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.268Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.269Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.271Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.272Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.274Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.275Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.277Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.278Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.280Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.281Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.282Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.284Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.285Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.287Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.288Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.289Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.291Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.292Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.294Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.296Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.297Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.300Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.302Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.303Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.306Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.308Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.309Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.310Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.312Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.313Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.314Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.316Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.317Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.319Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.320Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.322Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.324Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.325Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.327Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.329Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.331Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.332Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.333Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.335Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.336Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.338Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.340Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.341Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.343Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.344Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.346Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.347Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.349Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.351Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.352Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.354Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.355Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.357Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.358Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.360Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.361Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.363Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.364Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.365Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.367Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.368Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.370Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.371Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.373Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.374Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.376Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.377Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.378Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.380Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.382Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.384Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.385Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.386Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.388Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.389Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.391Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.392Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.394Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.397Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.399Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.400Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.402Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.403Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.405Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.406Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.408Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.409Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.411Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.412Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.413Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.415Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.416Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.417Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.419Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.420Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.421Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.423Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.424Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.426Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.427Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.429Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.430Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.432Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.433Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.435Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.436Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.438Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.440Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:04.441Z | session=AVEUGLE500 | pid=5912 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:04.443Z | session=AVEUGLE500 | pid=5912 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.581Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.588Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.590Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.592Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.595Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.597Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.599Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.602Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.604Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.606Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.609Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.611Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.613Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.615Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.617Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.618Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.621Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.623Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.625Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.628Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.630Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.631Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.633Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.635Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.637Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.639Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.641Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.643Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.645Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.648Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.649Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.651Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.654Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.656Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.658Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.660Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.662Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.665Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.668Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.670Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.672Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.675Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.677Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.679Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.681Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.683Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.685Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.687Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.689Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.691Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.693Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.695Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.697Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.700Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.703Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.705Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.707Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.711Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.713Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.716Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.718Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.722Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.724Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.727Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.728Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.731Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.732Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.734Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.736Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.738Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.740Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.742Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.743Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.745Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.747Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.760Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.768Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.771Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.773Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.776Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.778Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.781Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.783Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.785Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.788Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.791Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.793Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.795Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.797Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.799Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.801Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.803Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.805Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.807Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.809Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.811Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.813Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.816Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.818Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.820Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.822Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.825Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.827Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.830Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.831Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.834Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.836Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.838Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.839Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.843Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.845Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.846Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.848Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.850Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.851Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.853Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.856Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.859Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.861Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.862Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.864Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.866Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.867Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.869Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.872Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.891Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.894Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.897Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.900Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.905Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.908Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.910Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.911Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.912Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.914Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.916Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.917Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.923Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.925Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.927Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.930Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.932Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.934Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.936Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.938Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.940Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.941Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.943Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.945Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.947Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.948Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.950Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.951Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.953Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.955Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.957Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.959Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.961Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.963Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.965Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.967Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.969Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.970Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.973Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.975Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.977Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.978Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.982Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.984Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.985Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.987Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.989Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.990Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.992Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.994Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.996Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:51.997Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:51.999Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.001Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.002Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.004Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.006Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.008Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.010Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.012Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.014Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.015Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.018Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.020Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.024Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.025Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.027Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.029Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.030Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.032Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.034Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.036Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.038Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:02:52.040Z | session=AVEUGLE500 | pid=5940 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:02:52.042Z | session=AVEUGLE500 | pid=5940 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.077Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.080Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.081Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.083Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.084Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.086Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.087Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.089Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.090Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.092Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.093Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.095Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.096Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.098Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.099Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.101Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.102Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.104Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.105Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.109Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.111Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.112Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.114Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.115Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.117Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.118Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.121Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.124Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.126Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.127Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.138Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.141Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.146Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.150Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.154Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.157Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.158Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.160Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.162Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.164Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.166Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.167Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.169Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.171Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.173Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.174Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.176Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.178Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.179Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.181Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.182Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.183Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.184Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.186Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.187Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.189Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.190Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.192Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.194Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.196Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.197Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.199Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.201Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.203Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.204Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.206Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.207Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.208Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.209Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.211Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.220Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.222Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.223Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.225Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.226Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.229Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.231Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.233Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.234Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.236Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.237Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.239Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.240Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.242Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.244Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.247Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.248Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.250Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.251Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.253Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.254Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.256Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.258Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.260Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.262Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.263Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.264Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.266Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.268Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.270Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.271Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.273Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.274Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.276Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.277Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.279Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.280Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.281Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.282Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.284Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.285Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.286Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.288Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.289Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.290Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.292Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.293Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.294Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.295Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.297Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.298Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.300Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.302Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.303Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.305Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.306Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.308Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.309Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.311Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.312Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.314Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.315Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.317Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.318Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.319Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.321Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.323Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.324Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.326Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.327Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.329Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.331Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.332Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.333Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.335Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.337Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.338Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.340Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.341Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.343Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.344Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.346Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.347Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.349Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.351Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.353Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.354Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.356Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.357Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.359Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.360Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.362Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.363Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.365Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.366Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.368Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.370Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.371Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.373Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.374Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.375Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.377Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.378Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.380Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.383Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.385Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.386Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.387Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.388Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.390Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.391Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.393Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.395Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.396Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.398Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.400Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.401Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.403Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.405Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.412Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.415Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.417Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.420Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.421Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.422Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.424Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.426Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.428Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:05:31.429Z | session=AVEUGLE500 | pid=5986 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:05:31.430Z | session=AVEUGLE500 | pid=5986 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.255Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.257Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.265Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.270Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.273Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.274Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.276Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.278Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.279Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.281Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.282Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.283Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.285Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.286Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.287Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.289Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.290Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.292Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.293Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.295Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.296Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.298Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.299Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.301Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.302Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.304Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.305Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.307Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.309Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.310Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.312Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.313Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.315Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.316Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.318Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.320Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.322Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.325Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.326Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.328Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.329Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.331Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.332Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.334Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.335Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.336Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.338Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.441Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.443Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.445Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.446Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.448Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.450Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.452Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.453Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.455Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.457Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.459Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.461Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.463Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.464Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.466Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.468Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.471Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.472Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.474Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.475Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.476Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.478Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.479Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.481Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.483Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.484Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.486Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.487Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.489Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.490Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.492Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.494Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.495Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.496Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.498Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.499Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.501Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.502Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.503Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.505Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.507Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.508Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.509Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.511Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.512Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.514Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.515Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.516Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.518Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.519Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.521Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.523Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.524Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.526Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.528Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.530Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.531Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.533Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.535Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.536Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.538Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.539Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.541Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.542Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.545Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.546Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.548Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.550Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.551Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.552Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.554Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.555Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.557Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.558Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.560Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.562Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.564Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.565Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.567Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.569Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.571Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.572Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.574Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.576Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.577Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.579Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.581Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.582Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.583Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.585Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.586Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.587Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.589Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.591Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.592Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.594Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.595Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.597Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.605Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.606Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.608Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.609Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.611Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.612Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.614Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.615Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.617Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.619Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.621Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.622Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.624Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.625Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.627Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.628Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.629Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.631Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.632Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.634Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.636Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.637Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.639Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.640Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.642Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.644Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.645Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.646Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.648Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.649Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.651Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.652Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.654Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.655Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.657Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.658Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.660Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.662Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.664Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.665Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.667Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.668Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.670Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.671Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.673Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.674Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.676Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.677Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.679Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.680Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.683Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.684Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.685Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:09.686Z | session=AVEUGLE500 | pid=6024 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:09.688Z | session=AVEUGLE500 | pid=6024 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.604Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.608Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.609Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.611Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.612Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.613Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.615Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.617Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.619Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.620Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.621Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.623Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.624Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.626Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.627Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.629Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.630Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.631Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.632Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.634Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.636Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.638Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.640Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.642Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.643Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.645Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.646Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.647Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.649Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.651Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.653Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.655Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.656Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.659Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.660Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.662Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.664Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.665Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.666Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.668Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.669Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.671Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.672Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.674Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.675Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.677Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.678Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.680Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.682Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.683Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.684Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.686Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.688Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.690Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.692Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.693Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.695Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.696Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.698Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.699Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.701Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.702Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.703Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.706Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.707Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.709Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.710Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.711Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.713Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.720Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.722Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.723Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.724Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.726Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.728Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.729Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.731Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.733Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.734Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.736Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.737Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.738Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.740Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.741Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.743Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.745Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.746Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.748Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.749Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.751Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.752Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.754Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.755Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.757Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.758Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.761Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.763Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.765Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.766Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.768Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.770Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.772Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.773Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.774Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.775Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.777Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.778Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.779Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.781Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.783Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.784Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.785Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.787Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.788Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.790Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.792Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.793Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.795Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.796Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.798Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.800Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.801Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.803Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.805Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.806Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.809Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.810Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.812Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.814Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.815Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.817Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.819Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.820Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.822Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.825Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.827Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.828Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.830Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.832Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.834Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.836Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.838Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.839Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.841Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.843Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.845Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.848Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.851Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.852Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.855Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.856Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.860Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.862Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.865Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.867Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.868Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.870Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.872Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.874Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.875Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.876Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.878Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.879Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.881Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.882Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.883Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.885Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.887Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.888Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.893Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.894Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.898Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.899Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.901Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.902Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.904Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.906Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.908Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.909Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.911Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.913Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.915Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.919Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.921Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.923Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.925Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.927Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.928Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.929Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.931Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.938Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.940Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.943Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.944Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.946Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.947Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.949Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.953Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng
+2026-12-29T02:07:59.954Z | session=AVEUGLE500 | pid=6061 | OUVERTURE_MEMOIRE | mode=ram etiquette=lng db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_lng.db
+2026-12-29T02:07:59.956Z | session=AVEUGLE500 | pid=6061 | FERMETURE_MEMOIRE | etiquette=lng

@@ -1,0 +1,109 @@
+[
+ {
+  "id": "G-01",
+  "cat": "relations_propositions",
+  "phrase": "Les graines ont été semées, puis la serre B a été ouverte ce matin.",
+  "attendu": [
+   "OBJET: graine",
+   "OBJET: serre_B",
+   "FAIT: semer(graine)",
+   "FAIT: ouvrir(serre_B)",
+   "TEMPORALITE: ce matin",
+   "RELATION: seq(semer(graine),ouvrir(serre_B))"
+  ]
+ },
+ {
+  "id": "G-02",
+  "cat": "negation",
+  "phrase": "Aucun planton n'a ouvert la serre C hier.",
+  "attendu": [
+   "OBJET: planton",
+   "OBJET: serre_C",
+   "NEGATION: ouvrir(serre_C)",
+   "TEMPORALITE: hier"
+  ]
+ },
+ {
+  "id": "G-03",
+  "cat": "valeur_numerique",
+  "phrase": "La serre A a été mesurée à 24 degrés avant-hier.",
+  "attendu": [
+   "OBJET: serre_A",
+   "FAIT: mesurer(serre_A,24)",
+   "TEMPORALITE: avant-hier"
+  ]
+ },
+ {
+  "id": "G-04",
+  "cat": "expression_nouvelle",
+  "phrase": "Le vournel a été arrosé ce matin.",
+  "attendu": [
+   "FAIT: arroser(vournel)",
+   "INCONNU: vournel",
+   "TEMPORALITE: ce matin"
+  ]
+ },
+ {
+  "id": "G-05",
+  "cat": "conditions",
+  "phrase": "Si la serre B est sèche, alors elle doit être arrosée ce soir.",
+  "attendu": [
+   "OBJET: serre_B",
+   "REGLE_CANDIDATE: si seche(serre_B) alors arroser(serre_B)",
+   "TEMPORALITE: ce soir"
+  ]
+ },
+ {
+  "id": "G-06",
+  "cat": "relations_propositions",
+  "phrase": "Le plant porte des fruits et la serre A est humide.",
+  "attendu": [
+   "OBJET: plants",
+   "OBJET: serre_A",
+   "FAIT: porter_fruits(plants)",
+   "FAIT: humide(serre_A)"
+  ]
+ },
+ {
+  "id": "G-07",
+  "cat": "pronoms",
+  "phrase": "Les tomates ont été récoltées, puis elles ont été traitées.",
+  "attendu": [
+   "OBJET: tomate",
+   "FAIT: recolter(tomate)",
+   "FAIT: traiter(tomate)",
+   "RELATION: seq(recolter(tomate),traiter(tomate))"
+  ]
+ },
+ {
+  "id": "G-08",
+  "cat": "question",
+  "phrase": "Quelle température a été mesurée dans la serre C ?",
+  "attendu": [
+   "OBJET: serre_C",
+   "QUESTION: mesurer(serre_C,?V)",
+   "INCONNU: température"
+  ]
+ },
+ {
+  "id": "G-09",
+  "cat": "phrases_complexes",
+  "phrase": "Le basilic a été traité, la tomate a été arrosée.",
+  "attendu": [
+   "OBJET: basilic",
+   "OBJET: tomate",
+   "FAIT: traiter(basilic)",
+   "FAIT: arroser(tomate)"
+  ]
+ },
+ {
+  "id": "G-10",
+  "cat": "negation",
+  "phrase": "Aucune graine n'a été semée dans la serre D.",
+  "attendu": [
+   "OBJET: graine",
+   "NEGATION: semer(graine)",
+   "INCONNU: serre_D"
+  ]
+ }
+]

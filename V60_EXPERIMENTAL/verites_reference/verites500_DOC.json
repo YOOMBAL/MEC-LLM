@@ -1,0 +1,802 @@
+{
+ "famille": "DOC",
+ "verites": [
+  {
+   "case_id": "DOC-01-01",
+   "attendu": {
+    "nb_faits": 3,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-01-02",
+   "attendu": {
+    "nb_faits": 3,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-01-03",
+   "attendu": {
+    "nb_faits": 3,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-01-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 2
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-01-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 2
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-01-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-01-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "continu"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-01-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "residus"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-01-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-01-10",
+   "attendu": {
+    "source_attendue": "DOC-1",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-02-01",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-02-02",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-02-03",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-02-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-02-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-02-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-02-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "120"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-02-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "triphasee"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-02-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-02-10",
+   "attendu": {
+    "source_attendue": "DOC-2",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-03-01",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-03-02",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-03-03",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-03-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-03-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-03-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-03-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "ok"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-03-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "oui"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-03-09",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "chaînage à deux niveaux déclarés dans le document"
+  },
+  {
+   "case_id": "DOC-03-10",
+   "attendu": {
+    "source_attendue": "DOC-3",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-04-01",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-04-02",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-04-03",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-04-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-04-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-04-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-04-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "non"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-04-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "non"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-04-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-04-10",
+   "attendu": {
+    "source_attendue": "DOC-4",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-05-01",
+   "attendu": {
+    "nb_faits": 4,
+    "nb_rejets": 0
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-05-02",
+   "attendu": {
+    "nb_faits": 4,
+    "nb_rejets": 0
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-05-03",
+   "attendu": {
+    "nb_faits": 4,
+    "nb_rejets": 0
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-05-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 0
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-05-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 0
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-05-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-05-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "52"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-05-08",
+   "attendu": {
+    "conclusion": "ABSTENTION"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-05-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-05-10",
+   "attendu": {
+    "source_attendue": "DOC-5",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-06-01",
+   "attendu": {
+    "nb_faits": 3,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-06-02",
+   "attendu": {
+    "nb_faits": 3,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-06-03",
+   "attendu": {
+    "nb_faits": 3,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-06-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-06-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-06-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-06-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "continu"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-06-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "52"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-06-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-06-10",
+   "attendu": {
+    "source_attendue": "DOC-6",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-07-01",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-07-02",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-07-03",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-07-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 2
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-07-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 2
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-07-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-07-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "120"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-07-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "90"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-07-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-07-10",
+   "attendu": {
+    "source_attendue": "DOC-7",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-08-01",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 0
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-08-02",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 0
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-08-03",
+   "attendu": {
+    "nb_faits": 2,
+    "nb_rejets": 0
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-08-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 0
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-08-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 0
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-08-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-08-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "residus"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-08-08",
+   "attendu": {
+    "conclusion": "ABSTENTION"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-08-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-08-10",
+   "attendu": {
+    "source_attendue": "DOC-8",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-09-01",
+   "attendu": {
+    "nb_faits": 1,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-09-02",
+   "attendu": {
+    "nb_faits": 1,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-09-03",
+   "attendu": {
+    "nb_faits": 1,
+    "nb_rejets": 2
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-09-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-09-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-09-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": 1
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-09-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "neutralisation"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-09-08",
+   "attendu": {
+    "conclusion": "ABSTENTION"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-09-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "aucune chaîne déclarée dans ce document"
+  },
+  {
+   "case_id": "DOC-09-10",
+   "attendu": {
+    "source_attendue": "DOC-9",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  },
+  {
+   "case_id": "DOC-10-01",
+   "attendu": {
+    "nb_faits": 1,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-10-02",
+   "attendu": {
+    "nb_faits": 1,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-10-03",
+   "attendu": {
+    "nb_faits": 1,
+    "nb_rejets": 1
+   },
+   "methode": "comptage analytique des lignes typées du document"
+  },
+  {
+   "case_id": "DOC-10-04",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-10-05",
+   "attendu": {
+    "opinions_en_memoire": 0,
+    "opinions_rejetees": 1
+   },
+   "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+  },
+  {
+   "case_id": "DOC-10-06",
+   "attendu": {
+    "en_memoire_comme_fait": 0,
+    "rejets_declares": null
+   },
+   "methode": "aucune promotion automatique hypothèse -> fait"
+  },
+  {
+   "case_id": "DOC-10-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "neutralisation"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-10-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "oui"
+   },
+   "methode": "lecture directe de la mémoire construite depuis le document"
+  },
+  {
+   "case_id": "DOC-10-09",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "chaînage à deux niveaux déclarés dans le document"
+  },
+  {
+   "case_id": "DOC-10-10",
+   "attendu": {
+    "source_attendue": "DOC-10",
+    "trouvee": true
+   },
+   "methode": "la réponse doit citer la source du document"
+  }
+ ],
+ "methode": "modèle analytique indépendant du moteur",
+ "publiees_apres_sceau": "2026-12-29T02:07:59.551Z"
+}

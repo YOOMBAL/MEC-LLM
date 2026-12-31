@@ -1,0 +1,228 @@
+{
+ "format": "MEC-LLM-memoire-E/1.0",
+ "nb_entrees": 5,
+ "entrees": {
+  "E-0001": {
+   "id": "E-0001",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "C08 : composant e5 (boucle expérimentale intégrée) développé, testé et validé sur domaine synthétique limité ; appel réels e1→e4 ; conclusion jamais un fait",
+    "composant": "e5",
+    "type": "technique",
+    "motif": "mandat C08 du décideur — observations→questions→hypothèses→expériences→décision",
+    "empreintes_fichiers": {
+     "boucle_experimentale_e5.py": "50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414",
+     "tests_boucle_e5.py": "1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62",
+     "tests_integration_e1_e5.py": "5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b",
+     "pilote_c08.py": "af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a",
+     "jeux_experimentaux/DEV_scenarios.json": "1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16",
+     "jeux_experimentaux/VAL_scenarios.json": "bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02",
+     "RESULTATS_C08_SCENARIOS.json": "6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0"
+    }
+   },
+   "source": "agent — cycle C08 (mandat §1-§8)",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"e5\", \"description\": \"C08 : composant e5 (boucle expérimentale intégrée) développé, testé et validé sur domaine synthétique limité ; appel réels e1→e4 ; conclusion jamais un fait\", \"empreintes_fichiers\": {\"RESULTATS_C08_SCENARIOS.json\": \"6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0\", \"boucle_experimentale_e5.py\": \"50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414\", \"jeux_experimentaux/DEV_scenarios.json\": \"1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16\", \"jeux_experimentaux/VAL_scenarios.json\": \"bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02\", \"pilote_c08.py\": \"af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a\", \"tests_boucle_e5.py\": \"1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62\", \"tests_integration_e1_e5.py\": \"5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b\"}, \"motif\": \"mandat C08 du décideur — observations→questions→hypothèses→expériences→décision\", \"registre\": \"e6\", \"type\": \"technique\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "C08 : composant e5 (boucle expérimentale intégrée) développé, testé et validé sur domaine synthétique limité ; appel réels e1→e4 ; conclusion jamais un fait",
+      "composant": "e5",
+      "type": "technique",
+      "motif": "mandat C08 du décideur — observations→questions→hypothèses→expériences→décision",
+      "empreintes_fichiers": {
+       "boucle_experimentale_e5.py": "50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414",
+       "tests_boucle_e5.py": "1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62",
+       "tests_integration_e1_e5.py": "5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b",
+       "pilote_c08.py": "af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a",
+       "jeux_experimentaux/DEV_scenarios.json": "1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16",
+       "jeux_experimentaux/VAL_scenarios.json": "bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02",
+       "RESULTATS_C08_SCENARIOS.json": "6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0"
+      }
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — cycle C08 (mandat §1-§8)",
+     "motif": null
+    }
+   ]
+  },
+  "E-0002": {
+   "id": "E-0002",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "approuver (ou corriger/rejeter) la candidate lexique v1.0.3",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "réserves levées par le contrôle C02 — décision réservée",
+    "empreintes_fichiers": {},
+    "options": [
+     "approuver",
+     "demander corrections",
+     "rejeter"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"approuver (ou corriger/rejeter) la candidate lexique v1.0.3\", \"empreintes_fichiers\": {}, \"motif\": \"réserves levées par le contrôle C02 — décision réservée\", \"options\": [\"approuver\", \"demander corrections\", \"rejeter\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "approuver (ou corriger/rejeter) la candidate lexique v1.0.3",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "réserves levées par le contrôle C02 — décision réservée",
+      "empreintes_fichiers": {},
+      "options": [
+       "approuver",
+       "demander corrections",
+       "rejeter"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0003": {
+   "id": "E-0003",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "ouvrir la phase 1 D3-R (révision lemmatisation)",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "point d'arrêt permanent — jamais auto-ouvrir",
+    "empreintes_fichiers": {},
+    "options": [
+     "ouvrir",
+     "maintenir le gel"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"ouvrir la phase 1 D3-R (révision lemmatisation)\", \"empreintes_fichiers\": {}, \"motif\": \"point d'arrêt permanent — jamais auto-ouvrir\", \"options\": [\"ouvrir\", \"maintenir le gel\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "ouvrir la phase 1 D3-R (révision lemmatisation)",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "point d'arrêt permanent — jamais auto-ouvrir",
+      "empreintes_fichiers": {},
+      "options": [
+       "ouvrir",
+       "maintenir le gel"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0004": {
+   "id": "E-0004",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "résolution externe C02 — candidate v1.0.3 inchangée",
+    "empreintes_fichiers": {},
+    "options": [
+     "ajouter en v1.0.4",
+     "ne pas ajouter"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4\", \"empreintes_fichiers\": {}, \"motif\": \"résolution externe C02 — candidate v1.0.3 inchangée\", \"options\": [\"ajouter en v1.0.4\", \"ne pas ajouter\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "résolution externe C02 — candidate v1.0.3 inchangée",
+      "empreintes_fichiers": {},
+      "options": [
+       "ajouter en v1.0.4",
+       "ne pas ajouter"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0005": {
+   "id": "E-0005",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "désigner un contrôleur indépendant",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "toute validation reste interne sans contrôleur",
+    "empreintes_fichiers": {},
+    "options": [
+     "désigner",
+     "maintenir la qualification NON INDEPENDANTE"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"désigner un contrôleur indépendant\", \"empreintes_fichiers\": {}, \"motif\": \"toute validation reste interne sans contrôleur\", \"options\": [\"désigner\", \"maintenir la qualification NON INDEPENDANTE\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "désigner un contrôleur indépendant",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "toute validation reste interne sans contrôleur",
+      "empreintes_fichiers": {},
+      "options": [
+       "désigner",
+       "maintenir la qualification NON INDEPENDANTE"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  }
+ },
+ "horodatage": "2026-12-30T20:16:23+00:00Z",
+ "empreinte_contenu": "07cef43760ef0f7349c3b91b4b350735050832f21fc270b48d2727d34b7d87bd"
+}

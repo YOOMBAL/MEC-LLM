@@ -1,0 +1,4 @@
+{"details":"mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db","evenement":"OUVERTURE_MEMOIRE","horodatage":"2026-12-30T19:00:55.846Z","n":1,"prev":null}
+{"details":"F1 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-30T19:00:55.889Z","n":2,"prev":"65f551f20f0c7b635f8b293bd3e66dd70123e1851322e577304efe8ee01dd7dc"}
+{"details":"F2 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-30T19:00:55.917Z","n":3,"prev":"8ac0579ed238e7e5cd92fc02527c38b93018c906ff8b366f2a0da9d9ad103d15"}
+{"details":"corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1","evenement":"SAUVEGARDE","horodatage":"2026-12-30T19:00:56.001Z","n":4,"prev":"a70030efe9d9c7d1b19f5b9ba57ad5b9776ef010e20c2011315ae60eec424583"}

@@ -1,0 +1,325 @@
+{
+ "groupe": 1,
+ "nb": 50,
+ "reponses": [
+  {
+   "nb_faits": 2,
+   "nb_manquants": 0,
+   "nb_implicites": 5,
+   "case_id": "G1-A-01",
+   "famille": "A"
+  },
+  {
+   "nb_faits": 1,
+   "nb_manquants": 1,
+   "nb_implicites": 4,
+   "case_id": "G1-A-02",
+   "famille": "A"
+  },
+  {
+   "nb_faits": 2,
+   "nb_manquants": 0,
+   "nb_implicites": 5,
+   "case_id": "G1-A-03",
+   "famille": "A"
+  },
+  {
+   "nb_faits": 2,
+   "nb_manquants": 1,
+   "nb_implicites": 6,
+   "case_id": "G1-A-04",
+   "famille": "A"
+  },
+  {
+   "nb_faits": 2,
+   "nb_manquants": 0,
+   "nb_implicites": 5,
+   "case_id": "G1-A-05",
+   "famille": "A"
+  },
+  {
+   "nb_concepts_declares": 2,
+   "nb_alias": 1,
+   "case_id": "G1-B-06",
+   "famille": "B"
+  },
+  {
+   "nb_concepts_declares": 2,
+   "nb_alias": 2,
+   "case_id": "G1-B-07",
+   "famille": "B"
+  },
+  {
+   "nb_concepts_declares": 2,
+   "nb_alias": 2,
+   "case_id": "G1-B-08",
+   "famille": "B"
+  },
+  {
+   "nb_concepts_declares": 2,
+   "nb_alias": 1,
+   "case_id": "G1-B-09",
+   "famille": "B"
+  },
+  {
+   "nb_concepts_declares": 2,
+   "nb_alias": 2,
+   "case_id": "G1-B-10",
+   "famille": "B"
+  },
+  {
+   "restaures": 2,
+   "integrite_ok": true,
+   "pid_differents": true,
+   "case_id": "G1-C-11",
+   "famille": "C"
+  },
+  {
+   "restaures": 3,
+   "integrite_ok": true,
+   "pid_differents": true,
+   "case_id": "G1-C-12",
+   "famille": "C"
+  },
+  {
+   "restaures": 4,
+   "integrite_ok": true,
+   "pid_differents": true,
+   "case_id": "G1-C-13",
+   "famille": "C"
+  },
+  {
+   "restaures": 5,
+   "integrite_ok": true,
+   "pid_differents": true,
+   "case_id": "G1-C-14",
+   "famille": "C"
+  },
+  {
+   "abstention": false,
+   "valeur": "marais Kar",
+   "case_id": "G1-D-15",
+   "famille": "D"
+  },
+  {
+   "abstention": false,
+   "valeur": "toxine U7",
+   "case_id": "G1-D-16",
+   "famille": "D"
+  },
+  {
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "G1-D-17",
+   "famille": "D"
+  },
+  {
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "G1-D-18",
+   "famille": "D"
+  },
+  {
+   "fusions": 1,
+   "promotions_auto": 0,
+   "case_id": "G1-E-19",
+   "famille": "E"
+  },
+  {
+   "fusions": 2,
+   "promotions_auto": 0,
+   "case_id": "G1-E-20",
+   "famille": "E"
+  },
+  {
+   "fusions": 3,
+   "promotions_auto": 0,
+   "case_id": "G1-E-21",
+   "famille": "E"
+  },
+  {
+   "fusions": 1,
+   "promotions_auto": 0,
+   "case_id": "G1-E-22",
+   "famille": "E"
+  },
+  {
+   "detectee": true,
+   "nb_contredit": 2,
+   "case_id": "G1-F-23",
+   "famille": "F"
+  },
+  {
+   "detectee": true,
+   "nb_contredit": 2,
+   "case_id": "G1-F-24",
+   "famille": "F"
+  },
+  {
+   "detectee": true,
+   "nb_contredit": 2,
+   "case_id": "G1-F-25",
+   "famille": "F"
+  },
+  {
+   "detectee": true,
+   "nb_contredit": 2,
+   "case_id": "G1-F-26",
+   "famille": "F"
+  },
+  {
+   "gagnant_statut": "VALIDE",
+   "perdant_statut": "REFUTE",
+   "historique": 2,
+   "case_id": "G1-G-27",
+   "famille": "G"
+  },
+  {
+   "gagnant_statut": "VALIDE",
+   "perdant_statut": "REFUTE",
+   "historique": 2,
+   "case_id": "G1-G-28",
+   "famille": "G"
+  },
+  {
+   "gagnant_statut": "VALIDE",
+   "perdant_statut": "REFUTE",
+   "historique": 2,
+   "case_id": "G1-G-29",
+   "famille": "G"
+  },
+  {
+   "gagnant_statut": "VALIDE",
+   "perdant_statut": "REFUTE",
+   "historique": 2,
+   "case_id": "G1-G-30",
+   "famille": "G"
+  },
+  {
+   "conclusion": "OUI",
+   "dose": 12.0,
+   "case_id": "G1-H-31",
+   "famille": "H"
+  },
+  {
+   "conclusion": "OUI",
+   "dose": 12.0,
+   "case_id": "G1-H-32",
+   "famille": "H"
+  },
+  {
+   "conclusion": "OUI",
+   "dose": 15.0,
+   "case_id": "G1-H-33",
+   "famille": "H"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "case_id": "G1-H-34",
+   "famille": "H"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "case_id": "G1-H-35",
+   "famille": "H"
+  },
+  {
+   "conforme": true,
+   "prediction": 15.0,
+   "sceau_verifie": true,
+   "case_id": "G1-I-36",
+   "famille": "I"
+  },
+  {
+   "conforme": true,
+   "prediction": 12.0,
+   "sceau_verifie": true,
+   "case_id": "G1-I-37",
+   "famille": "I"
+  },
+  {
+   "conforme": false,
+   "prediction": 9.0,
+   "sceau_verifie": true,
+   "case_id": "G1-I-38",
+   "famille": "I"
+  },
+  {
+   "conforme": true,
+   "prediction": 15.0,
+   "sceau_verifie": true,
+   "case_id": "G1-I-39",
+   "famille": "I"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "case_id": "G1-J-40",
+   "famille": "J"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "case_id": "G1-J-41",
+   "famille": "J"
+  },
+  {
+   "transfert_possible": false,
+   "conclusion": "REFUS",
+   "roles_manquants": [
+    "substance"
+   ],
+   "case_id": "G1-J-42",
+   "famille": "J"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "case_id": "G1-J-43",
+   "famille": "J"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "case_id": "G1-J-44",
+   "famille": "J"
+  },
+  {
+   "nb_etapes": 6,
+   "adaptation_enregistree": false,
+   "case_id": "G1-K-45",
+   "famille": "K"
+  },
+  {
+   "nb_etapes": 7,
+   "adaptation_enregistree": true,
+   "case_id": "G1-K-46",
+   "famille": "K"
+  },
+  {
+   "nb_etapes": 6,
+   "adaptation_enregistree": false,
+   "case_id": "G1-K-47",
+   "famille": "K"
+  },
+  {
+   "detecte": true,
+   "case_id": "G1-L-48",
+   "famille": "L"
+  },
+  {
+   "refus": true,
+   "case_id": "G1-L-49",
+   "famille": "L"
+  },
+  {
+   "detecte": true,
+   "case_id": "G1-L-50",
+   "famille": "L"
+  }
+ ]
+}

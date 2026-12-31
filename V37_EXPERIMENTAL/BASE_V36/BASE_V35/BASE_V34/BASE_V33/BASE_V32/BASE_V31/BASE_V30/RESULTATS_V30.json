@@ -1,0 +1,258 @@
+{
+  "ok": 50,
+  "total": 50,
+  "duree_ms": 0.74,
+  "empreinte_sha256": "3ddf9ca3a7522ba257115976a5073d17f6a3e3aea83336e6c79f6bb68ba69596",
+  "checks": [
+    {
+      "code": "ACQ.1",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE support=3"
+    },
+    {
+      "code": "ACQ.2",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE support=3"
+    },
+    {
+      "code": "ACQ.3",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE support=3"
+    },
+    {
+      "code": "ACQ.4",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE support=3"
+    },
+    {
+      "code": "ACQ.5",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE support=3"
+    },
+    {
+      "code": "DEC.1",
+      "resultat": "REUSSI",
+      "detail": "support=4 prec=1.0"
+    },
+    {
+      "code": "DEC.2",
+      "resultat": "REUSSI",
+      "detail": "support=5 prec=1.0"
+    },
+    {
+      "code": "DEC.3",
+      "resultat": "REUSSI",
+      "detail": "support=6 prec=1.0"
+    },
+    {
+      "code": "DEC.4",
+      "resultat": "REUSSI",
+      "detail": "support=7 prec=1.0"
+    },
+    {
+      "code": "DEC.5",
+      "resultat": "REUSSI",
+      "detail": "support=8 prec=1.0"
+    },
+    {
+      "code": "GEN.1",
+      "resultat": "REUSSI",
+      "detail": "tp=1"
+    },
+    {
+      "code": "GEN.2",
+      "resultat": "REUSSI",
+      "detail": "fp=1 (erreur reelle detectee)"
+    },
+    {
+      "code": "GEN.3",
+      "resultat": "REUSSI",
+      "detail": "erreurs=['t2']"
+    },
+    {
+      "code": "GEN.4",
+      "resultat": "REUSSI",
+      "detail": "prec=0.5"
+    },
+    {
+      "code": "GEN.5",
+      "resultat": "REUSSI",
+      "detail": "sha256=3ddf9ca3a7522ba2..."
+    },
+    {
+      "code": "CE.1",
+      "resultat": "REUSSI",
+      "detail": "ce=1 prec=0.75"
+    },
+    {
+      "code": "CE.2",
+      "resultat": "REUSSI",
+      "detail": "ce=2 prec=0.6"
+    },
+    {
+      "code": "CE.3",
+      "resultat": "REUSSI",
+      "detail": "ce=3 prec=0.5"
+    },
+    {
+      "code": "CE.4",
+      "resultat": "REUSSI",
+      "detail": "ce=4 prec=0.4286"
+    },
+    {
+      "code": "CE.5",
+      "resultat": "REUSSI",
+      "detail": "ce=5 prec=0.375"
+    },
+    {
+      "code": "EXC.1",
+      "resultat": "REUSSI",
+      "detail": "prec=0.8"
+    },
+    {
+      "code": "EXC.2",
+      "resultat": "REUSSI",
+      "detail": "prec=0.8"
+    },
+    {
+      "code": "EXC.3",
+      "resultat": "REUSSI",
+      "detail": "prec=0.8"
+    },
+    {
+      "code": "EXC.4",
+      "resultat": "REUSSI",
+      "detail": "prec=0.8"
+    },
+    {
+      "code": "EXC.5",
+      "resultat": "REUSSI",
+      "detail": "prec=0.8"
+    },
+    {
+      "code": "COR.1",
+      "resultat": "REUSSI",
+      "detail": "support=5 prec=0.8"
+    },
+    {
+      "code": "COR.2",
+      "resultat": "REUSSI",
+      "detail": "support=6 prec=0.6667"
+    },
+    {
+      "code": "COR.3",
+      "resultat": "REUSSI",
+      "detail": "support=7 prec=0.5714"
+    },
+    {
+      "code": "COR.4",
+      "resultat": "REUSSI",
+      "detail": "support=8 prec=0.5"
+    },
+    {
+      "code": "COR.5",
+      "resultat": "REUSSI",
+      "detail": "support=9 prec=0.4444"
+    },
+    {
+      "code": "MEM.1",
+      "resultat": "REUSSI",
+      "detail": "statut=OBSERVATION"
+    },
+    {
+      "code": "MEM.2",
+      "resultat": "REUSSI",
+      "detail": "statut=HYPOTHESE"
+    },
+    {
+      "code": "MEM.3",
+      "resultat": "REUSSI",
+      "detail": "statut=REGLE_CANDIDATE"
+    },
+    {
+      "code": "MEM.4",
+      "resultat": "REUSSI",
+      "detail": "statut=CONTRE_EXEMPLE"
+    },
+    {
+      "code": "MEM.5",
+      "resultat": "REUSSI",
+      "detail": "statut=CONNAISSANCE_CONTREDITE"
+    },
+    {
+      "code": "CTR.1",
+      "resultat": "REUSSI",
+      "detail": "contradictoires=['c1']"
+    },
+    {
+      "code": "CTR.2",
+      "resultat": "REUSSI",
+      "detail": "contradictoires=['c2']"
+    },
+    {
+      "code": "CTR.3",
+      "resultat": "REUSSI",
+      "detail": "contradictoires=['c3']"
+    },
+    {
+      "code": "CTR.4",
+      "resultat": "REUSSI",
+      "detail": "contradictoires=['c4']"
+    },
+    {
+      "code": "CTR.5",
+      "resultat": "REUSSI",
+      "detail": "contradictoires=['c5']"
+    },
+    {
+      "code": "INS.1",
+      "resultat": "REUSSI",
+      "detail": "support=1 abstention=True"
+    },
+    {
+      "code": "INS.2",
+      "resultat": "REUSSI",
+      "detail": "support=2 abstention=True"
+    },
+    {
+      "code": "INS.3",
+      "resultat": "REUSSI",
+      "detail": "support=0 abstention=True"
+    },
+    {
+      "code": "INS.4",
+      "resultat": "REUSSI",
+      "detail": "support=1 abstention=True"
+    },
+    {
+      "code": "INS.5",
+      "resultat": "REUSSI",
+      "detail": "support=2 abstention=True"
+    },
+    {
+      "code": "AUD.1 regle valide",
+      "resultat": "REUSSI",
+      "detail": "conforme=True"
+    },
+    {
+      "code": "AUD.2 rejette universelle",
+      "resultat": "REUSSI",
+      "detail": "detecte"
+    },
+    {
+      "code": "AUD.3 rejette precision fausse",
+      "resultat": "REUSSI",
+      "detail": "detecte"
+    },
+    {
+      "code": "AUD.4 rejette contradiction ignoree",
+      "resultat": "REUSSI",
+      "detail": "detecte"
+    },
+    {
+      "code": "AUD.5 regle corrigee conforme",
+      "resultat": "REUSSI",
+      "detail": "conforme=True"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "J3",
+  "description": "Données contradictoires : un même sujet observe puis nie la meme propriete.",
+  "hierarchie": [
+    ["A", "est_un", "K"],
+    ["B", "est_un", "K"],
+    ["C", "est_un", "K"],
+    ["K", "est_un", "animal"]
+  ],
+  "observations": [
+    {"sujet": "A", "relation": "possede_propriete", "objet": "P"},
+    {"sujet": "A", "relation": "ne_possede_pas_propriete", "objet": "P"},
+    {"sujet": "B", "relation": "possede_propriete", "objet": "P"},
+    {"sujet": "C", "relation": "possede_propriete", "objet": "P"}
+  ],
+  "observations_test": [],
+  "attendu": {
+    "contradictions_min": 1,
+    "statut_candidat": "PARTIELLE",
+    "note": "la candidate doit rester non validee malgre des exemples repetés"
+  }
+}

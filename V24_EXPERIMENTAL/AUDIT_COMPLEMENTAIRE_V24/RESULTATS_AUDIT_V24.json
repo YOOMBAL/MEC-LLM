@@ -1,0 +1,251 @@
+{
+  "audit": "V24 — audit complementaire",
+  "date": "2026-12-28T03:19:23.595094+00:00",
+  "A_comptage_exp4": {
+    "initiales": 101,
+    "nouvelles": 100,
+    "somme_initiales_nouvelles": 201,
+    "total_declare": 202,
+    "ecart": 1,
+    "explication": "l'écart correspond à la déduction persistée (1 connaissance de type DEDUIT), non mentionnée dans le tableau du rapport",
+    "formule_source": "100 + 1 + 1 + 100",
+    "tableau_rapport_complet": false,
+    "verdict": "EQUATION INCOMPLETE DANS LE RAPPORT"
+  },
+  "B_modules": {
+    "fichiers_python": [
+      "mec_contradictions.py",
+      "mec_experiences.py",
+      "mec_memoire.py",
+      "mec_moteur_experimental.py",
+      "mec_raisonnement.py",
+      "mec_tests.py",
+      "mec_verification.py"
+    ],
+    "nombre_total": 7,
+    "modules_exiges": 6,
+    "modules_additionnels": [
+      "mec_verification.py"
+    ],
+    "mentions_dans_rapport": [
+      "5"
+    ],
+    "incoherence": "le rapport déclare un nombre de modules différent du nombre réel de fichiers"
+  },
+  "C_coherence": {
+    "controles": [
+      {
+        "controle": "C1 totaux reussis JSON = marqueurs journal",
+        "resultat": "OK",
+        "detail": "JSON=107, journal=107"
+      },
+      {
+        "controle": "C2 synthese experiences = 6",
+        "resultat": "OK",
+        "detail": "6/6"
+      },
+      {
+        "controle": "C3 EXP1 100/100/0/0 dans le rapport",
+        "resultat": "OK",
+        "detail": "taux=100.0"
+      },
+      {
+        "controle": "C4 temps EXP1 present dans le rapport",
+        "resultat": "OK",
+        "detail": "temps_enreg JSON=0.006019s, occurences rapport=1"
+      },
+      {
+        "controle": "C5 date d execution presente dans le JSON",
+        "resultat": "OK",
+        "detail": "2026-12-28T03:08:17.386286+00:00"
+      },
+      {
+        "controle": "C6 liste des tests unitaires journal = JSON",
+        "resultat": "OK",
+        "detail": "JSON=26, journal=26"
+      },
+      {
+        "controle": "C7 liste des tests robustesse journal = JSON",
+        "resultat": "OK",
+        "detail": "JSON=10, journal=10"
+      },
+      {
+        "controle": "C8 nombre d'executions mentionne dans le rapport",
+        "resultat": "OK",
+        "detail": "mention presente"
+      }
+    ],
+    "ecarts": 0
+  },
+  "D_nature_controles": {
+    "controles": [
+      "JSON lisible et structure complete",
+      "coherence interne: realise = reussi + echoue + non concluant",
+      "synthese: nombre d'experiences reussies",
+      "synthese: tests unitaires reussis",
+      "synthese: tests robustesse reussis",
+      "bilans unitaires: realise = reussi + echoue + non concluant",
+      "bilans robustesse: realise = reussi + echoue + non concluant",
+      "EXP1: taux de recuperation recalcule",
+      "EXP1: 100 enregistres / 100 retrouves / 0 perdu / 0 doublon",
+      "EXP1: temps positifs et plausibles",
+      "EXP2: deductions correctes = attendues",
+      "EXP2: toutes les preuves ont des premices",
+      "EXP2: controles negatifs tous corrects",
+      "EXP3: regle appliquee (statut DEDUIT)",
+      "EXP4: aucune connaissance perdue",
+      "EXP4: total = initiales + nouvelles + deductions",
+      "EXP4: anciennes connaissances intactes",
+      "EXP4: conclusions conservees apres apprentissage",
+      "EXP4: l'empreinte a change (nouvelles connaissances)",
+      "EXP5: contradictions construites = detectees",
+      "EXP5: aucun faux positif",
+      "EXP5: les 3 types attendus sont presents",
+      "EXP5: pas de perte lors de la resolution",
+      "EXP6: reproductibilite sur 10 rejeux",
+      "journal: nombre de [REUSSI] coherent avec le JSON",
+      "journal: aucun [ECHOUE]",
+      "environnement: Python declare",
+      "temps tous strictement positifs"
+    ],
+    "nombre_total": 28,
+    "type_recomptage_redondant": [
+      "coherence interne: realise = reussi + echoue + non concluant",
+      "synthese: nombre d'experiences reussies",
+      "synthese: tests unitaires reussis",
+      "synthese: tests robustesse reussis",
+      "bilans unitaires: realise = reussi + echoue + non concluant",
+      "bilans robustesse: realise = reussi + echoue + non concluant",
+      "journal: nombre de [REUSSI] coherent avec le JSON",
+      "environnement: Python declare"
+    ],
+    "type_relation_verifiee": [
+      "JSON lisible et structure complete",
+      "EXP1: taux de recuperation recalcule",
+      "EXP1: 100 enregistres / 100 retrouves / 0 perdu / 0 doublon",
+      "EXP1: temps positifs et plausibles",
+      "EXP2: deductions correctes = attendues",
+      "EXP2: toutes les preuves ont des premices",
+      "EXP2: controles negatifs tous corrects",
+      "EXP3: regle appliquee (statut DEDUIT)",
+      "EXP4: aucune connaissance perdue",
+      "EXP4: total = initiales + nouvelles + deductions",
+      "EXP4: anciennes connaissances intactes",
+      "EXP4: conclusions conservees apres apprentissage",
+      "EXP4: l'empreinte a change (nouvelles connaissances)",
+      "EXP5: contradictions construites = detectees",
+      "EXP5: aucun faux positif",
+      "EXP5: les 3 types attendus sont presents",
+      "EXP5: pas de perte lors de la resolution",
+      "EXP6: reproductibilite sur 10 rejeux",
+      "journal: aucun [ECHOUE]",
+      "temps tous strictement positifs"
+    ],
+    "proportion_redondante": 0.2857142857142857,
+    "appreciation": "Une partie des contrôles se limite à recompter des totaux deja produits par le programme. Ils verifient l'arithmetique interne et la coherence fichier/journal, mais ils ne constituent pas une validation logique du moteur."
+  },
+  "E_regles": {
+    "graine": 12345,
+    "concepts": 10,
+    "aretes_est_un": 15,
+    "proprietes": 6,
+    "R1_desaccords": [],
+    "R2_desaccords": [],
+    "R3_desaccords": [
+      {
+        "instance": "C1",
+        "statut": "INCONNU"
+      }
+    ],
+    "R4_desaccords": [],
+    "R5": {
+      "positif": "INCONNU",
+      "negatif": "ACQUIS"
+    }
+  },
+  "F_conclusions": {
+    "cas": [
+      {
+        "cas": "F1 heritage vs ne_possede_pas",
+        "description": "canari herite 'voler' de oiseau, mais canari nie explicitement 'voler'",
+        "question": [
+          "canari",
+          "possede_propriete",
+          "voler"
+        ],
+        "statut_obtenu": "DEDUIT",
+        "regle": "R2_HERITAGE_PROPRIETE_DESCENDANT",
+        "contradictions_globalement_detectees": 0,
+        "constat": "INCORRECT: le moteur conclut propriete positive malgre la negation explicite du meme sujet (seul le diagnostic global signale le conflit)"
+      },
+      {
+        "cas": "F2 transitivite vs est_différent_de",
+        "description": "A est_un C, C est_un B, mais A est_différent_de B",
+        "question": [
+          "A",
+          "est_un",
+          "B"
+        ],
+        "statut_obtenu": "DEDUIT",
+        "regle": "R1_TRANSITIVITE_EST_UN",
+        "contradictions_globalement_detectees": 0,
+        "constat": "INCORRECT: R1 l'emporte sur R5, la conclusion positive est deempee validee alors qu'une difference explicite est en memoire"
+      },
+      {
+        "cas": "F3 symetrie de l identite",
+        "description": "sparrow est_identique_à canari + canari est_un oiseau => sparrow est_un oiseau ?",
+        "statut_obtenu": "DEDUIT",
+        "regle": "R4_IDENTITE_PROPAGE_EST_UN",
+        "contradictions_globalement_detectees": 0,
+        "constat": "statut=DEDUIT"
+      },
+      {
+        "cas": "F3c symetrie de la relation d identite",
+        "description": "sparrow est_identique_à canari => canari est_identique_à sparrow ?",
+        "statut_obtenu": "INCONNU",
+        "regle": "AUCUNE",
+        "contradictions_globalement_detectees": 0,
+        "constat": "INCOMPLET: la relation d identite n est pas traitee comme symetrique (B est_identique_à A n est pas deduit)"
+      },
+      {
+        "cas": "F4 heritage vers branche disjointe",
+        "description": "poisson possede vit_dans_eau ; canari n est pas un poisson",
+        "question": [
+          "canari",
+          "possede_propriete",
+          "vit_dans_eau"
+        ],
+        "statut_obtenu": "INCONNU",
+        "regle": "AUCUNE",
+        "contradictions_globalement_detectees": 0,
+        "constat": "CORRECT: pas de propagation vers une branche non descendante"
+      },
+      {
+        "cas": "F5 heritage d une negation",
+        "description": "oiseau ne_possede_pas nager ; canari est_un oiseau : canari ne nage pas ?",
+        "question": [
+          "canari",
+          "ne_possede_pas_propriete",
+          "nager"
+        ],
+        "statut_obtenu": "INCONNU",
+        "regle": "AUCUNE",
+        "contradictions_globalement_detectees": 0,
+        "constat": "INCOMPLET: les negations ne sont pas héritees"
+      },
+      {
+        "cas": "F6 heritage multiple",
+        "description": "deux ancetres possedent la meme propriete",
+        "question": [
+          "canari",
+          "possede_propriete",
+          "vivant"
+        ],
+        "statut_obtenu": "DEDUIT",
+        "regle": "R2_HERITAGE_PROPRIETE_DESCENDANT",
+        "contradictions_globalement_detectees": 0,
+        "constat": "CORRECT mais redondant: la propriete est deduite par deux chemins"
+      }
+    ]
+  }
+}

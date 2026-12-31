@@ -1,0 +1,407 @@
+{
+  "ok": 80,
+  "total": 80,
+  "duree_ms": 1.43,
+  "checks": [
+    {
+      "code": "CMP.01",
+      "resultat": "REUSSI",
+      "detail": "complet"
+    },
+    {
+      "code": "CMP.02",
+      "resultat": "REUSSI",
+      "detail": "complet"
+    },
+    {
+      "code": "CMP.03",
+      "resultat": "REUSSI",
+      "detail": "complet"
+    },
+    {
+      "code": "CMP.04",
+      "resultat": "REUSSI",
+      "detail": "complet"
+    },
+    {
+      "code": "CMP.05",
+      "resultat": "REUSSI",
+      "detail": "complet"
+    },
+    {
+      "code": "CMP.06",
+      "resultat": "REUSSI",
+      "detail": "incomplet"
+    },
+    {
+      "code": "CMP.07",
+      "resultat": "REUSSI",
+      "detail": "incomplet"
+    },
+    {
+      "code": "CMP.08",
+      "resultat": "REUSSI",
+      "detail": "incomplet"
+    },
+    {
+      "code": "CMP.09",
+      "resultat": "REUSSI",
+      "detail": "incomplet"
+    },
+    {
+      "code": "CMP.10",
+      "resultat": "REUSSI",
+      "detail": "incomplet"
+    },
+    {
+      "code": "DEC.01",
+      "resultat": "REUSSI",
+      "detail": "tri valide"
+    },
+    {
+      "code": "DEC.02",
+      "resultat": "REUSSI",
+      "detail": "parallelisme detecte"
+    },
+    {
+      "code": "DEC.03",
+      "resultat": "REUSSI",
+      "detail": "cycle detecte"
+    },
+    {
+      "code": "DEC.04",
+      "resultat": "REUSSI",
+      "detail": "stable 4"
+    },
+    {
+      "code": "DEC.05",
+      "resultat": "REUSSI",
+      "detail": "stable 5"
+    },
+    {
+      "code": "DEC.06",
+      "resultat": "REUSSI",
+      "detail": "stable 6"
+    },
+    {
+      "code": "DEC.07",
+      "resultat": "REUSSI",
+      "detail": "stable 7"
+    },
+    {
+      "code": "DEC.08",
+      "resultat": "REUSSI",
+      "detail": "stable 8"
+    },
+    {
+      "code": "DEC.09",
+      "resultat": "REUSSI",
+      "detail": "stable 9"
+    },
+    {
+      "code": "DEC.10",
+      "resultat": "REUSSI",
+      "detail": "stable 10"
+    },
+    {
+      "code": "PLN.01",
+      "resultat": "REUSSI",
+      "detail": "P_RAPIDE valide=False"
+    },
+    {
+      "code": "PLN.02",
+      "resultat": "REUSSI",
+      "detail": "P_SUR valide=True"
+    },
+    {
+      "code": "PLN.03",
+      "resultat": "REUSSI",
+      "detail": "P_ECO valide=True"
+    },
+    {
+      "code": "PLN.04",
+      "resultat": "REUSSI",
+      "detail": "P_TROP_CHER valide=False"
+    },
+    {
+      "code": "PLN.05",
+      "resultat": "REUSSI",
+      "detail": "P_RAPIDE viole secu"
+    },
+    {
+      "code": "PLN.06",
+      "resultat": "REUSSI",
+      "detail": "P_TROP_CHER viole budget"
+    },
+    {
+      "code": "PLN.07",
+      "resultat": "REUSSI",
+      "detail": "P_SUR valide"
+    },
+    {
+      "code": "PLN.08",
+      "resultat": "REUSSI",
+      "detail": "P_SUR valide"
+    },
+    {
+      "code": "PLN.09",
+      "resultat": "REUSSI",
+      "detail": "P_SUR valide"
+    },
+    {
+      "code": "PLN.10",
+      "resultat": "REUSSI",
+      "detail": "P_SUR valide"
+    },
+    {
+      "code": "OPT.01",
+      "resultat": "REUSSI",
+      "detail": "cout"
+    },
+    {
+      "code": "OPT.02",
+      "resultat": "REUSSI",
+      "detail": "delai"
+    },
+    {
+      "code": "OPT.03",
+      "resultat": "REUSSI",
+      "detail": "secu"
+    },
+    {
+      "code": "OPT.04",
+      "resultat": "REUSSI",
+      "detail": "insoluble"
+    },
+    {
+      "code": "OPT.05",
+      "resultat": "REUSSI",
+      "detail": "audit opt 5"
+    },
+    {
+      "code": "OPT.06",
+      "resultat": "REUSSI",
+      "detail": "audit opt 6"
+    },
+    {
+      "code": "OPT.07",
+      "resultat": "REUSSI",
+      "detail": "audit opt 7"
+    },
+    {
+      "code": "OPT.08",
+      "resultat": "REUSSI",
+      "detail": "audit opt 8"
+    },
+    {
+      "code": "OPT.09",
+      "resultat": "REUSSI",
+      "detail": "audit opt 9"
+    },
+    {
+      "code": "OPT.10",
+      "resultat": "REUSSI",
+      "detail": "audit opt 10"
+    },
+    {
+      "code": "ADP.01",
+      "resultat": "REUSSI",
+      "detail": "panne P_SUR -> P_ECO"
+    },
+    {
+      "code": "ADP.02",
+      "resultat": "REUSSI",
+      "detail": "delai reduit -> P_SUR"
+    },
+    {
+      "code": "ADP.03",
+      "resultat": "REUSSI",
+      "detail": "budget trop bas -> INSOLUBLE"
+    },
+    {
+      "code": "ADP.04",
+      "resultat": "REUSSI",
+      "detail": "contrainte impossible"
+    },
+    {
+      "code": "ADP.05",
+      "resultat": "REUSSI",
+      "detail": "hist 5"
+    },
+    {
+      "code": "ADP.06",
+      "resultat": "REUSSI",
+      "detail": "hist 6"
+    },
+    {
+      "code": "ADP.07",
+      "resultat": "REUSSI",
+      "detail": "hist 7"
+    },
+    {
+      "code": "ADP.08",
+      "resultat": "REUSSI",
+      "detail": "hist 8"
+    },
+    {
+      "code": "ADP.09",
+      "resultat": "REUSSI",
+      "detail": "hist 9"
+    },
+    {
+      "code": "ADP.10",
+      "resultat": "REUSSI",
+      "detail": "hist 10"
+    },
+    {
+      "code": "VER.01",
+      "resultat": "REUSSI",
+      "detail": "P_SUR faisable"
+    },
+    {
+      "code": "VER.02",
+      "resultat": "REUSSI",
+      "detail": "P_TROP_CHER infaisable"
+    },
+    {
+      "code": "VER.03",
+      "resultat": "REUSSI",
+      "detail": "ordre ok"
+    },
+    {
+      "code": "VER.04",
+      "resultat": "REUSSI",
+      "detail": "ordre invalide"
+    },
+    {
+      "code": "VER.05",
+      "resultat": "REUSSI",
+      "detail": "eco ok 5"
+    },
+    {
+      "code": "VER.06",
+      "resultat": "REUSSI",
+      "detail": "eco ok 6"
+    },
+    {
+      "code": "VER.07",
+      "resultat": "REUSSI",
+      "detail": "eco ok 7"
+    },
+    {
+      "code": "VER.08",
+      "resultat": "REUSSI",
+      "detail": "eco ok 8"
+    },
+    {
+      "code": "VER.09",
+      "resultat": "REUSSI",
+      "detail": "eco ok 9"
+    },
+    {
+      "code": "VER.10",
+      "resultat": "REUSSI",
+      "detail": "eco ok 10"
+    },
+    {
+      "code": "ABS.01",
+      "resultat": "REUSSI",
+      "detail": "vide 1"
+    },
+    {
+      "code": "ABS.02",
+      "resultat": "REUSSI",
+      "detail": "vide 2"
+    },
+    {
+      "code": "ABS.03",
+      "resultat": "REUSSI",
+      "detail": "vide 3"
+    },
+    {
+      "code": "ABS.04",
+      "resultat": "REUSSI",
+      "detail": "vide 4"
+    },
+    {
+      "code": "ABS.05",
+      "resultat": "REUSSI",
+      "detail": "vide 5"
+    },
+    {
+      "code": "ABS.06",
+      "resultat": "REUSSI",
+      "detail": "vide 6"
+    },
+    {
+      "code": "ABS.07",
+      "resultat": "REUSSI",
+      "detail": "vide 7"
+    },
+    {
+      "code": "ABS.08",
+      "resultat": "REUSSI",
+      "detail": "vide 8"
+    },
+    {
+      "code": "ABS.09",
+      "resultat": "REUSSI",
+      "detail": "vide 9"
+    },
+    {
+      "code": "ABS.10",
+      "resultat": "REUSSI",
+      "detail": "vide 10"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "sha ok"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "tamper detecte"
+    },
+    {
+      "code": "AUD.03",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 3"
+    },
+    {
+      "code": "AUD.04",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 4"
+    },
+    {
+      "code": "AUD.05",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 5"
+    },
+    {
+      "code": "AUD.06",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 6"
+    },
+    {
+      "code": "AUD.07",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 7"
+    },
+    {
+      "code": "AUD.08",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 8"
+    },
+    {
+      "code": "AUD.09",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 9"
+    },
+    {
+      "code": "AUD.10",
+      "resultat": "REUSSI",
+      "detail": "decision auditee 10"
+    }
+  ]
+}

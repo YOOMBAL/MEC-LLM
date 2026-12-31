@@ -1,0 +1,133 @@
+{
+ "nom": "Vallée de Mirova (problème inédit — aucun rapport avec Kel-Doran)",
+ "note": "Le problème est généré APRÈS le gel du code. La méthode de résolution n'est pas fournie. La vérité de référence n'est pas écrite sur disque avant scellement des prédictions du moteur.",
+ "faits": [
+  {
+   "sujet": "Solvine",
+   "predicat": "est_un",
+   "objet": "plante"
+  },
+  {
+   "sujet": "Belkan",
+   "predicat": "est_un",
+   "objet": "animal"
+  },
+  {
+   "sujet": "Dorvath",
+   "predicat": "est_un",
+   "objet": "animal"
+  },
+  {
+   "sujet": "Gorvun",
+   "predicat": "est_un",
+   "objet": "animal"
+  },
+  {
+   "sujet": "Luzule de Mirova",
+   "predicat": "est_un",
+   "objet": "plante"
+  },
+  {
+   "sujet": "Solvine",
+   "predicat": "pousse_dans",
+   "objet": "rives de Mirova"
+  },
+  {
+   "sujet": "Solvine",
+   "predicat": "contient",
+   "objet": "toxine T9",
+   "quantites": {
+    "dose": {
+     "valeur": 15.0,
+     "unite": "mg/kg"
+    }
+   }
+  },
+  {
+   "sujet": "Luzule de Mirova",
+   "predicat": "pousse_dans",
+   "objet": "rives de Mirova"
+  },
+  {
+   "sujet": "Luzule de Mirova",
+   "predicat": "contient",
+   "objet": "toxine T9",
+   "quantites": {
+    "dose": {
+     "valeur": 7.0,
+     "unite": "mg/kg"
+    }
+   }
+  },
+  {
+   "sujet": "Belkan",
+   "predicat": "mange",
+   "objet": "Solvine"
+  },
+  {
+   "sujet": "Dorvath",
+   "predicat": "mange",
+   "objet": "Belkan"
+  },
+  {
+   "sujet": "Dorvath",
+   "predicat": "possede_filtre",
+   "objet": "toxine T9",
+   "negatif": true
+  },
+  {
+   "sujet": "toxine T9",
+   "predicat": "a_pour_seuil",
+   "quantites": {
+    "seuil": {
+     "valeur": 10.0,
+     "unite": "mg/kg"
+    }
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "TQ-1",
+   "sujet": "Belkan",
+   "predicat": "accumule",
+   "objet": "toxine T9"
+  },
+  {
+   "id": "TQ-2",
+   "sujet": "Belkan",
+   "predicat": "en_danger",
+   "objet": "toxine T9"
+  },
+  {
+   "id": "TQ-3",
+   "sujet": "Dorvath",
+   "predicat": "accumule",
+   "objet": "toxine T9"
+  },
+  {
+   "id": "TQ-4",
+   "sujet": "Dorvath",
+   "predicat": "en_danger",
+   "objet": "toxine T9"
+  },
+  {
+   "id": "TQ-5",
+   "sujet": "Gorvun",
+   "predicat": "accumule",
+   "objet": "toxine T9"
+  },
+  {
+   "id": "TQ-6",
+   "sujet": "Dorvath",
+   "predicat": "possede_filtre",
+   "objet": "toxine T9"
+  },
+  {
+   "id": "TQ-7",
+   "sujet": "Luzule de Mirova",
+   "predicat": "accumule",
+   "objet": "toxine L3"
+  }
+ ]
+}

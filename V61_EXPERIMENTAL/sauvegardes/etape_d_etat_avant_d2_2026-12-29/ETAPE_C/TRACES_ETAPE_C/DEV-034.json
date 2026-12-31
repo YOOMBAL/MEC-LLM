@@ -1,0 +1,172 @@
+{
+ "phrase": "Awa donne la clef à son cousin, puis elle rentre.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "elle",
+    "referent": "Awa"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-034",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa donne la clef à son cousin, puis elle rentre.",
+   "reprise_textuelle": "Awa donne la clef à son cousin, puis elle rentre.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "cousin",
+    "forme_originale": "son cousin",
+    "categorie": "personne",
+    "proprietes": {
+     "possesseur_ref": "E1"
+    },
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "son cousin"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "clef",
+    "forme_originale": "la clef",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "la clef"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "donner",
+    "forme_textuelle": "donne",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E3",
+    "destinataire": "E2",
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "rentrer",
+    "forme_textuelle": "rentre",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "son",
+    "forme_pronom": "possessif",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "accord du possessif avec le possesseur"
+    ],
+    "referent_retenu": "E1",
+    "justification": "possessif : possesseur = sujet du segment",
+    "ambigu": false,
+    "statut": "EXPLICITE",
+    "identifiant": "REF1"
+   },
+   {
+    "expression": "elle",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1",
+     "E3"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E1",
+    "justification": "animéité : le sujet d'un verbe d'action est humain/animal",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF2"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

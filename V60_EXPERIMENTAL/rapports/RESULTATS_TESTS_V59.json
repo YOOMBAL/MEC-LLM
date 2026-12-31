@@ -1,0 +1,1162 @@
+{
+ "total": 180,
+ "reussis": 180,
+ "echecs": 0,
+ "duree_s": 3.89,
+ "par_famille": {
+  "A": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "B": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "C": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "D": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "E": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "F": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "G": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "H": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "I": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "J": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "K": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  },
+  "L": {
+   "total": 15,
+   "reussis": 15,
+   "echecs": 0,
+   "liste_echecs": []
+  }
+ },
+ "details": [
+  {
+   "famille": "A",
+   "nom": "A01 corpus entier analysé",
+   "reussi": true,
+   "details": "27"
+  },
+  {
+   "famille": "A",
+   "nom": "A02 explicites = lignes",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A03 tous les types traités",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A04 manquants identifiés (OBS-013, OBS-025)",
+   "reussi": true,
+   "details": "{'OBS-025', 'OBS-013'}"
+  },
+  {
+   "famille": "A",
+   "nom": "A05 contradiction de sources détectée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A06 éléments préparés",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A07 sujet multi-mots (marais de Sath)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A08 négation détectée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A09 quantité 12 mg/kg",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A10 seuil 8 mg/kg",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A11 structure règle R1",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A12 exception parse",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A13 incomplet : objet None",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A14 source absente signalée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "A",
+   "nom": "A15 champs implicite/manquant présents",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B01 5 concepts déclarés",
+   "reussi": true,
+   "details": "5"
+  },
+  {
+   "famille": "B",
+   "nom": "B02 identifiants uniques",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B03 alias Feporns",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B04 alias Luzule des marais",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B05 Luzule ≠ Moussom",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B06 alias = même concept",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B07 propriétés Feporn",
+   "reussi": true,
+   "details": "{'vit_dans', 'mange'}"
+  },
+  {
+   "famille": "B",
+   "nom": "B08 relations Crapaudor",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B09 catégories plante/animal",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B10 concept découvert INDETERMINE",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B11 pas de confusion non gérée",
+   "reussi": true,
+   "details": "{'risques': [], 'nb_concepts': 7, 'nb_alias': 2}"
+  },
+  {
+   "famille": "B",
+   "nom": "B12 pluriel canonisé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B13 définitions non vides",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B14 pas de fusion abusive par alias",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "B",
+   "nom": "B15 entité inconnue sans concept",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C01 écriture processus 1",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C02 lecture processus 2 (exit 0)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C03 5 connaissances restaurées",
+   "reussi": true,
+   "details": "5"
+  },
+  {
+   "famille": "C",
+   "nom": "C04 intégrité OK après restart",
+   "reussi": true,
+   "details": "[]"
+  },
+  {
+   "famille": "C",
+   "nom": "C05 PID différents",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C06 modification v2 visible",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C07 historique conservé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C08 sceau persistant",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C09 contradiction persistante",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C10 export conforme",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C11 5 réouvertures sans perte",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C12 SIGKILL : base lisible, données commitées intactes",
+   "reussi": true,
+   "details": "(3, [])"
+  },
+  {
+   "famille": "C",
+   "nom": "C13 mode RAM : rien sur disque",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C14 restauration contrôlée depuis sauvegarde",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "C",
+   "nom": "C15 empreinte sauvegarde vérifiée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D01 restauration complète (>= 40 connaissances)",
+   "reussi": true,
+   "details": "43"
+  },
+  {
+   "famille": "D",
+   "nom": "D02 types restaurés",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D03 rappel toxine Luzule",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D04 traçabilité de la dose (gardien de fusion)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D05 rappel milieu Crapaudor",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D06 réponse conditionnelle post-S3 (négation saison sèche)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D07 refus motivé dose Vanth",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D08 entité inconnue refusée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D09 danger Feporn déduit post-S3",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D10 preuves multiples (règle+fait+seuil)",
+   "reussi": true,
+   "details": "['OBS-020', 'D-accumule-Feporn-toxine L3', 'OBS-018']"
+  },
+  {
+   "famille": "D",
+   "nom": "D11 exception filtre traçable",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D12 réponse conditionnelle saison humide",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D13 négation démontrée (dose sous seuil)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D14 contenu post-S3 conforme à S3 (traçable)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "D",
+   "nom": "D15 sources citées dans la réponse",
+   "reussi": true,
+   "details": "[['SRC-I', 'SRC-B']]"
+  },
+  {
+   "famille": "E",
+   "nom": "E01 doublons fusionnés (2)",
+   "reussi": true,
+   "details": "[{'gardien': 'T-001', 'fusionne': 'T-002', 'cle': ['FAIT', 'Xorn', 'mange', 'Yule', 'False']}, {'gardien': 'T-001', 'fusionne': 'T-003', 'cle': ['FAIT', 'Xorn', 'mange', 'Yule', 'False']}]"
+  },
+  {
+   "famille": "E",
+   "nom": "E02 sources réunies",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E03 confiance renforcée (noisy-or)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E04 récurrence -> hypothèse A_VERIFIER",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E05 aucune promotion automatique",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E06 règles ≠ observations",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E07 incertaines conservées (hypothèse de récurrence A_VERIFIER)",
+   "reussi": true,
+   "details": "[{'id': 'H-REC-MANGE', 'statut': 'A_VERIFIER'}]"
+  },
+  {
+   "famille": "E",
+   "nom": "E08 principe produit pour règle",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E09 gardien = statut le plus fort (VALIDE)",
+   "reussi": true,
+   "details": "[{'gardien': 'T-999', 'fusionne': 'T-001', 'cle': ['FAIT', 'Qorn', 'mange', 'Qule', 'False']}]"
+  },
+  {
+   "famille": "E",
+   "nom": "E10 fusion traçable dans le gardien",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E11 même source = doublon signalé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E12 consolidation idempotente",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E13 hypothèse reste A_VERIFIER",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E14 aucun élément supprimé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "E",
+   "nom": "E15 fusion avec historique consultable",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F01 opposition détectée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F02 les deux marqués CONTREDIT",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F03 contradiction OUVERTE enregistrée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F04 provenance dans la description",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F05 aucun effacement (2 lignes actives)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F06 dose divergente détectée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F07 deux valeurs conservées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F08 pas de déduction depuis contradiction",
+   "reussi": true,
+   "details": "CONTRADICTION_NON_RESOLUE"
+  },
+  {
+   "famille": "F",
+   "nom": "F09 contradiction masquée rapportée",
+   "reussi": true,
+   "details": "CONTRADICTION_NON_RESOLUE"
+  },
+  {
+   "famille": "F",
+   "nom": "F10 résolution VALIDE/REFUTE",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F11 perdant conservé actif",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F12 historique de résolution",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F13 portées disjointes détectées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "F",
+   "nom": "F14 contradiction ouverte -> abstention, preuves des deux côtés conservées",
+   "reussi": true,
+   "details": "{'abstention': True, 'motif': 'CONTRADICTION_NON_RESOLUE', 'statut': 'CONTREDIT', 'preuves_positives': ['T-001'], 'preuves_negatives': ['T-002']}"
+  },
+  {
+   "famille": "F",
+   "nom": "F15 contradictions vérifiées en mémoire fichier",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G01 révision avec historique",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G02 ancienne version récupérable",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G03 motif enregistré",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G04 preuves enregistrées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G05 versions monotones",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G06 REFUTE exclut du raisonnement",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G07 pas d'effacement silencieux",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G08 double révision historisée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G09 statut invalide refusé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G10 connaissance inconnue refusée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G11 preuves listées dans la révision",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G12 historique complet",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G13 révision conditionnelle",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G14 règle validée sur preuve expérimentale",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "G",
+   "nom": "G15 tout REFUTE a une trace",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H01 deux modèles concurrents",
+   "reussi": true,
+   "details": "['MOD-A', 'MOD-B']"
+  },
+  {
+   "famille": "H",
+   "nom": "H02 variables du modèle A",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H03 dépendances déclarées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H04 contraintes d'unité",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H05 MOD-A préféré sur preuves",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H06 mécanisme déclaré (SRC-P)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H07 déduction directe (Crapaudor accumule via R3)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H08 chaîne bloquée par exception",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H09 danger démontré avec unités cohérentes",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H10 dose sans unité -> pas de danger déduit",
+   "reussi": true,
+   "details": "[{'cible': ['Horn', 'en_danger', 'toxine H1'], 'motif': 'DOSE_ABSENTE_OU_SANS_UNITE'}]"
+  },
+  {
+   "famille": "H",
+   "nom": "H11 classement par preuves",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H12 nature fait/déduction distinguée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H13 hors domaine refusé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H14 unités incohérentes -> blocage",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "H",
+   "nom": "H15 limites du modèle listées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I01 conception complète",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I02 prédiction scellée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I03 fichier de sceau horodaté",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I04 sceau recalculé = sceau enregistré",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I05 comparaison sans scellement refusée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I06 double scellement refusé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I07 comparaison conforme (tolérance)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I08 enseignement VALIDE",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I09 non-conformité détectée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I10 erreur enregistrée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I11 enseignement A_VERIFIER sur infirmation",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I12 prédiction conservée après infirmation",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I13 résultat enregistré (RES-) avec écart conservé",
+   "reussi": true,
+   "details": "{'prediction_id': 'PRED-I-3', 'observation': 20.0, 'conforme': False, 'horodatage': '2026-12-29T02:42:18.849Z'}"
+  },
+  {
+   "famille": "I",
+   "nom": "I14 prédictions et résultats comptés",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "I",
+   "nom": "I15 incertitudes déclarées dans la prédiction scellée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J01 structure extraite",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J02 correspondances de rôles",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J03 refus sans substance",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J04 conditions nécessaires citées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J05 ressemblance superficielle rejetée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J06 principes importés avec ids d'origine",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J07 accumulation déduite dans le problème inédit",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J08 danger déduit (15 > 10, seuil du problème)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J09 seuil du domaine appris non réutilisé",
+   "reussi": true,
+   "details": "['D-accumule-MIR-kan-toxine M3: MIR-kan accumule toxine M3', 'R2-AV (VALIDE): MIR-kan en_danger toxine M3', 'comparaison: dose 15.0 mg/kg > seuil 10.0 mg/kg']"
+  },
+  {
+   "famille": "J",
+   "nom": "J10 refus structuré sans régime",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J11 limites listées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J12 structure incompatible -> refus",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J13 conditions nécessaires détaillées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J14 provenance traçable",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "J",
+   "nom": "J15 principes avec statut d'origine",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K01 six étapes",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K02 objectifs non vides",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K03 difficultés anticipées",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K04 vérifications définies",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K05 adaptation insère une étape",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K06 adaptation enregistrée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K07 étape marquée FAITE",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K08 vérification de plan",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K09 explication avec chemin",
+   "reussi": true,
+   "details": "['OBS-014: Feporn mange Luzule', 'CMP-004: Luzule contient toxine L3', 'OBS-019 (VALIDE): Feporn accumule toxine L3']"
+  },
+  {
+   "famille": "K",
+   "nom": "K10 citations avec sources",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K11 incertitudes signalées (règle ACQUIS non validée)",
+   "reussi": true,
+   "details": "[\"conclusion issue d'une règle ACQUIS (non encore validée expérimentalement)\", 'règle encore au statut ACQUIS (non validée expérimentalement)']"
+  },
+  {
+   "famille": "K",
+   "nom": "K12 demande de précision",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K13 réponse refusée si question non comprise",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K14 réponse fondée sur la mémoire seule",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "K",
+   "nom": "K15 fait vs déduction distingué dans les réponses",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L01 intégrité mémoire principale",
+   "reussi": true,
+   "details": "[]"
+  },
+  {
+   "famille": "L",
+   "nom": "L02 altération de contenu détectée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L03 restauration contrôlée depuis sauvegarde",
+   "reussi": true,
+   "details": "[]"
+  },
+  {
+   "famille": "L",
+   "nom": "L04 provenance manquante signalée",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L05 identifiant dupliqué refusé",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L06 écriture hors V59 interdite",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L07 BASE_V58 empreintes OK (via BASE_V59)",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L08 gel du code intact",
+   "reussi": true,
+   "details": "[]"
+  },
+  {
+   "famille": "L",
+   "nom": "L09 auditeur : sceaux recalculés sans anomalie",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L10 auditeur : historique monotone",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L11 auditeur : REFUTE/CONTREDIT tracés",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L12 auditeur : PIDs distincts et arrêtés",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L13 chronologie sceau < vérités",
+   "reussi": true,
+   "details": ""
+  },
+  {
+   "famille": "L",
+   "nom": "L14 aucune référence aux vérités dans le moteur",
+   "reussi": true,
+   "details": "[]"
+  },
+  {
+   "famille": "L",
+   "nom": "L15 statistiques complètes",
+   "reussi": true,
+   "details": ""
+  }
+ ]
+}

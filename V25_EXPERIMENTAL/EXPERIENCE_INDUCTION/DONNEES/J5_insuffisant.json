@@ -1,0 +1,17 @@
+{
+  "id": "J5",
+  "description": "Observations insuffisantes : une seule observation ne peut pas justifier une regle.",
+  "hierarchie": [
+    ["chat", "est_un", "mammifère"],
+    ["chien", "est_un", "mammifère"],
+    ["mammifère", "est_un", "animal"]
+  ],
+  "observations": [
+    {"sujet": "chat", "relation": "possede_propriete", "objet": "poil"}
+  ],
+  "observations_test": [],
+  "attendu": {
+    "statut": "INSUFFISANT",
+    "note": "une seule observation ne justifie aucune généralisation"
+  }
+}

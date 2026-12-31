@@ -1,0 +1,488 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 4,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "tache_huile",
+     "etat": "sous_vehicule_A"
+    },
+    "source": "constat visuel garage",
+    "confiance": 0.8,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"sous_vehicule_A\", \"objet\": \"tache_huile\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "tache_huile",
+       "etat": "sous_vehicule_A"
+      },
+      "statut": "hypothese",
+      "confiance": 0.8,
+      "source": "constat visuel garage",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "fait",
+    "contenu": {
+     "objet": "vehicule_A",
+     "etat": "niveau_huile_normale"
+    },
+    "source": "constat visuel garage",
+    "confiance": 0.6,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"niveau_huile_normale\", \"objet\": \"vehicule_A\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "vehicule_A",
+       "etat": "niveau_huile_normale"
+      },
+      "statut": "hypothese",
+      "confiance": 0.6,
+      "source": "constat visuel garage",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "experience",
+    "contenu": {
+     "objet": "vehicule_A",
+     "mesure": "niveau_stable"
+    },
+    "source": "releve jauge",
+    "confiance": 0.55,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"niveau_stable\", \"objet\": \"vehicule_A\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "vehicule_A",
+       "mesure": "niveau_stable"
+      },
+      "statut": "hypothese",
+      "confiance": 0.55,
+      "source": "releve jauge",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "refus",
+     "raisons": [
+      "hypothèses concurrentes encore vivantes : H1, H2"
+     ]
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"issue\": \"refus\", \"raisons\": [\"hypothèses concurrentes encore vivantes : H1, H2\"]}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "refus",
+       "raisons": [
+        "hypothèses concurrentes encore vivantes : H1, H2"
+       ]
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "245b8ec14b3483aeb2413d1d1872bf9ff5e43bb0adc316e94f1a0e3779182cd1"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 0,
+  "compteur": 1,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "f8a8d04d8e0f39f9846ef54a331610d2146e371e2845e8645675db9769257051"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 3,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"sous_vehicule_A\", \"objet\": \"tache_huile\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.2,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0002": {
+    "id": "Q-0002",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"niveau_huile_normale\", \"objet\": \"vehicule_A\"} » ?",
+    "ancrages": [
+     "E-0002"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.4,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "le vehicule A fuit de l'huile",
+      "preuves_pour": [
+       {
+        "description": "tache sous le carter",
+        "source": "constat visuel garage",
+        "confiance": 0.5,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « le niveau d'huile du vehicule A baisse en quarante-huit heures » — résultat « absente »",
+        "source": "releve jauge",
+        "confiance": 0.55,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "le niveau d'huile du vehicule A baisse en quarante-huit heures"
+      ],
+      "statut": "vivante"
+     },
+     {
+      "id": "H2",
+      "enonce": "une autre source a laisse la tache",
+      "preuves_pour": [
+       {
+        "description": "bord de tache irregulier",
+        "source": "constat visuel garage",
+        "confiance": 0.4,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "la tache s'agrandit sans mouvement du vehicule A"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "ouvert",
+    "conclusion": null,
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "23f9f3c78c77fdfb90a1ce332a5d94a2cba0e4641333e22ade639b42305d13c9"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « le niveau d'huile du vehicule A baisse en quarante-huit heures » — résultat « absente »",
+       "source": "releve jauge",
+       "confiance": 0.55
+      },
+      "hash": "5997921d6dd64a2dc3099a9dfa2526724631a93fe0240c2c6bf134f9257afaa6"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "216c3719f7725e38033bd2f779cd5390b93f42cae148ef7a55b1094f75d43fb3"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 2
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "DEV-B",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "le vehicule A fuit de l'huile",
+      "predictions": [
+       "le niveau d'huile du vehicule A baisse en quarante-huit heures"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "une autre source a laisse la tache",
+      "predictions": [
+       "la tache s'agrandit sans mouvement du vehicule A"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "le niveau d'huile du vehicule A baisse en quarante-huit heures"
+     ],
+     "H2": [
+      "la tache s'agrandit sans mouvement du vehicule A"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "le niveau d'huile du vehicule A baisse en quarante-huit heures",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "absente",
+       "confiance": 0.55,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0003",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "refus",
+      "raisons": [
+       "hypothèses concurrentes encore vivantes : H1, H2"
+      ],
+      "eliminations": [],
+      "conclusion": null,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "refus",
+    "conclusion": null,
+    "dossier_empreinte_decision": "3dca0c7cd8259eb644d4f2e6144a21c8994a1314e997eadb15185a9992d1fdcb",
+    "memoire": {
+     "entree_decision": "E-0004",
+     "e4_prevision": "PR-0003",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 2,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f31586d0e7a7ffdbdcabeb052c559b95a8b3d68190b013d7fb1425d2be7b2e0e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "le niveau d'huile du vehicule A baisse en quarante-huit heures",
+      "discriminante": true,
+      "hash": "4f9904e980f3a79c52c0cc210c848c7a3adf2c4c64306e12a38e4b922e64c16a"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0003",
+      "orientation": "contre",
+      "hash": "e0ccff879a6becd86e7f0c21a6aca7bdd759d3755c59aa6a6d60b1efc57a15e5"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "refus",
+      "eliminations": [],
+      "raisons": [
+       "hypothèses concurrentes encore vivantes : H1, H2"
+      ],
+      "hash": "b65a9ca98e4f722202d975bd14537ba6e522e442140c087b6b9357090343cdae"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0004",
+      "verdict": "refus",
+      "hash": "79322fecab728fa7b4db924c2e04053878e034088899c4d05cafd4e85479af24"
+     }
+    ],
+    "incertitudes": {
+     "seuil_refutation": 0.7,
+     "conflits_non_resolus": []
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "40416d1ec9045b220be2e73f75cf57e2f8fe3378df72483f1a635c97cd4206e2"
+ },
+ "empreinte_globale": "4590c23ac3f1101c90a37b5a08b6b97f46c6f1c5b1219ed32c12e8361396b343"
+}

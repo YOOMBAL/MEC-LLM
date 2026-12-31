@@ -1,0 +1,15 @@
+{
+ "objet": "GEL du banc d'évaluation Étape D (addendum §2) — après gel, aucune modification",
+ "date": "2026-12-29",
+ "nb_cas": 130,
+ "empreintes": {
+  "banc_evaluation/BANC_EVALUATION_FIGE.json": "0e198d28ffd7a6b4a4ec3acc9c7b1dfeb199bd0a4a651fd0656745241bc5ee9e",
+  "banc_evaluation/partie1_D1.json": "4c074791c00c1aceb6181321e6bca4346d8a392b2f778f8f176e65ecfd79c2d7",
+  "banc_evaluation/partie2_D2.json": "cdfe0226418c3ba382b03f65d544893b3eb69b581c7e46c8f36f4d84e21165e2",
+  "banc_evaluation/partie3_D3.json": "bf64381971088ec345b1fc4e55bf200365aa9ef7ada5e18c8beb5af9b9809b74",
+  "banc_evaluation/partie4_D4.json": "22ca72d946262de5674e3e790bbbcb73f058242c8285838acc5f29a7627610c5",
+  "banc_evaluation/partie5_D5.json": "0ca158923ddbef89f05b64584db6c48f8eefdf25efcb335c37b1cbd95672845d",
+  "banc_evaluation/partie6_D6_D7_particuliers.json": "97dc4191909c5c834a5a257f250060b294ed62810c8f287d56bfca58cae612b8"
+ },
+ "note_temoin": "copie témoin externe conservée dans ../sauvegardes/etape_d_banc_evaluation_temoin_2026-12-29"
+}

@@ -1,0 +1,315 @@
+{
+ "A": {
+  "source_accessible_avec_empreinte": {
+   "ok": true,
+   "details": {
+    "sources": {
+     "SRC-OBS-A": {
+      "statut": "SOURCE_ACCESSIBLE",
+      "controles_enregistres": 2
+     }
+    },
+    "connaissance_conservee": true,
+    "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+   }
+  },
+  "connaissance_utilisable_independamment": {
+   "ok": true,
+   "details": {
+    "abstention": false,
+    "conclusion": "Luzule contient toxine L3",
+    "valeur": "toxine L3",
+    "negatif": false,
+    "quantites": {},
+    "statut": "ACQUIS",
+    "nature": "fait_source",
+    "preuves": [
+     "A1"
+    ],
+    "chemin": [],
+    "confiance": 0.5,
+    "regle": null,
+    "limites": []
+   }
+  },
+  "statut_source_ne_modifie_pas_la_connaissance": {
+   "ok": true,
+   "details": "comparaison avant/après"
+  },
+  "source_absente": {
+   "ok": true,
+   "details": {
+    "sources": {
+     "SRC-OBS-A": {
+      "statut": "SOURCE_ABSENTE",
+      "controles_enregistres": 4
+     }
+    },
+    "connaissance_conservee": true,
+    "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+   }
+  },
+  "connaissance_conservee_apres_absence": {
+   "ok": true,
+   "details": {
+    "sources": {
+     "SRC-OBS-A": {
+      "statut": "SOURCE_ABSENTE",
+      "controles_enregistres": 4
+     }
+    },
+    "connaissance_conservee": true,
+    "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+   }
+  },
+  "source_modifiee": {
+   "ok": true,
+   "details": {
+    "sources": {
+     "SRC-OBS-A": {
+      "statut": "SOURCE_MODIFIEE",
+      "controles_enregistres": 5
+     }
+    },
+    "connaissance_conservee": true,
+    "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+   }
+  },
+  "source_non_verifiable": {
+   "ok": true,
+   "details": {
+    "sources": {
+     "SRC-INTERNE-9": {
+      "statut": "SOURCE_NON_VERIFIABLE",
+      "controles_enregistres": 2
+     }
+    },
+    "connaissance_conservee": true,
+    "note": "la connaissance reste conservée et utilisable indépendamment de l'état de sa source"
+   }
+  },
+  "historique_des_controles": {
+   "ok": true,
+   "details": "contrôles enregistrés : 5 (acquisition, accessible, absence, modification, recontrôle)"
+  }
+ },
+ "B": {
+  "chaine_valide_apres_ecritures": {
+   "ok": true,
+   "details": {
+    "ok": true,
+    "anomalies": [],
+    "entrees": 8
+   }
+  },
+  "journal_survit_SIGKILL": {
+   "ok": true,
+   "details": {
+    "verif": {
+     "ok": true,
+     "anomalies": [],
+     "entrees": 13
+    },
+    "evenements": [
+     "AJOUT_CONNAISSANCE",
+     "OUVERTURE_MEMOIRE"
+    ]
+   }
+  },
+  "journal_survit_restauration_physique": {
+   "ok": true,
+   "details": {
+    "avant": 13,
+    "apres": 17,
+    "rap": {
+     "integrite_apres": true
+    }
+   }
+  },
+  "alteration_detectee_troncature": {
+   "ok": true,
+   "details": [
+    {
+     "ligne": 3,
+     "anomalie": "JOURNAL_ALTERE_ANTERIEUREMENT",
+     "detail": {
+      "journal_n": 2,
+      "temoin_n": 3,
+      "type": "JOURNAL_LONGUEUR_MODIFIEE"
+     }
+    }
+   ]
+  },
+  "alteration_detectee_modification": {
+   "ok": true,
+   "details": [
+    {
+     "ligne": 4,
+     "anomalie": "JOURNAL_ALTERE_ANTERIEUREMENT",
+     "detail": {
+      "temoin_sha": "6862b957e4c7750d466dbe75e4e88f20e9f9d77d6caa3886b658efc9c5d6151b",
+      "type": "JOURNAL_DERNIERE_LIGNE_MODIFIEE"
+     }
+    }
+   ]
+  },
+  "alteration_detectee_suppression": {
+   "ok": true,
+   "details": [
+    {
+     "ligne": 3,
+     "anomalie": "JOURNAL_ALTERE_ANTERIEUREMENT",
+     "detail": {
+      "journal_n": 2,
+      "temoin_n": 3,
+      "type": "JOURNAL_LONGUEUR_MODIFIEE"
+     }
+    }
+   ]
+  }
+ },
+ "C": {
+  "perte_constatee_apres_rewind": {
+   "ok": true,
+   "details": [
+    "F1",
+    "F2"
+   ]
+  },
+  "identifiant_de_reprise_distinct": {
+   "ok": true,
+   "details": {
+    "id_origine": "F3",
+    "nouveau_id": "F3@R1"
+   }
+  },
+  "reference_origine_et_dates_conservees": {
+   "ok": true,
+   "details": {
+    "reprise_de": "F3",
+    "reprise_date": "2026-12-29T20:19:27.431Z",
+    "reprise_session": "T61",
+    "motif_perte": "restauration ancienne (rewind volontaire)"
+   }
+  },
+  "pas_de_doublon_de_contenu": {
+   "ok": true,
+   "details": [
+    "F1",
+    "F2",
+    "F3@R1"
+   ]
+  },
+  "evenements_PERTE_et_REPRISE_consignes": {
+   "ok": true,
+   "details": {
+    "SAUVEGARDE": 1,
+    "PERTE_CONSTATEE": 1,
+    "REPRISE": 1,
+    "AJOUT_CONNAISSANCE": 4,
+    "OUVERTURE_MEMOIRE": 1,
+    "RESTAURATION_TRANSACTION": 1,
+    "SAUVEGARDE_V61": 1
+   }
+  },
+  "reprise_refusee_si_contenu_present": {
+   "ok": true,
+   "details": "DoublonContenuExistant"
+  }
+ },
+ "D": {
+  "restauration_exacte_v1": {
+   "ok": true,
+   "details": {
+    "integrite_avant": {
+     "ok": true,
+     "anomalies": [],
+     "etiquette": "corrD",
+     "mode": "complet"
+    },
+    "integrite_apres": {
+     "ok": true,
+     "anomalies": [],
+     "etiquette": "corrD",
+     "mode": "complet"
+    },
+    "journal": {
+     "ok": true,
+     "anomalies": [],
+     "entrees": 5
+    },
+    "manifeste_regeneré": true
+   }
+  },
+  "manifeste_regeneré_conforme": {
+   "ok": true,
+   "details": {
+    "integrite": true
+   }
+  },
+  "journal_RESTAURATION_TRANSACTION": {
+   "ok": true,
+   "details": {
+    "RESTAURATION_TRANSACTION": 1,
+    "SAUVEGARDE_V61": 1
+   }
+  },
+  "interruption_p0_detectee_et_resolue": {
+   "ok": true,
+   "details": {
+    "etat": "contenu canonique inchangé",
+    "integrite": true,
+    "staging": [],
+    "journal": true,
+    "enfant": [],
+    "rc": -9,
+    "note": "les octets du db peuvent changer (lignes journal légitimes) ; le CONTENU canonique, lui, ne change pas"
+   }
+  },
+  "interruption_p1_detectee_et_resolue": {
+   "ok": true,
+   "details": {
+    "etat": "originaux intacts (D4 toujours présent) + staging détecté",
+    "staging_trouve": true,
+    "staging_liste": [
+     "/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrD.db.staging"
+    ],
+    "enfant": [
+     "STAGING_DB_OK"
+    ],
+    "rc": -9,
+    "integrite": true,
+    "journal": true,
+    "apres_nettoyage": {
+     "staging": [],
+     "integrite": true
+    }
+   }
+  },
+  "interruption_p2_detectee_et_resolue": {
+   "ok": true,
+   "details": {
+    "etat": "divergence réelle : db restaurée (D4 perdu par rewind), état mixte DÉTECTÉ, manifeste régénéré de façon contrôlée",
+    "integrite_apres_reprise": true
+   }
+  }
+ },
+ "synthese": {
+  "total_tests": 26,
+  "reussis": 26,
+  "echecs": [],
+  "verdict_par_correction": {
+   "A": "VÉRIFIÉ",
+   "B": "VÉRIFIÉ",
+   "C": "VÉRIFIÉ",
+   "D": "VÉRIFIÉ"
+  },
+  "conditions_respectees": {
+   "V24_V60_intacts": true,
+   "BASE_V60_lecture_seule": true,
+   "developpement_dans_V61": true,
+   "tests_et_traces_par_correction": true,
+   "interruptions_et_restauration_testees": true
+  }
+ }
+}

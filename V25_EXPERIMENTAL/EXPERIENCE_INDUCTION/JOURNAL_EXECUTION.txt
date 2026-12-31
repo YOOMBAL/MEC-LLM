@@ -1,0 +1,216 @@
+[2026-12-28T03:46:00.662218+00:00] ##############################################################################
+[2026-12-28T03:46:00.663527+00:00] # MEC-LLM V25 — JOURNAL D'EXECUTION REEL
+[2026-12-28T03:46:00.665362+00:00] # Date (UTC) : 2026-12-28T03:46:00.665351+00:00
+[2026-12-28T03:46:00.666642+00:00] # Python     : 3.13.18
+[2026-12-28T03:46:00.669365+00:00] # Plateforme : Linux-6.1.190+-x86_64-with-glibc2.41
+[2026-12-28T03:46:00.670767+00:00] # Repertoire : /home/user/MEC-LLM/V25_EXPERIMENTAL/EXPERIENCE_INDUCTION
+[2026-12-28T03:46:00.672108+00:00] ##############################################################################
+[2026-12-28T03:46:00.673113+00:00] 
+[2026-12-28T03:46:00.674661+00:00] ==============================================================================
+[2026-12-28T03:46:00.675886+00:00] ETAPE 1 — TESTS DE CORRECTIONS F1 / F2 / F3c / F5
+[2026-12-28T03:46:00.677437+00:00] ==============================================================================
+[2026-12-28T03:46:00.680145+00:00] TEST F1.1 [F1] : [REUSSI] (0.000501s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.682268+00:00] TEST F1.2 [F1] : [REUSSI] (0.000627s) attendu=('CONTREDIT', 'DEDUIT') observe=('CONTREDIT', 'DEDUIT')
+[2026-12-28T03:46:00.684167+00:00] TEST F1.3 [F1] : [REUSSI] (0.000293s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.686418+00:00] TEST F1.4 [F1] : [REUSSI] (0.000566s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.688533+00:00] TEST F1.5 [F1] : [REUSSI] (0.000710s) attendu=('CONTREDIT', 'DEDUIT') observe=('CONTREDIT', 'DEDUIT')
+[2026-12-28T03:46:00.690329+00:00] TEST F2.1 [F2] : [REUSSI] (0.000414s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.692648+00:00] TEST F2.2 [F2] : [REUSSI] (0.000486s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.694145+00:00] TEST F2.3 [F2] : [REUSSI] (0.000266s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.697592+00:00] TEST F2.4 [F2] : [REUSSI] (0.000357s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.699335+00:00] TEST F2.5 [F2] : [REUSSI] (0.000277s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.701226+00:00] TEST F2.6 [F2] : [REUSSI] (0.000424s) attendu=['CONTREDIT'] observe=['CONTREDIT']
+[2026-12-28T03:46:00.703176+00:00] TEST F3.1 [F3c] : [REUSSI] (0.000276s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:00.705340+00:00] TEST F3.2 [F3c] : [REUSSI] (0.000428s) attendu=('DEDUIT', 'ACQUIS') observe=('DEDUIT', 'ACQUIS')
+[2026-12-28T03:46:00.707661+00:00] TEST F3.3 [F3c] : [REUSSI] (0.000354s) attendu=1 observe=1
+[2026-12-28T03:46:00.710004+00:00] TEST F3.4 [F3c] : [REUSSI] (0.000241s) attendu=('DEDUIT', 'source_x') observe=('DEDUIT', 'source_x')
+[2026-12-28T03:46:00.777405+00:00] TEST F3.5 [F3c] : [REUSSI] (0.065252s) attendu=['DEDUIT', 'R6_IDENTITE_SYMETRIE'] observe=['DEDUIT', 'R6_IDENTITE_SYMETRIE']
+[2026-12-28T03:46:00.779972+00:00] TEST F3.6 [F3c] : [REUSSI] (0.000357s) attendu=1 observe=1
+[2026-12-28T03:46:00.781882+00:00] TEST F3.7 [F3c] : [REUSSI] (0.000368s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:00.784087+00:00] TEST F3.8 [F3c] : [REUSSI] (0.000504s) attendu=('R6_IDENTITE_SYMETRIE', 'R8_IDENTITE_TRANSITIVITE') observe=('R6_IDENTITE_SYMETRIE', 'R8_IDENTITE_TRANSITIVITE')
+[2026-12-28T03:46:00.785974+00:00] TEST F5.1 [F5] : [REUSSI] (0.000342s) attendu='A_VERIFIER' observe='A_VERIFIER'
+[2026-12-28T03:46:00.787833+00:00] TEST F5.2 [F5] : [REUSSI] (0.000624s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:00.790295+00:00] TEST F5.3 [F5] : [REUSSI] (0.001240s) attendu={'positive_acquise': 'POSITIVE_ACQUISE', 'negative_acquise': 'NEGATIVE_ACQUISE', 'positive_deduite': 'POSITIVE_DEDUITE', 'contradiction': 'CONTRADICTION_EXPLICITE', 'inconnue': 'INCONNUE'} observe={'positive_acquise': 'POSITIVE_ACQUISE', 'negative_acquise': 'NEGATIVE_ACQUISE', 'positive_deduite': 'POSITIVE_DEDUITE', 'contradiction': 'CONTRADICTION_EXPLICITE', 'inconnue': 'INCONNUE'}
+[2026-12-28T03:46:00.792263+00:00] TEST F5.4 [F5] : [REUSSI] (0.000440s) attendu=('A_VERIFIER', 'A_VERIFIER') observe=('A_VERIFIER', 'A_VERIFIER')
+[2026-12-28T03:46:00.794051+00:00] TEST F5.5 [F5] : [REUSSI] (0.000262s) attendu='A_VERIFIER' observe='A_VERIFIER'
+[2026-12-28T03:46:00.796281+00:00] TEST F5.6 [F5] : [REUSSI] (0.000699s) attendu=(3, 3) observe=(3, 3)
+[2026-12-28T03:46:00.802210+00:00] TEST G.1 [G] : [REUSSI] (0.004263s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:00.804964+00:00] TEST G.2 [G] : [REUSSI] (0.000436s) attendu='INCONNU' observe='INCONNU'
+[2026-12-28T03:46:00.806748+00:00] TEST G.3 [G] : [REUSSI] (0.000365s) attendu='INCONNU' observe='INCONNU'
+[2026-12-28T03:46:00.808441+00:00] TEST G.4 [G] : [REUSSI] (0.000335s) attendu='INCONNU' observe='INCONNU'
+[2026-12-28T03:46:00.810626+00:00] TEST G.5 [G] : [REUSSI] (0.000564s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:00.812143+00:00] TEST G.6 [G] : [REUSSI] (0.000265s) attendu=1 observe=1
+[2026-12-28T03:46:00.813789+00:00] TEST G.7 [G] : [REUSSI] (0.000265s) attendu=True observe=True
+[2026-12-28T03:46:00.817505+00:00] TEST G.8 [G] : [REUSSI] (0.002318s) attendu=(2, 2) observe=(2, 2)
+[2026-12-28T03:46:00.879713+00:00] TEST G.9 [G] : [REUSSI] (0.060621s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.888239+00:00] TEST G.10 [G] : [REUSSI] (0.006671s) attendu=(100, True) observe=(100, True)
+[2026-12-28T03:46:00.891860+00:00] TEST F1.1 [F1] : [REUSSI] (0.000566s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.894289+00:00] TEST F1.2 [F1] : [REUSSI] (0.000648s) attendu=('CONTREDIT', 'DEDUIT') observe=('CONTREDIT', 'DEDUIT')
+[2026-12-28T03:46:00.896729+00:00] TEST F1.3 [F1] : [REUSSI] (0.000378s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.899336+00:00] TEST F1.4 [F1] : [REUSSI] (0.000518s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.901793+00:00] TEST F1.5 [F1] : [REUSSI] (0.000575s) attendu=('CONTREDIT', 'DEDUIT') observe=('CONTREDIT', 'DEDUIT')
+[2026-12-28T03:46:00.903676+00:00] TEST F2.1 [F2] : [REUSSI] (0.000360s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.905923+00:00] TEST F2.2 [F2] : [REUSSI] (0.000414s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.908172+00:00] TEST F2.3 [F2] : [REUSSI] (0.000258s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.909918+00:00] TEST F2.4 [F2] : [REUSSI] (0.000280s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.911917+00:00] TEST F2.5 [F2] : [REUSSI] (0.000255s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:00.914181+00:00] TEST F2.6 [F2] : [REUSSI] (0.000462s) attendu=['CONTREDIT'] observe=['CONTREDIT']
+[2026-12-28T03:46:00.916260+00:00] TEST F3.1 [F3c] : [REUSSI] (0.000203s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:00.918250+00:00] TEST F3.2 [F3c] : [REUSSI] (0.000279s) attendu=('DEDUIT', 'ACQUIS') observe=('DEDUIT', 'ACQUIS')
+[2026-12-28T03:46:00.920145+00:00] TEST F3.3 [F3c] : [REUSSI] (0.000231s) attendu=1 observe=1
+[2026-12-28T03:46:00.921933+00:00] TEST F3.4 [F3c] : [REUSSI] (0.000275s) attendu=('DEDUIT', 'source_x') observe=('DEDUIT', 'source_x')
+[2026-12-28T03:46:00.992085+00:00] TEST F3.5 [F3c] : [REUSSI] (0.068171s) attendu=['DEDUIT', 'R6_IDENTITE_SYMETRIE'] observe=['DEDUIT', 'R6_IDENTITE_SYMETRIE']
+[2026-12-28T03:46:00.995238+00:00] TEST F3.6 [F3c] : [REUSSI] (0.000319s) attendu=1 observe=1
+[2026-12-28T03:46:00.998642+00:00] TEST F3.7 [F3c] : [REUSSI] (0.000464s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:01.002605+00:00] TEST F3.8 [F3c] : [REUSSI] (0.001492s) attendu=('R6_IDENTITE_SYMETRIE', 'R8_IDENTITE_TRANSITIVITE') observe=('R6_IDENTITE_SYMETRIE', 'R8_IDENTITE_TRANSITIVITE')
+[2026-12-28T03:46:01.005329+00:00] TEST F5.1 [F5] : [REUSSI] (0.000367s) attendu='A_VERIFIER' observe='A_VERIFIER'
+[2026-12-28T03:46:01.007887+00:00] TEST F5.2 [F5] : [REUSSI] (0.000481s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:01.010824+00:00] TEST F5.3 [F5] : [REUSSI] (0.000906s) attendu={'positive_acquise': 'POSITIVE_ACQUISE', 'negative_acquise': 'NEGATIVE_ACQUISE', 'positive_deduite': 'POSITIVE_DEDUITE', 'contradiction': 'CONTRADICTION_EXPLICITE', 'inconnue': 'INCONNUE'} observe={'positive_acquise': 'POSITIVE_ACQUISE', 'negative_acquise': 'NEGATIVE_ACQUISE', 'positive_deduite': 'POSITIVE_DEDUITE', 'contradiction': 'CONTRADICTION_EXPLICITE', 'inconnue': 'INCONNUE'}
+[2026-12-28T03:46:01.013188+00:00] TEST F5.4 [F5] : [REUSSI] (0.000384s) attendu=('A_VERIFIER', 'A_VERIFIER') observe=('A_VERIFIER', 'A_VERIFIER')
+[2026-12-28T03:46:01.014970+00:00] TEST F5.5 [F5] : [REUSSI] (0.000252s) attendu='A_VERIFIER' observe='A_VERIFIER'
+[2026-12-28T03:46:01.017601+00:00] TEST F5.6 [F5] : [REUSSI] (0.000734s) attendu=(3, 3) observe=(3, 3)
+[2026-12-28T03:46:01.020426+00:00] TEST G.1 [G] : [REUSSI] (0.000535s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:01.023100+00:00] TEST G.2 [G] : [REUSSI] (0.000482s) attendu='INCONNU' observe='INCONNU'
+[2026-12-28T03:46:01.025928+00:00] TEST G.3 [G] : [REUSSI] (0.000393s) attendu='INCONNU' observe='INCONNU'
+[2026-12-28T03:46:01.028763+00:00] TEST G.4 [G] : [REUSSI] (0.000641s) attendu='INCONNU' observe='INCONNU'
+[2026-12-28T03:46:01.031530+00:00] TEST G.5 [G] : [REUSSI] (0.000626s) attendu='DEDUIT' observe='DEDUIT'
+[2026-12-28T03:46:01.034222+00:00] TEST G.6 [G] : [REUSSI] (0.000509s) attendu=1 observe=1
+[2026-12-28T03:46:01.036946+00:00] TEST G.7 [G] : [REUSSI] (0.000366s) attendu=True observe=True
+[2026-12-28T03:46:01.042172+00:00] TEST G.8 [G] : [REUSSI] (0.003202s) attendu=(2, 2) observe=(2, 2)
+[2026-12-28T03:46:01.116017+00:00] TEST G.9 [G] : [REUSSI] (0.071765s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:01.124138+00:00] TEST G.10 [G] : [REUSSI] (0.005892s) attendu=(100, True) observe=(100, True)
+[2026-12-28T03:46:01.130645+00:00] TEST F1.5 [F1] : [REUSSI] (0.000633s) attendu=('CONTREDIT', 'DEDUIT') observe=('CONTREDIT', 'DEDUIT')
+[2026-12-28T03:46:01.194948+00:00] TEST F3.5 [F3c] : [REUSSI] (0.062279s) attendu=['DEDUIT', 'R6_IDENTITE_SYMETRIE'] observe=['DEDUIT', 'R6_IDENTITE_SYMETRIE']
+[2026-12-28T03:46:01.261673+00:00] TEST G.9 [G] : [REUSSI] (0.064626s) attendu='CONTREDIT' observe='CONTREDIT'
+[2026-12-28T03:46:01.264318+00:00] TEST F5.6 [F5] : [REUSSI] (0.000722s) attendu=(3, 3) observe=(3, 3)
+[2026-12-28T03:46:01.266071+00:00]   Ensemble    : {'realises': 35, 'REUSSI': 35, 'ECHOUE': 0, 'NON_CONCLUANT': 0, 'NON_EXECUTE': 0}
+[2026-12-28T03:46:01.267297+00:00]   Individuels : {'realises': 1, 'REUSSI': 1, 'ECHOUE': 0, 'NON_CONCLUANT': 0, 'NON_EXECUTE': 34}
+[2026-12-28T03:46:01.269029+00:00]   Redemarrage : {'realises': 1, 'REUSSI': 1, 'ECHOUE': 0, 'NON_CONCLUANT': 0, 'NON_EXECUTE': 34}
+[2026-12-28T03:46:01.270247+00:00]   => TESTS CORRECTIONS : OK
+[2026-12-28T03:46:01.272432+00:00] 
+[2026-12-28T03:46:01.273919+00:00] ==============================================================================
+[2026-12-28T03:46:01.275334+00:00] EXPERIENCE INDUCTION — J1 : Régularités simples : trois mammifères observés avec la même propriété.
+[2026-12-28T03:46:01.276898+00:00] ==============================================================================
+[2026-12-28T03:46:01.279810+00:00]   Observations : 5
+[2026-12-28T03:46:01.280987+00:00]   Candidates   : 3
+[2026-12-28T03:46:01.282405+00:00]     CAND_001 [INSUFFISANT] (aucune) --possede_propriete--> ecaille | support=1 couverture=0 precision=0.00 contre-exemples=[]
+[2026-12-28T03:46:01.283775+00:00]     CAND_002 [INSUFFISANT] (aucune) --possede_propriete--> plumes | support=1 couverture=0 precision=0.00 contre-exemples=[]
+[2026-12-28T03:46:01.285050+00:00]     CAND_003 [HYPOTHESE] mammifère --possede_propriete--> poil | support=3 couverture=3 precision=1.00 contre-exemples=[]
+[2026-12-28T03:46:01.286550+00:00]     TEST CAND_003: {'predictions': 2, 'vrais_positifs': 1, 'vrais_negatifs': 0, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 1.0}
+[2026-12-28T03:46:01.287961+00:00]   [REUSSI] au moins une candidate
+[2026-12-28T03:46:01.289183+00:00]   [REUSSI] une candidate pour 'poil'
+[2026-12-28T03:46:01.290632+00:00]   [REUSSI] candidate poil = HYPOTHESE
+[2026-12-28T03:46:01.291956+00:00]   [REUSSI] classe = mammifère
+[2026-12-28T03:46:01.293385+00:00]   [REUSSI] precision = 1.0
+[2026-12-28T03:46:01.294719+00:00]   [REUSSI] aucune candidate auto-validee
+[2026-12-28T03:46:01.296274+00:00]   => EXP_J1: REUSSI (6/6 reussis, 0 echoues)
+[2026-12-28T03:46:01.298995+00:00] 
+[2026-12-28T03:46:01.300517+00:00] ==============================================================================
+[2026-12-28T03:46:01.301959+00:00] EXPERIENCE INDUCTION — J2 : Exceptions : une régularité avec un contre-exemple explicite.
+[2026-12-28T03:46:01.303260+00:00] ==============================================================================
+[2026-12-28T03:46:01.305546+00:00]   Observations : 3
+[2026-12-28T03:46:01.306532+00:00]   Candidates   : 1
+[2026-12-28T03:46:01.307958+00:00]     CAND_001 [PARTIELLE] oiseau --possede_propriete--> voler | support=3 couverture=2 precision=0.67 contre-exemples=['pingouin']
+[2026-12-28T03:46:01.309232+00:00]     TEST CAND_001: {'predictions': 1, 'vrais_positifs': 1, 'vrais_negatifs': 0, 'faux_positifs': 0, 'faux_negatifs': 0, 'precision_test': 1.0}
+[2026-12-28T03:46:01.310780+00:00]   [REUSSI] candidate presente
+[2026-12-28T03:46:01.312134+00:00]   [REUSSI] statut avec exception = PARTIELLE
+[2026-12-28T03:46:01.313666+00:00]   [REUSSI] contre-exemple detecte: ['pingouin']
+[2026-12-28T03:46:01.315419+00:00]   => EXP_J2: REUSSI (3/3 reussis, 0 echoues)
+[2026-12-28T03:46:01.318474+00:00] 
+[2026-12-28T03:46:01.319752+00:00] ==============================================================================
+[2026-12-28T03:46:01.321149+00:00] EXPERIENCE INDUCTION — J3 : Données contradictoires : un même sujet observe puis nie la meme propriete.
+[2026-12-28T03:46:01.323243+00:00] ==============================================================================
+[2026-12-28T03:46:01.325761+00:00]   Observations : 4
+[2026-12-28T03:46:01.327121+00:00]   Candidates   : 1
+[2026-12-28T03:46:01.328537+00:00]     CAND_001 [PARTIELLE] K --possede_propriete--> P | support=3 couverture=2 precision=0.67 contre-exemples=['A']
+[2026-12-28T03:46:01.329929+00:00]   [REUSSI] contradiction detectee: 1
+[2026-12-28T03:46:01.331313+00:00]   [REUSSI] candidate non certaine malgre repetitions
+[2026-12-28T03:46:01.332995+00:00]   => EXP_J3: REUSSI (2/2 reussis, 0 echoues)
+[2026-12-28T03:46:01.335284+00:00] 
+[2026-12-28T03:46:01.336746+00:00] ==============================================================================
+[2026-12-28T03:46:01.338078+00:00] EXPERIENCE INDUCTION — J4 : Sans régularité réelle : observations dispersées, classe commune trop haute (animal).
+[2026-12-28T03:46:01.339669+00:00] ==============================================================================
+[2026-12-28T03:46:01.342784+00:00]   Observations : 6
+[2026-12-28T03:46:01.344301+00:00]   Candidates   : 4
+[2026-12-28T03:46:01.345707+00:00]     CAND_001 [INSUFFISANT] (aucune) --possede_propriete--> ecaille | support=1 couverture=0 precision=0.00 contre-exemples=[]
+[2026-12-28T03:46:01.346937+00:00]     CAND_002 [INSUFFISANT] (aucune) --possede_propriete--> plumes | support=1 couverture=0 precision=0.00 contre-exemples=[]
+[2026-12-28T03:46:01.348831+00:00]     CAND_003 [INSUFFISANT] (aucune) --possede_propriete--> poil | support=1 couverture=0 precision=0.00 contre-exemples=[]
+[2026-12-28T03:46:01.349850+00:00]     CAND_004 [A_VERIFIER] animal --possede_propriete--> vivant | support=3 couverture=3 precision=1.00 contre-exemples=[]
+[2026-12-28T03:46:01.350842+00:00]   [REUSSI] candidates produites
+[2026-12-28T03:46:01.361237+00:00]   [REUSSI] statuts ['INSUFFISANT', 'INSUFFISANT', 'INSUFFISANT', 'A_VERIFIER'] (aucune hypothese certaine)
+[2026-12-28T03:46:01.363917+00:00]   => EXP_J4: REUSSI (2/2 reussis, 0 echoues)
+[2026-12-28T03:46:01.366470+00:00] 
+[2026-12-28T03:46:01.367800+00:00] ==============================================================================
+[2026-12-28T03:46:01.369251+00:00] EXPERIENCE INDUCTION — J5 : Observations insuffisantes : une seule observation ne peut pas justifier une regle.
+[2026-12-28T03:46:01.370725+00:00] ==============================================================================
+[2026-12-28T03:46:01.372768+00:00]   Observations : 1
+[2026-12-28T03:46:01.374321+00:00]   Candidates   : 1
+[2026-12-28T03:46:01.376056+00:00]     CAND_001 [INSUFFISANT] (aucune) --possede_propriete--> poil | support=1 couverture=0 precision=0.00 contre-exemples=[]
+[2026-12-28T03:46:01.377421+00:00]   [REUSSI] une seule candidate
+[2026-12-28T03:46:01.378354+00:00]   [REUSSI] statut = INSUFFISANT
+[2026-12-28T03:46:01.380207+00:00]   => EXP_J5: REUSSI (2/2 reussis, 0 echoues)
+[2026-12-28T03:46:01.383008+00:00] 
+[2026-12-28T03:46:01.384229+00:00] ==============================================================================
+[2026-12-28T03:46:01.385591+00:00] EXPERIENCE INDUCTION — J6 : Jeu de TEST distinct, jamais utilise pendant l'apprentissage des candidats.
+[2026-12-28T03:46:01.387009+00:00] ==============================================================================
+[2026-12-28T03:46:01.389799+00:00]   Observations : 3
+[2026-12-28T03:46:01.391347+00:00]   Candidates   : 1
+[2026-12-28T03:46:01.392954+00:00]     CAND_001 [HYPOTHESE] canide --possede_propriete--> fourrure | support=3 couverture=3 precision=1.00 contre-exemples=[]
+[2026-12-28T03:46:01.394286+00:00]     TEST CAND_001: {'predictions': 2, 'vrais_positifs': 1, 'vrais_negatifs': 0, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 1.0}
+[2026-12-28T03:46:01.396176+00:00]   [REUSSI] candidate produite
+[2026-12-28T03:46:01.397716+00:00]   [REUSSI] candidate = HYPOTHESE
+[2026-12-28T03:46:01.398978+00:00]   [REUSSI] classe = canide
+[2026-12-28T03:46:01.400459+00:00]     METRIQUES TEST: {'predictions': 2, 'vrais_positifs': 1, 'vrais_negatifs': 0, 'faux_positifs': 0, 'faux_negatifs': 1, 'precision_test': 1.0}
+[2026-12-28T03:46:01.401542+00:00]   [REUSSI] faux positifs = 0
+[2026-12-28T03:46:01.402522+00:00]   [REUSSI] vrais positifs = 1
+[2026-12-28T03:46:01.404057+00:00]   [REUSSI] contradiction de test detectee: 1
+[2026-12-28T03:46:01.405768+00:00]   => EXP_J6: REUSSI (6/6 reussis, 0 echoues)
+[2026-12-28T03:46:01.407743+00:00] 
+[2026-12-28T03:46:01.408877+00:00] ==============================================================================
+[2026-12-28T03:46:01.410099+00:00] EXPERIENCE — VALIDATION HUMAINE (aucune validation automatique)
+[2026-12-28T03:46:01.411229+00:00] ==============================================================================
+[2026-12-28T03:46:01.414170+00:00]   Candidate CAND_001: canide --possede_propriete--> fourrure [HYPOTHESE]
+[2026-12-28T03:46:01.415888+00:00]   [REUSSI] aucune regle creee sans validation
+[2026-12-28T03:46:01.417564+00:00]   [REUSSI] candidate jamais auto-validee
+[2026-12-28T03:46:01.419347+00:00]   Decision: {'candidat': 'CAND_001', 'decideur': 'humain_V25', 'decision': 'VALIDE', 'date': '2026-12-28T03:46:01.419297+00:00', 'regle_creée': 'REGLE_001'}
+[2026-12-28T03:46:01.420973+00:00]   [REUSSI] regle creee apres validation humaine
+[2026-12-28T03:46:01.422263+00:00]   [REUSSI] decision humaine tracee
+[2026-12-28T03:46:01.424274+00:00]   [REUSSI] identifiant de regle retourne
+[2026-12-28T03:46:01.425768+00:00]   [REUSSI] application de la regle apres validation: DEDUIT
+[2026-12-28T03:46:01.427699+00:00]   [REUSSI] candidate rejetee sans creation de regle
+[2026-12-28T03:46:01.429014+00:00]   => EXP_VALIDATION_HUMAINE: REUSSI (7/7 reussis, 0 echoues)
+[2026-12-28T03:46:01.430393+00:00] 
+[2026-12-28T03:46:01.432010+00:00] ==============================================================================
+[2026-12-28T03:46:01.433678+00:00] ETAPE 3 — EVALUATEUR INDEPENDANT
+[2026-12-28T03:46:01.434927+00:00] ==============================================================================
+[2026-12-28T03:46:01.437115+00:00]   J1: 3 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.438745+00:00]   J2: 1 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.440985+00:00]   J3: 1 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.442764+00:00]   J4: 4 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.444420+00:00]   J5: 1 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.446232+00:00]   J6: 1 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.447509+00:00]   TOTAL: 11 conforme(s), 0 ecart(s)
+[2026-12-28T03:46:01.451254+00:00] 
+[2026-12-28T03:46:01.452896+00:00] ==============================================================================
+[2026-12-28T03:46:01.454164+00:00] ETAPE 4 — VERIFICATION INDEPENDANTE
+[2026-12-28T03:46:01.455526+00:00] ==============================================================================
+[2026-12-28T03:46:01.462083+00:00]   [OK] structure du JSON V25 — cles principales presentes
+[2026-12-28T03:46:01.463496+00:00]   [OK] 35 tests de corrections realises et tous reussis — 35 realises, 35 reussis
+[2026-12-28T03:46:01.464790+00:00]   [OK] aucun echec ni non concluant dans les corrections — ECHOUE=0, NON_CONCLUANT=0
+[2026-12-28T03:46:01.466355+00:00]   [OK] coherence experiences: realise = reussi + echoue + non concluant — total 28, reussis 28, echoues 0
+[2026-12-28T03:46:01.467788+00:00]   [OK] les six jeux ont ete traites — 7 experiences
+[2026-12-28T03:46:01.468795+00:00]   [OK] aucune candidate auto-validee — statut VALIDE absent des candidats non valides
+[2026-12-28T03:46:01.469857+00:00]   [OK] J5 : une seule candidate INSUFFISANT — ['INSUFFISANT']
+[2026-12-28T03:46:01.470831+00:00]   [OK] J4 : aucune hypothese certaine — statuts=['INSUFFISANT', 'INSUFFISANT', 'INSUFFISANT', 'A_VERIFIER']
+[2026-12-28T03:46:01.472067+00:00]   [OK] J2 : contre-exemple detecte — [('PARTIELLE', ['pingouin'])]
+[2026-12-28T03:46:01.473241+00:00]   [OK] J3 : candidate non certaine — ['PARTIELLE']
+[2026-12-28T03:46:01.474482+00:00]   [OK] evaluateur independant : aucune candidate sans evaluation — 11 conformes, 0 ecarts
+[2026-12-28T03:46:01.476017+00:00]   [OK] J1 : precision recalculee = 1.0 — precision=1.0, couverture=3
+[2026-12-28T03:46:01.477048+00:00]   [OK] validation humaine tracee — humain_V25 -> VALIDE
+[2026-12-28T03:46:01.478163+00:00]   [OK] journal : marqueurs [REUSSI] des experiences coherents — journal(experiences)=28, json=28
+[2026-12-28T03:46:01.479155+00:00]   CONTROLES OK : 14/14
+[2026-12-28T03:46:01.480351+00:00]   VERDICT      : CONFORME
+[2026-12-28T03:46:01.481592+00:00] 
+[2026-12-28T03:46:01.482676+00:00] ##############################################################################
+[2026-12-28T03:46:01.483901+00:00] # SYNTHESE : {'corrections_ok': True, 'tests_corrections': {'realises': 35, 'REUSSI': 35, 'ECHOUE': 0, 'NON_CONCLUANT': 0, 'NON_EXECUTE': 0}, 'experiences_reussies': 7, 'experiences_echouees': 0, 'evaluateur_conformes': 11, 'evaluateur_ecarts': 0, 'verification_ok': 14, 'verification_total': 14, 'verification_verdict': 'CONFORME'}
+[2026-12-28T03:46:01.485005+00:00] ##############################################################################

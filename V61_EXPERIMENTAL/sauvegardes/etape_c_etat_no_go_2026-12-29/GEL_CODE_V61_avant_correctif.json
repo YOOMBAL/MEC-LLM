@@ -1,0 +1,13 @@
+{
+ "horodatage_gel": "2026-12-29T04:39:12.346Z",
+ "empreintes": {
+  "modules/mec_garde_v61.py": "d850f3d7f35f322e683cc70fd3a9b5181d85688beb195bce551b8bba08ace4f2",
+  "modules/mec_memoire_persistante_v61.py": "8fcb0632ca9a01222ffe7019fcbcc5959024c70f5eb6dc74804dab584b7b0802",
+  "modules/mec_noyau_v61.py": "ae1a3c6156be64709d32b200f18d96614c6c24ae30caf4496a60705fbc1d8299",
+  "modules/mec_semantique_v61.py": "c735396b099803ed109dd10e9bb26c374bdb316aea43df7fa58256172e7671e5",
+  "modules/mec_validateur_semantique_v61.py": "54cf2ee708e024087f5248b1a41b13fef6121e7a7d6faa2172d114ac78637093",
+  "tests/mec_tests_etape_c_v61.py": "acc072896f03f7eb4c52cdebc4083e68b44c5b7e6cce056d9dc15f0796830dfc",
+  "tests/mec_tests_m03v61.py": "66a3daad956eb974439f437e009a9adefe57fb36fc29521248231698b0addd8f"
+ },
+ "nb_fichiers": 7
+}

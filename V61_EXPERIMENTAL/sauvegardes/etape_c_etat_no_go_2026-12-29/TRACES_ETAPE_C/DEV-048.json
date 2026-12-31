@@ -1,0 +1,145 @@
+{
+ "phrase": "Certains travailleurs ne portent pas leurs gants.",
+ "attendu": {
+  "quantites": [
+   {
+    "entite": "travailleurs",
+    "portee": "partielle"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-048",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Certains travailleurs ne portent pas leurs gants.",
+   "reprise_textuelle": "Certains travailleurs ne portent pas leurs gants.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "travailleurs",
+    "forme_originale": "Certains travailleurs",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Certains travailleurs"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "gants",
+    "forme_originale": "leurs gants",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "leurs gants"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "porter",
+    "forme_textuelle": "portent",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Certains travailleurs ne portent pas leurs gants.",
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": null,
+    "unite": null,
+    "operateur": "au_moins",
+    "entite_ref": "E1",
+    "portee_quantification": "partielle",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "leurs",
+    "forme_pronom": "possessif",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "accord du possessif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "possessif : possesseur = sujet du segment",
+    "ambigu": false,
+    "statut": "EXPLICITE",
+    "identifiant": "REF1"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "travailleurs",
+      "portee": "partielle"
+     }
+    ]
+   }
+  },
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "travailleurs",
+      "portee": "partielle"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

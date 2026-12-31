@@ -1,0 +1,35 @@
+{
+ "connaissances": [
+  {
+   "id": "U1",
+   "type": "FAIT",
+   "sujet": "a",
+   "predicat": "b",
+   "objet": "c",
+   "negatif": false,
+   "contenu": "a b c",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T03:00:39.285Z",
+   "session": "AUDIT7",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

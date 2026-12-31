@@ -1,0 +1,152 @@
+{
+ "phrase": "Awa n'a pa de calculete.",
+ "attendu": {
+  "negations": [
+   {
+    "verbe": "avoir",
+    "polarite": "niee"
+   }
+  ],
+  "incertitudes_origine": [
+   "faute_orthographe"
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-064",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa n'a pa de calculete.",
+   "reprise_textuelle": "Awa n'a pa de calculete.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [
+    {
+     "original": "n'a pa ",
+     "corrige": "n'a pas "
+    },
+    {
+     "original": "calculete",
+     "corrige": "calculette"
+    }
+   ],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "calculette",
+    "forme_originale": "de calculette",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "de calculette"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "avoir",
+    "forme_textuelle": "n'a pas",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Awa n'a pas de calculette.",
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [
+   {
+    "type": "possession",
+    "sujet": "E1",
+    "predicat": "possede",
+    "objet": "E2",
+    "negatif": true,
+    "quantite_ref": null,
+    "causalite_explicite": null,
+    "statut": "EXPLICITE",
+    "identifiant": "R1"
+   }
+  ],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [
+   {
+    "element": "orthographe : 'n'a pa '",
+    "origine": "faute_orthographe",
+    "hypotheses_possibles": [
+     "n'a pas "
+    ],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "DEDUIT",
+    "identifiant": "INC1"
+   },
+   {
+    "element": "orthographe : 'calculete'",
+    "origine": "faute_orthographe",
+    "hypotheses_possibles": [
+     "calculette"
+    ],
+    "informations_necessaires": [],
+    "decision": "repondre_partiellement",
+    "statut": "DEDUIT",
+    "identifiant": "INC2"
+   }
+  ],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ],
+    "incertitudes_origine": [
+     "faute_orthographe"
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

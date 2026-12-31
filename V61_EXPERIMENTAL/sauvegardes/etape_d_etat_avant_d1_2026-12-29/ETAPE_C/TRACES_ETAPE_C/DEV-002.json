@@ -1,0 +1,398 @@
+{
+ "phrase": "Awa possède cinq mangues. Elle en vend deux à Demba. Combien de mangues lui reste-t-il ?",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "posseder",
+    "agent": "Awa"
+   },
+   {
+    "verbe": "vendre",
+    "agent": "Awa",
+    "destinataire": "Demba"
+   }
+  ],
+  "quantites": [
+   {
+    "entite": "mangues",
+    "valeur": 5,
+    "role": "initiale"
+   },
+   {
+    "entite": "mangues",
+    "valeur": 2,
+    "role": "transferee"
+   }
+  ],
+  "references": [
+   {
+    "expression": "elle",
+    "referent": "Awa"
+   },
+   {
+    "expression": "lui",
+    "referent": "Awa"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-002",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa possède cinq mangues. Elle en vend deux à Demba. Combien de mangues lui reste-t-il ?",
+   "reprise_textuelle": "Awa possède cinq mangues. Elle en vend deux à Demba. Combien de mangues lui reste-t-il ?",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "mangues",
+    "forme_originale": "cinq mangues",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "cinq mangues",
+     "mangues"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "demba",
+    "forme_originale": "Demba",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Demba"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "posseder",
+    "forme_textuelle": "possède",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "vendre",
+    "forme_textuelle": "vend",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": "E3",
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [
+     "Q2"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   },
+   {
+    "verbe": "rester",
+    "forme_textuelle": "reste-t-il",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": null,
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 3,
+    "quantites_refs": [],
+    "impersonnel": true,
+    "statut": "EXPLICITE",
+    "identifiant": "EV3"
+   }
+  ],
+  "relations": [
+   {
+    "type": "possession",
+    "sujet": "E1",
+    "predicat": "possede",
+    "objet": "E2",
+    "negatif": false,
+    "quantite_ref": "Q1",
+    "causalite_explicite": null,
+    "statut": "EXPLICITE",
+    "identifiant": "R1"
+   }
+  ],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 5,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "initiale",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   },
+   {
+    "grandeur": "nombre",
+    "valeur": 2,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "transferee",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q2"
+   }
+  ],
+  "interrogations": [
+   {
+    "type": "combien_de",
+    "element_recherche": "quantite_finale",
+    "entite_concernee": "E2",
+    "evenement_concerne": null,
+    "contraintes_reponse": [
+     "après les événements décrits"
+    ],
+    "informations_necessaires": [
+     "quantité initiale",
+     "quantité transférée"
+    ],
+    "statut": "EXPLICITE",
+    "identifiant": "QI1"
+   }
+  ],
+  "references": [
+   {
+    "expression": "Elle",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1",
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E1",
+    "justification": "animéité : le sujet d'un verbe d'action est humain/animal",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF1"
+   },
+   {
+    "expression": "en",
+    "forme_pronom": "partitive",
+    "candidats": [
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E2",
+    "justification": "partitif : entité quantifiée antérieure",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF2"
+   },
+   {
+    "expression": "lui",
+    "forme_pronom": "objet",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "construction impersonnelle",
+     "topique discursif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "construction impersonnelle : 'lui' renvoie au topique discursif",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF3"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D1": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Awa"
+     },
+     {
+      "verbe": "vendre",
+      "agent": "Awa",
+      "destinataire": "Demba"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "mangues",
+      "valeur": 5,
+      "role": "initiale"
+     },
+     {
+      "entite": "mangues",
+      "valeur": 2,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Awa"
+     }
+    ]
+   }
+  },
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Awa"
+     },
+     {
+      "verbe": "vendre",
+      "agent": "Awa",
+      "destinataire": "Demba"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "mangues",
+      "valeur": 5,
+      "role": "initiale"
+     },
+     {
+      "entite": "mangues",
+      "valeur": 2,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Awa"
+     }
+    ]
+   }
+  },
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Awa"
+     },
+     {
+      "verbe": "vendre",
+      "agent": "Awa",
+      "destinataire": "Demba"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "mangues",
+      "valeur": 5,
+      "role": "initiale"
+     },
+     {
+      "entite": "mangues",
+      "valeur": 2,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Awa"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

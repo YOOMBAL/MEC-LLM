@@ -1,0 +1,406 @@
+{
+ "traces": [
+  {
+   "creature": "Bruna",
+   "attendu": "NON",
+   "obtenu": "NON",
+   "ok": true,
+   "cycle_acquisition_source": 2,
+   "faits_sources": [
+    {
+     "id": "F-BRUNA-MANGE",
+     "date_acquisition": "2026-12-29T02:42:11.707Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": [
+    "R1-AV",
+    "R2-AV"
+   ],
+   "preuves": [
+    "D-accumule-Bruna-toxine T2",
+    "F-T1-SEUIL",
+    "F-T2-SEUIL"
+   ],
+   "chemin": [
+    "blocage quantitatif : DOSE_SOUS_SEUIL (7.0 <= 10.0)"
+   ],
+   "conclusion": "NON — Bruna n'est pas en danger : dose connue 7.0 mg/kg sous le seuil (10.0)",
+   "quantites": {
+    "dose": {
+     "valeur": 7.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Colim",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 3,
+   "faits_sources": [
+    {
+     "id": "F-COLIM-MANGE",
+     "date_acquisition": "2026-12-29T02:42:11.924Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Colim-toxine T1",
+    "F-T1-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Colim-toxine T1: Colim accumule toxine T1",
+    "R2-AV (ACQUIS): Colim en_danger toxine T1",
+    "comparaison: dose 14.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Colim en_danger toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 14.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Dornor",
+   "attendu": "NON",
+   "obtenu": "NON",
+   "ok": true,
+   "cycle_acquisition_source": 4,
+   "faits_sources": [
+    {
+     "id": "F-DORNOR-MANGE",
+     "date_acquisition": "2026-12-29T02:42:13.212Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": [
+    "R1-AV",
+    "R2-AV"
+   ],
+   "preuves": [
+    "D-accumule-Dornor-toxine T2",
+    "F-T1-SEUIL",
+    "F-T2-SEUIL"
+   ],
+   "chemin": [
+    "blocage quantitatif : DOSE_SOUS_SEUIL (3.0 <= 10.0)"
+   ],
+   "conclusion": "NON — Dornor n'est pas en danger : dose connue 3.0 mg/kg sous le seuil (10.0)",
+   "quantites": {
+    "dose": {
+     "valeur": 3.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Elik",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 5,
+   "faits_sources": [
+    {
+     "id": "F-ELIK-MANGE",
+     "date_acquisition": "2026-12-29T02:42:13.304Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Elik-toxine T1",
+    "F-T1-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Elik-toxine T1: Elik accumule toxine T1",
+    "R2-AV (ACQUIS): Elik en_danger toxine T1",
+    "comparaison: dose 20.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Elik en_danger toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 20.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Loto",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 10,
+   "faits_sources": [
+    {
+     "id": "F-LOTO-MANGE",
+     "date_acquisition": "2026-12-29T02:42:14.524Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Loto-toxine T1",
+    "F-T1-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Loto-toxine T1: Loto accumule toxine T1",
+    "R2-AV (ACQUIS): Loto en_danger toxine T1",
+    "comparaison: dose 20.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Loto en_danger toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 20.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Mira",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 11,
+   "faits_sources": [
+    {
+     "id": "F-MIRA-MANGE",
+     "date_acquisition": "2026-12-29T02:42:14.769Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Mira-toxine T2",
+    "F-T2-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Mira-toxine T2: Mira accumule toxine T2",
+    "R2-AV (ACQUIS): Mira en_danger toxine T2",
+    "comparaison: dose 11.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Mira en_danger toxine T2",
+   "quantites": {
+    "dose": {
+     "valeur": 11.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Nova",
+   "attendu": "NON",
+   "obtenu": "NON",
+   "ok": true,
+   "cycle_acquisition_source": 9,
+   "faits_sources": [
+    {
+     "id": "F-NOVA-MANGE",
+     "date_acquisition": "2026-12-29T02:42:14.111Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": [
+    "R1-AV",
+    "R2-AV"
+   ],
+   "preuves": [
+    "D-accumule-Nova-toxine T2",
+    "F-T1-SEUIL",
+    "F-T2-SEUIL"
+   ],
+   "chemin": [
+    "blocage quantitatif : DOSE_SOUS_SEUIL (3.0 <= 10.0)"
+   ],
+   "conclusion": "NON — Nova n'est pas en danger : dose connue 3.0 mg/kg sous le seuil (10.0)",
+   "quantites": {
+    "dose": {
+     "valeur": 3.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Orne",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 6,
+   "faits_sources": [
+    {
+     "id": "F-ORNE-MANGE",
+     "date_acquisition": "2026-12-29T02:42:13.367Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Orne-toxine T1",
+    "F-T1-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Orne-toxine T1: Orne accumule toxine T1",
+    "R2-AV (ACQUIS): Orne en_danger toxine T1",
+    "comparaison: dose 12.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Orne en_danger toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 12.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Piko",
+   "attendu": "NON",
+   "obtenu": "NON",
+   "ok": true,
+   "cycle_acquisition_source": 7,
+   "faits_sources": [
+    {
+     "id": "F-PIKO-MANGE",
+     "date_acquisition": "2026-12-29T02:42:13.413Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": [
+    "R1-AV",
+    "R2-AV"
+   ],
+   "preuves": [
+    "D-accumule-Piko-toxine T2",
+    "F-T1-SEUIL",
+    "F-T2-SEUIL"
+   ],
+   "chemin": [
+    "blocage quantitatif : DOSE_SOUS_SEUIL (7.0 <= 10.0)"
+   ],
+   "conclusion": "NON — Piko n'est pas en danger : dose connue 7.0 mg/kg sous le seuil (10.0)",
+   "quantites": {
+    "dose": {
+     "valeur": 7.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Tadi",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 8,
+   "faits_sources": [
+    {
+     "id": "F-TADI-MANGE",
+     "date_acquisition": "2026-12-29T02:42:13.662Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Tadi-toxine T1",
+    "F-T1-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Tadi-toxine T1: Tadi accumule toxine T1",
+    "R2-AV (ACQUIS): Tadi en_danger toxine T1",
+    "comparaison: dose 14.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Tadi en_danger toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 14.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  },
+  {
+   "creature": "Zorga",
+   "attendu": "OUI",
+   "obtenu": "OUI",
+   "ok": true,
+   "cycle_acquisition_source": 1,
+   "faits_sources": [
+    {
+     "id": "F-ZORGA-MANGE",
+     "date_acquisition": "2026-12-29T02:42:11.486Z"
+    }
+   ],
+   "recuperation_apres_reouverture": true,
+   "elements_transmis_m06": "base mémoire -> chaînage R1-AV (mange/contient -> accumule) puis R2-AV (accumule -> en_danger, quantitatif dose_vs_seuil)",
+   "regle_appliquee": "R2-AV",
+   "preuves": [
+    "R2-AV",
+    "D-accumule-Zorga-toxine T1",
+    "F-T1-SEUIL"
+   ],
+   "chemin": [
+    "D-accumule-Zorga-toxine T1: Zorga accumule toxine T1",
+    "R2-AV (ACQUIS): Zorga en_danger toxine T1",
+    "comparaison: dose 12.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "conclusion": "Zorga en_danger toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 12.0,
+     "unite": "mg/kg"
+    }
+   },
+   "derive_D_accumule_existe": false,
+   "reponse_pre_enregistree": false
+  }
+ ],
+ "aucune_reponse_pre_enregistree": "0 connaissance 'en_danger' stockée en base (vérifié : 0) ; 0 connaissances 'accumule' stockées ? -> 0 : les conclusions viennent du chaînage, pas de valeurs préenregistrées",
+ "distinction": {
+  "rappel": "obtenir(id) retrouve la connaissance (124 contrôles cumulés)",
+  "reutilisation_effective": "chaînage M06 sur acquis antérieurs (61 + 5 instances)",
+  "raisonnement_correct": "conclusion == (dose > seuil) recomputé indépendamment",
+  "reponse_memoisee": "aucune (aucun fait en_danger stocké)"
+ },
+ "integrite_memoire_finale": {
+  "ok": true,
+  "anomalies": [],
+  "etiquette": "AUDIT",
+  "mode": "complet"
+ }
+}

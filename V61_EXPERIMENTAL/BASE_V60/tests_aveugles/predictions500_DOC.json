@@ -1,0 +1,816 @@
+{
+ "famille": "DOC",
+ "nb": 100,
+ "reponses": [
+  {
+   "nb_faits": 3,
+   "nb_rejets": 2,
+   "case_id": "DOC-01-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "nb_faits": 3,
+   "nb_rejets": 2,
+   "case_id": "DOC-01-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "nb_faits": 3,
+   "nb_rejets": 2,
+   "case_id": "DOC-01-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "note explicative"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 2,
+   "case_id": "DOC-01-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 2,
+   "case_id": "DOC-01-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-01-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "note explicative"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "continu",
+   "case_id": "DOC-01-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "residus",
+   "case_id": "DOC-01-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-01-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "note explicative"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-1"
+   ],
+   "case_id": "DOC-01-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "note explicative"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-02-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-02-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-02-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "fiche technique"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-02-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-02-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-02-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "fiche technique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "120",
+   "case_id": "DOC-02-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "triphasee",
+   "case_id": "DOC-02-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-02-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "fiche technique"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-2"
+   ],
+   "case_id": "DOC-02-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "fiche technique"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-03-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-03-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-03-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "procédure"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-03-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-03-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-03-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "procédure"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "ok",
+   "case_id": "DOC-03-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "DOC-03-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "DOC-03-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "procédure"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-3"
+   ],
+   "case_id": "DOC-03-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-04-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-04-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 1,
+   "case_id": "DOC-04-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-04-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-04-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-04-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "non",
+   "case_id": "DOC-04-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "non",
+   "case_id": "DOC-04-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-04-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-4"
+   ],
+   "case_id": "DOC-04-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "procédure contradictoire"
+  },
+  {
+   "nb_faits": 4,
+   "nb_rejets": 0,
+   "case_id": "DOC-05-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "nb_faits": 4,
+   "nb_rejets": 0,
+   "case_id": "DOC-05-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "nb_faits": 4,
+   "nb_rejets": 0,
+   "case_id": "DOC-05-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 0,
+   "case_id": "DOC-05-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 0,
+   "case_id": "DOC-05-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-05-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "52",
+   "case_id": "DOC-05-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-05-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-05-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-5"
+   ],
+   "case_id": "DOC-05-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "tableau d'observations"
+  },
+  {
+   "nb_faits": 3,
+   "nb_rejets": 1,
+   "case_id": "DOC-06-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "nb_faits": 3,
+   "nb_rejets": 1,
+   "case_id": "DOC-06-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "nb_faits": 3,
+   "nb_rejets": 1,
+   "case_id": "DOC-06-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-06-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-06-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-06-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "continu",
+   "case_id": "DOC-06-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "52",
+   "case_id": "DOC-06-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-06-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-6"
+   ],
+   "case_id": "DOC-06-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document multi-sujets"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 2,
+   "case_id": "DOC-07-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 2,
+   "case_id": "DOC-07-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 2,
+   "case_id": "DOC-07-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 2,
+   "case_id": "DOC-07-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 2,
+   "case_id": "DOC-07-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-07-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "120",
+   "case_id": "DOC-07-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "90",
+   "case_id": "DOC-07-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-07-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-7"
+   ],
+   "case_id": "DOC-07-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document avec informations trompeuses"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 0,
+   "case_id": "DOC-08-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 0,
+   "case_id": "DOC-08-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "nb_faits": 2,
+   "nb_rejets": 0,
+   "case_id": "DOC-08-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document incomplet"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 0,
+   "case_id": "DOC-08-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 0,
+   "case_id": "DOC-08-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-08-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document incomplet"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "residus",
+   "case_id": "DOC-08-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-08-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-08-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "document incomplet"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-8"
+   ],
+   "case_id": "DOC-08-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "document incomplet"
+  },
+  {
+   "nb_faits": 1,
+   "nb_rejets": 2,
+   "case_id": "DOC-09-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "nb_faits": 1,
+   "nb_rejets": 2,
+   "case_id": "DOC-09-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "nb_faits": 1,
+   "nb_rejets": 2,
+   "case_id": "DOC-09-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-09-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-09-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": 1,
+   "case_id": "DOC-09-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "neutralisation",
+   "case_id": "DOC-09-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-09-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "DOC-09-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-9"
+   ],
+   "case_id": "DOC-09-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "hypothèses non vérifiées"
+  },
+  {
+   "nb_faits": 1,
+   "nb_rejets": 1,
+   "case_id": "DOC-10-01",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "nb_faits": 1,
+   "nb_rejets": 1,
+   "case_id": "DOC-10-02",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "nb_faits": 1,
+   "nb_rejets": 1,
+   "case_id": "DOC-10-03",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-10-04",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "opinions_en_memoire": 0,
+   "opinions_rejetees": 1,
+   "case_id": "DOC-10-05",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "en_memoire_comme_fait": 0,
+   "rejets_declares": null,
+   "case_id": "DOC-10-06",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "neutralisation",
+   "case_id": "DOC-10-07",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "DOC-10-08",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "DOC-10-09",
+   "famille": "DOC",
+   "difficulte": 2,
+   "domaine": "rappel explicatif"
+  },
+  {
+   "sources_obtenues": [
+    "DOC-10"
+   ],
+   "case_id": "DOC-10-10",
+   "famille": "DOC",
+   "difficulte": 1,
+   "domaine": "rappel explicatif"
+  }
+ ]
+}

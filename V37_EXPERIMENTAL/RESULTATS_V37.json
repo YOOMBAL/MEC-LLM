@@ -1,0 +1,507 @@
+{
+  "ok": 100,
+  "total": 100,
+  "duree_ms": 1.71,
+  "checks": [
+    {
+      "code": "SEM.01",
+      "resultat": "REUSSI",
+      "detail": "synonyme exact"
+    },
+    {
+      "code": "SEM.02",
+      "resultat": "REUSSI",
+      "detail": "pluriel"
+    },
+    {
+      "code": "SEM.03",
+      "resultat": "REUSSI",
+      "detail": "negation"
+    },
+    {
+      "code": "SEM.04",
+      "resultat": "REUSSI",
+      "detail": "question"
+    },
+    {
+      "code": "SEM.05",
+      "resultat": "REUSSI",
+      "detail": "sem 5"
+    },
+    {
+      "code": "SEM.06",
+      "resultat": "REUSSI",
+      "detail": "sem 6"
+    },
+    {
+      "code": "SEM.07",
+      "resultat": "REUSSI",
+      "detail": "sem 7"
+    },
+    {
+      "code": "SEM.08",
+      "resultat": "REUSSI",
+      "detail": "sem 8"
+    },
+    {
+      "code": "SEM.09",
+      "resultat": "REUSSI",
+      "detail": "sem 9"
+    },
+    {
+      "code": "SEM.10",
+      "resultat": "REUSSI",
+      "detail": "sem 10"
+    },
+    {
+      "code": "CON.01",
+      "resultat": "REUSSI",
+      "detail": "identite stable"
+    },
+    {
+      "code": "CON.02",
+      "resultat": "REUSSI",
+      "detail": "source presente"
+    },
+    {
+      "code": "CON.03",
+      "resultat": "REUSSI",
+      "detail": "concept C3"
+    },
+    {
+      "code": "CON.04",
+      "resultat": "REUSSI",
+      "detail": "concept C4"
+    },
+    {
+      "code": "CON.05",
+      "resultat": "REUSSI",
+      "detail": "concept C5"
+    },
+    {
+      "code": "CON.06",
+      "resultat": "REUSSI",
+      "detail": "concept C6"
+    },
+    {
+      "code": "CON.07",
+      "resultat": "REUSSI",
+      "detail": "concept C7"
+    },
+    {
+      "code": "CON.08",
+      "resultat": "REUSSI",
+      "detail": "concept C8"
+    },
+    {
+      "code": "CON.09",
+      "resultat": "REUSSI",
+      "detail": "concept C9"
+    },
+    {
+      "code": "CON.10",
+      "resultat": "REUSSI",
+      "detail": "concept C10"
+    },
+    {
+      "code": "DEF.01",
+      "resultat": "REUSSI",
+      "detail": "doc"
+    },
+    {
+      "code": "DEF.02",
+      "resultat": "REUSSI",
+      "detail": "incomplete"
+    },
+    {
+      "code": "DEF.03",
+      "resultat": "REUSSI",
+      "detail": "equivalentes"
+    },
+    {
+      "code": "DEF.04",
+      "resultat": "REUSSI",
+      "detail": "divergentes"
+    },
+    {
+      "code": "DEF.05",
+      "resultat": "REUSSI",
+      "detail": "diff"
+    },
+    {
+      "code": "DEF.06",
+      "resultat": "REUSSI",
+      "detail": "def 6"
+    },
+    {
+      "code": "DEF.07",
+      "resultat": "REUSSI",
+      "detail": "def 7"
+    },
+    {
+      "code": "DEF.08",
+      "resultat": "REUSSI",
+      "detail": "def 8"
+    },
+    {
+      "code": "DEF.09",
+      "resultat": "REUSSI",
+      "detail": "def 9"
+    },
+    {
+      "code": "DEF.10",
+      "resultat": "REUSSI",
+      "detail": "def 10"
+    },
+    {
+      "code": "CMP.01",
+      "resultat": "REUSSI",
+      "detail": "moineau deduit"
+    },
+    {
+      "code": "CMP.02",
+      "resultat": "REUSSI",
+      "detail": "pingouin bloque"
+    },
+    {
+      "code": "CMP.03",
+      "resultat": "REUSSI",
+      "detail": "pingouin nage direct"
+    },
+    {
+      "code": "CMP.04",
+      "resultat": "REUSSI",
+      "detail": "inconnu"
+    },
+    {
+      "code": "CMP.05",
+      "resultat": "REUSSI",
+      "detail": "cmp 5"
+    },
+    {
+      "code": "CMP.06",
+      "resultat": "REUSSI",
+      "detail": "cmp 6"
+    },
+    {
+      "code": "CMP.07",
+      "resultat": "REUSSI",
+      "detail": "cmp 7"
+    },
+    {
+      "code": "CMP.08",
+      "resultat": "REUSSI",
+      "detail": "cmp 8"
+    },
+    {
+      "code": "CMP.09",
+      "resultat": "REUSSI",
+      "detail": "cmp 9"
+    },
+    {
+      "code": "CMP.10",
+      "resultat": "REUSSI",
+      "detail": "cmp 10"
+    },
+    {
+      "code": "RAI.01",
+      "resultat": "REUSSI",
+      "detail": "rai 1"
+    },
+    {
+      "code": "RAI.02",
+      "resultat": "REUSSI",
+      "detail": "rai 2"
+    },
+    {
+      "code": "RAI.03",
+      "resultat": "REUSSI",
+      "detail": "rai 3"
+    },
+    {
+      "code": "RAI.04",
+      "resultat": "REUSSI",
+      "detail": "rai 4"
+    },
+    {
+      "code": "RAI.05",
+      "resultat": "REUSSI",
+      "detail": "rai 5"
+    },
+    {
+      "code": "RAI.06",
+      "resultat": "REUSSI",
+      "detail": "rai bloque 6"
+    },
+    {
+      "code": "RAI.07",
+      "resultat": "REUSSI",
+      "detail": "rai bloque 7"
+    },
+    {
+      "code": "RAI.08",
+      "resultat": "REUSSI",
+      "detail": "rai bloque 8"
+    },
+    {
+      "code": "RAI.09",
+      "resultat": "REUSSI",
+      "detail": "rai bloque 9"
+    },
+    {
+      "code": "RAI.10",
+      "resultat": "REUSSI",
+      "detail": "rai bloque 10"
+    },
+    {
+      "code": "CTX.01",
+      "resultat": "REUSSI",
+      "detail": "metier"
+    },
+    {
+      "code": "CTX.02",
+      "resultat": "REUSSI",
+      "detail": "fruit"
+    },
+    {
+      "code": "CTX.03",
+      "resultat": "REUSSI",
+      "detail": "ambigu"
+    },
+    {
+      "code": "CTX.04",
+      "resultat": "REUSSI",
+      "detail": "unique"
+    },
+    {
+      "code": "CTX.05",
+      "resultat": "REUSSI",
+      "detail": "ctx 5"
+    },
+    {
+      "code": "CTX.06",
+      "resultat": "REUSSI",
+      "detail": "ctx 6"
+    },
+    {
+      "code": "CTX.07",
+      "resultat": "REUSSI",
+      "detail": "ctx 7"
+    },
+    {
+      "code": "CTX.08",
+      "resultat": "REUSSI",
+      "detail": "ctx 8"
+    },
+    {
+      "code": "CTX.09",
+      "resultat": "REUSSI",
+      "detail": "ctx 9"
+    },
+    {
+      "code": "CTX.10",
+      "resultat": "REUSSI",
+      "detail": "ctx 10"
+    },
+    {
+      "code": "LEC.01",
+      "resultat": "REUSSI",
+      "detail": "2 phrases"
+    },
+    {
+      "code": "LEC.02",
+      "resultat": "REUSSI",
+      "detail": "fait"
+    },
+    {
+      "code": "LEC.03",
+      "resultat": "REUSSI",
+      "detail": "opinion"
+    },
+    {
+      "code": "LEC.04",
+      "resultat": "REUSSI",
+      "detail": "lec 4"
+    },
+    {
+      "code": "LEC.05",
+      "resultat": "REUSSI",
+      "detail": "lec 5"
+    },
+    {
+      "code": "LEC.06",
+      "resultat": "REUSSI",
+      "detail": "lec 6"
+    },
+    {
+      "code": "LEC.07",
+      "resultat": "REUSSI",
+      "detail": "lec 7"
+    },
+    {
+      "code": "LEC.08",
+      "resultat": "REUSSI",
+      "detail": "lec 8"
+    },
+    {
+      "code": "LEC.09",
+      "resultat": "REUSSI",
+      "detail": "lec 9"
+    },
+    {
+      "code": "LEC.10",
+      "resultat": "REUSSI",
+      "detail": "lec 10"
+    },
+    {
+      "code": "INT.01",
+      "resultat": "REUSSI",
+      "detail": "categorie + 2 proprietes"
+    },
+    {
+      "code": "INT.02",
+      "resultat": "REUSSI",
+      "detail": "integre 2"
+    },
+    {
+      "code": "INT.03",
+      "resultat": "REUSSI",
+      "detail": "integre 3"
+    },
+    {
+      "code": "INT.04",
+      "resultat": "REUSSI",
+      "detail": "integre 4"
+    },
+    {
+      "code": "INT.05",
+      "resultat": "REUSSI",
+      "detail": "integre 5"
+    },
+    {
+      "code": "INT.06",
+      "resultat": "REUSSI",
+      "detail": "integre 6"
+    },
+    {
+      "code": "INT.07",
+      "resultat": "REUSSI",
+      "detail": "integre 7"
+    },
+    {
+      "code": "INT.08",
+      "resultat": "REUSSI",
+      "detail": "integre 8"
+    },
+    {
+      "code": "INT.09",
+      "resultat": "REUSSI",
+      "detail": "integre 9"
+    },
+    {
+      "code": "INT.10",
+      "resultat": "REUSSI",
+      "detail": "integre 10"
+    },
+    {
+      "code": "EXP.01",
+      "resultat": "REUSSI",
+      "detail": "exp 1"
+    },
+    {
+      "code": "EXP.02",
+      "resultat": "REUSSI",
+      "detail": "exp 2"
+    },
+    {
+      "code": "EXP.03",
+      "resultat": "REUSSI",
+      "detail": "exp 3"
+    },
+    {
+      "code": "EXP.04",
+      "resultat": "REUSSI",
+      "detail": "exp 4"
+    },
+    {
+      "code": "EXP.05",
+      "resultat": "REUSSI",
+      "detail": "exp 5"
+    },
+    {
+      "code": "EXP.06",
+      "resultat": "REUSSI",
+      "detail": "exp inc 6"
+    },
+    {
+      "code": "EXP.07",
+      "resultat": "REUSSI",
+      "detail": "exp inc 7"
+    },
+    {
+      "code": "EXP.08",
+      "resultat": "REUSSI",
+      "detail": "exp inc 8"
+    },
+    {
+      "code": "EXP.09",
+      "resultat": "REUSSI",
+      "detail": "exp inc 9"
+    },
+    {
+      "code": "EXP.10",
+      "resultat": "REUSSI",
+      "detail": "exp inc 10"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "valide"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "sans source rejete"
+    },
+    {
+      "code": "AUD.03",
+      "resultat": "REUSSI",
+      "detail": "sha 3"
+    },
+    {
+      "code": "AUD.04",
+      "resultat": "REUSSI",
+      "detail": "sha 4"
+    },
+    {
+      "code": "AUD.05",
+      "resultat": "REUSSI",
+      "detail": "sha 5"
+    },
+    {
+      "code": "AUD.06",
+      "resultat": "REUSSI",
+      "detail": "sha 6"
+    },
+    {
+      "code": "AUD.07",
+      "resultat": "REUSSI",
+      "detail": "sha 7"
+    },
+    {
+      "code": "AUD.08",
+      "resultat": "REUSSI",
+      "detail": "sha 8"
+    },
+    {
+      "code": "AUD.09",
+      "resultat": "REUSSI",
+      "detail": "sha 9"
+    },
+    {
+      "code": "AUD.10",
+      "resultat": "REUSSI",
+      "detail": "sha 10"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "experiment": "D1-E2 transfert vers un domaine jamais vu (pisciculture)",
+ "T1_memes_predicats_generiques": {
+  "avant_redemarrage": "conclusion",
+  "apres_redemarrage": "conclusion",
+  "conclusion": "autorise_export(bassin_7)",
+  "recuperations": 2,
+  "regles_utilisees": [
+   "E-E-0002"
+  ]
+ },
+ "T2_synonymes_structure_identique": {
+  "avant_redemarrage": "aucune_conclusion_justifiee",
+  "apres_redemarrage": "aucune_conclusion_justifiee",
+  "conclusion": null,
+  "recuperations": 1,
+  "regles_utilisees": []
+ },
+ "conclusion": "T1 conclusion — le transfert structurel fonctionne sur un domaine ABSENT des bancs (prédicats identiques) ; T2 aucune_conclusion_justifiee — un changement de VOCABULAIRE (synonymie) casse le transfert : l'abstraction de MEC-LLM s'arrête à l'identité de prédicat → verrou V4 (abstraction conceptuelle)"
+}

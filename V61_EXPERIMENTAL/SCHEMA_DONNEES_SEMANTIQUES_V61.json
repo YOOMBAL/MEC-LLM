@@ -1,0 +1,226 @@
+{
+  "schema_id": "REP_SEMANTIQUE_V61",
+  "nom": "Représentation sémantique MEC-LLM V61",
+  "version": "1.0.0",
+  "date_version": "2026-12-29",
+  "description": "Structure de données représentant le SENS d'une phrase ou d'un petit ensemble de phrases : entités, événements et actions, relations, conditions, comparaisons et quantités, interrogations, références linguistiques, incertitudes — chaque élément portant son statut épistémique (EXPLICITE, DEDUIT, HYPOTHESE, INCONNU, AMBIGU, CONTRADICTOIRE). Le schéma distingue ce qui est dit de ce qui est déduit, conserve les incertitudes et prépare le raisonnement (M06/M08), la composition de réponses (M16) et la vérification (M17). Ce schéma n'est PAS une collection de mots : il exprime ce que la phrase signifie dans sa situation.",
+  "langue_cible": "fr",
+  "conventions_identifiants": {
+    "entite": "E<n> (n entier strictement croissant dans la représentation)",
+    "evenement": "EV<n>",
+    "relation": "R<n>",
+    "condition": "C<n>",
+    "quantite": "Q<n>",
+    "interrogation": "QI<n>",
+    "reference": "REF<n>",
+    "comparaison": "CMP<n>",
+    "incertitude": "INC<n>"
+  },
+  "statuts_epistemiques": ["EXPLICITE", "DEDUIT", "HYPOTHESE", "INCONNU", "AMBIGU", "CONTRADICTOIRE"],
+  "definition_statuts": {
+    "EXPLICITE": "dit textuellement dans la phrase",
+    "DEDUIT": "obtenu par une règle déclarée (ex. double négation) — la règle est citée",
+    "HYPOTHESE": "interprétation plausible non confirmée par la phrase — jamais traitée comme connaissance établie",
+    "INCONNU": "information absente, laissée absente (jamais remplacée par une valeur inventée)",
+    "AMBIGU": "plusieurs interprétations possibles, conservées ensemble",
+    "CONTRADICTOIRE": "en conflit interne avec un autre élément de la représentation"
+  },
+  "statuts_globaux": ["interprete", "partiel", "ambigu", "incompris", "contradictoire"],
+  "sections": {
+    "metadonnees": {
+      "description": "Provenance et identification de la représentation.",
+      "champs_obligatoires": ["identifiant", "version_schema", "phrase_originale", "reprise_textuelle", "langue", "date_analyse", "module_producteur", "statut_validation"],
+      "champs": {
+        "identifiant": "identifiant unique de la représentation (REP-...)",
+        "version_schema": "version du schéma utilisée (ex. 1.0.0)",
+        "phrase_originale": "texte source EXACT (aucune modification silencieuse)",
+        "reprise_textuelle": "copie intégrale de la phrase source — exigée IDENTIQUE à phrase_originale (contrôle anti-modification)",
+        "langue": "code langue de la source (fr)",
+        "date_analyse": "horodatage ISO de l'analyse",
+        "module_producteur": "module ayant produit la représentation (ex. M14, constructeur de référence)",
+        "statut_validation": "non_valide | valide_structure | valide_structure_et_contenu",
+        "corrections": "liste des normalisations appliquées (faute originale, forme corrigée) — VIDE si aucune ; toute correction est TRACÉE",
+        "notes": "remarques libres"
+      }
+    },
+    "entites": {
+      "description": "Personnes, objets, animaux, lieux, concepts individuels mentionnés.",
+      "champs": {
+        "identifiant": "E<n>",
+        "nom": "forme nominale sans déterminant (ex. 'camion rouge', 'Mamadou')",
+        "forme_originale": "expression telle qu'elle apparaît (ex. 'le camion rouge')",
+        "categorie": "personne | objet | animal | lieu | substance | groupe | abstraction | inconnue",
+        "proprietes": "propriétés textuellement portées (ex. couleur=rouge) — seulement si explicitement dites",
+        "genre": "m | f | inconnu",
+        "nombre": "sing | plur | inconnu",
+        "role_phrase": "sujet | objet | destinataire | lieu | possesseur | possede | inconnu",
+        "provenance": "liste des formes textuelles qui désignent cette entité",
+        "certitude": "statut épistémique de l'entité"
+      },
+      "champs_obligatoires": ["identifiant", "nom", "categorie", "certitude"]
+    },
+    "evenements": {
+      "description": "Actions et événements : ce qui se passe, qui le fait, qui le subit, où, quand, dans quel ordre.",
+      "champs": {
+        "identifiant": "EV<n>",
+        "verbe": "forme canonique du verbe (ex. donner)",
+        "forme_textuelle": "forme conjuguée trouvée (ex. 'donne')",
+        "temps": "present | imparfait | passe_compose | passe_simple | futur | inconnu",
+        "etat": "termine | en_cours | futur | eventuel | hypothetique | inconnu",
+        "polarite": "affirmee | niee",
+        "negation": "true si polarite=née",
+        "portee_negation": "texte de la proposition niée (obligatoire si negation=true)",
+        "agent": "identifiant d'entité ou null si inconnu",
+        "patient": "identifiant d'entité ou null",
+        "destinataire": "identifiant d'entité ou null",
+        "lieu": "identifiant d'entité ou null",
+        "ordre_chronologique": "entier d'ordre (1,2,...) selon l'ordre d'occurrence narrative — null si indéterminé",
+        "quantites_refs": ["identifiants Q<n> portés par l'événement"],
+        "impersonnel": "true pour les verbes sans agent réel (ex. rester dans 'combien lui reste-t-il')",
+        "statut": "statut épistémique"
+      },
+      "champs_obligatoires": ["identifiant", "verbe", "temps", "polarite", "etat", "statut"]
+    },
+    "relations": {
+      "description": "Liens entre entités : possession, appartenance, localisation, causalité, conséquence, dépendance, opposition.",
+      "champs": {
+        "identifiant": "R<n>",
+        "type": "possession | appartenance | localisation | causalite | consequence | comparaison | dependance | opposition | autre",
+        "sujet": "identifiant d'entité",
+        "predicat": "nom de la relation (ex. possede)",
+        "objet": "identifiant d'entité ou valeur textuelle",
+        "negatif": "booléen",
+        "quantite_ref": "identifiant Q<n> si la relation est quantifiée",
+        "causalite_explicite": "pour causalite/consequence : true SEULEMENT si un connecteur causal textuel ('parce que', 'à cause de', 'donc') l'explicite — une simple succession n'est JAMAIS marquée causale",
+        "statut": "statut épistémique"
+      },
+      "champs_obligatoires": ["identifiant", "type", "sujet", "predicat", "statut"]
+    },
+    "conditions": {
+      "description": "Conditions, causes, conséquences : structure hypothétique ou causale de la phrase.",
+      "champs": {
+        "identifiant": "C<n>",
+        "type": "condition | cause | consequence | temporelle",
+        "antecedent": "texte de la proposition antécédente",
+        "consequence": "texte de la proposition consécutive",
+        "modalite": "necessaire | eventuelle",
+        "portee": "portée de la condition (globale | propositionnelle)",
+        "informations_manquantes": ["ce qui manque pour évaluer ou instancier la condition"],
+        "causalite_explicite": "true si un connecteur causal textuel est présent",
+        "statut": "statut épistémique"
+      },
+      "champs_obligatoires": ["identifiant", "type", "antecedent", "consequence", "modalite", "statut"]
+    },
+    "quantites": {
+      "description": "Quantités, unités, opérateurs, quantificateurs — avec l'entité concernée.",
+      "champs": {
+        "identifiant": "Q<n>",
+        "grandeur": "nombre | taille | vitesse | temperature | duree | autre",
+        "valeur": "valeur numérique (interdite négative sauf permis_negatif=true)",
+        "unite": "unité textuelle (obligatoire si grandeur != nombre ; 'null' autorisé pour nombre)",
+        "operateur": "egal | superieur | inferieur | au_moins | au_plus | approximatif",
+        "entite_ref": "identifiant de l'entité quantifiée",
+        "portee_quantification": "exacte | partielle (certains) | universelle (tous/chaque) | negative_universelle (aucun) | exceptionnelle (tous...sauf)",
+        "role": "initiale | transferee | finale | statique | exceptionnelle",
+        "permis_negatif": "false par défaut",
+        "statut": "statut épistémique"
+      },
+      "champs_obligatoires": ["identifiant", "grandeur", "valeur", "entite_ref", "portee_quantification", "role", "statut"]
+    },
+    "interrogations": {
+      "description": "Questions : ce qui est demandé, sur quoi, avec quelles contraintes.",
+      "champs": {
+        "identifiant": "QI<n>",
+        "type": "combien_de | qui | que | ou | quand | pourquoi | comment | vrai_faux | definition | comparaison | resume | explication | oui_non",
+        "element_recherche": "ce qui est cherché (ex. quantité_finale)",
+        "entite_concernee": "identifiant d'entité ou null",
+        "evenement_concerne": "identifiant d'événement ou null",
+        "contraintes_reponse": ["contraintes explicites de la question"],
+        "informations_necessaires": ["informations requises pour répondre (selon la REP actuelle)"],
+        "statut": "statut épistémique"
+      },
+      "champs_obligatoires": ["identifiant", "type", "element_recherche", "statut"]
+    },
+    "references": {
+      "description": "Pronoms et expressions référentielles : candidats, critères, résolution ou ambiguïté CONSERVÉE.",
+      "champs": {
+        "identifiant": "REF<n>",
+        "expression": "forme du pronom/expression (ex. 'il', 'en', 'son')",
+        "forme_pronom": "sujet | objet | possessif | partitive | defini | indefini",
+        "candidats": ["identifiants d'entités candidates"],
+        "criteres_resolution": ["critères utilisés (genre, nombre, categorie, role, salience)"],
+        "referent_retenu": "identifiant d'entité ou null (si ambigu/inconnu)",
+        "justification": "raison de la résolution (déclarée, ex. 'sujet du verbe précédent, unique candidat compatible')",
+        "ambigu": "true si plusieurs candidats restent possibles — l'ambiguïté est CONSERVÉE, jamais arbitrairement résolue",
+        "statut": "statut épistémique (AMBIGU si ambigu, INCONNU si aucun candidat)"
+      },
+      "champs_obligatoires": ["identifiant", "expression", "forme_pronom", "candidats", "ambigu", "statut"]
+    },
+    "comparaisons": {
+      "description": "Comparaisons explicites entre entités ou quantités.",
+      "champs": {
+        "identifiant": "CMP<n>",
+        "a": "identifiant d'entité ou texte",
+        "b": "identifiant d'entité ou texte",
+        "operateur": "plus_que | egal_a | moins_que | different_de",
+        "dimension": "ce qui est comparé (taille, vitesse, nombre..., ex. d'une propriété ou d'une quantité)",
+        "statut": "statut épistémique"
+      },
+      "champs_obligatoires": ["identifiant", "a", "b", "operateur", "statut"]
+    },
+    "incertitudes": {
+      "description": "Tout ce que le système ne sait pas, avec l'origine et la décision prise.",
+      "champs": {
+        "identifiant": "INC<n>",
+        "element": "ce qui est incertain (texte ou référence)",
+        "origine": "ambiguite_referentielle | information_absente | double_negation | formulation_inhabituelle | faute_orthographe | contradiction | autre",
+        "hypotheses_possibles": ["interprétations possibles, conservées ensemble"],
+        "informations_necessaires": ["ce qui permettrait de lever l'incertitude"],
+        "decision": "demander_precision | repondre_partiellement | abstention",
+        "statut": "statut épistémique (AMBIGU ou INCONNU)"
+      },
+      "champs_obligatoires": ["identifiant", "element", "origine", "decision", "statut"]
+    }
+  },
+  "champ_obligatoire_global": ["metadonnees", "entites", "evenements", "relations", "conditions", "quantites", "interrogations", "references", "comparaisons", "incertitudes", "statut_global"],
+  "regles_integrite": [
+    "R1 : toute référence d'identifiant (agent, patient, destinataire, entite_ref, sujet, objet...) doit pointer vers un élément EXISTANT de la section concernée — aucune entité fantôme.",
+    "R2 : identifiants uniques au sein de chaque section.",
+    "R3 : une quantité négative est interdite sauf permis_negatif=true explicitement posé.",
+    "R4 : unite est obligatoire dès que grandeur != nombre et valeur est numérique.",
+    "R5 : un événement de polarite niee porte obligatoirement portee_negation non vide.",
+    "R6 : metadonnees.reprise_textuelle est exigée IDENTIQUE à phrase_originale (aucune modification silencieuse de la source ; les normalisations vont dans metadonnees.corrections).",
+    "R7 : tout élément porte un statut parmi statuts_epistemiques ; un statut inconnu est refusé.",
+    "R8 : statut_global doit être l'une des valeurs autorisées et doit être cohérent : 'contradictoire' si une contradiction interne est marquée ; 'ambigu' si une référence ambiguë n'a pas été levée et bloque la lecture.",
+    "R9 : aucune information ABSENTE ne doit être remplacée par une valeur inventée — l'absence se déclare par statut INCONNU et/ou une incertitude (une représentation partielle légitime est ACCEPTÉE).",
+    "R10 : aucune HYPOTHESE n'est promue en connaissance : un élément HYPOTHESE reste HYPOTHESE dans la représentation (la promotion passe exclusivement par M08 avec traçabilité, hors de ce schéma).",
+    "R11 : toute DOUBLE négation résolue porte statut DEDUIT et cite la règle appliquée (dans incertitudes ou justification), jamais EXPLICITE.",
+    "R12 : une relation causalite/consequence avec causalite_explicite=true exige la présence d'un connecteur causal dans le texte source (vérification textuelle).",
+    "R13 : null est interdit là où l'information est déterminée par la phrase (obligation de représenter ou de déclarer l'incertitude) — une réponse vide n'est jamais acceptée là où l'attendu contient une information déterminée."
+  ],
+  "seven_dimensions_exactitude": {
+    "D1_fidelite_roles": "agent, patient, destinataire corrects pour chaque événement",
+    "D2_negation_portee": "polarité correcte (affirmée/niée), portée de négation correcte, doubles négations résolues avec statut DEDUIT",
+    "D3_quantites_unites": "valeurs, unités, quantificateurs et entités quantifiées exacts",
+    "D4_temps_chronologie": "temps grammaticaux distincts, ordre chronologique correct, terminé/éventuel séparés",
+    "D5_references_coreference": "pronoms reliés aux bons référents ou ambiguïté CONSERVÉE",
+    "D6_conditions_causes": "conditions représentées, causalité seulement si explicitée textuellement, succession non transformée abusivement en causalité",
+    "D7_comparaisons_contexte_ambiguites": "comparaisons fidèles, contexte pris en compte, absences laissées INCONNUES, ambiguïtés conservées"
+  },
+  "compatibilite_modules": {
+    "M13_perception": "produit la segmentation et les traits lexicaux consommés par le constructeur",
+    "M14_semantique": "produit des REP conformes à ce schéma",
+    "M15_contexte": "complète references (résolution inter-phrases) et etats ; maintient les statuts",
+    "M03v61_memoire": "persiste les REP avec provenance et statuts de source (corrections A–D)",
+    "M06_M08_raisonnement": "transduisent événements/relations/quantités en faits de travail (statut TRAVAIL, jamais fusion officielle sans validation)",
+    "M16_composition": "consomme interrogations + incertitudes + résultats de raisonnement pour composer la réponse",
+    "M17_verificateur": "vérifie la réponse CONTRE la REP (provenance de chaque valeur)",
+    "M18_neurone": "score les candidats de references et les interprétations — ne décide jamais d'une vérité",
+    "M19_pipeline": "orchestre : phrase -> REP -> raisonnement -> réponse -> vérification, avec trace complète",
+    "M20_bilan": "agrège les métriques par dimension (jamais de score global unique)"
+  },
+  "evolution": {
+    "politique": "extensible par ajout de champs OPTIONNELS sans rupture ; toute rupture de schéma impose un bump de version majeur et la re-validation du banc",
+    "champs_reserve_futur": ["emotions_intentions_explicites", "dialogue_tours", "aspect_verbal_fine", "modalites_epistemiques_fines"]
+  }
+}

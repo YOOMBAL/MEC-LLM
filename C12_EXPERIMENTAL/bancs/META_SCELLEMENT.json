@@ -1,0 +1,10 @@
+{
+ "DEV": {
+  "scellement": "30b9564169cb908dcfabd631c9946c25793de18a40327e90a8a13e31b67257d0",
+  "nb_problemes": 1000
+ },
+ "VAL": {
+  "scellement": "ac3f364bd0be75da3dbe54b8b373ec66acbacbcf23b2887a0a158c2d85460b75",
+  "nb_problemes": 1000
+ }
+}

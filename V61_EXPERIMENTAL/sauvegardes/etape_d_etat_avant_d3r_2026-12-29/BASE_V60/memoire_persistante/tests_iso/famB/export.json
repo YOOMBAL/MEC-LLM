@@ -1,0 +1,939 @@
+{
+ "connaissances": [
+  {
+   "id": "C-001",
+   "type": "CONCEPT",
+   "sujet": "Feporn",
+   "predicat": "est_un",
+   "objet": "animal",
+   "negatif": false,
+   "contenu": "Feporn est un animal consommateur du biotop de Kel-Doran",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.629Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "animal",
+   "definition": "Feporn est un animal consommateur du biotop de Kel-Doran",
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "C-002",
+   "type": "CONCEPT",
+   "sujet": "Luzule",
+   "predicat": "est_un",
+   "objet": "plante",
+   "negatif": false,
+   "contenu": "Luzule est une plante du biotop de Kel-Doran",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.653Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "plante",
+   "definition": "Luzule est une plante du biotop de Kel-Doran",
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "C-003",
+   "type": "CONCEPT",
+   "sujet": "Moussom",
+   "predicat": "est_un",
+   "objet": "plante",
+   "negatif": false,
+   "contenu": "Moussom est une plante du biotop de Kel-Doran",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.676Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "plante",
+   "definition": "Moussom est une plante du biotop de Kel-Doran",
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "C-004",
+   "type": "CONCEPT",
+   "sujet": "Crapaudor",
+   "predicat": "est_un",
+   "objet": "animal",
+   "negatif": false,
+   "contenu": "Crapaudor est un animal du biotop de Kel-Doran",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.696Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "animal",
+   "definition": "Crapaudor est un animal du biotop de Kel-Doran",
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "C-005",
+   "type": "CONCEPT",
+   "sujet": "Vanth",
+   "predicat": "est_un",
+   "objet": "animal",
+   "negatif": false,
+   "contenu": "Vanth est un animal du biotop de Kel-Doran",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.715Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "animal",
+   "definition": "Vanth est un animal du biotop de Kel-Doran",
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "C-006",
+   "type": "CONCEPT",
+   "sujet": "marais de Sath",
+   "predicat": "est_un",
+   "objet": "INDETERMINE",
+   "negatif": false,
+   "contenu": "marais de Sath : concept découvert par acquisition (catégorie indéterminée)",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.743Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "OBSERVATION",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "INDETERMINE",
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "C-007",
+   "type": "CONCEPT",
+   "sujet": "cote de Brume",
+   "predicat": "est_un",
+   "objet": "INDETERMINE",
+   "negatif": false,
+   "contenu": "cote de Brume : concept découvert par acquisition (catégorie indéterminée)",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.765Z",
+   "session": "TEST",
+   "confiance": 0.5,
+   "statut": "OBSERVATION",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": "INDETERMINE",
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-006",
+   "type": "FAIT",
+   "sujet": "Feporn",
+   "predicat": "vit_dans",
+   "objet": "marais de Sath",
+   "negatif": false,
+   "contenu": "Feporn vit dans marais de Sath",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.786Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-007",
+   "type": "FAIT",
+   "sujet": "Luzule",
+   "predicat": "pousse_dans",
+   "objet": "marais de Sath",
+   "negatif": false,
+   "contenu": "Luzule pousse dans marais de Sath",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.811Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-008",
+   "type": "FAIT",
+   "sujet": "Luzule",
+   "predicat": "contient",
+   "objet": "toxine L3",
+   "negatif": false,
+   "contenu": "Luzule contient toxine L3 dose=12 mg/kg",
+   "quantites": {
+    "dose": {
+     "valeur": 12.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-B"
+   ],
+   "date": "2026-09-20",
+   "date_acquisition": "2026-12-29T02:42:15.833Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-009",
+   "type": "FAIT",
+   "sujet": "Moussom",
+   "predicat": "pousse_dans",
+   "objet": "cote de Brume",
+   "negatif": false,
+   "contenu": "Moussom pousse dans cote de Brume",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.855Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-010",
+   "type": "FAIT",
+   "sujet": "Moussom",
+   "predicat": "contient",
+   "objet": "toxine L3",
+   "negatif": true,
+   "contenu": "Moussom ne contient pas toxine L3",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-B"
+   ],
+   "date": "2026-09-20",
+   "date_acquisition": "2026-12-29T02:42:15.878Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-011",
+   "type": "FAIT",
+   "sujet": "Crapaudor",
+   "predicat": "vit_dans",
+   "objet": "marais de Sath",
+   "negatif": false,
+   "contenu": "Crapaudor vit dans marais de Sath",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-12",
+   "date_acquisition": "2026-12-29T02:42:15.904Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-012",
+   "type": "FAIT",
+   "sujet": "Crapaudor",
+   "predicat": "possede",
+   "objet": "organe filtre",
+   "negatif": false,
+   "contenu": "Crapaudor possede organe filtre",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-B"
+   ],
+   "date": "2026-09-21",
+   "date_acquisition": "2026-12-29T02:42:15.933Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-013",
+   "type": "FAIT",
+   "sujet": "Vanth",
+   "predicat": "vit_dans",
+   "objet": null,
+   "negatif": false,
+   "contenu": "Vanth vit dans ???",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-25",
+   "date_acquisition": "2026-12-29T02:42:15.994Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "OBSERVATION",
+   "preuves": [],
+   "limites": [
+    "milieu de vie",
+    "valeur de l'objet du fait"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-014",
+   "type": "RELATION",
+   "sujet": "Feporn",
+   "predicat": "mange",
+   "objet": "Luzule",
+   "negatif": false,
+   "contenu": "Feporn mange Luzule",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": "2026-09-15",
+   "date_acquisition": "2026-12-29T02:42:16.018Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-015",
+   "type": "RELATION",
+   "sujet": "Crapaudor",
+   "predicat": "mange",
+   "objet": "Feporn",
+   "negatif": false,
+   "contenu": "Crapaudor mange Feporn",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-C"
+   ],
+   "date": "2026-09-15",
+   "date_acquisition": "2026-12-29T02:42:16.040Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-017",
+   "type": "FAIT",
+   "sujet": "Feporn",
+   "predicat": "mange",
+   "objet": "Luzule",
+   "negatif": true,
+   "contenu": "Feporn ne mange pas Luzule",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-E"
+   ],
+   "date": "2026-09-16",
+   "date_acquisition": "2026-12-29T02:42:16.064Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-018",
+   "type": "FAIT",
+   "sujet": "toxine L3",
+   "predicat": "a_pour_seuil",
+   "objet": null,
+   "negatif": false,
+   "contenu": "seuil toxine L3 = 8 mg/kg",
+   "quantites": {
+    "seuil": {
+     "valeur": 8.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P2"
+   ],
+   "date": "2026-01-10",
+   "date_acquisition": "2026-12-29T02:42:16.087Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-019",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "mange",
+      "Y"
+     ],
+     [
+      "Y",
+      "contient",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "accumule",
+     "T"
+    ],
+    "sauf": [
+     [
+      "X",
+      "possede_filtre",
+      "T"
+     ]
+    ]
+   },
+   "exceptions": [
+    [
+     "X",
+     "possede_filtre",
+     "T"
+    ]
+   ],
+   "source": [
+    "SRC-P1"
+   ],
+   "date": "2026-01-10",
+   "date_acquisition": "2026-12-29T02:42:16.111Z",
+   "session": "TEST",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "règle fournie par source SRC-P1 : mécanisme déclaré, causalité à confirmer expérimentalement"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-020",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "SI X accumule T ALORS X en_danger T",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "accumule",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "en_danger",
+     "T"
+    ],
+    "sauf": [],
+    "quantitatif": "dose_vs_seuil"
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P1"
+   ],
+   "date": "2026-01-10",
+   "date_acquisition": "2026-12-29T02:42:16.135Z",
+   "session": "TEST",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "règle fournie par source SRC-P1 : mécanisme déclaré, causalité à confirmer expérimentalement"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-021",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "SI X mange Y ET Y accumule T ALORS X accumule T SAUF X possede_filtre T",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "mange",
+      "Y"
+     ],
+     [
+      "Y",
+      "accumule",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "accumule",
+     "T"
+    ],
+    "sauf": [
+     [
+      "X",
+      "possede_filtre",
+      "T"
+     ]
+    ]
+   },
+   "exceptions": [
+    [
+     "X",
+     "possede_filtre",
+     "T"
+    ]
+   ],
+   "source": [
+    "SRC-P1"
+   ],
+   "date": "2026-01-10",
+   "date_acquisition": "2026-12-29T02:42:16.158Z",
+   "session": "TEST",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "règle fournie par source SRC-P1 : mécanisme déclaré, causalité à confirmer expérimentalement"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-022",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "SI X vit dans M ET M contient T ALORS X expose T",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "vit_dans",
+      "M"
+     ],
+     [
+      "M",
+      "contient",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "expose",
+     "T"
+    ],
+    "sauf": []
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P1"
+   ],
+   "date": "2026-01-10",
+   "date_acquisition": "2026-12-29T02:42:16.189Z",
+   "session": "TEST",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "règle fournie par source SRC-P1 : mécanisme déclaré, causalité à confirmer expérimentalement"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-023",
+   "type": "FAIT",
+   "sujet": "marais de Sath",
+   "predicat": "contient",
+   "objet": "toxine L3",
+   "negatif": false,
+   "contenu": "marais de Sath contient toxine L3 [trace=faible]",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-B"
+   ],
+   "date": "2026-09-20",
+   "date_acquisition": "2026-12-29T02:42:16.216Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-024",
+   "type": "FAIT",
+   "sujet": "Crapaudor",
+   "predicat": "contient",
+   "objet": "toxine L3",
+   "negatif": false,
+   "contenu": "Crapaudor contient toxine L3 dose=0.4 mg/kg",
+   "quantites": {
+    "dose": {
+     "valeur": 0.4,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-D"
+   ],
+   "date": "2026-10-02",
+   "date_acquisition": "2026-12-29T02:42:16.245Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-025",
+   "type": "FAIT",
+   "sujet": "Vanth",
+   "predicat": "mange",
+   "objet": null,
+   "negatif": false,
+   "contenu": "Vanth mange ???",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-J"
+   ],
+   "date": "2026-09-25",
+   "date_acquisition": "2026-12-29T02:42:16.274Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "champ ??? non renseigné",
+    "valeur de l'objet du fait"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-026",
+   "type": "FAIT",
+   "sujet": "Crapaudor",
+   "predicat": "possede_filtre",
+   "objet": "toxine L3",
+   "negatif": false,
+   "contenu": "Crapaudor possede filtre pour toxine L3",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-B"
+   ],
+   "date": "2026-09-21",
+   "date_acquisition": "2026-12-29T02:42:16.400Z",
+   "session": "TEST",
+   "confiance": 0.75,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "EXCEPTION declarée pour la règle R1"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "OBS-027",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "SI X est_un animal ET X contient T ALORS X accumule T",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "est_un",
+      "animal"
+     ],
+     [
+      "X",
+      "contient",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "accumule",
+     "T"
+    ],
+    "sauf": []
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P1"
+   ],
+   "date": "2026-01-10",
+   "date_acquisition": "2026-12-29T02:42:16.426Z",
+   "session": "TEST",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [
+    "règle fournie par source SRC-P1 : mécanisme déclaré, causalité à confirmer expérimentalement"
+   ],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

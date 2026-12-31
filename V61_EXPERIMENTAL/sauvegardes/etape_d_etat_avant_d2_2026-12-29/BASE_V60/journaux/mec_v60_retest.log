@@ -1,0 +1,5 @@
+2026-12-29T03:00:09.207Z | session=AUDIT7 | pid=7023 | OUVERTURE_MEMOIRE | mode=complet etiquette=retest db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_retest/mec_memoire_v60_retest.db
+2026-12-29T03:00:09.280Z | session=AUDIT7 | pid=7023 | SAUVEGARDE | retest -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/retest_v1
+2026-12-29T03:00:09.388Z | session=AUDIT7 | pid=7023 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/retest_v1
+2026-12-29T03:00:09.423Z | session=AUDIT7 | pid=7023 | FERMETURE_MEMOIRE | etiquette=retest
+2026-12-29T03:00:09.475Z | session=AUDIT7 | pid=7023 | OUVERTURE_MEMOIRE | mode=complet etiquette=retest db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_retest/mec_memoire_v60_retest.db

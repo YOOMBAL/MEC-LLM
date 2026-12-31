@@ -1,0 +1,398 @@
+{
+ "phrase": "Moussa a sept cahiers. Il en prête trois à Ibrahima. Combien de cahiers lui reste-t-il ?",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "avoir",
+    "agent": "Moussa"
+   },
+   {
+    "verbe": "preter",
+    "agent": "Moussa",
+    "destinataire": "Ibrahima"
+   }
+  ],
+  "quantites": [
+   {
+    "entite": "cahiers",
+    "valeur": 7,
+    "role": "initiale"
+   },
+   {
+    "entite": "cahiers",
+    "valeur": 3,
+    "role": "transferee"
+   }
+  ],
+  "references": [
+   {
+    "expression": "il",
+    "referent": "Moussa"
+   },
+   {
+    "expression": "lui",
+    "referent": "Moussa"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-003",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Moussa a sept cahiers. Il en prête trois à Ibrahima. Combien de cahiers lui reste-t-il ?",
+   "reprise_textuelle": "Moussa a sept cahiers. Il en prête trois à Ibrahima. Combien de cahiers lui reste-t-il ?",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "moussa",
+    "forme_originale": "Moussa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Moussa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "cahiers",
+    "forme_originale": "sept cahiers",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "sept cahiers",
+     "cahiers"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "ibrahima",
+    "forme_originale": "Ibrahima",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Ibrahima"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "avoir",
+    "forme_textuelle": "a",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "preter",
+    "forme_textuelle": "prête",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": "E3",
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [
+     "Q2"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   },
+   {
+    "verbe": "rester",
+    "forme_textuelle": "reste-t-il",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": null,
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 3,
+    "quantites_refs": [],
+    "impersonnel": true,
+    "statut": "EXPLICITE",
+    "identifiant": "EV3"
+   }
+  ],
+  "relations": [
+   {
+    "type": "possession",
+    "sujet": "E1",
+    "predicat": "possede",
+    "objet": "E2",
+    "negatif": false,
+    "quantite_ref": "Q1",
+    "causalite_explicite": null,
+    "statut": "EXPLICITE",
+    "identifiant": "R1"
+   }
+  ],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 7,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "initiale",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   },
+   {
+    "grandeur": "nombre",
+    "valeur": 3,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "transferee",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q2"
+   }
+  ],
+  "interrogations": [
+   {
+    "type": "combien_de",
+    "element_recherche": "quantite_finale",
+    "entite_concernee": "E2",
+    "evenement_concerne": null,
+    "contraintes_reponse": [
+     "après les événements décrits"
+    ],
+    "informations_necessaires": [
+     "quantité initiale",
+     "quantité transférée"
+    ],
+    "statut": "EXPLICITE",
+    "identifiant": "QI1"
+   }
+  ],
+  "references": [
+   {
+    "expression": "Il",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1",
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E1",
+    "justification": "animéité : le sujet d'un verbe d'action est humain/animal",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF1"
+   },
+   {
+    "expression": "en",
+    "forme_pronom": "partitive",
+    "candidats": [
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E2",
+    "justification": "partitif : entité quantifiée antérieure",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF2"
+   },
+   {
+    "expression": "lui",
+    "forme_pronom": "objet",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "construction impersonnelle",
+     "topique discursif"
+    ],
+    "referent_retenu": "E1",
+    "justification": "construction impersonnelle : 'lui' renvoie au topique discursif",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF3"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D1": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "avoir",
+      "agent": "Moussa"
+     },
+     {
+      "verbe": "preter",
+      "agent": "Moussa",
+      "destinataire": "Ibrahima"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "cahiers",
+      "valeur": 7,
+      "role": "initiale"
+     },
+     {
+      "entite": "cahiers",
+      "valeur": 3,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Moussa"
+     }
+    ]
+   }
+  },
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "avoir",
+      "agent": "Moussa"
+     },
+     {
+      "verbe": "preter",
+      "agent": "Moussa",
+      "destinataire": "Ibrahima"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "cahiers",
+      "valeur": 7,
+      "role": "initiale"
+     },
+     {
+      "entite": "cahiers",
+      "valeur": 3,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Moussa"
+     }
+    ]
+   }
+  },
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "avoir",
+      "agent": "Moussa"
+     },
+     {
+      "verbe": "preter",
+      "agent": "Moussa",
+      "destinataire": "Ibrahima"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "cahiers",
+      "valeur": 7,
+      "role": "initiale"
+     },
+     {
+      "entite": "cahiers",
+      "valeur": 3,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Moussa"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

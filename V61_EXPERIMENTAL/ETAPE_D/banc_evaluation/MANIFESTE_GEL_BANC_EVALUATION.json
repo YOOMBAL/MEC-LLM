@@ -1,0 +1,12 @@
+{
+ "objet": "GEL v1.0.1 du banc d'évaluation Étape D (après CORRECTION-CONSTRUCTION-D0-01)",
+ "date": "2026-12-29",
+ "nb_cas": 130,
+ "version": "1.0.1",
+ "empreintes": {
+  "banc_evaluation/BANC_EVALUATION_FIGE.json": "ebd8c2f0fd35706649aa37f39904eb02fc532608f661caf554cb1b4fb67f10f1",
+  "banc_evaluation/partie5_D5.json": "0abca9907892da5b91a77fda32ce858c8b6bc1aa719cf172b7a3846678dbd733",
+  "banc_evaluation/CORRECTION_CONSTRUCTION_D0_01.json": "589b028c05e55a1622b806f790f443d8c0839eacc51174781f491c55999e84f5"
+ },
+ "ancienne_version": "sauvegardes/etape_d_banc_evaluation_temoin_2026-12-29/ (v1.0.0, intacte)"
+}

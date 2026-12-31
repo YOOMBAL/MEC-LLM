@@ -1,0 +1,24 @@
+{
+ "horodatage": "2026-12-29T01:21:33.704Z",
+ "gel_code_horodatage": "2026-12-29T01:20:47.232Z",
+ "nb_fichiers_empreintes": 167,
+ "historique_v24_v58": {
+  "ok": true,
+  "modifies": [],
+  "manquants": [],
+  "nb_fichiers_baseline": 6621
+ },
+ "exclusions": [
+  "__pycache__",
+  "memoire_persistante/tests_iso",
+  "tests_aveugles/memoire_cas"
+ ],
+ "resultats_scaines": {
+  "tests_internes": "180/180",
+  "aveugles": "250/250 (FP=0, FN=0, 25 abstentions correctes)",
+  "transfert_s4": "7/7",
+  "ablations": "7 x 50 cas, chaque ablation degrade",
+  "non_regression": "34 versions x 3 cycles = 102 runs, 0 anomalie",
+  "audit_m12": "OK - 15 controles, 0 anomalie"
+ }
+}

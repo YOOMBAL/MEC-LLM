@@ -1,0 +1,22 @@
+{
+ "session": "S1",
+ "pid": 4905,
+ "debut": 1798507233.8705668,
+ "fin": "2026-12-29T01:20:33.884Z",
+ "connaissances": 36,
+ "par_type": {
+  "CONCEPT": 7,
+  "HYPOTHESE": 3,
+  "FAIT": 14,
+  "RELATION": 2,
+  "REGLE": 5,
+  "PRINCIPE": 5
+ },
+ "historique": 2,
+ "contradictions": 1,
+ "principes": 5,
+ "empreinte_db": "887a7cd1ebf849e76e3c5eccb34e8c5a45bc38a3f135de82d8b70fcf35c1a481",
+ "empreinte_export": "98a2cd0047936079093ad00173b241939d91f04e9e1001fbc14911e123c4a43f",
+ "empreinte_contenu": "db11082f3f8dc4251b52e36693940a1fb2e362d1545c0d0348e572445faeaa6f",
+ "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S1"
+}

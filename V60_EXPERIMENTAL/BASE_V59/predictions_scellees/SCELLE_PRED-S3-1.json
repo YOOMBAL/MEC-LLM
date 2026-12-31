@@ -1,0 +1,22 @@
+{
+ "prediction_id": "PRED-S3-1",
+ "contenu": {
+  "experience_id": "S3-1",
+  "prediction": 12.0,
+  "unite": "mg/kg",
+  "mode_de_calcul": "propagation par R1 : dose de la ressource Luzule (OBS-008, SRC-B) via Feporn mange Luzule",
+  "preuves_utilisees": [
+   "OBS-019",
+   "OBS-008",
+   "OBS-014"
+  ],
+  "incertitudes": [
+   "valeur conservative (pas de métabolisme modélisé)"
+  ],
+  "branche_hypothese": "MOD-A bioaccumulation_alimentaire"
+ },
+ "sceau": "6aecc0c1ee4e5943bb57501d5014765bc408dedca6069a1af1f70a6b283ac564",
+ "horodatage_scellement": "2026-12-29T01:20:34.835Z",
+ "session": "S3",
+ "pid": 4907
+}

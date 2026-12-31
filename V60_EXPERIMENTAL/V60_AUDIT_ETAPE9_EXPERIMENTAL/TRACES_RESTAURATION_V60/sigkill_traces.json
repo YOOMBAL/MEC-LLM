@@ -1,0 +1,127 @@
+{
+ "processus_initial_ferme_proprement": false,
+ "preuve": "aucune ligne FERMETURE_MEMOIRE pour la session P9-SIGKILL dans aucune sauvegarde la contenant ; la fermeture de resynchronisation (cycle 4, session P9) est une opération du processus PRINCIPAL, pas du processus tué",
+ "ecritures_validees": "mp.db.commit() explicite avant SIGKILL -> 2 faits + lignes journal committées",
+ "ecritures_en_attente": "aucune (commit explicite) ; la trace journal du processus tué est préservée dans les sauvegardes p9_cycle5/p9_cycle6",
+ "survivants_verifies_independamment": "faits F-DORNOR-MANGE/F-VULPEE-T2 relus depuis les sauvegardes (contenu conforme aux spécifications)",
+ "manifeste_resynchronise": "le protocole a enregistré integrite_apres_kill=False + anomalies AVANT resynchronisation (JSON, métriques cycle 4) ; l'état pré-resynchronisation du manifeste n'est pas préservé en fichier (la resync l'a réécrit) ; aucune corruption de contenu n'a été masquée : l'empreinte canonique post-resync correspond au contenu réel",
+ "traces_par_sauvegarde": {
+  "p9_cycle4": {
+   "lignes_journal": [
+    [
+     "2026-12-29T02:42:12.234Z",
+     "P9-SIGKILL",
+     "OUVERTURE_MEMOIRE",
+     "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+    ],
+    [
+     "2026-12-29T02:42:12.261Z",
+     "P9-SIGKILL",
+     "AJOUT_CONNAISSANCE",
+     "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+    ],
+    [
+     "2026-12-29T02:42:12.284Z",
+     "P9-SIGKILL",
+     "AJOUT_CONNAISSANCE",
+     "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+    ]
+   ],
+   "fermeture_propre": 0,
+   "faits": [
+    [
+     "F-DORNOR-MANGE",
+     "Dornor",
+     "mange",
+     "Vulpee",
+     "{}"
+    ],
+    [
+     "F-VULPEE-T2",
+     "Vulpee",
+     "contient",
+     "toxine T2",
+     "{\"dose\": {\"valeur\": 3.0, \"unite\": \"mg/kg\"}}"
+    ]
+   ]
+  },
+  "p9_cycle5": {
+   "lignes_journal": [
+    [
+     "2026-12-29T02:42:12.234Z",
+     "P9-SIGKILL",
+     "OUVERTURE_MEMOIRE",
+     "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+    ],
+    [
+     "2026-12-29T02:42:12.261Z",
+     "P9-SIGKILL",
+     "AJOUT_CONNAISSANCE",
+     "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+    ],
+    [
+     "2026-12-29T02:42:12.284Z",
+     "P9-SIGKILL",
+     "AJOUT_CONNAISSANCE",
+     "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+    ]
+   ],
+   "fermeture_propre": 0,
+   "faits": [
+    [
+     "F-DORNOR-MANGE",
+     "Dornor",
+     "mange",
+     "Vulpee",
+     "{}"
+    ],
+    [
+     "F-VULPEE-T2",
+     "Vulpee",
+     "contient",
+     "toxine T2",
+     "{\"dose\": {\"valeur\": 3.0, \"unite\": \"mg/kg\"}}"
+    ]
+   ]
+  },
+  "p9_cycle6": {
+   "lignes_journal": [
+    [
+     "2026-12-29T02:42:12.234Z",
+     "P9-SIGKILL",
+     "OUVERTURE_MEMOIRE",
+     "mode=complet etiquette=P9 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante_p9/mec_memoire_v60_P9.db"
+    ],
+    [
+     "2026-12-29T02:42:12.261Z",
+     "P9-SIGKILL",
+     "AJOUT_CONNAISSANCE",
+     "F-DORNOR-MANGE (FAIT) statut=ACQUIS doublon=None"
+    ],
+    [
+     "2026-12-29T02:42:12.284Z",
+     "P9-SIGKILL",
+     "AJOUT_CONNAISSANCE",
+     "F-VULPEE-T2 (FAIT) statut=ACQUIS doublon=None"
+    ]
+   ],
+   "fermeture_propre": 0,
+   "faits": [
+    [
+     "F-DORNOR-MANGE",
+     "Dornor",
+     "mange",
+     "Vulpee",
+     "{}"
+    ],
+    [
+     "F-VULPEE-T2",
+     "Vulpee",
+     "contient",
+     "toxine T2",
+     "{\"dose\": {\"valeur\": 3.0, \"unite\": \"mg/kg\"}}"
+    ]
+   ]
+  }
+ }
+}

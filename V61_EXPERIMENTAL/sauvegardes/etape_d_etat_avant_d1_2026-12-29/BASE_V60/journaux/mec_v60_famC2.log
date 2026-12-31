@@ -1,0 +1,42 @@
+2026-12-29T01:46:42.310Z | session=TEST | pid=5571 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T01:46:42.341Z | session=TEST | pid=5571 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T01:46:42.396Z | session=TEST | pid=5571 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T01:46:42.418Z | session=TEST | pid=5571 | SAUVEGARDE | famC2 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T01:46:42.442Z | session=TEST | pid=5571 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T01:46:42.469Z | session=TEST | pid=5571 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T01:46:42.494Z | session=TEST | pid=5571 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T01:47:01.081Z | session=TEST | pid=5595 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T01:47:01.123Z | session=TEST | pid=5595 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T01:47:01.179Z | session=TEST | pid=5595 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T01:47:01.203Z | session=TEST | pid=5595 | SAUVEGARDE | famC2 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T01:47:01.228Z | session=TEST | pid=5595 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T01:47:01.268Z | session=TEST | pid=5595 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T01:47:01.297Z | session=TEST | pid=5595 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T01:47:11.313Z | session=TEST | pid=5614 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T01:47:11.350Z | session=TEST | pid=5614 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T01:47:11.405Z | session=TEST | pid=5614 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T01:47:11.427Z | session=TEST | pid=5614 | SAUVEGARDE | famC2 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T01:47:11.454Z | session=TEST | pid=5614 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T01:47:11.490Z | session=TEST | pid=5614 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T01:47:11.513Z | session=TEST | pid=5614 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T02:05:35.672Z | session=TEST | pid=5989 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T02:05:35.703Z | session=TEST | pid=5989 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T02:05:35.765Z | session=TEST | pid=5989 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T02:05:35.784Z | session=TEST | pid=5989 | SAUVEGARDE | famC2 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T02:05:35.806Z | session=TEST | pid=5989 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T02:05:35.835Z | session=TEST | pid=5989 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T02:05:35.858Z | session=TEST | pid=5989 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T02:07:14.101Z | session=TEST | pid=6027 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T02:07:14.136Z | session=TEST | pid=6027 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T02:07:14.209Z | session=TEST | pid=6027 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T02:07:14.234Z | session=TEST | pid=6027 | SAUVEGARDE | famC2 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T02:07:14.261Z | session=TEST | pid=6027 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T02:07:14.295Z | session=TEST | pid=6027 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T02:07:14.317Z | session=TEST | pid=6027 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T02:42:18.312Z | session=TEST | pid=6728 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T02:42:18.349Z | session=TEST | pid=6728 | FERMETURE_MEMOIRE | etiquette=famC2
+2026-12-29T02:42:18.406Z | session=TEST | pid=6728 | OUVERTURE_MEMOIRE | mode=complet etiquette=famC2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/tests_iso/famC2/memoire.db
+2026-12-29T02:42:18.429Z | session=TEST | pid=6728 | SAUVEGARDE | famC2 -> /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T02:42:18.455Z | session=TEST | pid=6728 | MODIFICATION | SV-1 v2 motif=mutation
+2026-12-29T02:42:18.485Z | session=TEST | pid=6728 | RESTAURATION | depuis /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/test_sv
+2026-12-29T02:42:18.510Z | session=TEST | pid=6728 | FERMETURE_MEMOIRE | etiquette=famC2

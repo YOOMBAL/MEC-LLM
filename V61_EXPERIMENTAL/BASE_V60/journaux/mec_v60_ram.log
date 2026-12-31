@@ -1,0 +1,12 @@
+2026-12-29T01:46:42.230Z | session=C | pid=5571 | OUVERTURE_MEMOIRE | mode=ram etiquette=ram db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_ram.db
+2026-12-29T01:46:42.232Z | session=C | pid=5571 | FERMETURE_MEMOIRE | etiquette=ram
+2026-12-29T01:47:00.983Z | session=C | pid=5595 | OUVERTURE_MEMOIRE | mode=ram etiquette=ram db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_ram.db
+2026-12-29T01:47:00.985Z | session=C | pid=5595 | FERMETURE_MEMOIRE | etiquette=ram
+2026-12-29T01:47:11.220Z | session=C | pid=5614 | OUVERTURE_MEMOIRE | mode=ram etiquette=ram db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_ram.db
+2026-12-29T01:47:11.223Z | session=C | pid=5614 | FERMETURE_MEMOIRE | etiquette=ram
+2026-12-29T02:05:35.586Z | session=C | pid=5989 | OUVERTURE_MEMOIRE | mode=ram etiquette=ram db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_ram.db
+2026-12-29T02:05:35.588Z | session=C | pid=5989 | FERMETURE_MEMOIRE | etiquette=ram
+2026-12-29T02:07:14.007Z | session=C | pid=6027 | OUVERTURE_MEMOIRE | mode=ram etiquette=ram db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_ram.db
+2026-12-29T02:07:14.009Z | session=C | pid=6027 | FERMETURE_MEMOIRE | etiquette=ram
+2026-12-29T02:42:18.223Z | session=C | pid=6728 | OUVERTURE_MEMOIRE | mode=ram etiquette=ram db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_ram.db
+2026-12-29T02:42:18.225Z | session=C | pid=6728 | FERMETURE_MEMOIRE | etiquette=ram

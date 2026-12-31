@@ -1,0 +1,1833 @@
+{
+ "objet": "TRACES_REPRODUCTIBLES_M14_D2",
+ "module": "modules/mec_m14_semantique_v61.py",
+ "module_sha256": "e6b2c0c0161feb3668151c43a55497bdf3eaf0c04c2aa8e6089bd65d21c689ca",
+ "module_lignes": 1781,
+ "tests": {
+  "fichier": "tests/mec_tests_m14_v61.py",
+  "resultat": "39/39 OK",
+  "parties": {
+   "P1_participants_roles": 7,
+   "P2_proprietes_quantites_negations": 8,
+   "P3_conditions_causes_comparaisons_questions": 7,
+   "P4_references_statuts_contradictions": 10,
+   "P5_chaine_schema_monophrase": 7
+  }
+ },
+ "horodatage": "2026-12-29T21:41:11.190Z",
+ "chaine": "Texte → M13 (gelé 085ba302…) → M14 → ValideurSemantique (double passe)",
+ "principe": "position grammaticale ≠ fonction sémantique ; abstention correcte ≠ compréhension correcte ; aucune réponse inventée dans les QI",
+ "reserve": "résultats rapportés par Arena AI, non reproduits indépendamment par l'utilisateur ; absence de relecture humaine indépendante",
+ "perimetre": "banc de développement D0 (20 phrases) uniquement ; banc d'évaluation 130 NON consulté, NON exécuté (interdit pendant D2) ; M15 non implémenté",
+ "statuts_banc_dev": {
+  "interprete": 9,
+  "partiel": 10,
+  "ambigu": 1
+ },
+ "decisions": {
+  "D-006": "« sera » conservé ambigu (temps inconnu + statut ambigu) — JOURNAL G.4",
+  "corrections_attendus_test": [
+   "R-D-67 agent explicite d'une passive avec complément par",
+   "R-D-42 mot inconnu → entité catégorie inconnue"
+  ]
+ },
+ "regression": {
+  "batterie_32": {
+   "crash": 0,
+   "invalide": 0
+  },
+  "suite_46": {
+   "crash": 0,
+   "invalide": 0
+  }
+ },
+ "traces_banc_developpement": {
+  "DEV-DEV-D-001": {
+   "phrase": "La tisserande enfile les fils de coton.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-001-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "La tisserande enfile les fils de coton.",
+     "reprise_textuelle": "La tisserande enfile les fils de coton.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "tisserande",
+      "forme_originale": "La tisserande",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "f",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "La tisserande"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "fils",
+      "forme_originale": "les fils",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "objet",
+      "provenance": [
+       "les fils"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     },
+     {
+      "nom": "coton",
+      "forme_originale": "coton",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "possesseur",
+      "provenance": [
+       "coton"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E3"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "enfiler",
+      "forme_textuelle": "enfile",
+      "temps": "present",
+      "etat": "en_cours",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E1",
+      "patient": "E2",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [
+     {
+      "type": "possession",
+      "sujet": "E3",
+      "predicat": "possede",
+      "objet": "E2",
+      "negatif": false,
+      "quantite_ref": null,
+      "causalite_explicite": null,
+      "statut": "EXPLICITE",
+      "identifiant": "R1"
+     }
+    ],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-002": {
+   "phrase": "Le maçon n'a pas fini les fondations.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-002-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Le maçon n'a pas fini les fondations.",
+     "reprise_textuelle": "Le maçon n'a pas fini les fondations.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "maçon",
+      "forme_originale": "Le maçon",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "Le maçon"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "fondations",
+      "forme_originale": "les fondations",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "objet",
+      "provenance": [
+       "les fondations"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "finir",
+      "forme_textuelle": "fini",
+      "temps": "passe_compose",
+      "etat": "termine",
+      "polarite": "niee",
+      "negation": true,
+      "portee_negation": "Le maçon n'a pas fini les fondations.",
+      "agent": "E1",
+      "patient": "E2",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-003": {
+   "phrase": "Ils y vont tous les dimanches.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-003-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Ils y vont tous les dimanches.",
+     "reprise_textuelle": "Ils y vont tous les dimanches.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "dimanches",
+      "forme_originale": "les dimanches",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "les dimanches"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "aller",
+      "forme_textuelle": "vont",
+      "temps": "present",
+      "etat": "en_cours",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [
+     {
+      "expression": "Ils",
+      "forme_pronom": "sujet",
+      "candidats": [],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF1"
+     },
+     {
+      "expression": "y",
+      "forme_pronom": "objet",
+      "candidats": [],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF2"
+     }
+    ],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "référent du pronom sujet « Ils »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     },
+     {
+      "element": "référent du pronom objet « y »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC2"
+     }
+    ],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-004": {
+   "phrase": "Awa, elle, préfère le thé.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-004-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Awa, elle, préfère le thé.",
+     "reprise_textuelle": "Awa, elle, préfère le thé.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "Awa",
+      "forme_originale": "Awa",
+      "categorie": "personne",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "Awa"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "préfère",
+      "forme_originale": "préfère",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "préfère"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     },
+     {
+      "nom": "thé",
+      "forme_originale": "le thé",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "le thé"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E3"
+     }
+    ],
+    "evenements": [],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [
+     {
+      "expression": "elle",
+      "forme_pronom": "sujet",
+      "candidats": [
+       "E1"
+      ],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": "E1",
+      "justification": "reprise disloquée à gauche (M13 : dislocation_gauche) — entité antérieure immédiate",
+      "ambigu": false,
+      "statut": "DEDUIT",
+      "identifiant": "REF1"
+     }
+    ],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-005": {
+   "phrase": "Les branches ont été taillées en février.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-005-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Les branches ont été taillées en février.",
+     "reprise_textuelle": "Les branches ont été taillées en février.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "branches",
+      "forme_originale": "Les branches",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "objet",
+      "provenance": [
+       "Les branches"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "tailler",
+      "forme_textuelle": "taillées",
+      "temps": "passe_compose",
+      "etat": "termine",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": "E1",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "agent de la passive (aucun complément « par »)",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "complément d'agent exprimé"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     }
+    ],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-006": {
+   "phrase": "Quand la caisse sera pleine, on l'emmènera au magasin.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-006-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Quand la caisse sera pleine, on l'emmènera au magasin.",
+     "reprise_textuelle": "Quand la caisse sera pleine, on l'emmènera au magasin.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "caisse",
+      "forme_originale": "la caisse",
+      "categorie": "objet",
+      "proprietes": {
+       "qualite": "pleine"
+      },
+      "genre": "f",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "la caisse"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "magasin",
+      "forme_originale": "magasin",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "destinataire",
+      "provenance": [
+       "magasin"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "être",
+      "forme_textuelle": "sera",
+      "temps": "inconnu",
+      "etat": "inconnu",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E1",
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "AMBIGU",
+      "identifiant": "EV1"
+     },
+     {
+      "verbe": "emmener",
+      "forme_textuelle": "emmènera",
+      "temps": "futur",
+      "etat": "futur",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": null,
+      "destinataire": "E2",
+      "lieu": null,
+      "ordre_chronologique": 2,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV2"
+     }
+    ],
+    "relations": [],
+    "conditions": [
+     {
+      "type": "temporelle",
+      "antecedent": "la caisse sera pleine",
+      "consequence": "on l'emmènera au magasin.",
+      "modalite": "eventuelle",
+      "portee": "globale",
+      "informations_manquantes": [],
+      "causalite_explicite": null,
+      "statut": "EXPLICITE",
+      "identifiant": "C1"
+     }
+    ],
+    "quantites": [],
+    "interrogations": [],
+    "references": [
+     {
+      "expression": "on",
+      "forme_pronom": "sujet",
+      "candidats": [
+       "E1"
+      ],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF1"
+     },
+     {
+      "expression": "l'",
+      "forme_pronom": "objet",
+      "candidats": [
+       "E1"
+      ],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF2"
+     }
+    ],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "référent du pronom sujet « on »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     },
+     {
+      "element": "référent du pronom objet « l' »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC2"
+     }
+    ],
+    "statut_global": "ambigu"
+   }
+  },
+  "DEV-DEV-D-007": {
+   "phrase": "Cette sauce est trop salée.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-007-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Cette sauce est trop salée.",
+     "reprise_textuelle": "Cette sauce est trop salée.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "sauce",
+      "forme_originale": "Cette sauce",
+      "categorie": "objet",
+      "proprietes": {
+       "qualite": "salée"
+      },
+      "genre": "f",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "Cette sauce"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "être",
+      "forme_textuelle": "est",
+      "temps": "present",
+      "etat": "en_cours",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E1",
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-008": {
+   "phrase": "Moussa a déjà parlé au notaire.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-008-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Moussa a déjà parlé au notaire.",
+     "reprise_textuelle": "Moussa a déjà parlé au notaire.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "Moussa",
+      "forme_originale": "Moussa",
+      "categorie": "personne",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "Moussa"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "notaire",
+      "forme_originale": "notaire",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "destinataire",
+      "provenance": [
+       "notaire"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "parler",
+      "forme_textuelle": "parlé",
+      "temps": "passe_compose",
+      "etat": "termine",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E1",
+      "patient": null,
+      "destinataire": "E2",
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-009": {
+   "phrase": "Ne verse pas tout le lait d'un coup !",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-009-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Ne verse pas tout le lait d'un coup !",
+     "reprise_textuelle": "Ne verse pas tout le lait d'un coup !",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "verse",
+      "forme_originale": "verse",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "verse"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "lait",
+      "forme_originale": "le lait",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "sing",
+      "role_phrase": "objet",
+      "provenance": [
+       "le lait"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     },
+     {
+      "nom": "coup",
+      "forme_originale": "un coup",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "un coup"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E3"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "verser",
+      "forme_textuelle": "verse",
+      "temps": "inconnu",
+      "etat": "inconnu",
+      "polarite": "niee",
+      "negation": true,
+      "portee_negation": "Ne verse pas tout le lait d'un coup!",
+      "agent": null,
+      "patient": "E2",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "DEDUIT",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-010": {
+   "phrase": "L'un des puits est à sec.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-010-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "L'un des puits est à sec.",
+     "reprise_textuelle": "L'un des puits est à sec.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "puits",
+      "forme_originale": "des puits",
+      "categorie": "objet",
+      "proprietes": {
+       "qualite": "à sec"
+      },
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "sujet",
+      "provenance": [
+       "des puits"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "être",
+      "forme_textuelle": "est",
+      "temps": "present",
+      "etat": "en_cours",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E1",
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [
+     {
+      "grandeur": "nombre",
+      "valeur": null,
+      "unite": null,
+      "operateur": "au_moins",
+      "entite_ref": "E1",
+      "portee_quantification": "partielle",
+      "role": "statique",
+      "permis_negatif": false,
+      "statut": "EXPLICITE",
+      "identifiant": "Q1"
+     }
+    ],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-011": {
+   "phrase": "Elle en connaissait la route par cœur.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-011-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Elle en connaissait la route par cœur.",
+     "reprise_textuelle": "Elle en connaissait la route par cœur.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "route",
+      "forme_originale": "la route",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "f",
+      "nombre": "sing",
+      "role_phrase": "objet",
+      "provenance": [
+       "la route"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "connaître",
+      "forme_textuelle": "connaissait",
+      "temps": "imparfait",
+      "etat": "en_cours",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": "E1",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [
+     {
+      "expression": "Elle",
+      "forme_pronom": "sujet",
+      "candidats": [],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF1"
+     },
+     {
+      "expression": "en",
+      "forme_pronom": "objet",
+      "candidats": [],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF2"
+     }
+    ],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "référent du pronom sujet « Elle »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     },
+     {
+      "element": "référent du pronom objet « en »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC2"
+     }
+    ],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-012": {
+   "phrase": "Chacun son métier.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-012-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Chacun son métier.",
+     "reprise_textuelle": "Chacun son métier.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "Chacun",
+      "forme_originale": "Chacun",
+      "categorie": "inconnue",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "Chacun"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "métier",
+      "forme_originale": "son métier",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "son métier"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-013": {
+   "phrase": "Le puits que le village a creusé tarit lentement.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-013-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Le puits que le village a creusé tarit lentement.",
+     "reprise_textuelle": "Le puits que le village a creusé tarit lentement.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "puits",
+      "forme_originale": "Le puits",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "plur",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "Le puits"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "village",
+      "forme_originale": "le village",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "le village"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "creuser",
+      "forme_textuelle": "creusé",
+      "temps": "passe_compose",
+      "etat": "termine",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E2",
+      "patient": "E1",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [
+     {
+      "expression": "que",
+      "forme_pronom": "objet",
+      "candidats": [
+       "E1"
+      ],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": "E1",
+      "justification": "unique candidat antérieur compatible (intra-phrase)",
+      "ambigu": false,
+      "statut": "DEDUIT",
+      "identifiant": "REF1"
+     }
+    ],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-014": {
+   "phrase": "Ni Awa ni Bineta n'avaient été prévenues.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-014-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Ni Awa ni Bineta n'avaient été prévenues.",
+     "reprise_textuelle": "Ni Awa ni Bineta n'avaient été prévenues.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "Awa",
+      "forme_originale": "Awa",
+      "categorie": "personne",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "Awa"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "Bineta",
+      "forme_originale": "Bineta",
+      "categorie": "personne",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "objet",
+      "provenance": [
+       "Bineta"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "prevenu",
+      "forme_textuelle": "prévenues",
+      "temps": "imparfait",
+      "etat": "termine",
+      "polarite": "niee",
+      "negation": true,
+      "portee_negation": "Ni Awa ni Bineta n'avaient été prévenues.",
+      "agent": null,
+      "patient": "E2",
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "agent de la passive (aucun complément « par »)",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "complément d'agent exprimé"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     }
+    ],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-015": {
+   "phrase": "Achète du sucre et rends la monnaie.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-015-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Achète du sucre et rends la monnaie.",
+     "reprise_textuelle": "Achète du sucre et rends la monnaie.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "Achète",
+      "forme_originale": "Achète",
+      "categorie": "inconnue",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "Achète"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "sucre",
+      "forme_originale": "du sucre",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "du sucre"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     },
+     {
+      "nom": "rends",
+      "forme_originale": "rends",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "rends"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E3"
+     },
+     {
+      "nom": "monnaie",
+      "forme_originale": "la monnaie",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "f",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "la monnaie"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E4"
+     }
+    ],
+    "evenements": [],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-016": {
+   "phrase": "Quel temps fera-t-il demain ?",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-016-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Quel temps fera-t-il demain ?",
+     "reprise_textuelle": "Quel temps fera-t-il demain ?",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "temps",
+      "forme_originale": "temps",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "temps"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     },
+     {
+      "nom": "demain",
+      "forme_originale": "demain",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "demain"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E2"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "faire",
+      "forme_textuelle": "fera",
+      "temps": "futur",
+      "etat": "futur",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [
+     {
+      "type": "quel",
+      "element_recherche": "identite",
+      "entite_concernee": null,
+      "evenement_concerne": "EV1",
+      "contraintes_reponse": [],
+      "informations_necessaires": [],
+      "statut": "EXPLICITE",
+      "identifiant": "QI1"
+     }
+    ],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "sujet inversé (forme interrogative)",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "sujet exprimé hors inversion"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     }
+    ],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-017": {
+   "phrase": "Le voisin dont je vous avais parlé a déménagé.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-017-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Le voisin dont je vous avais parlé a déménagé.",
+     "reprise_textuelle": "Le voisin dont je vous avais parlé a déménagé.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "voisin",
+      "forme_originale": "Le voisin",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "m",
+      "nombre": "sing",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "Le voisin"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "parler",
+      "forme_textuelle": "parlé",
+      "temps": "imparfait",
+      "etat": "termine",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     },
+     {
+      "verbe": "déménager",
+      "forme_textuelle": "déménagé",
+      "temps": "passe_compose",
+      "etat": "termine",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 2,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV2"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [
+     {
+      "expression": "je",
+      "forme_pronom": "sujet",
+      "candidats": [
+       "E1"
+      ],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF1"
+     },
+     {
+      "expression": "vous",
+      "forme_pronom": "sujet",
+      "candidats": [
+       "E1"
+      ],
+      "criteres_resolution": [
+       "position",
+       "categorie",
+       "nombre",
+       "reprise disloquee",
+       "possesseur"
+      ],
+      "referent_retenu": null,
+      "justification": "",
+      "ambigu": false,
+      "statut": "INCONNU",
+      "identifiant": "REF2"
+     }
+    ],
+    "comparaisons": [],
+    "incertitudes": [
+     {
+      "element": "référent du pronom sujet « je »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC1"
+     },
+     {
+      "element": "référent du pronom sujet « vous »",
+      "origine": "information_absente",
+      "hypotheses_possibles": [],
+      "informations_necessaires": [
+       "antécédent exprimé dans la phrase"
+      ],
+      "decision": "repondre_partiellement",
+      "statut": "INCONNU",
+      "identifiant": "INC2"
+     }
+    ],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-018": {
+   "phrase": "Vingt francs seulement !",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-018-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Vingt francs seulement !",
+     "reprise_textuelle": "Vingt francs seulement !",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "francs",
+      "forme_originale": "francs",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "plur",
+      "role_phrase": "inconnu",
+      "provenance": [
+       "francs"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [],
+    "relations": [],
+    "conditions": [],
+    "quantites": [
+     {
+      "grandeur": "autre",
+      "valeur": 20,
+      "unite": "francs",
+      "operateur": "egal",
+      "entite_ref": "E1",
+      "portee_quantification": "exacte",
+      "role": "statique",
+      "permis_negatif": false,
+      "statut": "EXPLICITE",
+      "identifiant": "Q1"
+     }
+    ],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "partiel"
+   }
+  },
+  "DEV-DEV-D-019": {
+   "phrase": "Il neige rarement dans la région.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-019-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Il neige rarement dans la région.",
+     "reprise_textuelle": "Il neige rarement dans la région.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "région",
+      "forme_originale": "la région",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "f",
+      "nombre": "sing",
+      "role_phrase": "lieu",
+      "provenance": [
+       "la région"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "neiger",
+      "forme_textuelle": "neige",
+      "temps": "present",
+      "etat": "en_cours",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": null,
+      "patient": null,
+      "destinataire": null,
+      "lieu": "E1",
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": true,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  },
+  "DEV-DEV-D-020": {
+   "phrase": "Ceux qui hésitent resteront dehors.",
+   "sortie": {
+    "metadonnees": {
+     "identifiant": "DEV-DEV-D-020-1",
+     "version_schema": "1.0.0",
+     "phrase_originale": "Ceux qui hésitent resteront dehors.",
+     "reprise_textuelle": "Ceux qui hésitent resteront dehors.",
+     "langue": "fr",
+     "date_analyse": "2026-12-29T21:41:11Z",
+     "module_producteur": "M14_semantique_v61",
+     "statut_validation": "valide_structure",
+     "corrections": [],
+     "notes": []
+    },
+    "entites": [
+     {
+      "nom": "hésitent",
+      "forme_originale": "hésitent",
+      "categorie": "objet",
+      "proprietes": {},
+      "genre": "inconnu",
+      "nombre": "sing",
+      "role_phrase": "sujet",
+      "provenance": [
+       "hésitent"
+      ],
+      "certitude": "EXPLICITE",
+      "identifiant": "E1"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "rester",
+      "forme_textuelle": "resteront",
+      "temps": "futur",
+      "etat": "futur",
+      "polarite": "affirmee",
+      "negation": false,
+      "portee_negation": null,
+      "agent": "E1",
+      "patient": null,
+      "destinataire": null,
+      "lieu": null,
+      "ordre_chronologique": 1,
+      "quantites_refs": [],
+      "impersonnel": false,
+      "statut": "EXPLICITE",
+      "identifiant": "EV1"
+     }
+    ],
+    "relations": [],
+    "conditions": [],
+    "quantites": [],
+    "interrogations": [],
+    "references": [],
+    "comparaisons": [],
+    "incertitudes": [],
+    "statut_global": "interprete"
+   }
+  }
+ }
+}

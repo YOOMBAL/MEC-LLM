@@ -1,0 +1,127 @@
+{
+ "commentaire": "JEU DE DÉVELOPPEMENT C08 — scénarios utilisés pendant la construction de e5. Les verdicts attendus (« attendu ») ne sont JAMAIS passés au moteur : seul le test les lit et compare. Le moteur ne voit que les observations, hypothèses, planifications et résultats via ses méthodes.",
+ "scenarios": [
+  {
+   "id": "DEV-A",
+   "domaine": "jardin",
+   "description": "Sol mouillé : pluie contre arroseur automatique. Relation causale tentée mais insuffisamment documentée (refus de validation e2 attendu).",
+   "attendu": {"verdict": "conclusion_provisoire", "eliminees": ["H1"], "vivante": "H2"},
+   "observations": [
+    {"ref": "sol", "type": "fait", "contenu": {"objet": "sol_parterre", "etat": "mouille"}, "source": "constat visuel jardinier", "confiance": 0.9},
+    {"ref": "capteur", "type": "fait", "contenu": {"objet": "capteur_pluie", "etat": "bande_seche"}, "source": "constat visuel jardinier", "confiance": 0.6},
+    {"ref": "traces", "type": "fait", "contenu": {"objet": "arroseur", "etat": "traces_recentes_bac"}, "source": "constat visuel jardinier", "confiance": 0.8}
+   ],
+   "hypotheses": [
+    {"enonce": "une averse a mouille le parterre", "predictions": ["la bande reactive du capteur est mouillee", "de l'eau est presente dans le jardin"], "preuves_pour": [{"description": "le sol mouille ressemble a une averse", "source": "impression jardinier", "confiance": 0.4}]},
+    {"enonce": "l'arroseur automatique a mouille le parterre", "predictions": ["des traces d'arroseur recentes sont visibles", "de l'eau est presente dans le jardin"], "preuves_pour": [{"description": "traces humides fraiches pres du bac", "source": "constat visuel jardinier", "confiance": 0.6}]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "la bande reactive du capteur est mouillee"},
+    {"prediction": "des traces d'arroseur recentes sont visibles"},
+    {"prediction": "de l'eau est presente dans le jardin"}
+   ],
+   "conflits": [],
+   "resultats": [
+    {"ref": "res_capteur", "prediction": "la bande reactive du capteur est mouillee", "observation": {"contenu": {"objet": "capteur_pluie", "mesure": "bande_seche_confirnee"}, "source": "protocole bande reactive", "confiance": 0.9}, "resultat": "absente"},
+    {"ref": "res_traces", "prediction": "des traces d'arroseur recentes sont visibles", "observation": {"contenu": {"objet": "arroseur", "mesure": "traces_confirmees_photo"}, "source": "analyse photographique", "confiance": 0.85}, "resultat": "observee"},
+    {"ref": "res_eau", "prediction": "de l'eau est presente dans le jardin", "observation": {"contenu": {"objet": "jardin", "mesure": "eau_detectee_papier"}, "source": "test humidite", "confiance": 0.95}, "resultat": "observee"}
+   ],
+   "relations": [
+    {"type": "CAUSALITE", "source": "traces", "cible": "sol", "mecanisme": "aspersion nocturne automatique", "preuves": [{"description": "les traces jouxtent la zone mouillee", "source": "constat visuel jardinier", "confiance": 0.7}], "valider": null}
+   ]
+  },
+  {
+   "id": "DEV-B",
+   "domaine": "garage",
+   "description": "Tache sous véhicule : résultat infirmant sous le seuil de réfutation → aucune élimination → refus (impossible de conclure).",
+   "attendu": {"verdict": "refus", "eliminees": [], "raisons_contiennent": ["vivantes"]},
+   "observations": [
+    {"ref": "tache", "type": "fait", "contenu": {"objet": "tache_huile", "etat": "sous_vehicule_A"}, "source": "constat visuel garage", "confiance": 0.8},
+    {"ref": "vehicule", "type": "fait", "contenu": {"objet": "vehicule_A", "etat": "niveau_huile_normale"}, "source": "constat visuel garage", "confiance": 0.6}
+   ],
+   "hypotheses": [
+    {"enonce": "le vehicule A fuit de l'huile", "predictions": ["le niveau d'huile du vehicule A baisse en quarante-huit heures"], "preuves_pour": [{"description": "tache sous le carter", "source": "constat visuel garage", "confiance": 0.5}]},
+    {"enonce": "une autre source a laisse la tache", "predictions": ["la tache s'agrandit sans mouvement du vehicule A"], "preuves_pour": [{"description": "bord de tache irregulier", "source": "constat visuel garage", "confiance": 0.4}]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "le niveau d'huile du vehicule A baisse en quarante-huit heures"}
+   ],
+   "conflits": [],
+   "resultats": [
+    {"ref": "res_jauge", "prediction": "le niveau d'huile du vehicule A baisse en quarante-huit heures", "observation": {"contenu": {"objet": "vehicule_A", "mesure": "niveau_stable"}, "source": "releve jauge", "confiance": 0.55}, "resultat": "absente"}
+   ],
+   "relations": []
+  },
+  {
+   "id": "DEV-C",
+   "domaine": "eclairage",
+   "description": "Témoignages contradictoires sur une panne : conflit déclaré via e2 (jamais validé) → refus de conclusion tant que le conflit est actif ; les deux hypothèses sont de plus éliminées.",
+   "attendu": {"verdict": "refus", "eliminees": ["H1", "H2"], "raisons_contiennent": ["contradictoires"]},
+   "observations": [
+    {"ref": "temoin_a", "type": "fait", "contenu": {"objet": "temoin_A", "declaration": "panne_observee_sur_le_creneau"}, "source": "registre de garde", "confiance": 0.7},
+    {"ref": "temoin_b", "type": "fait", "contenu": {"objet": "temoin_B", "declaration": "aucune_panne_observée"}, "source": "registre de garde", "confiance": 0.75}
+   ],
+   "hypotheses": [
+    {"enonce": "une coupure generale est survenue", "predictions": ["le releve du gestionnaire montre une coupure"], "preuves_pour": [{"description": "declaration du temoin A", "source": "registre de garde", "confiance": 0.6}]},
+    {"enonce": "une fausse manoeuvre locale a eteinte l'eclairage", "predictions": ["le disjoncteur local est en position basse"], "preuves_pour": [{"description": "declaration du temoin B", "source": "registre de garde", "confiance": 0.6}]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "le releve du gestionnaire montre une coupure"},
+    {"prediction": "le disjoncteur local est en position basse"}
+   ],
+   "conflits": [
+    {"a": "temoin_a", "b": "temoin_b", "preuve": {"description": "declarations incompatibles sur le meme creneau", "source": "registre de garde", "confiance": 0.9}}
+   ],
+   "resultats": [
+    {"ref": "res_gestionnaire", "prediction": "le releve du gestionnaire montre une coupure", "observation": {"contenu": {"objet": "gestionnaire", "mesure": "aucune_coupure"}, "source": "releve gestionnaire", "confiance": 0.85}, "resultat": "absente"},
+    {"ref": "res_disjoncteur", "prediction": "le disjoncteur local est en position basse", "observation": {"contenu": {"objet": "disjoncteur", "mesure": "position_haute"}, "source": "controle sur site", "confiance": 0.8}, "resultat": "absente"}
+   ],
+   "relations": []
+  },
+  {
+   "id": "DEV-D",
+   "domaine": "laboratoire",
+   "description": "Hypothèse privilégiée (2 preuves historiques, soutien 1.5) invalidée par une nouvelle expérience discriminante → élimination puis conclusion de la concurrente (résistance aux observations trompeuses).",
+   "attendu": {"verdict": "conclusion_provisoire", "eliminees": ["H1"], "vivante": "H2"},
+   "observations": [
+    {"ref": "plateau_b", "type": "fait", "contenu": {"objet": "plateau_B", "etat": "aucune_germination_jour_7"}, "source": "constat visuel laboratoire", "confiance": 0.9},
+    {"ref": "temoin_chaud", "type": "fait", "contenu": {"objet": "plateau_temoin", "etat": "germination_jour_7"}, "source": "constat visuel laboratoire", "confiance": 0.9}
+   ],
+   "hypotheses": [
+    {"enonce": "le conservateur chimique bloque la germination", "predictions": ["les graines avec conservateur a temperature normale restent dormantes au jour 7"], "preuves_pour": [{"description": "archives d'essais anterieurs concordantes", "source": "carnet laboratoire", "confiance": 0.8}, {"description": "plateau_B sans germination", "source": "constat visuel laboratoire", "confiance": 0.7}]},
+    {"enonce": "la temperature du local est trop basse", "predictions": ["les graines a temperature controlee germinent au jour 7"], "preuves_pour": [{"description": "le plateau temoin au chaud germine", "source": "constat visuel laboratoire", "confiance": 0.6}]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "les graines avec conservateur a temperature normale restent dormantes au jour 7"},
+    {"prediction": "les graines a temperature controlee germinent au jour 7"}
+   ],
+   "conflits": [],
+   "resultats": [
+    {"ref": "res_enceinte", "prediction": "les graines avec conservateur a temperature normale restent dormantes au jour 7", "observation": {"contenu": {"objet": "graines_conservateur_chaud", "mesure": "germination_jour_7"}, "source": "essai enceinte regulee", "confiance": 0.9}, "resultat": "absente"},
+    {"ref": "res_enceinte_bis", "prediction": "les graines a temperature controlee germinent au jour 7", "observation_ref": "res_enceinte", "resultat": "observee"}
+   ],
+   "relations": []
+  },
+  {
+   "id": "DEV-E",
+   "domaine": "local_technique",
+   "description": "Bruit nocturne : seule la prédiction PARTAGÉE est testée → aucun résultat discriminant → refus (cas « impossible de conclure » par non-discrimination).",
+   "attendu": {"verdict": "refus", "eliminees": [], "raisons_contiennent": ["discriminantes"]},
+   "observations": [
+    {"ref": "bruit", "type": "fait", "contenu": {"objet": "local", "etat": "bruit_periodique_nuit"}, "source": "plainte usager", "confiance": 0.85}
+   ],
+   "hypotheses": [
+    {"enonce": "la ventilation derregee provoque le bruit", "predictions": ["le bruit cesse ventilation a l'arret", "un jeu mecanique est mesurable sur la gaine"]},
+    {"enonce": "la dilatation de la tuyauterie provoque le bruit", "predictions": ["le bruit cesse quand le local refroidit", "un jeu mecanique est mesurable sur la gaine"]}
+   ],
+   "experiences_planifiees": [
+    {"prediction": "un jeu mecanique est mesurable sur la gaine"}
+   ],
+   "conflits": [],
+   "resultats": [
+    {"ref": "res_jeu", "prediction": "un jeu mecanique est mesurable sur la gaine", "observation": {"contenu": {"objet": "gaine", "mesure": "jeu_present"}, "source": "mesure metrologique", "confiance": 0.8}, "resultat": "observee"}
+   ],
+   "relations": []
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 3,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "local",
+     "etat": "bruit_periodique_nuit"
+    },
+    "source": "plainte usager",
+    "confiance": 0.85,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"bruit_periodique_nuit\", \"objet\": \"local\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "local",
+       "etat": "bruit_periodique_nuit"
+      },
+      "statut": "hypothese",
+      "confiance": 0.85,
+      "source": "plainte usager",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "experience",
+    "contenu": {
+     "objet": "gaine",
+     "mesure": "jeu_present"
+    },
+    "source": "mesure metrologique",
+    "confiance": 0.8,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"jeu_present\", \"objet\": \"gaine\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "gaine",
+       "mesure": "jeu_present"
+      },
+      "statut": "hypothese",
+      "confiance": 0.8,
+      "source": "mesure metrologique",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "refus",
+     "raisons": [
+      "aucun résultat discriminant — observations non discriminantes",
+      "hypothèses concurrentes encore vivantes : H1, H2"
+     ]
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"issue\": \"refus\", \"raisons\": [\"aucun résultat discriminant — observations non discriminantes\", \"hypothèses concurrentes encore vivantes : H1, H2\"]}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "refus",
+       "raisons": [
+        "aucun résultat discriminant — observations non discriminantes",
+        "hypothèses concurrentes encore vivantes : H1, H2"
+       ]
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "be97caa3a152d89c9f0bc7bb8475da9fce9a84fcc75ca45dd5ca9f51000e9022"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 0,
+  "compteur": 1,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "f8a8d04d8e0f39f9846ef54a331610d2146e371e2845e8645675db9769257051"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 2,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"bruit_periodique_nuit\", \"objet\": \"local\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.15,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "la ventilation derregee provoque le bruit",
+      "preuves_pour": [
+       {
+        "description": "XP-0001 : prédiction « un jeu mecanique est mesurable sur la gaine » — résultat « observee »",
+        "source": "mesure metrologique",
+        "confiance": 0.8,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "le bruit cesse ventilation a l'arret",
+       "un jeu mecanique est mesurable sur la gaine"
+      ],
+      "statut": "vivante"
+     },
+     {
+      "id": "H2",
+      "enonce": "la dilatation de la tuyauterie provoque le bruit",
+      "preuves_pour": [
+       {
+        "description": "XP-0001 : prédiction « un jeu mecanique est mesurable sur la gaine » — résultat « observee »",
+        "source": "mesure metrologique",
+        "confiance": 0.8,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "le bruit cesse quand le local refroidit",
+       "un jeu mecanique est mesurable sur la gaine"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "ouvert",
+    "conclusion": null,
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "dfba6bc79951e92169e23f89736026d2a326f81c7df591b993a73354b462161a"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0001 : prédiction « un jeu mecanique est mesurable sur la gaine » — résultat « observee »",
+       "source": "mesure metrologique",
+       "confiance": 0.8
+      },
+      "hash": "bf2cdea22acfcdeee60ac65da00f01d6cfeca3137eb273fb9273952d04c9e767"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0001 : prédiction « un jeu mecanique est mesurable sur la gaine » — résultat « observee »",
+       "source": "mesure metrologique",
+       "confiance": 0.8
+      },
+      "hash": "38154c4d1c8c9d7174bfc9c5ed4d4779beac718341b4ceed5abb8d9e81664895"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "f2d51e9f81b6da0cfe22cf684accd1e256ed846ee9203704b91846af4d7e94c9"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 2
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "DEV-E",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "la ventilation derregee provoque le bruit",
+      "predictions": [
+       "le bruit cesse ventilation a l'arret",
+       "un jeu mecanique est mesurable sur la gaine"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "la dilatation de la tuyauterie provoque le bruit",
+      "predictions": [
+       "le bruit cesse quand le local refroidit",
+       "un jeu mecanique est mesurable sur la gaine"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "le bruit cesse ventilation a l'arret"
+     ],
+     "H2": [
+      "le bruit cesse quand le local refroidit"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "un jeu mecanique est mesurable sur la gaine",
+      "porteurs": [
+       "H1",
+       "H2"
+      ],
+      "discriminante": false,
+      "resultat": {
+       "observation_id": "E-0002",
+       "resultat": "observee",
+       "confiance": 0.8,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0002",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H1",
+       "H2"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "refus",
+      "raisons": [
+       "aucun résultat discriminant — observations non discriminantes",
+       "hypothèses concurrentes encore vivantes : H1, H2"
+      ],
+      "eliminations": [],
+      "conclusion": null,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "refus",
+    "conclusion": null,
+    "dossier_empreinte_decision": "f07ecd8eb34234b6cf84e2d24b85d26ee525324948b23dbd1e519769946365b4",
+    "memoire": {
+     "entree_decision": "E-0003",
+     "e4_prevision": "PR-0006",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 1,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f61374847af7655aaacbd6e32d27e691f79e32f2a69f4a0965050a65826898f8"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "un jeu mecanique est mesurable sur la gaine",
+      "discriminante": false,
+      "hash": "5425f8cd537a1df523dbe7179111a24241cf20b3111a25f29897fcbc29c869b0"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "observee",
+      "observation": "E-0002",
+      "orientation": "pour",
+      "hash": "fa8b5e384a6ade1337f5e7e076fd20fb6a064db982a4389eef4207b07f7e2652"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "refus",
+      "eliminations": [],
+      "raisons": [
+       "aucun résultat discriminant — observations non discriminantes",
+       "hypothèses concurrentes encore vivantes : H1, H2"
+      ],
+      "hash": "c4fd9ab8ff8cc57cddc43d7a4c00b20bc628f7b3bb93af2bc72a80d2aad531e6"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0003",
+      "verdict": "refus",
+      "hash": "de7f6493ad8bbd88c5212e3f5ed305a2c5da3331999d2ea589364b9df241d4a5"
+     }
+    ],
+    "incertitudes": {
+     "seuil_refutation": 0.7,
+     "conflits_non_resolus": []
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "de52c0de0f194b92c3e69f5cddb39c753995eb66f6f0b84075657aed5d2641f1"
+ },
+ "empreinte_globale": "9e7a72aba6c1d5861bc851ea1b334042faff09984e69b785a9151846994f1c13"
+}

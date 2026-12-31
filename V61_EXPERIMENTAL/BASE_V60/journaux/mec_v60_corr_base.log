@@ -1,0 +1,12 @@
+2026-12-29T02:58:52.692Z | session=AUDIT7 | pid=6984 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T02:58:52.748Z | session=AUDIT7 | pid=6984 | FERMETURE_MEMOIRE | etiquette=corr_base
+2026-12-29T02:58:52.803Z | session=AUDIT7 | pid=6984 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T02:59:25.949Z | session=AUDIT7 | pid=7002 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T02:59:26.040Z | session=AUDIT7 | pid=7002 | FERMETURE_MEMOIRE | etiquette=corr_base
+2026-12-29T02:59:26.100Z | session=AUDIT7 | pid=7002 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T02:59:37.317Z | session=AUDIT7 | pid=7013 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T02:59:37.386Z | session=AUDIT7 | pid=7013 | FERMETURE_MEMOIRE | etiquette=corr_base
+2026-12-29T02:59:37.441Z | session=AUDIT7 | pid=7013 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T03:00:38.882Z | session=AUDIT7 | pid=7033 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db
+2026-12-29T03:00:38.944Z | session=AUDIT7 | pid=7033 | FERMETURE_MEMOIRE | etiquette=corr_base
+2026-12-29T03:00:39.004Z | session=AUDIT7 | pid=7033 | OUVERTURE_MEMOIRE | mode=complet etiquette=corr_base db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db

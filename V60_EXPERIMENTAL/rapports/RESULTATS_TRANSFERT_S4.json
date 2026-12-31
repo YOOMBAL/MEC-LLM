@@ -1,0 +1,71 @@
+{
+ "total": 7,
+ "conformes": 7,
+ "taux": 1.0,
+ "detail": [
+  {
+   "question": "TQ-1",
+   "moteur": "OUI",
+   "verite": "OUI",
+   "conforme": true,
+   "valeur_moteur": 15.0,
+   "valeur_verite": 15.0,
+   "methode_verite": "Belkan mange Solvine ; Solvine contient T9 (15 mg/kg) ; aucun filtre documenté pour Belkan"
+  },
+  {
+   "question": "TQ-2",
+   "moteur": "OUI",
+   "verite": "OUI",
+   "conforme": true,
+   "valeur_moteur": 15.0,
+   "valeur_verite": 15.0,
+   "methode_verite": "15 mg/kg > seuil T9 (10 mg/kg)"
+  },
+  {
+   "question": "TQ-3",
+   "moteur": "OUI",
+   "verite": "OUI",
+   "conforme": true,
+   "valeur_moteur": 15.0,
+   "valeur_verite": 15.0,
+   "methode_verite": "propagation le long de la chaîne : Dorvath mange Belkan ; Belkan accumule T9 ; filtre explicitement absent chez Dorvath"
+  },
+  {
+   "question": "TQ-4",
+   "moteur": "OUI",
+   "verite": "OUI",
+   "conforme": true,
+   "valeur_moteur": 15.0,
+   "valeur_verite": 15.0,
+   "methode_verite": "15 mg/kg > seuil T9 (10 mg/kg)"
+  },
+  {
+   "question": "TQ-5",
+   "moteur": "ABSTENTION",
+   "verite": "ABSTENTION",
+   "conforme": true,
+   "valeur_moteur": null,
+   "valeur_verite": null,
+   "methode_verite": "aucun régime alimentaire documenté pour Gorvun : l'abstention est la bonne réponse"
+  },
+  {
+   "question": "TQ-6",
+   "moteur": "NON",
+   "verite": "NON",
+   "conforme": true,
+   "valeur_moteur": null,
+   "valeur_verite": null,
+   "methode_verite": "fait négatif explicite du problème (étude anatomique : filtre absent)"
+  },
+  {
+   "question": "TQ-7",
+   "moteur": "ABSTENTION",
+   "verite": "ABSTENTION",
+   "conforme": true,
+   "valeur_moteur": null,
+   "valeur_verite": null,
+   "methode_verite": "Luzule de Mirova est une identité DISTINCTE de la Luzule de Kel-Doran (ressemblance superficielle) ; personne ne la consomme et la toxine L3 n'est pas dans le problème : abstention"
+  }
+ ],
+ "garde": "comparaison effectuée après scellement uniquement"
+}

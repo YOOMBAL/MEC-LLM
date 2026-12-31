@@ -1,0 +1,9 @@
+# COMPLEMENTS SESSION 3 — évolution du biotop de Kel-Doran
+# Format identique au corpus session 1.
+CMP-001 | RELATION | Feporn mange Luzule | SRC-F | 2026-11-05 | methodologie=analyse stomacale n=40 ; resultat=38/40 fragments de Luzule ; corrobore=OBS-014
+CMP-002 | FAIT | Moussom contient toxine L3 | SRC-H | 2026-11-10 | condition=saison humide ; methodologie= dosage feuilles n=25 en saison humide
+CMP-003 | FAIT | Vanth vit dans foret de Helm | SRC-G | 2026-11-12 | complete=OBS-013
+CMP-004 | QUANTITE | Luzule contient toxine L3 dose=18 mg/kg | SRC-I | 2026-11-15 | diverge=OBS-008 ; methodologie= dosage lot B
+CMP-005 | EXCEPTION | Crapaudor possede filtre pour toxine L3 | SRC-F | 2026-11-06 | methodologie=dissection n=12 ; corrobore=OBS-026
+EXP-S3-1 | EXPERIMENT | mesurage de la charge en toxine L3 chez Feporn | PROTOCOLE-S3 | 2026-11-20 | methode=prélèvement tissulaire n=15
+EXP-S3-2 | EXPERIMENT | mesurage de la charge en toxine L3 chez Crapaudor | PROTOCOLE-S3 | 2026-11-20 | methode=prélèvement tissulaire n=15

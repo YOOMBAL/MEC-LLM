@@ -1,0 +1,8 @@
+2026-12-29T01:00:51.346Z | session=T | pid=3758 | OUVERTURE_MEMOIRE | mode=ram etiquette=p1 db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_p1.db
+2026-12-29T01:00:51.356Z | session=T | pid=3758 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:00:51.358Z | session=T | pid=3758 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:00:51.359Z | session=T | pid=3758 | FERMETURE_MEMOIRE | etiquette=p1
+2026-12-29T01:01:00.371Z | session=T | pid=3762 | OUVERTURE_MEMOIRE | mode=ram etiquette=p1 db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_p1.db
+2026-12-29T01:01:00.376Z | session=T | pid=3762 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:01:00.378Z | session=T | pid=3762 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:01:00.380Z | session=T | pid=3762 | FERMETURE_MEMOIRE | etiquette=p1

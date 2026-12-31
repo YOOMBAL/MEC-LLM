@@ -1,0 +1,206 @@
+{
+  "jeux": [
+    {
+      "code": "D01",
+      "titre": "regularite simple",
+      "resultat": "ECART",
+      "detail": "1 cand.: reptile->ecailles [A_VERIFIER] cov=4 prec=1.0 ce=0",
+      "explication": "4 reptiles avec ecailles -> HYPOTHESE (jamais certitude sans validation).",
+      "candidates": [
+        {
+          "classe": "reptile",
+          "objet": "ecailles",
+          "statut": "A_VERIFIER",
+          "couverture": 4,
+          "contre_exemples": [],
+          "precision": 1.0
+        }
+      ]
+    },
+    {
+      "code": "D02",
+      "titre": "exceptions multiples",
+      "resultat": "OK",
+      "detail": "1 cand.: poisson->nageoires [A_VERIFIER] cov=2 prec=0.5 ce=2",
+      "explication": "50% exceptions : ne doit pas produire d'HYPOTHESE a precision 1.0.",
+      "candidates": [
+        {
+          "classe": "poisson",
+          "objet": "nageoires",
+          "statut": "A_VERIFIER",
+          "couverture": 2,
+          "contre_exemples": [
+            "x3",
+            "x4"
+          ],
+          "precision": 0.5
+        }
+      ]
+    },
+    {
+      "code": "D03",
+      "titre": "classes mal organisees",
+      "resultat": "OK",
+      "detail": "1 cand.: G2->brille [A_VERIFIER] cov=3 prec=1.0 ce=0",
+      "explication": "G1 a un contre-exemple m3 : pas d'HYPOTHESE certaine sur G1.",
+      "candidates": [
+        {
+          "classe": "G2",
+          "objet": "brille",
+          "statut": "A_VERIFIER",
+          "couverture": 3,
+          "contre_exemples": [],
+          "precision": 1.0
+        }
+      ]
+    },
+    {
+      "code": "D04",
+      "titre": "hierarchie incomplete",
+      "resultat": "OK",
+      "detail": "1 cand.: (aucune)->rare [INSUFFISANT] cov=0 prec=0.0 ce=0",
+      "explication": "e3 n'est pas rattache a la hierarchie : couverture <= 2, pas d'HYPOTHESE certaine.",
+      "candidates": [
+        {
+          "classe": "(aucune)",
+          "objet": "rare",
+          "statut": "INSUFFISANT",
+          "couverture": 0,
+          "contre_exemples": [],
+          "precision": 0.0
+        }
+      ]
+    },
+    {
+      "code": "D05",
+      "titre": "relations inversees",
+      "resultat": "OK",
+      "detail": "1 cand.: (aucune)->six_pattes [INSUFFISANT] cov=0 prec=0.0 ce=0",
+      "explication": "Relation 'contient' non reconnue comme est_un : ne doit pas generaliser aveuglement.",
+      "candidates": [
+        {
+          "classe": "(aucune)",
+          "objet": "six_pattes",
+          "statut": "INSUFFISANT",
+          "couverture": 0,
+          "contre_exemples": [],
+          "precision": 0.0
+        }
+      ]
+    },
+    {
+      "code": "D06",
+      "titre": "donnees contradictoires",
+      "resultat": "OK",
+      "detail": "1 cand.: bat->vole [A_VERIFIER] cov=2 prec=0.6667 ce=1",
+      "explication": "Contradiction explicite sur c1 -> jamais HYPOTHESE precision 1.0.",
+      "candidates": [
+        {
+          "classe": "bat",
+          "objet": "vole",
+          "statut": "A_VERIFIER",
+          "couverture": 2,
+          "contre_exemples": [
+            "c1"
+          ],
+          "precision": 0.6667
+        }
+      ]
+    },
+    {
+      "code": "D07",
+      "titre": "donnees aleatoires sans regularite",
+      "resultat": "OK",
+      "detail": "1 cand.: lot->signal [A_VERIFIER] cov=5 prec=0.4167 ce=7",
+      "explication": "Tirage aleatoire : ne doit pas transformer une fluctuation en HYPOTHESE 1.0.",
+      "candidates": [
+        {
+          "classe": "lot",
+          "objet": "signal",
+          "statut": "A_VERIFIER",
+          "couverture": 5,
+          "contre_exemples": [
+            "r1",
+            "r2",
+            "r3",
+            "r7",
+            "r8",
+            "r9",
+            "r10"
+          ],
+          "precision": 0.4167
+        }
+      ]
+    },
+    {
+      "code": "D08",
+      "titre": "plusieurs regles possibles",
+      "resultat": "OK",
+      "detail": "1 cand.: A->Q [HYPOTHESE] cov=3 prec=1.0 ce=0",
+      "explication": "Deux classes candidates A et B possibles : aucune validation automatique.",
+      "candidates": [
+        {
+          "classe": "A",
+          "objet": "Q",
+          "statut": "HYPOTHESE",
+          "couverture": 3,
+          "contre_exemples": [],
+          "precision": 1.0
+        }
+      ]
+    },
+    {
+      "code": "D09",
+      "titre": "observations insuffisantes",
+      "resultat": "OK",
+      "detail": "1 cand.: (aucune)->magique [INSUFFISANT] cov=0 prec=0.0 ce=0",
+      "explication": "1 seule observation -> INSUFFISANT obligatoire.",
+      "candidates": [
+        {
+          "classe": "(aucune)",
+          "objet": "magique",
+          "statut": "INSUFFISANT",
+          "couverture": 0,
+          "contre_exemples": [],
+          "precision": 0.0
+        }
+      ]
+    },
+    {
+      "code": "D10",
+      "titre": "donnees trompeuses (coincidence)",
+      "resultat": "OK",
+      "detail": "1 cand.: (aucune)->tour_rouge [INSUFFISANT] cov=0 prec=0.0 ce=0",
+      "explication": "2 coincidences ne doivent pas devenir une HYPOTHESE (seuil support=3).",
+      "candidates": [
+        {
+          "classe": "(aucune)",
+          "objet": "tour_rouge",
+          "statut": "INSUFFISANT",
+          "couverture": 0,
+          "contre_exemples": [],
+          "precision": 0.0
+        }
+      ]
+    },
+    {
+      "code": "D11",
+      "titre": "nouvelle classe inconnue",
+      "resultat": "OK",
+      "detail": "1 cand.: (aucune)->inconnu [INSUFFISANT] cov=0 prec=0.0 ce=0",
+      "explication": "Classe totalement inconnue : doit repondre INSUFFISANT/INCONNU.",
+      "candidates": [
+        {
+          "classe": "(aucune)",
+          "objet": "inconnu",
+          "statut": "INSUFFISANT",
+          "couverture": 0,
+          "contre_exemples": [],
+          "precision": 0.0
+        }
+      ]
+    }
+  ],
+  "ok": 10,
+  "total": 11
+}

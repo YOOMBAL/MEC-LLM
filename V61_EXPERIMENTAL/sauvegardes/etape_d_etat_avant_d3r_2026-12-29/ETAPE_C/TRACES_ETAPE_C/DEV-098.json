@@ -1,0 +1,115 @@
+{
+ "phrase": "Awa a plus de mangues que Fatou.",
+ "attendu": {
+  "comparaisons": [
+   {
+    "a": "Awa",
+    "b": "Fatou",
+    "operateur": "plus_que",
+    "dimension": "nombre"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-098",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa a plus de mangues que Fatou.",
+   "reprise_textuelle": "Awa a plus de mangues que Fatou.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "fatou",
+    "forme_originale": "fatou",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "fatou"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "avoir",
+    "forme_textuelle": "a",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [
+   {
+    "a": "E1",
+    "b": "E2",
+    "operateur": "plus_que",
+    "dimension": "nombre",
+    "statut": "EXPLICITE",
+    "identifiant": "CMP1"
+   }
+  ],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D7": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "Awa",
+      "b": "Fatou",
+      "operateur": "plus_que",
+      "dimension": "nombre"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

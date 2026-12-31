@@ -1,0 +1,136 @@
+{
+ "phrase": "Si la température augmente, le liquide se dilate.",
+ "attendu": {
+  "conditions": [
+   {
+    "type": "condition",
+    "antecedent_contient": "température",
+    "consequence_contient": "dilate",
+    "causalite_explicite": false
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-016",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Si la température augmente, le liquide se dilate.",
+   "reprise_textuelle": "Si la température augmente, le liquide se dilate.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "si la temperature",
+    "forme_originale": "Si la température",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Si la température"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "liquide",
+    "forme_originale": "le liquide",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "le liquide"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "augmenter",
+    "forme_textuelle": "augmente",
+    "temps": "present",
+    "etat": "hypothetique",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "se_dilater",
+    "forme_textuelle": "se dilate",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E2",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [
+   {
+    "type": "condition",
+    "antecedent": "Si la température augmente",
+    "consequence": "le liquide se dilate.",
+    "modalite": "necessaire",
+    "portee": "propositionnelle",
+    "informations_manquantes": [],
+    "causalite_explicite": false,
+    "statut": "EXPLICITE",
+    "identifiant": "C1"
+   }
+  ],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "température",
+      "consequence_contient": "dilate",
+      "causalite_explicite": false
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

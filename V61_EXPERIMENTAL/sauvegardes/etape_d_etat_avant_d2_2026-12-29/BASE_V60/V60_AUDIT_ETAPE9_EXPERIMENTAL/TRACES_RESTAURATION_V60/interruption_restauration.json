@@ -1,0 +1,10 @@
+{
+ "sortie_enfant": [
+  "DB_RESTAUREE_EXPORT_PAS"
+ ],
+ "returncode": -9,
+ "anomalies": [
+  "CONTENU_MODIFIE_DEPUIS_MANIFESTE (connaissances/historique/contradictions)"
+ ],
+ "connaissances": 1
+}

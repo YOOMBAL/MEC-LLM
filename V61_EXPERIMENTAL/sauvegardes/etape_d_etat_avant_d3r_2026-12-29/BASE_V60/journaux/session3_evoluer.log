@@ -1,0 +1,18 @@
+2026-12-29T01:46:20.519Z | S3 | pid=5505 | SESSION_DEBUT S3 (nouveau processus python)
+2026-12-29T01:46:20.567Z | S3 | pid=5505 | INTEGRITE_OUVERTURE: {"ok": true, "anomalies": [], "etiquette": "principale", "mode": "complet"}
+2026-12-29T01:46:20.569Z | S3 | pid=5505 | PIDS_PRECEDENTS: {'S1': 5503, 'S2': 5504} ; PID_S3=5505 (tous différents=True)
+2026-12-29T01:46:20.577Z | S3 | pid=5505 | RESTAURATION: 36 connaissances avant évolution
+2026-12-29T01:46:20.702Z | S3 | pid=5505 | COMPLEMENTS: 5 ajoutés, 0 doublons
+2026-12-29T01:46:20.817Z | S3 | pid=5505 | REVISION_OPPOSITION: OBS-014 -> VALIDE ; OBS-017 -> REFUTE (scores 1.85 vs 0.50)
+2026-12-29T01:46:20.883Z | S3 | pid=5505 | CONDITIONNALISATION: OBS-010 -> PARTIEL hors condition (saison humide) ; CMP-002 couvre la condition
+2026-12-29T01:46:20.904Z | S3 | pid=5505 | CONTRADICTION_DOSE: X-CON-12 conservée ouverte ([12.0, 18.0])
+2026-12-29T01:46:20.960Z | S3 | pid=5505 | COMPLETION: OBS-013 -> milieu de vie documenté (foret de Helm)
+2026-12-29T01:46:20.996Z | S3 | pid=5505 | CORROBORATION: OBS-026 (exception filtre) -> VALIDE
+2026-12-29T01:46:21.001Z | S3 | pid=5505 | CHAIGNAGE_AVANT_EXPERIENCES: 5 dérivations
+2026-12-29T01:46:21.028Z | S3 | pid=5505 | PREDICTION_SCELLEE S3-1: sceau=6aecc0c1ee4e5943 à 2026-12-29T01:46:21.028Z
+2026-12-29T01:46:21.056Z | S3 | pid=5505 | PREDICTION_SCELLEE S3-2: sceau=64256e18ad23adcf à 2026-12-29T01:46:21.055Z
+2026-12-29T01:46:21.171Z | S3 | pid=5505 | RESULTATS_LUS_APRES_SCELLEMENT (sceaux à 2026-12-29T01:46:21.057Z)
+2026-12-29T01:46:21.227Z | S3 | pid=5505 | COMPARAISON S3-1: conforme=True ; S3-2: conforme=True
+2026-12-29T01:46:21.341Z | S3 | pid=5505 | VALIDATION_REGLE: OBS-019 (R1) -> VALIDE sur preuve expérimentale scellée
+2026-12-29T01:46:21.570Z | S3 | pid=5505 | CONSOLIDATION_S3: 0 principes au total
+2026-12-29T01:46:21.773Z | S3 | pid=5505 | SESSION_FIN S3

@@ -1,0 +1,27 @@
+{
+ "objet": "EMPREINTES_AVANT_D3 — état vérifié avant tout run d'évaluation",
+ "horodatage": "2026-12-29T22:27:40.199Z",
+ "modules": {
+  "modules/mec_m14_semantique_v61.py": "e6b2c0c0161feb3668151c43a55497bdf3eaf0c04c2aa8e6089bd65d21c689ca",
+  "modules/mec_m13_perception_v61.py": "085ba302b5a18d9abd19cf52ab7a0520bb1ca66f5a954bf1e6073f6cb6396672",
+  "modules/mec_semantique_v61.py": "91aff036b228dac5e5b9542c21eecf75f6b60aaac10a1b1b769729b03c4255e7",
+  "modules/mec_validateur_semantique_v61.py": "12ffc6d138204af464d51e54e0bf7c08130d96d72f63ee734ac080857bb6d305"
+ },
+ "schema_sha256": "6d93c1560f108082a8dd012e3660a4a23bd680676e22629abaf800f6e12e6bfc",
+ "banc_sha256": "ebd8c2f0fd35706649aa37f39904eb02fc532608f661caf554cb1b4fb67f10f1",
+ "banc_temoin_v1_0_1": "4/4 fichiers identiques (etape_d_banc_evaluation_temoin_2026-12-29_v1_0_1)",
+ "gels_verifies": {
+  "GEL_M14_D2": 7,
+  "GEL_M13_D1": 6,
+  "GEL_CODE_V61": 8
+ },
+ "divergences_declarees": [
+  "JOURNAL étendu en D2 (déclaré, cf. GEL_M14_D2 nota)",
+  "témoins 8 fichiers = état antérieur aux corrections v1.0.1 (documenté dans corrections_construction du banc)",
+  "VERIF_BASE_V60.json : 363 copies absentes du bac à sable (V60_AUDIT_ETAPE9_EXPERIMENTAL/…) — non vérifiable"
+ ],
+ "cas_retenus": 101,
+ "cas_exclus": 29,
+ "liste_cas_sha256": "e80ea7fe369ffda9877c5e764d29ceda5f8bdd85d2840843907e3e46e386de26",
+ "plan_evaluation_sha256": "3bf50cabf0419d62c5dd828b301197c09aca3f433287a63445ba46914525c7fd"
+}

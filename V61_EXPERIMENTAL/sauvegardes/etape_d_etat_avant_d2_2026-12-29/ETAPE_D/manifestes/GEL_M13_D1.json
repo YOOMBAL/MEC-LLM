@@ -1,0 +1,39 @@
+{
+ "objet": "GEL_M13_D1 — empreintes SHA-256 des livrables D1 (dernière opération après toutes éditions)",
+ "horodatage": "2026-12-29T20:17:20.601Z",
+ "module_gelé": "M13_perception",
+ "point_arret": "fin D1 : M13 gelé ; M14 NON commencé ; GO explicite requis pour D2 (ni D2, ni D3, ni D4, ni D5 sans GO)",
+ "reserve": "absence de relecture humaine indépendante ; résultats rapportés par Arena AI, non reproduits indépendamment",
+ "fichiers": [
+  {
+   "chemin": "modules/mec_m13_perception_v61.py",
+   "sha256": "085ba302b5a18d9abd19cf52ab7a0520bb1ca66f5a954bf1e6073f6cb6396672",
+   "octets": 48014
+  },
+  {
+   "chemin": "tests/mec_tests_m13_v61.py",
+   "sha256": "f1d5a69c58137626778480b491a4a7d60295caf84990925c8d799efe206d3753",
+   "octets": 13627
+  },
+  {
+   "chemin": "ETAPE_D/TRACES_M13_D1.json",
+   "sha256": "fdf31a2bc0a31c6017fdf95779adc1dbee5540cdeec87fbc8c3382b53e01d8a1",
+   "octets": 102410
+  },
+  {
+   "chemin": "ETAPE_D/JOURNAL_REGLES_M13M14M15.md",
+   "sha256": "38ef0a9f600935d6ff1f6d41834c654c97598b95d1d751ca7b5389dbfce3883c",
+   "octets": 18121
+  },
+  {
+   "chemin": "ETAPE_D/RAPPORT_ERREURS_LIMITES_M13_D1.md",
+   "sha256": "ba45d3a28c0dce3d4eeace02f2c4b58ed9eb3e931ce2fa0b29d7baca21aae48c",
+   "octets": 8123
+  },
+  {
+   "chemin": "ETAPE_D/BASELINE_M13_BANC_DEV.sha256",
+   "sha256": "dca6a708522c9f0b222474f7dc3604c3160aedc1e7c7e8197d325bdfe99a45ad",
+   "octets": 65
+  }
+ ]
+}

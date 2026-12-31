@@ -1,0 +1,10 @@
+{"details":"mode=complet etiquette=corrA db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrA.db","evenement":"OUVERTURE_MEMOIRE","horodatage":"2026-12-29T12:26:22.086Z","n":1,"prev":null}
+{"details":"A1 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-29T12:26:22.138Z","n":2,"prev":"322a7d4983a0316c5fb0d14a73c5f24092e30750441fb4c73fedd3aaf157037a"}
+{"details":"A1 <- SRC-OBS-A (fichier, SOURCE_ACCESSIBLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-29T12:26:22.171Z","n":3,"prev":"3fe1c52ef057a6259173a09629a6cb76dc215077e9fd921cf7f13e5d4611a955"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T12:26:22.202Z","n":4,"prev":"443bde3884ff3ae4ace75e436326735f387c0c3d15f31194ce70c52cb171c4ac"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T12:26:22.394Z","n":5,"prev":"b1882b0b9a05ef8f8613849883800bd9a2d6bcf019e1ed106dfa29f213e58c55"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ABSENTE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T12:26:22.428Z","n":6,"prev":"982413107285881b6bdb5903bdba5037fffcd65e8dcbc899597eee42e63032b2"}
+{"details":"A1 : SRC-OBS-A=SOURCE_MODIFIEE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T12:26:22.465Z","n":7,"prev":"c6c0cbb3a142cf753e4e6c0ee89ff663934fd446ca99e0eaa169d1167d1f44bc"}
+{"details":"A2 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-29T12:26:22.496Z","n":8,"prev":"ec3bfaba9f2ba2796fab69ea70d2b84afc136632f802805686b445965be8d9b7"}
+{"details":"A2 <- SRC-INTERNE-9 (interne, SOURCE_NON_VERIFIABLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-29T12:26:22.522Z","n":9,"prev":"5429054f15b8befe7ef229c1acaf1632034bca2ebcb51bb178ef9257a197b4d3"}
+{"details":"A2 : SRC-INTERNE-9=SOURCE_NON_VERIFIABLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-29T12:26:22.557Z","n":10,"prev":"0e8de38d88f73e4999c36211a87c5a3cf84605e37305a22dd23a78d81fa3b7ed"}

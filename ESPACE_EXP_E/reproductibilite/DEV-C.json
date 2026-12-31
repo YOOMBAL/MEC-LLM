@@ -1,0 +1,695 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 5,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "temoin_A",
+     "declaration": "panne_observee_sur_le_creneau"
+    },
+    "source": "registre de garde",
+    "confiance": 0.7,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"declaration\": \"panne_observee_sur_le_creneau\", \"objet\": \"temoin_A\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "temoin_A",
+       "declaration": "panne_observee_sur_le_creneau"
+      },
+      "statut": "hypothese",
+      "confiance": 0.7,
+      "source": "registre de garde",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "fait",
+    "contenu": {
+     "objet": "temoin_B",
+     "declaration": "aucune_panne_observée"
+    },
+    "source": "registre de garde",
+    "confiance": 0.75,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"declaration\": \"aucune_panne_observée\", \"objet\": \"temoin_B\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "temoin_B",
+       "declaration": "aucune_panne_observée"
+      },
+      "statut": "hypothese",
+      "confiance": 0.75,
+      "source": "registre de garde",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "experience",
+    "contenu": {
+     "objet": "gestionnaire",
+     "mesure": "aucune_coupure"
+    },
+    "source": "releve gestionnaire",
+    "confiance": 0.85,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"aucune_coupure\", \"objet\": \"gestionnaire\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "gestionnaire",
+       "mesure": "aucune_coupure"
+      },
+      "statut": "hypothese",
+      "confiance": 0.85,
+      "source": "releve gestionnaire",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "experience",
+    "contenu": {
+     "objet": "disjoncteur",
+     "mesure": "position_haute"
+    },
+    "source": "controle sur site",
+    "confiance": 0.8,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"position_haute\", \"objet\": \"disjoncteur\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "disjoncteur",
+       "mesure": "position_haute"
+      },
+      "statut": "hypothese",
+      "confiance": 0.8,
+      "source": "controle sur site",
+      "motif": null
+     }
+    ]
+   },
+   "E-0005": {
+    "id": "E-0005",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "refus",
+     "raisons": [
+      "observations contradictoires non résolues (R-0001)"
+     ]
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"issue\": \"refus\", \"raisons\": [\"observations contradictoires non résolues (R-0001)\"]}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "refus",
+       "raisons": [
+        "observations contradictoires non résolues (R-0001)"
+       ]
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "078b632e3d3bc1eea7da1b0f4237969e6ed72f1e902933e7a22e7b22a1cd2ab3"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 1,
+  "compteur": 2,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {
+   "R-0001": {
+    "id": "R-0001",
+    "type": "NEGATION_ASSOCIATION",
+    "source_id": "E-0001",
+    "cible_id": "E-0002",
+    "preuves": [
+     {
+      "description": "declarations incompatibles sur le meme creneau",
+      "source": "registre de garde",
+      "confiance": 0.9,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "NEGATION_ASSOCIATION",
+      "source_id": "E-0001",
+      "cible_id": "E-0002",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "a4c8c336cff9b41454aabf096bcd1faa889655aef5d76a76cf860cc3e910dc16"
+     }
+    ],
+    "_cle": [
+     "NEGATION_ASSOCIATION",
+     "SYM",
+     "E-0001",
+     "E-0002"
+    ],
+    "confiance": 0.9,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "8f555819322f5da4d67d48e8c0a0d6add4818d7b8295c7a39327511e2dea31f3"
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "a1f7a6360fed32c49f75dec25775a721aa120a1baaa8566a63233f329d24d766"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 3,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"declaration\": \"panne_observee_sur_le_creneau\", \"objet\": \"temoin_A\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.3,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0002": {
+    "id": "Q-0002",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"declaration\": \"aucune_panne_observée\", \"objet\": \"temoin_B\"} » ?",
+    "ancrages": [
+     "E-0002"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.25,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "une coupure generale est survenue",
+      "preuves_pour": [
+       {
+        "description": "declaration du temoin A",
+        "source": "registre de garde",
+        "confiance": 0.6,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « le releve du gestionnaire montre une coupure » — résultat « absente »",
+        "source": "releve gestionnaire",
+        "confiance": 0.85,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0001 : prédiction « le releve du gestionnaire montre une coupure » — résultat « absente »",
+        "source": "résultat d'expérience XP-0001",
+        "confiance": 0.85,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "le releve du gestionnaire montre une coupure"
+      ],
+      "statut": "refutee"
+     },
+     {
+      "id": "H2",
+      "enonce": "une fausse manoeuvre locale a eteinte l'eclairage",
+      "preuves_pour": [
+       {
+        "description": "declaration du temoin B",
+        "source": "registre de garde",
+        "confiance": 0.6,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0002 : prédiction « le disjoncteur local est en position basse » — résultat « absente »",
+        "source": "controle sur site",
+        "confiance": 0.8,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0002 : prédiction « le disjoncteur local est en position basse » — résultat « absente »",
+        "source": "résultat d'expérience XP-0002",
+        "confiance": 0.8,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "le disjoncteur local est en position basse"
+      ],
+      "statut": "refutee"
+     }
+    ],
+    "statut": "ouvert",
+    "conclusion": null,
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "23f9f3c78c77fdfb90a1ce332a5d94a2cba0e4641333e22ade639b42305d13c9"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « le releve du gestionnaire montre une coupure » — résultat « absente »",
+       "source": "releve gestionnaire",
+       "confiance": 0.85
+      },
+      "hash": "7702af6619a294c0019ec59ec3dec2006b1a1c9a99ab227ea7752b586f7a2467"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0002 : prédiction « le disjoncteur local est en position basse » — résultat « absente »",
+       "source": "controle sur site",
+       "confiance": 0.8
+      },
+      "hash": "4e6ce19848b2de063e142118e89881c1ad3e30cbe690afcea615e607fe5d57bf"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "elimination",
+      "hypothese": "H1",
+      "preuve": {
+       "description": "XP-0001 : prédiction « le releve du gestionnaire montre une coupure » — résultat « absente »",
+       "source": "résultat d'expérience XP-0001",
+       "confiance": 0.85
+      },
+      "motif": "XP-0001 : prédiction discriminante « le releve du gestionnaire montre une coupure » absente (confiance 0.85 ≥ seuil 0.70)",
+      "hash": "046d52808442fed2d84a0f98be132299c212cd924a1b50a681d9ca5d082ef970"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "elimination",
+      "hypothese": "H2",
+      "preuve": {
+       "description": "XP-0002 : prédiction « le disjoncteur local est en position basse » — résultat « absente »",
+       "source": "résultat d'expérience XP-0002",
+       "confiance": 0.8
+      },
+      "motif": "XP-0002 : prédiction discriminante « le disjoncteur local est en position basse » absente (confiance 0.80 ≥ seuil 0.70)",
+      "hash": "10a21257f72b1f32bf7c41a2328436bc8d4608274a30c7b30fdd34952a90bd88"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "8da27c8fb06420c371c74ceda85e03c83395c0b97286e51dd7876570078a86bb"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 3
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "DEV-C",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "une coupure generale est survenue",
+      "predictions": [
+       "le releve du gestionnaire montre une coupure"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "une fausse manoeuvre locale a eteinte l'eclairage",
+      "predictions": [
+       "le disjoncteur local est en position basse"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "le releve du gestionnaire montre une coupure"
+     ],
+     "H2": [
+      "le disjoncteur local est en position basse"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "le releve du gestionnaire montre une coupure",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "absente",
+       "confiance": 0.85,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0002",
+      "prediction": "le disjoncteur local est en position basse",
+      "porteurs": [
+       "H2"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0004",
+       "resultat": "absente",
+       "confiance": 0.8,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0003",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0002",
+      "observation_id": "E-0004",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H2"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [
+     {
+      "observations": [
+       "E-0001",
+       "E-0002"
+      ],
+      "relation": "R-0001"
+     }
+    ],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "refus",
+      "raisons": [
+       "observations contradictoires non résolues (R-0001)"
+      ],
+      "eliminations": [
+       {
+        "hypothese": "H1",
+        "experience": "XP-0001",
+        "confiance": 0.85,
+        "motif": "XP-0001 : prédiction discriminante « le releve du gestionnaire montre une coupure » absente (confiance 0.85 ≥ seuil 0.70)"
+       },
+       {
+        "hypothese": "H2",
+        "experience": "XP-0002",
+        "confiance": 0.8,
+        "motif": "XP-0002 : prédiction discriminante « le disjoncteur local est en position basse » absente (confiance 0.80 ≥ seuil 0.70)"
+       }
+      ],
+      "conclusion": null,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "refus",
+    "conclusion": null,
+    "dossier_empreinte_decision": "dbec0cbe8495792df0b78540f2e16d2614b403c018063c937625e18bcf3b7f37",
+    "memoire": {
+     "entree_decision": "E-0005",
+     "e4_prevision": "PR-0004",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 2,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f31586d0e7a7ffdbdcabeb052c559b95a8b3d68190b013d7fb1425d2be7b2e0e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "le releve du gestionnaire montre une coupure",
+      "discriminante": true,
+      "hash": "8f0d7479b6fc9c4198610e609c94da03e0c52fcf5bffd326c5f10163bf9af264"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0002",
+      "prediction": "le disjoncteur local est en position basse",
+      "discriminante": true,
+      "hash": "ae79516956bd9edcb3382c4cc42c016b26bb68e2972f22a028f0d3bc4f6f4c80"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "conflit_declare",
+      "relation": "R-0001",
+      "hash": "cc857e3a6b59ab203ca7ff1021adab01f95c2ec5c876986ca97b5e78be78cef1"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0003",
+      "orientation": "contre",
+      "hash": "663f31bf1f7ec2f1354dcb29a697238fc29335c4097e9c85f047d2942dbbbd19"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0002",
+      "resultat": "absente",
+      "observation": "E-0004",
+      "orientation": "contre",
+      "hash": "f4ddec21603cb2b5b75204dc6f73c88b445d42e3bdc13b4b0d8efdf325748a86"
+     },
+     {
+      "index": 7,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "refus",
+      "eliminations": [
+       "H1",
+       "H2"
+      ],
+      "raisons": [
+       "observations contradictoires non résolues (R-0001)"
+      ],
+      "hash": "59439d7a8e73e8fa9fbb3b07a74310cea727a12b96cd4938635ace01eb78fb34"
+     },
+     {
+      "index": 8,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0005",
+      "verdict": "refus",
+      "hash": "099c73bad68f4cbe8d09e0ab8c0dc7523dc5cc06585c56e7a876d962535217d8"
+     }
+    ],
+    "incertitudes": {
+     "seuil_refutation": 0.7,
+     "conflits_non_resolus": [
+      "R-0001"
+     ]
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "cdc6e45fa72c3306f527aed09dff18636161f086e20f9aebd6a5384542d10766"
+ },
+ "empreinte_globale": "8ed25a0403c58b6437b1674e0247d9f4c02669f5de3eae23a050cda26c0586e6"
+}

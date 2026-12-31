@@ -1,0 +1,14 @@
+{
+ "objet": "MANIFESTE_BDEV_D3R — gel du banc de développement",
+ "horodatage": "2026-12-29",
+ "fichier": "ETAPE_D/D3_R/BDEV_PHRASES_ATTENDUS.json",
+ "sha256": "f39bd8e0ca1d0b35b179a395ba6ea5361e537a03cca0617074c72912958547bb",
+ "nb_items": 120,
+ "historique": "v1 initiale comportait 3 phrases identiques au banc 130 (BDEV-N03/EVL-038, BDEV-N08/EVL-034, BDEV-Q09/EVL-049) ; remplacées avant scellement",
+ "non_chevauchement": {
+  "avec_banc_130": {},
+  "avec_banc_d0": [],
+  "methode": "normalisation NFD + suppression accents + oe + apostrophes + espaces, comparaison phrase entière",
+  "statut": "VIDE — OK"
+ }
+}

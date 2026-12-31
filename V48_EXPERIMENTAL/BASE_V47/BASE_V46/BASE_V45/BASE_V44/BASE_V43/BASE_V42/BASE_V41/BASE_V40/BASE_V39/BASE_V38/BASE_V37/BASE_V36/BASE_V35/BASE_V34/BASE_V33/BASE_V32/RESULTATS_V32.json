@@ -1,0 +1,357 @@
+{
+  "ok": 70,
+  "total": 70,
+  "duree_ms": 2.09,
+  "checks": [
+    {
+      "code": "MOD.01",
+      "resultat": "REUSSI",
+      "detail": "entite E0"
+    },
+    {
+      "code": "MOD.02",
+      "resultat": "REUSSI",
+      "detail": "entite E1"
+    },
+    {
+      "code": "MOD.03",
+      "resultat": "REUSSI",
+      "detail": "entite E2"
+    },
+    {
+      "code": "MOD.04",
+      "resultat": "REUSSI",
+      "detail": "entite E3"
+    },
+    {
+      "code": "MOD.05",
+      "resultat": "REUSSI",
+      "detail": "entite E4"
+    },
+    {
+      "code": "MOD.06",
+      "resultat": "REUSSI",
+      "detail": "entite E5"
+    },
+    {
+      "code": "MOD.07",
+      "resultat": "REUSSI",
+      "detail": "entite E6"
+    },
+    {
+      "code": "MOD.08",
+      "resultat": "REUSSI",
+      "detail": "entite E7"
+    },
+    {
+      "code": "MOD.09",
+      "resultat": "REUSSI",
+      "detail": "entite E8"
+    },
+    {
+      "code": "MOD.10",
+      "resultat": "REUSSI",
+      "detail": "entite E9"
+    },
+    {
+      "code": "CHG.01",
+      "resultat": "REUSSI",
+      "detail": "apparition"
+    },
+    {
+      "code": "CHG.02",
+      "resultat": "REUSSI",
+      "detail": "disparition"
+    },
+    {
+      "code": "CHG.03",
+      "resultat": "REUSSI",
+      "detail": "devenu_visible"
+    },
+    {
+      "code": "CHG.04",
+      "resultat": "REUSSI",
+      "detail": "deplacement"
+    },
+    {
+      "code": "CHG.05",
+      "resultat": "REUSSI",
+      "detail": "changement_propriete"
+    },
+    {
+      "code": "CHG.06",
+      "resultat": "REUSSI",
+      "detail": "nb_changements=5"
+    },
+    {
+      "code": "CHG.07",
+      "resultat": "REUSSI",
+      "detail": "nb_changements=5"
+    },
+    {
+      "code": "CHG.08",
+      "resultat": "REUSSI",
+      "detail": "nb_changements=5"
+    },
+    {
+      "code": "CHG.09",
+      "resultat": "REUSSI",
+      "detail": "nb_changements=5"
+    },
+    {
+      "code": "CHG.10",
+      "resultat": "REUSSI",
+      "detail": "nb_changements=5"
+    },
+    {
+      "code": "CAU.01",
+      "resultat": "REUSSI",
+      "detail": "succession != cause"
+    },
+    {
+      "code": "CAU.02",
+      "resultat": "REUSSI",
+      "detail": "cause demontree"
+    },
+    {
+      "code": "CAU.03",
+      "resultat": "REUSSI",
+      "detail": "non causal"
+    },
+    {
+      "code": "CAU.04",
+      "resultat": "REUSSI",
+      "detail": "cause commune"
+    },
+    {
+      "code": "CAU.05",
+      "resultat": "REUSSI",
+      "detail": "correlation"
+    },
+    {
+      "code": "CAU.06",
+      "resultat": "REUSSI",
+      "detail": "inconnue"
+    },
+    {
+      "code": "CAU.07",
+      "resultat": "REUSSI",
+      "detail": "audit OK"
+    },
+    {
+      "code": "CAU.08",
+      "resultat": "REUSSI",
+      "detail": "audit OK"
+    },
+    {
+      "code": "CAU.09",
+      "resultat": "REUSSI",
+      "detail": "audit OK"
+    },
+    {
+      "code": "CAU.10",
+      "resultat": "REUSSI",
+      "detail": "audit OK"
+    },
+    {
+      "code": "PRD.01",
+      "resultat": "REUSSI",
+      "detail": "pred par regle"
+    },
+    {
+      "code": "PRD.02",
+      "resultat": "REUSSI",
+      "detail": "non applicable"
+    },
+    {
+      "code": "PRD.03",
+      "resultat": "REUSSI",
+      "detail": "entite inconnue"
+    },
+    {
+      "code": "PRD.04",
+      "resultat": "REUSSI",
+      "detail": "prop absente"
+    },
+    {
+      "code": "PRD.05",
+      "resultat": "REUSSI",
+      "detail": "persistance"
+    },
+    {
+      "code": "PRD.06",
+      "resultat": "REUSSI",
+      "detail": "sha256 OK E3"
+    },
+    {
+      "code": "PRD.07",
+      "resultat": "REUSSI",
+      "detail": "sha256 OK E4"
+    },
+    {
+      "code": "PRD.08",
+      "resultat": "REUSSI",
+      "detail": "sha256 OK E5"
+    },
+    {
+      "code": "PRD.09",
+      "resultat": "REUSSI",
+      "detail": "sha256 OK E6"
+    },
+    {
+      "code": "PRD.10",
+      "resultat": "REUSSI",
+      "detail": "sha256 OK E7"
+    },
+    {
+      "code": "SIM.01",
+      "resultat": "REUSSI",
+      "detail": "simule"
+    },
+    {
+      "code": "SIM.02",
+      "resultat": "REUSSI",
+      "detail": "modele reel intact"
+    },
+    {
+      "code": "SIM.03",
+      "resultat": "REUSSI",
+      "detail": "entite absente"
+    },
+    {
+      "code": "SIM.04",
+      "resultat": "REUSSI",
+      "detail": "verrouille"
+    },
+    {
+      "code": "SIM.05",
+      "resultat": "REUSSI",
+      "detail": "isolement 5"
+    },
+    {
+      "code": "SIM.06",
+      "resultat": "REUSSI",
+      "detail": "isolement 6"
+    },
+    {
+      "code": "SIM.07",
+      "resultat": "REUSSI",
+      "detail": "isolement 7"
+    },
+    {
+      "code": "SIM.08",
+      "resultat": "REUSSI",
+      "detail": "isolement 8"
+    },
+    {
+      "code": "SIM.09",
+      "resultat": "REUSSI",
+      "detail": "isolement 9"
+    },
+    {
+      "code": "SIM.10",
+      "resultat": "REUSSI",
+      "detail": "isolement 10"
+    },
+    {
+      "code": "REV.01",
+      "resultat": "REUSSI",
+      "detail": "hist=1"
+    },
+    {
+      "code": "REV.02",
+      "resultat": "REUSSI",
+      "detail": "hist=2"
+    },
+    {
+      "code": "REV.03",
+      "resultat": "REUSSI",
+      "detail": "hist=3"
+    },
+    {
+      "code": "REV.04",
+      "resultat": "REUSSI",
+      "detail": "hist=4"
+    },
+    {
+      "code": "REV.05",
+      "resultat": "REUSSI",
+      "detail": "hist=5"
+    },
+    {
+      "code": "REV.06",
+      "resultat": "REUSSI",
+      "detail": "hist=6"
+    },
+    {
+      "code": "REV.07",
+      "resultat": "REUSSI",
+      "detail": "hist=7"
+    },
+    {
+      "code": "REV.08",
+      "resultat": "REUSSI",
+      "detail": "hist=8"
+    },
+    {
+      "code": "REV.09",
+      "resultat": "REUSSI",
+      "detail": "hist=9"
+    },
+    {
+      "code": "REV.10",
+      "resultat": "REUSSI",
+      "detail": "hist=10"
+    },
+    {
+      "code": "AUD.01",
+      "resultat": "REUSSI",
+      "detail": "sha valide"
+    },
+    {
+      "code": "AUD.02",
+      "resultat": "REUSSI",
+      "detail": "falsification detectee"
+    },
+    {
+      "code": "AUD.03",
+      "resultat": "REUSSI",
+      "detail": "causalite inventee detectee"
+    },
+    {
+      "code": "AUD.04",
+      "resultat": "REUSSI",
+      "detail": "intervention valide"
+    },
+    {
+      "code": "AUD.05",
+      "resultat": "REUSSI",
+      "detail": "audit 5"
+    },
+    {
+      "code": "AUD.06",
+      "resultat": "REUSSI",
+      "detail": "audit 6"
+    },
+    {
+      "code": "AUD.07",
+      "resultat": "REUSSI",
+      "detail": "audit 7"
+    },
+    {
+      "code": "AUD.08",
+      "resultat": "REUSSI",
+      "detail": "audit 8"
+    },
+    {
+      "code": "AUD.09",
+      "resultat": "REUSSI",
+      "detail": "audit 9"
+    },
+    {
+      "code": "AUD.10",
+      "resultat": "REUSSI",
+      "detail": "audit 10"
+    }
+  ]
+}

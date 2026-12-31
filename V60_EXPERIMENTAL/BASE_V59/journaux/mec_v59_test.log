@@ -1,0 +1,259 @@
+2026-12-29T00:53:43.619Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.621Z | session=TEST | pid=3511 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T00:53:43.623Z | session=TEST | pid=3511 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T00:53:43.624Z | session=TEST | pid=3511 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T00:53:43.626Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.628Z | session=TEST | pid=3511 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T00:53:43.630Z | session=TEST | pid=3511 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T00:53:43.632Z | session=TEST | pid=3511 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T00:53:43.634Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.636Z | session=TEST | pid=3511 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T00:53:43.637Z | session=TEST | pid=3511 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T00:53:43.639Z | session=TEST | pid=3511 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T00:53:43.641Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.642Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.644Z | session=TEST | pid=3511 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T00:53:43.645Z | session=TEST | pid=3511 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T00:53:43.647Z | session=TEST | pid=3511 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T00:53:43.648Z | session=TEST | pid=3511 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T00:53:43.655Z | session=TEST | pid=3511 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T00:53:43.661Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.669Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.670Z | session=TEST | pid=3511 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T00:53:43.672Z | session=TEST | pid=3511 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T00:53:43.673Z | session=TEST | pid=3511 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T00:53:43.675Z | session=TEST | pid=3511 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T00:53:43.677Z | session=TEST | pid=3511 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T00:53:43.679Z | session=TEST | pid=3511 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T00:53:43.719Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.725Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.772Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T00:53:43.773Z | session=TEST | pid=3511 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T00:53:43.777Z | session=TEST | pid=3511 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T00:53:43.780Z | session=TEST | pid=3511 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T00:53:43.783Z | session=TEST | pid=3511 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T00:53:43.785Z | session=TEST | pid=3511 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T00:53:43.792Z | session=TEST | pid=3511 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T00:53:43.821Z | session=TEST | pid=3511 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.878Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.881Z | session=TEST | pid=4071 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:05:49.884Z | session=TEST | pid=4071 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:05:49.886Z | session=TEST | pid=4071 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:05:49.888Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.890Z | session=TEST | pid=4071 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T01:05:49.892Z | session=TEST | pid=4071 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:05:49.895Z | session=TEST | pid=4071 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:05:49.896Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.898Z | session=TEST | pid=4071 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:05:49.900Z | session=TEST | pid=4071 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:05:49.902Z | session=TEST | pid=4071 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T01:05:49.904Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.906Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.908Z | session=TEST | pid=4071 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:05:49.909Z | session=TEST | pid=4071 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:05:49.911Z | session=TEST | pid=4071 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T01:05:49.913Z | session=TEST | pid=4071 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T01:05:49.915Z | session=TEST | pid=4071 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T01:05:49.917Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.922Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.923Z | session=TEST | pid=4071 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T01:05:49.925Z | session=TEST | pid=4071 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T01:05:49.926Z | session=TEST | pid=4071 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T01:05:49.928Z | session=TEST | pid=4071 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T01:05:49.930Z | session=TEST | pid=4071 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T01:05:49.932Z | session=TEST | pid=4071 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T01:05:49.987Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:49.994Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:50.057Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:05:50.059Z | session=TEST | pid=4071 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T01:05:50.064Z | session=TEST | pid=4071 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T01:05:50.068Z | session=TEST | pid=4071 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T01:05:50.073Z | session=TEST | pid=4071 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:05:50.075Z | session=TEST | pid=4071 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:05:50.077Z | session=TEST | pid=4071 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T01:05:50.111Z | session=TEST | pid=4071 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.241Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.243Z | session=TEST | pid=4108 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:06:34.245Z | session=TEST | pid=4108 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:06:34.247Z | session=TEST | pid=4108 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:06:34.250Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.251Z | session=TEST | pid=4108 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T01:06:34.252Z | session=TEST | pid=4108 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:06:34.254Z | session=TEST | pid=4108 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:06:34.256Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.257Z | session=TEST | pid=4108 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:06:34.259Z | session=TEST | pid=4108 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:06:34.260Z | session=TEST | pid=4108 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T01:06:34.262Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.264Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.266Z | session=TEST | pid=4108 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:06:34.267Z | session=TEST | pid=4108 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:06:34.269Z | session=TEST | pid=4108 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T01:06:34.270Z | session=TEST | pid=4108 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T01:06:34.272Z | session=TEST | pid=4108 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T01:06:34.274Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.279Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.281Z | session=TEST | pid=4108 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T01:06:34.282Z | session=TEST | pid=4108 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T01:06:34.284Z | session=TEST | pid=4108 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T01:06:34.285Z | session=TEST | pid=4108 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T01:06:34.287Z | session=TEST | pid=4108 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T01:06:34.289Z | session=TEST | pid=4108 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T01:06:34.337Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.343Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.389Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:34.391Z | session=TEST | pid=4108 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T01:06:34.395Z | session=TEST | pid=4108 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T01:06:34.398Z | session=TEST | pid=4108 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T01:06:34.401Z | session=TEST | pid=4108 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:06:34.403Z | session=TEST | pid=4108 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:06:34.405Z | session=TEST | pid=4108 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T01:06:34.434Z | session=TEST | pid=4108 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.652Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.654Z | session=TEST | pid=4124 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:06:49.656Z | session=TEST | pid=4124 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:06:49.658Z | session=TEST | pid=4124 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:06:49.660Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.662Z | session=TEST | pid=4124 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T01:06:49.664Z | session=TEST | pid=4124 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:06:49.666Z | session=TEST | pid=4124 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:06:49.668Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.670Z | session=TEST | pid=4124 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:06:49.672Z | session=TEST | pid=4124 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:06:49.673Z | session=TEST | pid=4124 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T01:06:49.675Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.677Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.678Z | session=TEST | pid=4124 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:06:49.680Z | session=TEST | pid=4124 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:06:49.682Z | session=TEST | pid=4124 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T01:06:49.683Z | session=TEST | pid=4124 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T01:06:49.685Z | session=TEST | pid=4124 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T01:06:49.686Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.691Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.694Z | session=TEST | pid=4124 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T01:06:49.696Z | session=TEST | pid=4124 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T01:06:49.697Z | session=TEST | pid=4124 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T01:06:49.699Z | session=TEST | pid=4124 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T01:06:49.702Z | session=TEST | pid=4124 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T01:06:49.703Z | session=TEST | pid=4124 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T01:06:49.752Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.759Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.808Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:06:49.810Z | session=TEST | pid=4124 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T01:06:49.814Z | session=TEST | pid=4124 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T01:06:49.816Z | session=TEST | pid=4124 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T01:06:49.821Z | session=TEST | pid=4124 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:06:49.823Z | session=TEST | pid=4124 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:06:49.825Z | session=TEST | pid=4124 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T01:06:49.855Z | session=TEST | pid=4124 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.738Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.740Z | session=TEST | pid=4227 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:11:59.741Z | session=TEST | pid=4227 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:11:59.743Z | session=TEST | pid=4227 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:11:59.745Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.746Z | session=TEST | pid=4227 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T01:11:59.748Z | session=TEST | pid=4227 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:11:59.750Z | session=TEST | pid=4227 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:11:59.752Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.754Z | session=TEST | pid=4227 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:11:59.756Z | session=TEST | pid=4227 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:11:59.757Z | session=TEST | pid=4227 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T01:11:59.759Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.761Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.763Z | session=TEST | pid=4227 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:11:59.765Z | session=TEST | pid=4227 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:11:59.767Z | session=TEST | pid=4227 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T01:11:59.768Z | session=TEST | pid=4227 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T01:11:59.770Z | session=TEST | pid=4227 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T01:11:59.772Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.778Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.780Z | session=TEST | pid=4227 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T01:11:59.782Z | session=TEST | pid=4227 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T01:11:59.784Z | session=TEST | pid=4227 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T01:11:59.785Z | session=TEST | pid=4227 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T01:11:59.787Z | session=TEST | pid=4227 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T01:11:59.789Z | session=TEST | pid=4227 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T01:11:59.833Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.840Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.889Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:11:59.891Z | session=TEST | pid=4227 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T01:11:59.895Z | session=TEST | pid=4227 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T01:11:59.898Z | session=TEST | pid=4227 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T01:11:59.902Z | session=TEST | pid=4227 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:11:59.903Z | session=TEST | pid=4227 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:11:59.905Z | session=TEST | pid=4227 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T01:11:59.937Z | session=TEST | pid=4227 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.849Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.850Z | session=TEST | pid=4809 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:17:05.857Z | session=TEST | pid=4809 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:17:05.860Z | session=TEST | pid=4809 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:17:05.862Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.863Z | session=TEST | pid=4809 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T01:17:05.865Z | session=TEST | pid=4809 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:17:05.868Z | session=TEST | pid=4809 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:17:05.873Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.881Z | session=TEST | pid=4809 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:17:05.883Z | session=TEST | pid=4809 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:17:05.885Z | session=TEST | pid=4809 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T01:17:05.887Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.889Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.890Z | session=TEST | pid=4809 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:17:05.892Z | session=TEST | pid=4809 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:17:05.893Z | session=TEST | pid=4809 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T01:17:05.895Z | session=TEST | pid=4809 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T01:17:05.897Z | session=TEST | pid=4809 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T01:17:05.898Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.903Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.905Z | session=TEST | pid=4809 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T01:17:05.906Z | session=TEST | pid=4809 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T01:17:05.908Z | session=TEST | pid=4809 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T01:17:05.910Z | session=TEST | pid=4809 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T01:17:05.912Z | session=TEST | pid=4809 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T01:17:05.913Z | session=TEST | pid=4809 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T01:17:05.951Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:05.957Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:06.005Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:17:06.007Z | session=TEST | pid=4809 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T01:17:06.010Z | session=TEST | pid=4809 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T01:17:06.013Z | session=TEST | pid=4809 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T01:17:06.017Z | session=TEST | pid=4809 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:17:06.018Z | session=TEST | pid=4809 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:17:06.020Z | session=TEST | pid=4809 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T01:17:06.047Z | session=TEST | pid=4809 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.070Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.073Z | session=TEST | pid=4971 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:20:51.075Z | session=TEST | pid=4971 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:20:51.077Z | session=TEST | pid=4971 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:20:51.081Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.083Z | session=TEST | pid=4971 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T01:20:51.086Z | session=TEST | pid=4971 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:20:51.089Z | session=TEST | pid=4971 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:20:51.091Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.093Z | session=TEST | pid=4971 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:20:51.097Z | session=TEST | pid=4971 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:20:51.101Z | session=TEST | pid=4971 | CONTRADICTION | X-F1 (T-001 / T-002) statut=OUVERTE
+2026-12-29T01:20:51.104Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.106Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.109Z | session=TEST | pid=4971 | MODIFICATION | T-001 v2 motif=conflit
+2026-12-29T01:20:51.111Z | session=TEST | pid=4971 | MODIFICATION | T-002 v2 motif=conflit
+2026-12-29T01:20:51.114Z | session=TEST | pid=4971 | MODIFICATION | T-001 v3 motif=preuve directe forte | preuves=["T-003"]
+2026-12-29T01:20:51.116Z | session=TEST | pid=4971 | MODIFICATION | T-002 v3 motif=Réfuté par résolution de conflit : preuve directe forte | preuves=["T-003"]
+2026-12-29T01:20:51.118Z | session=TEST | pid=4971 | CONTRADICTION_RESOLUE | X-F2 resolution=gagnant=T-001 ; perdant=T-002 (conservé) ; motif=preuve directe forte
+2026-12-29T01:20:51.120Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.138Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.144Z | session=TEST | pid=4971 | MODIFICATION | T-001 v2 motif=portée limitée | preuves=["SRC-A"]
+2026-12-29T01:20:51.148Z | session=TEST | pid=4971 | MODIFICATION | T-001 v3 motif=retour | preuves=[]
+2026-12-29T01:20:51.150Z | session=TEST | pid=4971 | MODIFICATION | T-002 v2 motif=réfuté | preuves=[]
+2026-12-29T01:20:51.153Z | session=TEST | pid=4971 | MODIFICATION | T-001 v4 motif=avec preuve | preuves=["P-1"]
+2026-12-29T01:20:51.156Z | session=TEST | pid=4971 | MODIFICATION | T-001 v5 motif=conditionnalisé | preuves=[]
+2026-12-29T01:20:51.158Z | session=TEST | pid=4971 | MODIFICATION | R-G v2 motif=validation expérimentale | preuves=["RES-G", "ENS-G"]
+2026-12-29T01:20:51.216Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.227Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.298Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db
+2026-12-29T01:20:51.300Z | session=TEST | pid=4971 | EXPERIENCE_CONÇUE | I-1 : charge attendue chez Jorn
+2026-12-29T01:20:51.305Z | session=TEST | pid=4971 | PREDICTION_SCELLEE | PRED-I-1 sceau=37c7eca807c0b0e5
+2026-12-29T01:20:51.309Z | session=TEST | pid=4971 | RESULTAT_EXPERIENCE | RES-I-1 pred=PRED-I-1 conforme=True
+2026-12-29T01:20:51.314Z | session=TEST | pid=4971 | PREDICTION_SCELLEE | PRED-I-3 sceau=5eb3b6a725aac94b
+2026-12-29T01:20:51.324Z | session=TEST | pid=4971 | RESULTAT_EXPERIENCE | RES-I-3 pred=PRED-I-3 conforme=False
+2026-12-29T01:20:51.327Z | session=TEST | pid=4971 | EXPERIENCE_CONÇUE | I-2 : q
+2026-12-29T01:20:51.357Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=ram etiquette=test db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_test.db

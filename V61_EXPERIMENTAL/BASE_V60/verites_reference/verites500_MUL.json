@@ -1,0 +1,788 @@
+{
+ "famille": "MUL",
+ "verites": [
+  {
+   "case_id": "MUL-A-01",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-A-02",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-A-03",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "CONTRADICTION_NON_RESOLUE"
+   },
+   "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+  },
+  {
+   "case_id": "MUL-A-04",
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+  },
+  {
+   "case_id": "MUL-A-05",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "450"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-A-06",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "450"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-A-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "450"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-A-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "450"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-A-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-A-10",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-A-11",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-A-12",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-A-13",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-A-14",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-A-15",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-A-16",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-A-17",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-A-18",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-A-19",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-A-20",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-B-01",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "CONTRADICTION_NON_RESOLUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-B-02",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-B-03",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "CONTRADICTION_NON_RESOLUE"
+   },
+   "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+  },
+  {
+   "case_id": "MUL-B-04",
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+  },
+  {
+   "case_id": "MUL-B-05",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "230"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-B-06",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "230"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-B-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "230"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-B-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "230"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-B-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-B-10",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-B-11",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-B-12",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-B-13",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-B-14",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-B-15",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-B-16",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-B-17",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-B-18",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-B-19",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-B-20",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-C-01",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-C-02",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-C-03",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "CONTRADICTION_NON_RESOLUE"
+   },
+   "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+  },
+  {
+   "case_id": "MUL-C-04",
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+  },
+  {
+   "case_id": "MUL-C-05",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "montagne"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-C-06",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "montagne"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-C-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "montagne"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-C-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "montagne"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-C-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-C-10",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-C-11",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-C-12",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-C-13",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-C-14",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-C-15",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-C-16",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-C-17",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-C-18",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-C-19",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-C-20",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-D-01",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-D-02",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-D-03",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "CONTRADICTION_NON_RESOLUE"
+   },
+   "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+  },
+  {
+   "case_id": "MUL-D-04",
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+  },
+  {
+   "case_id": "MUL-D-05",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "vrai"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-D-06",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "vrai"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-D-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "vrai"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-D-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "vrai"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-D-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-D-10",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-D-11",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-D-12",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-D-13",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-D-14",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-D-15",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-D-16",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-D-17",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-D-18",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-D-19",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-D-20",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-E-01",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-E-02",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-E-03",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "CONTRADICTION_NON_RESOLUE"
+   },
+   "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+  },
+  {
+   "case_id": "MUL-E-04",
+   "attendu": {
+    "detecte": true
+   },
+   "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+  },
+  {
+   "case_id": "MUL-E-05",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "oui"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-E-06",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "oui"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-E-07",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "oui"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-E-08",
+   "attendu": {
+    "conclusion": "OUI",
+    "valeur": "oui"
+   },
+   "methode": "les lignes sans statut factuel ne changent pas la réponse"
+  },
+  {
+   "case_id": "MUL-E-09",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-E-10",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-E-11",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-E-12",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "ENTITE_INCONNUE"
+   },
+   "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+  },
+  {
+   "case_id": "MUL-E-13",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-E-14",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "entité connue, prédicat sans preuve : abstention motivée"
+  },
+  {
+   "case_id": "MUL-E-15",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-E-16",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+  },
+  {
+   "case_id": "MUL-E-17",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-E-18",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-E-19",
+   "attendu": {
+    "conclusion": "OUI"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  },
+  {
+   "case_id": "MUL-E-20",
+   "attendu": {
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+  }
+ ],
+ "methode": "modèle analytique indépendant du moteur",
+ "publiees_apres_sceau": "2026-12-29T02:08:00.480Z"
+}

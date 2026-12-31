@@ -1,0 +1,168 @@
+{
+ "phrase": "Le chien poursuit le chat. Il court vite.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "il",
+    "ambigu": true
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-029",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Le chien poursuit le chat. Il court vite.",
+   "reprise_textuelle": "Le chien poursuit le chat. Il court vite.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "chien",
+    "forme_originale": "Le chien",
+    "categorie": "animal",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Le chien"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "chat",
+    "forme_originale": "le chat",
+    "categorie": "animal",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "le chat"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "vite",
+    "forme_originale": "vite",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "vite"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "poursuivre",
+    "forme_textuelle": "poursuit",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "courir",
+    "forme_textuelle": "court",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": null,
+    "patient": "E3",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "Il",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1",
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": null,
+    "justification": "",
+    "ambigu": true,
+    "statut": "AMBIGU",
+    "identifiant": "REF1"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [
+   {
+    "element": "pronom 'Il'",
+    "origine": "ambiguite_referentielle",
+    "hypotheses_possibles": [
+     "chien",
+     "chat"
+    ],
+    "informations_necessaires": [],
+    "decision": "demander_precision",
+    "statut": "AMBIGU",
+    "identifiant": "INC1"
+   }
+  ],
+  "statut_global": "ambigu"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

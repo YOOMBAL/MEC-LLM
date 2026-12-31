@@ -1,0 +1,104 @@
+{
+ "phrase": "Awa vend des mangues.",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "vendre",
+    "agent": "Awa",
+    "patient": "mangues"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-080",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa vend des mangues.",
+   "reprise_textuelle": "Awa vend des mangues.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "mangues",
+    "forme_originale": "des mangues",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "des mangues"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "vendre",
+    "forme_textuelle": "vend",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D1": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "agent": "Awa",
+      "patient": "mangues"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

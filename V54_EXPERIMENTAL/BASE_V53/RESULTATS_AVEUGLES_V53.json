@@ -1,0 +1,22 @@
+{
+  "seed": 20261228,
+  "empreinte_jeux_sha256": "e3c4dc9347c493a3879a536de8f9294beb5fa4d5a8428ff91e58f332effacc50",
+  "ok": 150,
+  "total": 150,
+  "par_domaine": {
+    "A": {
+      "ok": 50,
+      "total": 50
+    },
+    "B": {
+      "ok": 50,
+      "total": 50
+    },
+    "C": {
+      "ok": 50,
+      "total": 50
+    }
+  },
+  "nb_echecs": 0,
+  "echecs_ids": []
+}

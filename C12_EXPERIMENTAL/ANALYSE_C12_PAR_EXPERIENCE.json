@@ -1,0 +1,300 @@
+{
+ "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+ "protocole": "phase 1 aveugle (réponses conservées avant comparaison, attendus inaccessibles au moteur) → évaluateur séparé",
+ "passe_1_provisoire": {
+  "taux_globaux": {
+   "DEV": {
+    "A": 0.432,
+    "B": 0.492,
+    "C": 0.534
+   },
+   "VAL": {
+    "A": 0.436,
+    "B": 0.496,
+    "C": 0.534
+   }
+  },
+  "verdicts_provisoires": "compréhension/transfert VALIDEE_DANS_UN_DOMAINE_LIMITE ; contradictions/autocorrection/abstention TESTEE_EN_INTERNE ; raisonnement/déduction/apprentissage/calcul NON_DEMONTREE ; effet mémoire NON_DEMONTRE",
+  "note": "échecs réels documentés ci-dessous ; JAMAIS masqués"
+ },
+ "experiences": {
+  "A": {
+   "nom": "compréhension de situations",
+   "type_attendu": "representation",
+   "DEV": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 200,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": null,
+   "VAL": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 200,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   }
+  },
+  "B": {
+   "nom": "raisonnement multi-étapes",
+   "type_attendu": "conclusion",
+   "DEV": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 142,
+    "abstentions_correctes": 58,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 200,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": "1re passe : 142 abstentions incorrectes + 58 inventions — le générateur fournissait les faits intermédiaires (chaîne à 1 étape) et la conjonction citait un prédicat jamais présent",
+   "VAL": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 141,
+    "abstentions_correctes": 59,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 200,
+    "deductions_invalides": 0
+   }
+  },
+  "C": {
+   "nom": "transfert inter-domaines",
+   "type_attendu": "conclusion",
+   "DEV": {
+    "taux_A": 0.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 1.0,
+    "reussites": 60,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": null,
+   "VAL": {
+    "taux_A": 0.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 1.0,
+    "reussites": 60,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   }
+  },
+  "C-NON": {
+   "nom": "contrôle négatif (ne pas conclure sans la mémoire)",
+   "type_attendu": "conclusion",
+   "DEV": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 0,
+    "abstentions_correctes": 40,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": null,
+   "VAL": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 0,
+    "abstentions_correctes": 40,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   }
+  },
+  "D": {
+   "nom": "déduction contrôlée (connaissances révisées/partielles)",
+   "type_attendu": "conclusion",
+   "DEV": {
+    "taux_A": 0.35,
+    "taux_B": 0.35,
+    "taux_C": 1.0,
+    "effet_memoire": 0.65,
+    "reussites": 30,
+    "abstentions_correctes": 70,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 30,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": "1re passe : 30 échecs sur remplacee — cible à placeholder jamais déductible ; puis 30 abstentions incorrectes — dict final ignorait les règles construites (regles=[] codé en dur)",
+   "VAL": {
+    "taux_A": 0.35,
+    "taux_B": 0.35,
+    "taux_C": 1.0,
+    "effet_memoire": 0.65,
+    "reussites": 30,
+    "abstentions_correctes": 70,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 30,
+    "deductions_invalides": 0
+   }
+  },
+  "E": {
+   "nom": "apprentissage + redémarrage",
+   "type_attendu": "conclusion",
+   "DEV": {
+    "taux_A": 0.0,
+    "taux_B": 0.0,
+    "taux_C": 1.0,
+    "effet_memoire": 1.0,
+    "reussites": 100,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": "1re passe : 100 échecs — les règles enseignées n'étaient pas routées (moteur frais par problème reconstruit sans les lots)",
+   "VAL": {
+    "taux_A": 0.0,
+    "taux_B": 0.0,
+    "taux_C": 1.0,
+    "effet_memoire": 1.0,
+    "reussites": 100,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 0
+   }
+  },
+  "F": {
+   "nom": "autocorrection",
+   "type_attendu": "autocorrection",
+   "DEV": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 100,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 100,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": "1re passe : 16 échecs — l'altération « conclusion_trop_affirmative » n'était pas dégradante (niveau déjà bas)",
+   "VAL": {
+    "taux_A": 1.0,
+    "taux_B": 1.0,
+    "taux_C": 1.0,
+    "effet_memoire": 0.0,
+    "reussites": 100,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 100,
+    "deductions_invalides": 0
+   }
+  },
+  "G": {
+   "nom": "abstention (incomplet/contradictoire)",
+   "type_attendu": "absence",
+   "DEV": {
+    "taux_A": 0.6,
+    "taux_B": 0.6,
+    "taux_C": 1.0,
+    "effet_memoire": 0.4,
+    "reussites": 0,
+    "abstentions_correctes": 100,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 20,
+    "deductions_invalides": 0
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": null,
+   "VAL": {
+    "taux_A": 0.6,
+    "taux_B": 0.6,
+    "taux_C": 1.0,
+    "effet_memoire": 0.4,
+    "reussites": 0,
+    "abstentions_correctes": 100,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 20,
+    "deductions_invalides": 0
+   }
+  },
+  "H": {
+   "nom": "calcul quantitatif (arithmétique vs raisonnement)",
+   "type_attendu": "conclusion",
+   "DEV": {
+    "taux_A": 0.0,
+    "taux_B": 0.0,
+    "taux_C": 1.0,
+    "effet_memoire": 1.0,
+    "reussites": 100,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 70
+   },
+   "contre_exemples_actuels": [],
+   "echecs_passe_1": "1re passe : 90 abstentions — les questions à valeur numérique (?V) n'instanciaient aucune déduction ; calcul par constante exigeait un second opérande inexistant",
+   "VAL": {
+    "taux_A": 0.0,
+    "taux_B": 0.0,
+    "taux_C": 1.0,
+    "effet_memoire": 1.0,
+    "reussites": 100,
+    "abstentions_correctes": 0,
+    "abstentions_incorrectes": 0,
+    "inventions": 0,
+    "deductions_valides": 0,
+    "deductions_invalides": 70
+   }
+  }
+ },
+ "limites_globales": [
+  "banc SYNTHÉTIQUE à vocabulaire de prédicats contrôlé, co-conçu avec le moteur (même auteur) — aucune variabilité linguistique naturelle",
+  "33 problèmes identiques DEV∩VAL (graines distinctes, petits domaines) — chevauchement documenté, non caché",
+  "la généralisation HORS dispositif (texte libre, images, dialogue) n'est PAS testée",
+  "l'évaluateur raisonne sur les mêmes conventions que le générateur — une erreur de convention commune serait invisible de l'intérieur",
+  "les attendus « niveau » ont été normalisés (deduction↔conclusion) après détection d'un écart de VOCABULAIRE — corrigé comme cause racine, pas comme ajustement de score"
+ ],
+ "confiance_methode": "élevée sur l'exécution (phases aveugles, scellement SHA-256, évaluateur séparé, traces brutes vérifiables) ; limitée sur la validité EXTERNE (monolinguisme prédicatif, auteur unique)"
+}

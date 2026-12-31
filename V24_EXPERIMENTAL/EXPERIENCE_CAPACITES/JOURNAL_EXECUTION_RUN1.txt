@@ -1,0 +1,242 @@
+[2026-12-28T03:03:25.388021+00:00] ##############################################################################
+[2026-12-28T03:03:25.403996+00:00] # MEC-LLM — JOURNAL D'EXECUTION REEL
+[2026-12-28T03:03:25.405434+00:00] # Date (UTC)   : 2026-12-28T03:03:25.405421+00:00
+[2026-12-28T03:03:25.406955+00:00] # Python       : 3.13.18
+[2026-12-28T03:03:25.409828+00:00] # Plateforme   : Linux-6.1.190+-x86_64-with-glibc2.41
+[2026-12-28T03:03:25.410803+00:00] # Machine      : x86_64
+[2026-12-28T03:03:25.412629+00:00] # Repertoire   : /home/user/MEC-LLM/V24_EXPERIMENTAL/EXPERIENCE_CAPACITES
+[2026-12-28T03:03:25.413997+00:00] ##############################################################################
+[2026-12-28T03:03:25.415195+00:00] 
+[2026-12-28T03:03:25.416879+00:00] ==============================================================================
+[2026-12-28T03:03:25.418259+00:00] EXPERIENCE 1 — MEMOIRE ET CONSERVATION (100 connaissances)
+[2026-12-28T03:03:25.419525+00:00] ==============================================================================
+[2026-12-28T03:03:25.427308+00:00]   Faits enregistres   : 100
+[2026-12-28T03:03:25.431535+00:00]   Faits retrouves     : 100
+[2026-12-28T03:03:25.432924+00:00]   Faits perdus         : 0
+[2026-12-28T03:03:25.434112+00:00]   Doublons            : 0
+[2026-12-28T03:03:25.435534+00:00]   Taux de recuperation: 100.00 %
+[2026-12-28T03:03:25.437070+00:00]   Temps enregistrement: 0.006283 s
+[2026-12-28T03:03:25.438298+00:00]   Temps recuperation  : 0.000027 s
+[2026-12-28T03:03:25.439713+00:00]   Memoire (enreg.)    : 0.107 Mo (pic)
+[2026-12-28T03:03:25.441190+00:00]   [REUSSI] 100 faits enregistres
+[2026-12-28T03:03:25.442320+00:00]   [REUSSI] identifiants tous uniques
+[2026-12-28T03:03:25.443329+00:00]   [REUSSI] 100 faits retrouves
+[2026-12-28T03:03:25.444268+00:00]   [REUSSI] donnees enregistrees = donnees recuperees
+[2026-12-28T03:03:25.445620+00:00]   [REUSSI] aucun doublon non autorise
+[2026-12-28T03:03:25.447032+00:00]   [REUSSI] aucune perte
+[2026-12-28T03:03:25.448586+00:00]   [REUSSI] taux de recuperation = 100 %
+[2026-12-28T03:03:25.449739+00:00]   [REUSSI] integrite memoire preserved
+[2026-12-28T03:03:25.451080+00:00]   => EXP1_MEMOIRE_ET_CONSERVATION: REUSSI (8 reussis / 0 echoues / 0 non concluants)
+[2026-12-28T03:03:25.452355+00:00] 
+[2026-12-28T03:03:25.453168+00:00] ==============================================================================
+[2026-12-28T03:03:25.454437+00:00] EXPERIENCE 2 — RAISONNEMENT ET DEDUCTION
+[2026-12-28T03:03:25.455414+00:00] ==============================================================================
+[2026-12-28T03:03:25.457071+00:00]   QUESTION: canari --est_un--> animal
+[2026-12-28T03:03:25.458128+00:00]     statut   : DEDUIT (attendu DEDUIT)
+[2026-12-28T03:03:25.459485+00:00]     regle    : R1_TRANSITIVITE_EST_UN
+[2026-12-28T03:03:25.460452+00:00]     premices : ['FAIT_0001', 'FAIT_0002']
+[2026-12-28T03:03:25.461881+00:00]     etapes   :
+[2026-12-28T03:03:25.463982+00:00]       - canari est_un oiseau [FAIT_0001]
+[2026-12-28T03:03:25.465824+00:00]       - oiseau est_un animal [FAIT_0002]
+[2026-12-28T03:03:25.467635+00:00]       - => canari est_un animal (transitivite)
+[2026-12-28T03:03:25.470399+00:00]   [REUSSI] conclusion attendue: canari est_un animal = DEDUIT
+[2026-12-28T03:03:25.471677+00:00]   [REUSSI] justification presente pour canari est_un animal
+[2026-12-28T03:03:25.474748+00:00]   QUESTION: canari --possede_propriete--> vivant
+[2026-12-28T03:03:25.476777+00:00]     statut   : DEDUIT (attendu DEDUIT)
+[2026-12-28T03:03:25.477786+00:00]     regle    : R2_HERITAGE_PROPRIETE_DESCENDANT
+[2026-12-28T03:03:25.480458+00:00]     premices : ['FAIT_0001', 'FAIT_0002', 'FAIT_0003']
+[2026-12-28T03:03:25.489561+00:00]     etapes   :
+[2026-12-28T03:03:25.490775+00:00]       - canari est_un oiseau [FAIT_0001]
+[2026-12-28T03:03:25.491963+00:00]       - oiseau est_un animal [FAIT_0002]
+[2026-12-28T03:03:25.493068+00:00]       - animal possede_propriete vivant [FAIT_0003]
+[2026-12-28T03:03:25.494391+00:00]       - => canari possede_propriete vivant
+[2026-12-28T03:03:25.495449+00:00]   [REUSSI] conclusion attendue: canari possede_propriete vivant = DEDUIT
+[2026-12-28T03:03:25.496287+00:00]   [REUSSI] justification presente pour canari possede_propriete vivant
+[2026-12-28T03:03:25.497598+00:00]   -- Exemples supplementaires --
+[2026-12-28T03:03:25.498881+00:00]     chien --est_un--> animal = DEDUIT via R1_TRANSITIVITE_EST_UN
+[2026-12-28T03:03:25.500528+00:00]   [REUSSI] supplement: chien est_un animal = DEDUIT
+[2026-12-28T03:03:25.501957+00:00]     chien --possede_propriete--> vivant = DEDUIT via R2_HERITAGE_PROPRIETE_DESCENDANT
+[2026-12-28T03:03:25.503795+00:00]   [REUSSI] supplement: chien possede_propriete vivant = DEDUIT
+[2026-12-28T03:03:25.505614+00:00]     pingouin --est_un--> animal = DEDUIT via R1_TRANSITIVITE_EST_UN
+[2026-12-28T03:03:25.507193+00:00]   [REUSSI] supplement: pingouin est_un animal = DEDUIT
+[2026-12-28T03:03:25.508582+00:00]     pingouin --possede_propriete--> vivant = DEDUIT via R2_HERITAGE_PROPRIETE_DESCENDANT
+[2026-12-28T03:03:25.509844+00:00]   [REUSSI] supplement: pingouin possede_propriete vivant = DEDUIT
+[2026-12-28T03:03:25.511084+00:00]   -- Controles negatifs (aucune invention) --
+[2026-12-28T03:03:25.512444+00:00]     chien --est_un--> oiseau = INCONNU
+[2026-12-28T03:03:25.513465+00:00]   [REUSSI] pas d'invention: chien est_un oiseau
+[2026-12-28T03:03:25.515187+00:00]     chien --possede_propriete--> nager = INCONNU
+[2026-12-28T03:03:25.516624+00:00]   [REUSSI] pas d'invention: chien possede_propriete nager
+[2026-12-28T03:03:25.517995+00:00]     canari --possede_propriete--> parler = INCONNU
+[2026-12-28T03:03:25.519327+00:00]   [REUSSI] pas d'invention: canari possede_propriete parler
+[2026-12-28T03:03:25.520442+00:00]   [REUSSI] relation non inversee
+[2026-12-28T03:03:25.522171+00:00]   [REUSSI] toutes les deductions ont des premices
+[2026-12-28T03:03:25.524370+00:00]   => EXP2_RAISONNEMENT_ET_DEDUCTION: REUSSI (13 reussis / 0 echoues / 0 non concluants)
+[2026-12-28T03:03:25.525688+00:00] 
+[2026-12-28T03:03:25.526639+00:00] ==============================================================================
+[2026-12-28T03:03:25.528035+00:00] EXPERIENCE 3 — GENERALISATION (application a un nouvel exemple)
+[2026-12-28T03:03:25.529168+00:00] ==============================================================================
+[2026-12-28T03:03:25.530794+00:00]   AVANT regle: elephant est_un animal = INCONNU via AUCUNE
+[2026-12-28T03:03:25.532160+00:00]   Regle explicite enregistree: REGLE_001 (tout mammifère est_un animal)
+[2026-12-28T03:03:25.533508+00:00]   APRES regle: elephant est_un animal = DEDUIT via R3_INSTANCIATION_REGLE_EXPLICITE
+[2026-12-28T03:03:25.534861+00:00]     premices: ['REGLE_001', 'FAIT_0005']
+[2026-12-28T03:03:25.536001+00:00]     etapes  : ['REGLE REGLE_001: tout mammifère est_un animal', 'éléphant --est_un--> mammifère observe [FAIT_0005]', '=> éléphant est_un animal (instanciation de REGLE_001)']
+[2026-12-28T03:03:25.536973+00:00]   [REUSSI] regle appliquee a l'elephant
+[2026-12-28T03:03:25.538629+00:00]   [REUSSI] application justifiee par la regle explicite
+[2026-12-28T03:03:25.540294+00:00]   [REUSSI] la regle figure dans les premices
+[2026-12-28T03:03:25.541577+00:00]   [REUSSI] regle appliquee a dauphin
+[2026-12-28T03:03:25.543000+00:00]   [REUSSI] regle appliquee a chien
+[2026-12-28T03:03:25.544641+00:00]   [REUSSI] regle appliquee a chat
+[2026-12-28T03:03:25.552540+00:00]   [REUSSI] aucun fait particulier n'a ete invente pour dauphin
+[2026-12-28T03:03:25.557809+00:00]   [REUSSI] la regle generale est enregistree comme regle
+[2026-12-28T03:03:25.559268+00:00]   -- Tests negatifs (generalisation non abusive) --
+[2026-12-28T03:03:25.560834+00:00]     canari --possede_propriete--> vit_dans_eau = INCONNU
+[2026-12-28T03:03:25.562645+00:00]   [REUSSI] generalisation non abusive: canari n'herite pas de vit_dans_eau
+[2026-12-28T03:03:25.564194+00:00]     dauphin --possede_propriete--> vit_dans_eau = INCONNU
+[2026-12-28T03:03:25.565517+00:00]   [REUSSI] generalisation non abusive: dauphin n'herite pas de vit_dans_eau
+[2026-12-28T03:03:25.567136+00:00]     chien --possede_propriete--> vit_dans_eau = INCONNU
+[2026-12-28T03:03:25.568546+00:00]   [REUSSI] generalisation non abusive: chien n'herite pas de vit_dans_eau
+[2026-12-28T03:03:25.569854+00:00]     saumon --est_un--> animal = DEDUIT via R3_INSTANCIATION_REGLE_EXPLICITE
+[2026-12-28T03:03:25.571070+00:00]   [REUSSI] regle 'tout poisson est animal' appliquee a saumon
+[2026-12-28T03:03:25.572506+00:00]     [LIMITE] poisson est_un poisson = INCONNU (reflexivite non implementee)
+[2026-12-28T03:03:25.574038+00:00]   [REUSSI] la propriete vit_dans_eau ne se generalise pas par la regle
+[2026-12-28T03:03:25.575466+00:00]   => EXP3_GENERALISATION: REUSSI (13 reussis / 0 echoues / 0 non concluants)
+[2026-12-28T03:03:25.576964+00:00] 
+[2026-12-28T03:03:25.578491+00:00] ==============================================================================
+[2026-12-28T03:03:25.579881+00:00] EXPERIENCE 4 — APPRENTISSAGE CONTINU
+[2026-12-28T03:03:25.581165+00:00] ==============================================================================
+[2026-12-28T03:03:25.589971+00:00]   Deduction initiale: concept_initial_000 possede vivant = DEDUIT (enregistree: FAIT_0102)
+[2026-12-28T03:03:25.608527+00:00]   Initiales          : 100 + 1 deduction
+[2026-12-28T03:03:25.610076+00:00]   Nouvelles          : 100
+[2026-12-28T03:03:25.611942+00:00]   Total              : 202
+[2026-12-28T03:03:25.613515+00:00]   Perdues            : 0
+[2026-12-28T03:03:25.615089+00:00]   Conclusions conservees: 2/2
+[2026-12-28T03:03:25.616383+00:00]   Temps integration  : 0.008871 s
+[2026-12-28T03:03:25.618104+00:00]   Temps recuperation : 0.000037 s
+[2026-12-28T03:03:25.619491+00:00]   [REUSSI] anciennes connaissances accessibles
+[2026-12-28T03:03:25.620897+00:00]   [REUSSI] anciennes connaissances intactes
+[2026-12-28T03:03:25.622259+00:00]   [REUSSI] nouvelles connaissances accessibles
+[2026-12-28T03:03:25.623873+00:00]   [REUSSI] conclusions conservees apres apprentissage
+[2026-12-28T03:03:25.625569+00:00]   [REUSSI] aucune connaissance perdue
+[2026-12-28T03:03:25.627399+00:00]   [REUSSI] etat de memoire coherent (anciens + nouveaux)
+[2026-12-28T03:03:25.629437+00:00]   [REUSSI] integrite memoire apres apprentissage
+[2026-12-28T03:03:25.631638+00:00]   => EXP4_APPRENTISSAGE_CONTINU: REUSSI (7 reussis / 0 echoues / 0 non concluants)
+[2026-12-28T03:03:25.633406+00:00] 
+[2026-12-28T03:03:25.635697+00:00] ==============================================================================
+[2026-12-28T03:03:25.637329+00:00] EXPERIENCE 5 — DETECTION DES CONTRADICTIONS
+[2026-12-28T03:03:25.638836+00:00] ==============================================================================
+[2026-12-28T03:03:25.641121+00:00]   Faits: FAIT_0001 (possede voler), FAIT_0002 (ne possede pas voler)
+[2026-12-28T03:03:25.643148+00:00]   Contradictions detectees: 3 en 0.000316 s
+[2026-12-28T03:03:25.644752+00:00]   [REUSSI] contradiction detectee: PROPRIETE_OPPOSEE
+[2026-12-28T03:03:25.646144+00:00]   [REUSSI] contradiction detectee: IDENTITE_OPPOSEE
+[2026-12-28T03:03:25.647542+00:00]   [REUSSI] contradiction detectee: CLASSE_NON_APPARTENANCE
+[2026-12-28T03:03:25.648866+00:00]     CONTRADICTION_001 [PROPRIETE_OPPOSEE] canari / voler
+[2026-12-28T03:03:25.650098+00:00]       faits: FAIT_0001 (possede_propriete) vs FAIT_0002 (ne_possede_pas_propriete)
+[2026-12-28T03:03:25.651364+00:00]       propositions: ['conserver_A_rejeter_B', 'conserver_B_rejeter_A', 'marquer_a_verifier', 'aucune_action']
+[2026-12-28T03:03:25.652543+00:00]   [REUSSI] CONTRADICTION_001: deux faits identifies
+[2026-12-28T03:03:25.653889+00:00]   [REUSSI] CONTRADICTION_001: proposition de resolution presente
+[2026-12-28T03:03:25.655436+00:00]     CONTRADICTION_002 [CLASSE_NON_APPARTENANCE] pingouin / oiseau
+[2026-12-28T03:03:25.656726+00:00]       faits: FAIT_0005 (est_un) vs FAIT_0006 (est_différent_de)
+[2026-12-28T03:03:25.657936+00:00]       propositions: ['conserver_A_rejeter_B', 'conserver_B_rejeter_A', 'marquer_a_verifier', 'aucune_action']
+[2026-12-28T03:03:25.659025+00:00]   [REUSSI] CONTRADICTION_002: deux faits identifies
+[2026-12-28T03:03:25.660555+00:00]   [REUSSI] CONTRADICTION_002: proposition de resolution presente
+[2026-12-28T03:03:25.661725+00:00]     CONTRADICTION_003 [IDENTITE_OPPOSEE] sparrow / canari
+[2026-12-28T03:03:25.662797+00:00]       faits: FAIT_0003 (est_identique_à) vs FAIT_0004 (est_différent_de)
+[2026-12-28T03:03:25.663770+00:00]       propositions: ['conserver_A_rejeter_B', 'conserver_B_rejeter_A', 'marquer_a_verifier', 'aucune_action']
+[2026-12-28T03:03:25.664655+00:00]   [REUSSI] CONTRADICTION_003: deux faits identifies
+[2026-12-28T03:03:25.665690+00:00]   [REUSSI] CONTRADICTION_003: proposition de resolution presente
+[2026-12-28T03:03:25.666754+00:00]   -- Verifications des interdictions --
+[2026-12-28T03:03:25.667798+00:00]   [REUSSI] aucune suppression silencieuse
+[2026-12-28T03:03:25.668842+00:00]   [REUSSI] aucun choix arbitraire automatique
+[2026-12-28T03:03:25.670261+00:00]   [REUSSI] pas de transformation automatique en verite
+[2026-12-28T03:03:25.671374+00:00]   -- Test sans contradiction (faux positifs) --
+[2026-12-28T03:03:25.672702+00:00]     contradictions sur cas coherent: 0
+[2026-12-28T03:03:25.673692+00:00]   [REUSSI] aucun faux positif
+[2026-12-28T03:03:25.674836+00:00]   -- Resolution (choix humain explicite) --
+[2026-12-28T03:03:25.675832+00:00]     option choisie: conserver_A_rejeter_B
+[2026-12-28T03:03:25.676828+00:00]   [REUSSI] resolution humaine appliquee (A conserve)
+[2026-12-28T03:03:25.677799+00:00]   [REUSSI] resolution humaine appliquee (B rejete)
+[2026-12-28T03:03:25.678933+00:00]   [REUSSI] le fait rejete reste conserve (pas de perte)
+[2026-12-28T03:03:25.680109+00:00]   [REUSSI] contradiction resolu apres decision humaine
+[2026-12-28T03:03:25.681133+00:00]   => EXP5_DETECTION_CONTRADICTIONS: REUSSI (17 reussis / 0 echoues / 0 non concluants)
+[2026-12-28T03:03:25.682024+00:00] 
+[2026-12-28T03:03:25.682887+00:00] ==============================================================================
+[2026-12-28T03:03:25.683762+00:00] EXPERIENCE 6 — RECUPERATION ET TRACABILITE
+[2026-12-28T03:03:25.684957+00:00] ==============================================================================
+[2026-12-28T03:03:25.685906+00:00]   CONCLUSION: canari --est_un--> animal
+[2026-12-28T03:03:25.687014+00:00]     statut: DEDUIT, regle: R1_TRANSITIVITE_EST_UN
+[2026-12-28T03:03:25.688083+00:00]     connaissances utilisees: ['FAIT_0001', 'FAIT_0002']
+[2026-12-28T03:03:25.689578+00:00]     origines: [{'id': 'FAIT_0001', 'origine': 'exp6_source'}, {'id': 'FAIT_0002', 'origine': 'exp6_source'}]
+[2026-12-28T03:03:25.691223+00:00]   [REUSSI] connaissance utilisee identifiable (canari est_un animal)
+[2026-12-28T03:03:25.692384+00:00]   [REUSSI] origine retrouvee (canari est_un animal)
+[2026-12-28T03:03:25.693352+00:00]   [REUSSI] regle appliquee identifiable (canari est_un animal)
+[2026-12-28T03:03:25.694237+00:00]   [REUSSI] nature acquise/deduite explicite (canari est_un animal)
+[2026-12-28T03:03:25.695412+00:00]   CONCLUSION: canari --possede_propriete--> vivant
+[2026-12-28T03:03:25.696310+00:00]     statut: DEDUIT, regle: R2_HERITAGE_PROPRIETE_DESCENDANT
+[2026-12-28T03:03:25.697120+00:00]     connaissances utilisees: ['FAIT_0001', 'FAIT_0002', 'FAIT_0003']
+[2026-12-28T03:03:25.697929+00:00]     origines: [{'id': 'FAIT_0001', 'origine': 'exp6_source'}, {'id': 'FAIT_0002', 'origine': 'exp6_source'}, {'id': 'FAIT_0003', 'origine': 'exp6_source'}]
+[2026-12-28T03:03:25.698960+00:00]   [REUSSI] connaissance utilisee identifiable (canari possede_propriete vivant)
+[2026-12-28T03:03:25.700053+00:00]   [REUSSI] origine retrouvee (canari possede_propriete vivant)
+[2026-12-28T03:03:25.700899+00:00]   [REUSSI] regle appliquee identifiable (canari possede_propriete vivant)
+[2026-12-28T03:03:25.701716+00:00]   [REUSSI] nature acquise/deduite explicite (canari possede_propriete vivant)
+[2026-12-28T03:03:25.702666+00:00]   -- Reproduction (10 rejeux) --
+[2026-12-28T03:03:25.703987+00:00]     reproductibilite sur 10 rejeux: True
+[2026-12-28T03:03:25.704961+00:00]   [REUSSI] conclusions reproductibles
+[2026-12-28T03:03:25.707077+00:00]   [REUSSI] deduction enregistree comme DEDUIT (jamais ACQUIS)
+[2026-12-28T03:03:25.707969+00:00]   [REUSSI] premices conservees apres enregistrement
+[2026-12-28T03:03:25.708986+00:00]   [REUSSI] provenance d'un fait acquis retrouvee
+[2026-12-28T03:03:25.709980+00:00]   [REUSSI] fait acquis correctement typé
+[2026-12-28T03:03:25.710922+00:00]   => EXP6_RECUPERATION_ET_TRACABILITE: REUSSI (13 reussis / 0 echoues / 0 non concluants)
+[2026-12-28T03:03:25.711896+00:00] 
+[2026-12-28T03:03:25.712981+00:00] ==============================================================================
+[2026-12-28T03:03:25.713872+00:00] TESTS AUTOMATIQUES (UNITE + ROBUSTESSE)
+[2026-12-28T03:03:25.714892+00:00] ==============================================================================
+[2026-12-28T03:03:25.716333+00:00] ==============================================================================
+[2026-12-28T03:03:25.717061+00:00] MEC-LLM — TESTS AUTOMATIQUES (unite + robustesse)
+[2026-12-28T03:03:25.718075+00:00] ==============================================================================
+[2026-12-28T03:03:25.719260+00:00] --- TESTS UNITAIRES ---
+[2026-12-28T03:03:25.720232+00:00] TEST U01_ENREGISTREMENT_RECUPERATION : [REUSSI] (0.000082s)
+[2026-12-28T03:03:25.722973+00:00] TEST U02_IDENTIFIANTS_UNIQUES_100 : [REUSSI] (0.001889s)
+[2026-12-28T03:03:25.723992+00:00] TEST U03_DOUBLON_REFUSE : [REUSSI] (0.000048s)
+[2026-12-28T03:03:25.725149+00:00] TEST U04_DONNEES_MALFORMEES : [REUSSI] (0.000044s)
+[2026-12-28T03:03:25.728831+00:00] TEST U05_PERSISTANCE_JSON : [REUSSI] (0.002329s)
+[2026-12-28T03:03:25.731705+00:00] TEST U06_PERSISTANCE_SQLITE : [REUSSI] (0.001328s)
+[2026-12-28T03:03:25.732742+00:00] TEST U07_TRANSITIVITE_EST_UN : [REUSSI] (0.000110s)
+[2026-12-28T03:03:25.733896+00:00] TEST U08_HERITAGE_PROPRIETE : [REUSSI] (0.000112s)
+[2026-12-28T03:03:25.735107+00:00] TEST U09_HERITAGE_NON_ABUSIF : [REUSSI] (0.000112s)
+[2026-12-28T03:03:25.736156+00:00] TEST U10_DEDUCTION_TYPE_DEDUIT : [REUSSI] (0.000094s)
+[2026-12-28T03:03:25.737395+00:00] TEST U11_RELATION_CIRCULAIRE : [REUSSI] (0.000070s)
+[2026-12-28T03:03:25.743937+00:00] TEST U12_LIMITE_PROFONDEUR : [REUSSI] (0.005509s)
+[2026-12-28T03:03:25.745273+00:00] TEST U13_REGLE_EXPLICITE : [REUSSI] (0.000175s)
+[2026-12-28T03:03:25.746435+00:00] TEST U14_GENERALISATION_NON_ABUSIVE : [REUSSI] (0.000104s)
+[2026-12-28T03:03:25.747544+00:00] TEST U15_NEGATION_BLOQUEE : [REUSSI] (0.000079s)
+[2026-12-28T03:03:25.748820+00:00] TEST U16_IDENTITE_PROPAGE_EST_UN : [REUSSI] (0.000145s)
+[2026-12-28T03:03:25.749836+00:00] TEST U17_FAIT_INEXISTANT : [REUSSI] (0.000080s)
+[2026-12-28T03:03:25.750920+00:00] TEST U18_RELATION_NON_INVERSEE : [REUSSI] (0.000094s)
+[2026-12-28T03:03:25.754785+00:00] TEST U19_RECHARGE_PRESERVE_TOUT : [REUSSI] (0.002878s)
+[2026-12-28T03:03:25.756461+00:00] TEST U20_DEDUCTION_REPRODUCTIBLE : [REUSSI] (0.000193s)
+[2026-12-28T03:03:25.758177+00:00] TEST U21_CONTRADICTION_DIAGNOSTIC : [REUSSI] (0.000149s)
+[2026-12-28T03:03:25.759765+00:00] TEST U22_SANS_CONTRADICTION : [REUSSI] (0.000077s)
+[2026-12-28T03:03:25.761666+00:00] TEST U23_RESOLUTION_HUMAINE : [REUSSI] (0.000151s)
+[2026-12-28T03:03:25.763176+00:00] TEST U24_INTEGRITE_APRES_ERREURS : [REUSSI] (0.000288s)
+[2026-12-28T03:03:25.764657+00:00] TEST U25_PAS_DE_PROPRIETE_INVENTEE : [REUSSI] (0.000234s)
+[2026-12-28T03:03:25.766128+00:00] TEST U26_NON_REFLEXIVITE : [REUSSI] (0.000071s)
+[2026-12-28T03:03:25.767471+00:00] --- TESTS DE ROBUSTESSE ---
+[2026-12-28T03:03:25.768717+00:00] TEST R01_FAIT_INEXISTANT : [REUSSI] (0.000126s)
+[2026-12-28T03:03:25.769919+00:00] TEST R02_CONCEPT_INCONNU : [REUSSI] (0.000086s)
+[2026-12-28T03:03:25.771247+00:00] TEST R03_RELATION_INCORRECTE : [REUSSI] (0.000130s)
+[2026-12-28T03:03:25.772677+00:00] TEST R04_IDENTIFIANT_EN_DOUBLON : [REUSSI] (0.000078s)
+[2026-12-28T03:03:25.774136+00:00] TEST R05_DONNEE_MALFORMEE : [REUSSI] (0.000066s)
+[2026-12-28T03:03:25.775598+00:00] TEST R06_PROPRIETE_CONTRADICTOIRE : [REUSSI] (0.000125s)
+[2026-12-28T03:03:25.777570+00:00] TEST R07_RELATION_CIRCULAIRE : [REUSSI] (0.000130s)
+[2026-12-28T03:03:25.779085+00:00] TEST R08_AJOUT_REPETE : [REUSSI] (0.000098s)
+[2026-12-28T03:03:25.842638+00:00] TEST R09_REDÉMARRAGE_PROGRAMME : [REUSSI] (0.062235s)
+[2026-12-28T03:03:25.846081+00:00] TEST R10_RECHARGEMENT_DISQUE : [REUSSI] (0.002056s)
+[2026-12-28T03:03:25.848374+00:00] ------------------------------------------------------------------------------
+[2026-12-28T03:03:25.849741+00:00] UNITE      : {'realises': 26, 'reussis': 26, 'echoues': 0, 'non_concluants': 0, 'non_executes': 0}
+[2026-12-28T03:03:25.850944+00:00] ROBUSTESSE : {'realises': 10, 'reussis': 10, 'echoues': 0, 'non_concluants': 0, 'non_executes': 0}
+[2026-12-28T03:03:25.852157+00:00] ==============================================================================
+[2026-12-28T03:03:25.853255+00:00] 
+[2026-12-28T03:03:25.854433+00:00] ##############################################################################
+[2026-12-28T03:03:25.862051+00:00] # SYNTHESE
+[2026-12-28T03:03:25.864162+00:00] # {'experiences_reussies': 6, 'experiences_echouees': 0, 'experiences_non_concluantes': 0, 'tests_unite_reussis': 26, 'tests_unite_echoues': 0, 'tests_unite_non_concluants': 0, 'tests_robustesse_reussis': 10, 'tests_robustesse_echoues': 0, 'tests_robustesse_non_concluants': 0}
+[2026-12-28T03:03:25.865275+00:00] ##############################################################################

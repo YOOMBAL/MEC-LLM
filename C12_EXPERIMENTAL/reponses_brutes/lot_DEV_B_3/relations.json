@@ -1,0 +1,136 @@
+{
+ "format": "MEC-LLM-relations-E/1.0",
+ "nb_relations": 0,
+ "compteur": 1,
+ "types": {
+  "ASSOCIATION": {
+   "symetrique": true,
+   "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+   "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+   "entraine": [],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "DEPENDANCE": {
+   "symetrique": false,
+   "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+   "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+   "entraine": [
+    "ASSOCIATION"
+   ],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 2,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "CAUSALITE": {
+   "symetrique": false,
+   "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+   "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+   "entraine": [
+    "ASSOCIATION"
+   ],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 2,
+    "sources_distinctes_min": 2,
+    "mecanisme_requis": true
+   }
+  },
+  "NEGATION_ASSOCIATION": {
+   "symetrique": true,
+   "affirme": "aucune association observée entre les deux entrées",
+   "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+   "entraine": [
+    "NEGATION_CAUSALITE"
+   ],
+   "negation_de": "ASSOCIATION",
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "NEGATION_CAUSALITE": {
+   "symetrique": false,
+   "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+   "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+   "entraine": [],
+   "negation_de": "CAUSALITE",
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "APPARTENANCE": {
+   "symetrique": false,
+   "affirme": "l'élément source appartient à l'ensemble cible",
+   "n_affirme_pas": "aucune causalité ni hiérarchie",
+   "entraine": [],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "COMPOSITION": {
+   "symetrique": false,
+   "affirme": "la cible est une composante de la source",
+   "n_affirme_pas": "aucune dépendance fonctionnelle déclarée",
+   "entraine": [],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "HIERARCHIE": {
+   "symetrique": false,
+   "affirme": "la source est subordonnée à la cible (enfant → parent)",
+   "n_affirme_pas": "aucune transitivité automatique au-delà du lien déclaré",
+   "entraine": [],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "EQUIVALENCE": {
+   "symetrique": true,
+   "affirme": "les deux entrées désignent la même chose dans ce contexte",
+   "n_affirme_pas": "aucune identité d'identifiant (les entrées restent distinctes)",
+   "entraine": [],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  },
+  "RELATION_TEMPORELLE": {
+   "symetrique": false,
+   "affirme": "l'ordre temporel déclaré entre les deux entrées",
+   "n_affirme_pas": "aucune causalité (précéder n'est pas provoquer)",
+   "entraine": [],
+   "negation_de": null,
+   "exigences": {
+    "nb_preuves_min": 1,
+    "sources_distinctes_min": 1,
+    "mecanisme_requis": false
+   }
+  }
+ },
+ "relations": {},
+ "horodatage": "2026-12-30T22:04:34+00:00Z",
+ "empreinte_contenu": "984983004ed10c1eaea39bf11d4f42b1242f674dc9aefe468ff0c126e742591d"
+}

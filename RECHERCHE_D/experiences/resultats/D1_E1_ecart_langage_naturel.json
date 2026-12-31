@@ -1,0 +1,57 @@
+{
+ "experiment": "D1-E1 écart langage naturel",
+ "questions_NL": 24,
+ "M1_situations_lues_par_le_moteur": 0,
+ "M1_taux_lecture": 0.0,
+ "M2_memorisation_trouvee_avec_extraction_lexicale": 20,
+ "M2_taux": 0.8333333333333334,
+ "conclusion": "le front-end typé REFUSE tout texte libre (M1=0) ; la couche mémoire retrouve les connaissances sur mots-clés (M2>0) → le verrou est la COMPRÉHENSION, pas la récupération",
+ "echantillon": [
+  {
+   "id": "B-1",
+   "lecture": "refus: fragment sans type explicite (situation NL-B-1, ligne 1) : '",
+   "recuperation": [
+    "animaux_domestiques(Luna)",
+    "animaux_domestiques(Rex)"
+   ]
+  },
+  {
+   "id": "H-1",
+   "lecture": "refus: fragment sans type explicite (situation NL-H-1, ligne 1) : '",
+   "recuperation": [
+    "valeur_livres"
+   ]
+  },
+  {
+   "id": "D-1",
+   "lecture": "refus: fragment sans type explicite (situation NL-D-1, ligne 1) : \"",
+   "recuperation": [
+    "libre_controler_temperature(palette_P3)",
+    "tarif_palette_P1"
+   ]
+  },
+  {
+   "id": "C-1",
+   "lecture": "refus: fragment sans type explicite (situation NL-C-1, ligne 1) : \"",
+   "recuperation": [
+    "soumis_certificat_securite(machine_M5,industriel)"
+   ]
+  },
+  {
+   "id": "G-1",
+   "lecture": "refus: fragment sans type explicite (situation NL-G-1, ligne 1) : \"",
+   "recuperation": [
+    "animaux_domestiques(Luna)",
+    "animaux_domestiques(Rex)"
+   ]
+  },
+  {
+   "id": "B-2",
+   "lecture": "refus: fragment sans type explicite (situation NL-B-2, ligne 1) : \"",
+   "recuperation": [
+    "animaux_domestiques(Luna)",
+    "animaux_domestiques(Rex)"
+   ]
+  }
+ ]
+}

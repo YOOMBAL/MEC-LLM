@@ -1,0 +1,503 @@
+{
+ "session": "S4",
+ "pid": 5507,
+ "probleme": {
+  "nom": "Vallée de Mirova (problème inédit — aucun rapport avec Kel-Doran)",
+  "faits": 13,
+  "questions": 7
+ },
+ "structure_extraite": {
+  "roles": [
+   "consommateur",
+   "filtre",
+   "ressource",
+   "substance"
+  ],
+  "relations": [
+   "PAS_possede_filtre",
+   "accumule",
+   "contient",
+   "en_danger",
+   "est_un",
+   "expose",
+   "mange",
+   "vit_dans"
+  ],
+  "principes": [
+   {
+    "principe": "OBS-019",
+    "statut": "VALIDE"
+   },
+   {
+    "principe": "OBS-020",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "OBS-021",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "OBS-022",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "OBS-027",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "PRIN-01",
+    "statut": "VALIDE"
+   },
+   {
+    "principe": "PRIN-02",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "PRIN-03",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "PRIN-04",
+    "statut": "ACQUIS"
+   },
+   {
+    "principe": "PRIN-05",
+    "statut": "ACQUIS"
+   }
+  ]
+ },
+ "correspondances": {
+  "roles_trouves": {
+   "substance": "toxine T9",
+   "consommateur": "Belkan",
+   "ressource": "Solvine",
+   "filtre": "Dorvath",
+   "seuil": "toxine T9"
+  },
+  "roles_manquants": [],
+  "transfert_possible": true,
+  "conditions_necessaires": [
+   "un consommateur identifié (relation de consommation)",
+   "une ressource identifiée",
+   "une substance identifiée (contamination)"
+  ]
+ },
+ "superficiel_rejete": [
+  {
+   "entite_probleme": "Luzule de Mirova",
+   "nom_appris": "Luzule",
+   "rejet": "RESSEMBLANCE_SUPERFICIELLE — les faits spécifiques de 'Luzule' ne sont PAS réutilisés ; seuls les principes structurels s'appliquent"
+  }
+ ],
+ "principes_utilises": [
+  "OBS-019",
+  "OBS-020",
+  "OBS-021",
+  "OBS-022",
+  "OBS-027",
+  "PRIN-01",
+  "PRIN-02",
+  "PRIN-03",
+  "PRIN-04",
+  "PRIN-05"
+ ],
+ "principes_non_transferables": [
+  {
+   "principe": "seuil de la toxine L3 = 8 mg/kg",
+   "raison": "paramètre spécifique au biotop de Kel-Doran ; le problème de Mirova fournit son propre seuil (10 mg/kg) — le seuil appris n'est PAS réutilisé comme valeur"
+  },
+  {
+   "principe": "exception filtre de Crapaudor pour toxine L3",
+   "raison": "fait d'espèce spécifique à Kel-Doran ; pour Dorvath, la présence/absence de filtre doit venir des données du problème (étude anatomique fournie) — pas du domaine appris"
+  },
+  {
+   "principe": "milieux et espèces de Kel-Doran",
+   "raison": "identités géographiques et biologiques propres au domaine appris ; les noms similaires du problème sont des ressemblances superficielles rejetées"
+  }
+ ],
+ "reponses": [
+  {
+   "abstention": false,
+   "conclusion": "Belkan accumule toxine T9",
+   "valeur": "toxine T9",
+   "negatif": false,
+   "quantites": {
+    "dose": {
+     "valeur": 15.0,
+     "unite": "mg/kg"
+    }
+   },
+   "statut": "DEDUIT",
+   "nature": "deduction",
+   "preuves": [
+    "OBS-019",
+    "PB-010",
+    "PB-007"
+   ],
+   "chemin": [
+    "PB-010: Belkan mange Solvine",
+    "PB-007: Solvine contient toxine T9",
+    "OBS-019 (VALIDE): Belkan accumule toxine T9"
+   ],
+   "confiance": 0.5,
+   "regle": "OBS-019",
+   "limites": [],
+   "question_id": "TQ-1"
+  },
+  {
+   "abstention": false,
+   "conclusion": "Belkan en_danger toxine T9",
+   "valeur": "toxine T9",
+   "negatif": false,
+   "quantites": {
+    "dose": {
+     "valeur": 15.0,
+     "unite": "mg/kg"
+    }
+   },
+   "statut": "DEDUIT",
+   "nature": "deduction",
+   "preuves": [
+    "OBS-020",
+    "D-accumule-Belkan-toxine T9",
+    "PB-013"
+   ],
+   "chemin": [
+    "D-accumule-Belkan-toxine T9: Belkan accumule toxine T9",
+    "OBS-020 (ACQUIS): Belkan en_danger toxine T9",
+    "comparaison: dose 15.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "confiance": 0.5,
+   "regle": "OBS-020",
+   "limites": [
+    "conclusion issue d'une règle ACQUIS (non encore validée expérimentalement)"
+   ],
+   "question_id": "TQ-2"
+  },
+  {
+   "abstention": false,
+   "conclusion": "Dorvath accumule toxine T9",
+   "valeur": "toxine T9",
+   "negatif": false,
+   "quantites": {
+    "dose": {
+     "valeur": 15.0,
+     "unite": "mg/kg"
+    }
+   },
+   "statut": "DEDUIT",
+   "nature": "deduction",
+   "preuves": [
+    "OBS-021",
+    "PB-011",
+    "D-accumule-Belkan-toxine T9"
+   ],
+   "chemin": [
+    "PB-011: Dorvath mange Belkan",
+    "D-accumule-Belkan-toxine T9: Belkan accumule toxine T9",
+    "OBS-021 (ACQUIS): Dorvath accumule toxine T9"
+   ],
+   "confiance": 0.5,
+   "regle": "OBS-021",
+   "limites": [
+    "conclusion issue d'une règle ACQUIS (non encore validée expérimentalement)"
+   ],
+   "question_id": "TQ-3"
+  },
+  {
+   "abstention": false,
+   "conclusion": "Dorvath en_danger toxine T9",
+   "valeur": "toxine T9",
+   "negatif": false,
+   "quantites": {
+    "dose": {
+     "valeur": 15.0,
+     "unite": "mg/kg"
+    }
+   },
+   "statut": "DEDUIT",
+   "nature": "deduction",
+   "preuves": [
+    "OBS-020",
+    "D-accumule-Dorvath-toxine T9",
+    "PB-013"
+   ],
+   "chemin": [
+    "D-accumule-Dorvath-toxine T9: Dorvath accumule toxine T9",
+    "OBS-020 (ACQUIS): Dorvath en_danger toxine T9",
+    "comparaison: dose 15.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "confiance": 0.5,
+   "regle": "OBS-020",
+   "limites": [
+    "conclusion issue d'une règle ACQUIS (non encore validée expérimentalement)"
+   ],
+   "question_id": "TQ-4"
+  },
+  {
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "statut": "INSUFFISANT",
+   "explication": "aucune chaîne de preuves disponible pour Gorvun accumule toxine T9",
+   "blocages_quantitatifs": [],
+   "question_id": "TQ-5"
+  },
+  {
+   "abstention": false,
+   "conclusion": "Dorvath ne possede_filtre pas toxine T9",
+   "valeur": "toxine T9",
+   "negatif": true,
+   "statut": "ACQUIS",
+   "nature": "fait_negatif_source",
+   "preuves": [
+    "PB-012"
+   ],
+   "confiance": 0.5,
+   "question_id": "TQ-6"
+  },
+  {
+   "abstention": true,
+   "motif": "PREUVES_INSUFFISANTES",
+   "statut": "INSUFFISANT",
+   "explication": "aucune chaîne de preuves disponible pour Luzule de Mirova accumule toxine L3",
+   "blocages_quantitatifs": [],
+   "question_id": "TQ-7"
+  }
+ ],
+ "exceptions_rencontrees": [],
+ "refus": null,
+ "sceau_transfert": {
+  "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c",
+  "chemin": "/home/user/MEC-LLM/V60_EXPERIMENTAL/predictions_scellees/SCELLE_PRED-TRANSFERT-S4.json"
+ },
+ "explications": [
+  {
+   "cible": "None None None",
+   "chemin": [
+    "PB-010: Belkan mange Solvine",
+    "PB-007: Solvine contient toxine T9",
+    "OBS-019 (VALIDE): Belkan accumule toxine T9"
+   ],
+   "preuves": [
+    "OBS-019",
+    "PB-010",
+    "PB-007"
+   ],
+   "nature": "deduction"
+  },
+  {
+   "cible": "None None None",
+   "chemin": [
+    "D-accumule-Belkan-toxine T9: Belkan accumule toxine T9",
+    "OBS-020 (ACQUIS): Belkan en_danger toxine T9",
+    "comparaison: dose 15.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "preuves": [
+    "OBS-020",
+    "D-accumule-Belkan-toxine T9",
+    "PB-013"
+   ],
+   "nature": "deduction"
+  },
+  {
+   "cible": "None None None",
+   "chemin": [
+    "PB-011: Dorvath mange Belkan",
+    "D-accumule-Belkan-toxine T9: Belkan accumule toxine T9",
+    "OBS-021 (ACQUIS): Dorvath accumule toxine T9"
+   ],
+   "preuves": [
+    "OBS-021",
+    "PB-011",
+    "D-accumule-Belkan-toxine T9"
+   ],
+   "nature": "deduction"
+  },
+  {
+   "cible": "None None None",
+   "chemin": [
+    "D-accumule-Dorvath-toxine T9: Dorvath accumule toxine T9",
+    "OBS-020 (ACQUIS): Dorvath en_danger toxine T9",
+    "comparaison: dose 15.0 mg/kg > seuil 10.0 mg/kg"
+   ],
+   "preuves": [
+    "OBS-020",
+    "D-accumule-Dorvath-toxine T9",
+    "PB-013"
+   ],
+   "nature": "deduction"
+  }
+ ],
+ "provenance_verifiee": true,
+ "details_provenance": [
+  {
+   "id": "OBS-019",
+   "session_origine": "S1",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "VALIDE"
+  },
+  {
+   "id": "OBS-020",
+   "session_origine": "S1",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "OBS-021",
+   "session_origine": "S1",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "OBS-022",
+   "session_origine": "S1",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "OBS-027",
+   "session_origine": "S1",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "PRIN-01",
+   "session_origine": "consolidation",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "VALIDE"
+  },
+  {
+   "id": "PRIN-02",
+   "session_origine": "consolidation",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "PRIN-03",
+   "session_origine": "consolidation",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "PRIN-04",
+   "session_origine": "consolidation",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  },
+  {
+   "id": "PRIN-05",
+   "session_origine": "consolidation",
+   "source": [
+    "SRC-P1"
+   ],
+   "statut": "ACQUIS"
+  }
+ ],
+ "plan": {
+  "probleme": "Vallée de Mirova (problème inédit — aucun rapport avec Kel-Doran)",
+  "session": "S4",
+  "objectif": "résoudre le problème inédit",
+  "etapes": [
+   {
+    "numero": 1,
+    "nom": "identifier_donnees",
+    "objectif": "recenser les données du problème",
+    "ressources": "problème fourni",
+    "difficulte_anticipee": "données incomplètes",
+    "verification": "toute donnée manquante est listée (M01)",
+    "statut": "FAITE",
+    "observation": "13 faits, 7 questions"
+   },
+   {
+    "numero": 2,
+    "nom": "identifier_connaissances",
+    "objectif": "sélectionner les connaissances pertinentes en mémoire",
+    "ressources": "mémoire persistante M03",
+    "difficulte_anticipee": "connaissances contradictoires",
+    "verification": "statuts et provenance contrôlés",
+    "statut": "FAITE",
+    "observation": "principes utilisés : ['OBS-019', 'OBS-020', 'OBS-021', 'OBS-022', 'OBS-027', 'PRIN-01', 'PRIN-02', 'PRIN-03', 'PRIN-04', 'PRIN-05']"
+   },
+   {
+    "numero": 3,
+    "nom": "construire_modele",
+    "objectif": "construire le modèle applicable (M05)",
+    "ressources": "règles et principes M03/M04",
+    "difficulte_anticipee": "plusieurs modèles concurrents",
+    "verification": "comparaison sur preuves",
+    "statut": "FAITE",
+    "observation": "structure : ['consommateur', 'filtre', 'ressource', 'substance']"
+   },
+   {
+    "numero": 4,
+    "nom": "deriver_predictions",
+    "objectif": "déduire les réponses au problème (M06/M09)",
+    "ressources": "moteur M06",
+    "difficulte_anticipee": "exceptions ou doses manquantes",
+    "verification": "chaque déduction cite ses preuves",
+    "statut": "FAITE",
+    "observation": "7 réponses"
+   },
+   {
+    "numero": 5,
+    "nom": "sceller",
+    "objectif": "sceller les prédictions avant toute révélation",
+    "ressources": "mémoire M03 (sceaux)",
+    "difficulte_anticipee": "fuite de vérité",
+    "verification": "sceau SHA-256 horodaté vérifié",
+    "statut": "FAITE",
+    "observation": "/home/user/MEC-LLM/V60_EXPERIMENTAL/predictions_scellees/SCELLE_PRED-TRANSFERT-S4.json"
+   },
+   {
+    "numero": 6,
+    "nom": "expliquer",
+    "objectif": "expliquer raisonnement, limites, incertitudes (M11)",
+    "ressources": "chemins de déduction",
+    "difficulte_anticipee": "chaînes trop courtes",
+    "verification": "chaque réponse porte citations + limites",
+    "statut": "FAITE",
+    "observation": "4 explications"
+   }
+  ],
+  "adaptations": []
+ },
+ "plan_verifie": {
+  "etapes_faites": 6,
+  "etapes_total": 6,
+  "echecs": [],
+  "complet": true,
+  "adaptations": 0
+ },
+ "limites": [],
+ "memoire": {
+  "connaissances": 43,
+  "historique": 17,
+  "contradictions": 3,
+  "predictions": 3,
+  "resultats": 2,
+  "journal": 88,
+  "taille_db_octets": 114688,
+  "taille_export_octets": 60758,
+  "memoire_processus_ko": 19668
+ },
+ "sauvegarde": "/home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/apres_S4",
+ "memoire_processus_ko": 19668
+}

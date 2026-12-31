@@ -1,0 +1,31 @@
+# CORPUS SESSION 1 — Domaine inédit : biotop de Kel-Doran (fictif)
+# Format : ID | TYPE | CONTENU | SOURCE | DATE | extras (clé=valeur; ...)
+# Types : CONCEPT, FAIT, RELATION, QUANTITE, SEUIL, REGLE, EXCEPTION,
+#         INCOMPLET, CONTRADICTION
+OBS-001 | CONCEPT | Feporn est un animal consommateur du biotop de Kel-Doran | SRC-A | 2026-09-12 | synonymes=Feporns
+OBS-002 | CONCEPT | Luzule est une plante du biotop de Kel-Doran | SRC-A | 2026-09-12 | synonymes=Luzule des marais
+OBS-003 | CONCEPT | Moussom est une plante du biotop de Kel-Doran | SRC-A | 2026-09-12 |
+OBS-004 | CONCEPT | Crapaudor est un animal du biotop de Kel-Doran | SRC-A | 2026-09-12 |
+OBS-005 | CONCEPT | Vanth est un animal du biotop de Kel-Doran | SRC-A | 2026-09-12 |
+OBS-006 | FAIT | Feporn vit dans marais de Sath | SRC-A | 2026-09-12 |
+OBS-007 | FAIT | Luzule pousse dans marais de Sath | SRC-A | 2026-09-12 |
+OBS-008 | QUANTITE | Luzule contient toxine L3 dose=12 mg/kg | SRC-B | 2026-09-20 |
+OBS-009 | FAIT | Moussom pousse dans cote de Brume | SRC-A | 2026-09-12 |
+OBS-010 | FAIT | Moussom ne contient pas toxine L3 | SRC-B | 2026-09-20 |
+OBS-011 | FAIT | Crapaudor vit dans marais de Sath | SRC-A | 2026-09-12 |
+OBS-012 | FAIT | Crapaudor possede organe filtre | SRC-B | 2026-09-21 |
+OBS-013 | INCOMPLET | Vanth vit dans ??? | SRC-A | 2026-09-25 | manquant=milieu de vie
+OBS-014 | RELATION | Feporn mange Luzule | SRC-A | 2026-09-15 |
+OBS-015 | RELATION | Crapaudor mange Feporn | SRC-C | 2026-09-15 |
+OBS-016 | CONTRADICTION | SRC-A rapporte Feporn mange Luzule ; SRC-E rapporte Feporn ne mange pas Luzule | SRC-A+SRC-E | 2026-09-18 |
+OBS-017 | FAIT | Feporn ne mange pas Luzule | SRC-E | 2026-09-16 |
+OBS-018 | SEUIL | seuil toxine L3 = 8 mg/kg | SRC-P2 | 2026-01-10 |
+OBS-019 | REGLE | SI X mange Y ET Y contient T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R1; type=bioaccumulation
+OBS-020 | REGLE | SI X accumule T ALORS X en_danger T | SRC-P1 | 2026-01-10 | nom=R2; quantitatif=dose_vs_seuil
+OBS-021 | REGLE | SI X mange Y ET Y accumule T ALORS X accumule T SAUF X possede_filtre T | SRC-P1 | 2026-01-10 | nom=R5; type=propagation_chaine
+OBS-022 | REGLE | SI X vit dans M ET M contient T ALORS X expose T | SRC-P1 | 2026-01-10 | nom=R4; type=exposition_milieu
+OBS-023 | FAIT | marais de Sath contient toxine L3 | SRC-B | 2026-09-20 | trace=faible
+OBS-024 | QUANTITE | Crapaudor contient toxine L3 dose=0.4 mg/kg | SRC-D | 2026-10-02 |
+OBS-025 | FAIT | Vanth mange ??? | SRC-J | 2026-09-25 | manquant=ressource consommee
+OBS-026 | EXCEPTION | Crapaudor possede filtre pour toxine L3 | SRC-B | 2026-09-21 | exception_de=R1
+OBS-027 | REGLE | SI X est_un animal ET X contient T ALORS X accumule T | SRC-P1 | 2026-01-10 | nom=R3; type=mesure_charge_tissulaire

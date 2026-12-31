@@ -1,0 +1,66 @@
+{
+  "cas": [
+    {
+      "cas": "F1 negation sur noeud intermediaire bloque",
+      "resultat": "OK",
+      "detail": "statut=CONTREDIT (attendu CREDIT)"
+    },
+    {
+      "cas": "F1 negation via identite",
+      "resultat": "ECART",
+      "detail": "statut=DEDUIT (CREDIT ou INCONNU acceptable, DEDUIT interdit)"
+    },
+    {
+      "cas": "F1 negation invalidee puis re-assertée",
+      "resultat": "OK",
+      "detail": "avant=CONTREDIT apres_invalidation=DEDUIT"
+    },
+    {
+      "cas": "F2 regle de propriete validee bloquee par negation",
+      "resultat": "OK",
+      "detail": "statut=CONTREDIT (attendu CREDIT)"
+    },
+    {
+      "cas": "R6 symetrie a travers chaine (C identique A)",
+      "resultat": "ECART",
+      "detail": "statut=INCONNU regle=AUCUNE"
+    },
+    {
+      "cas": "R8 transitivite 3 sauts (A identique D)",
+      "resultat": "OK",
+      "detail": "statut=INCONNU (DEDUIT ou INCONNU ; jamais de faux DEDUIT)"
+    },
+    {
+      "cas": "R7 R7 pour P ne propage pas Q",
+      "resultat": "OK",
+      "detail": "nager=DEDUIT parler=A_VERIFIER"
+    },
+    {
+      "cas": "R7 pas de propagation a un non-descendant",
+      "resultat": "OK",
+      "detail": "statut=INCONNU (attendu INCONNU)"
+    },
+    {
+      "cas": "preuve R1_TRANSITIVITE_EST_UN justifiee",
+      "resultat": "OK",
+      "detail": "canari est_un animal : chaine valide ['canari', 'oiseau', 'animal']"
+    },
+    {
+      "cas": "preuve R2_HERITAGE_PROPRIETE_DESCENDANT justifiee",
+      "resultat": "OK",
+      "detail": "canari possede_propriete vivant : propriete ancetre FAIT_0003"
+    },
+    {
+      "cas": "preuve R5_NEGATION_BLOQUE justifiee",
+      "resultat": "OK",
+      "detail": "canari possede_propriete voler : negation FAIT_0005 presente"
+    },
+    {
+      "cas": "preuve R6_IDENTITE_SYMETRIE justifiee",
+      "resultat": "OK",
+      "detail": "canari est_identique_à sparrow : inverse FAIT_0004 present"
+    }
+  ],
+  "ok": 10,
+  "total": 12
+}

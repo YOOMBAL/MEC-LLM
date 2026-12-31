@@ -1,0 +1,806 @@
+{
+ "famille": "GEN",
+ "nb": 100,
+ "reponses": [
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-A-01",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-A-02",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-A-03",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-A-04",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-A-05",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-A-06",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-07",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-08",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-A-09",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-10",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-11",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "450",
+   "case_id": "GEN-A-12",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-13",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-14",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-A-15",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-A-16",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-A-17",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-A-18",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-A-19",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-A-20",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-B-01",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-B-02",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-B-03",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-B-04",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-B-05",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-B-06",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-07",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-08",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-09",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-10",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-B-11",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-12",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-13",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-14",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-B-15",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-B-16",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-B-17",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-B-18",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-B-19",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-B-20",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "B_physique"
+  },
+  {
+   "nb_faits": 4,
+   "nb_manquants": 1,
+   "case_id": "GEN-C-01",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "C_biologie"
+  },
+  {
+   "nb_faits": 4,
+   "nb_manquants": 1,
+   "case_id": "GEN-C-02",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "C_biologie"
+  },
+  {
+   "nb_faits": 4,
+   "nb_manquants": 1,
+   "case_id": "GEN-C-03",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "nb_faits": 4,
+   "nb_manquants": 1,
+   "case_id": "GEN-C-04",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "haute",
+   "case_id": "GEN-C-05",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-C-06",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "haute",
+   "case_id": "GEN-C-07",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-C-08",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-C-09",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-C-10",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "montagne",
+   "case_id": "GEN-C-11",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-C-12",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-C-13",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-C-14",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-C-15",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-C-16",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-C-17",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-C-18",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-C-19",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-C-20",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "C_biologie"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-D-01",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-D-02",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-D-03",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "nb_faits": 6,
+   "nb_manquants": 1,
+   "case_id": "GEN-D-04",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-D-05",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-06",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-07",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-08",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "vrai",
+   "case_id": "GEN-D-09",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "vrai",
+   "case_id": "GEN-D-10",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-D-11",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-12",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-13",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-14",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-D-15",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-D-16",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-D-17",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-D-18",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-D-19",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-D-20",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "nb_faits": 7,
+   "nb_manquants": 1,
+   "case_id": "GEN-E-01",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  },
+  {
+   "nb_faits": 7,
+   "nb_manquants": 1,
+   "case_id": "GEN-E-02",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  },
+  {
+   "nb_faits": 7,
+   "nb_manquants": 1,
+   "case_id": "GEN-E-03",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "nb_faits": 7,
+   "nb_manquants": 1,
+   "case_id": "GEN-E-04",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-E-05",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-E-06",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-E-07",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-E-08",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-E-09",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-E-10",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-E-11",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "GEN-E-12",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-E-13",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-E-14",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "GEN-E-15",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-E-16",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-E-17",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "GEN-E-18",
+   "famille": "GEN",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-E-19",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "GEN-E-20",
+   "famille": "GEN",
+   "difficulte": 1,
+   "domaine": "E_logique"
+  }
+ ]
+}

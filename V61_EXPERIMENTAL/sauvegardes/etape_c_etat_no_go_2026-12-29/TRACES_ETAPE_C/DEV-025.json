@@ -1,0 +1,153 @@
+{
+ "phrase": "Ibrahima a bu de l'eau salée et ensuite il a eu soif.",
+ "attendu": {
+  "conditions": [],
+  "aucune_causalite": true,
+  "ordre": [
+   "boire",
+   "avoir_soif"
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-025",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Ibrahima a bu de l'eau salée et ensuite il a eu soif.",
+   "reprise_textuelle": "Ibrahima a bu de l'eau salée et ensuite il a eu soif.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "ibrahima",
+    "forme_originale": "Ibrahima",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Ibrahima"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "l'eau salee",
+    "forme_originale": "de l'eau salée",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "de l'eau salée"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "boire",
+    "forme_textuelle": "a bu",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "avoir_soif",
+    "forme_textuelle": "a eu soif",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "il",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1",
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E1",
+    "justification": "animéité : le sujet d'un verbe d'action est humain/animal",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF1"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [],
+    "aucune_causalite": true,
+    "ordre": [
+     "boire",
+     "avoir_soif"
+    ]
+   }
+  },
+  "D4": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [],
+    "aucune_causalite": true,
+    "ordre": [
+     "boire",
+     "avoir_soif"
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

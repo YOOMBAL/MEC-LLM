@@ -1,0 +1,906 @@
+{
+ "famille": "LNG",
+ "nb": 100,
+ "reponses": [
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-01",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-02",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-03",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-04",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-05",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "Luzule",
+   "case_id": "LNG-06",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-07",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-08",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-09",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-10",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-11",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_pronom"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-12",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_pronom"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-13",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_coreference"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-14",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_coreference"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "marais de Sath",
+   "case_id": "LNG-15",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_temporel"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "toxine L3",
+   "case_id": "LNG-16",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_temporel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-17",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_condition"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-18",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_cause"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-19",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_consequence"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-20",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_comparaison"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": null,
+   "case_id": "LNG-21",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_quantificateur"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-22",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_quantificateur"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-23",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_ambigue"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-24",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_ambigue"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-25",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_faute"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-26",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_faute"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-27",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_inhabituel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-28",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_inhabituel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-29",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_hors_patron"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-30",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_hors_patron"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-31",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-32",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-33",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-34",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-35",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "Luzule",
+   "case_id": "LNG-36",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-37",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-38",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-39",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-40",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-41",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_pronom"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-42",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_pronom"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-43",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_coreference"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-44",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_coreference"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "marais de Sath",
+   "case_id": "LNG-45",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_temporel"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "toxine L3",
+   "case_id": "LNG-46",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_temporel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-47",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_condition"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-48",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_cause"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-49",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_consequence"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-50",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_comparaison"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": null,
+   "case_id": "LNG-51",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_quantificateur"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-52",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_quantificateur"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-53",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_ambigue"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-54",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_ambigue"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-55",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_faute"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-56",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_faute"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-57",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_inhabituel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-58",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_inhabituel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-59",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_hors_patron"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-60",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_hors_patron"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-61",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-62",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-63",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-64",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-65",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "Luzule",
+   "case_id": "LNG-66",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-67",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-68",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-69",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-70",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-71",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_pronom"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-72",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_pronom"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-73",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_coreference"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-74",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_coreference"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "marais de Sath",
+   "case_id": "LNG-75",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_temporel"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "toxine L3",
+   "case_id": "LNG-76",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_temporel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-77",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_condition"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-78",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_cause"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-79",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_consequence"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-80",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_comparaison"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": null,
+   "case_id": "LNG-81",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_quantificateur"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-82",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_quantificateur"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-83",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_ambigue"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-84",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_ambigue"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-85",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_faute"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-86",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_faute"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-87",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_inhabituel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-88",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_inhabituel"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-89",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_hors_patron"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-90",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_hors_patron"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-91",
+   "famille": "LNG",
+   "difficulte": 1,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-92",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_reformulation"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-93",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-94",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_synonyme"
+  },
+  {
+   "classe": "abstention",
+   "abstention": true,
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "LNG-95",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "correct",
+   "abstention": false,
+   "valeur": "Luzule",
+   "case_id": "LNG-96",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_phrase_longue"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-97",
+   "famille": "LNG",
+   "difficulte": 2,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-98",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-99",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  },
+  {
+   "classe": "demande_precision",
+   "abstention": true,
+   "motif": "QUESTION_NON_COMPRISE",
+   "case_id": "LNG-100",
+   "famille": "LNG",
+   "difficulte": 3,
+   "domaine": "langage_double_negation"
+  }
+ ]
+}

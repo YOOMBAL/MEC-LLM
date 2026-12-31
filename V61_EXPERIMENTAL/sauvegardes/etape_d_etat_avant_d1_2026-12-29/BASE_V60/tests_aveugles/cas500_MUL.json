@@ -1,0 +1,1226 @@
+{
+ "famille": "MUL",
+ "nb": 100,
+ "cas": [
+  {
+   "case_id": "MUL-A-01",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "passe_commission"
+   }
+  },
+  {
+   "case_id": "MUL-A-02",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m77",
+    "predicat": "passe_commission"
+   }
+  },
+  {
+   "case_id": "MUL-A-03",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "MUL-A-04",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 3,
+   "type": "regles_concurrentes",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "depasse_plafond"
+   }
+  },
+  {
+   "case_id": "MUL-A-05",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que lot_m98 contient_unites 450|BRUIT|2026-01-01|",
+    "sujet": "lot_m98",
+    "predicat": "contient_unites"
+   }
+  },
+  {
+   "case_id": "MUL-A-06",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que lot_m98 contient_unites 450|BRUIT|2026-01-01|",
+    "sujet": "lot_m98",
+    "predicat": "contient_unites"
+   }
+  },
+  {
+   "case_id": "MUL-A-07",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que lot_m98 contient_unites 450|BRUIT|2026-01-01|",
+    "sujet": "lot_m98",
+    "predicat": "contient_unites"
+   }
+  },
+  {
+   "case_id": "MUL-A-08",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que lot_m98 contient_unites 450|BRUIT|2026-01-01|",
+    "sujet": "lot_m98",
+    "predicat": "contient_unites"
+   }
+  },
+  {
+   "case_id": "MUL-A-09",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "entite_manquante_A",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "MUL-A-10",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "entite_manquante_A",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "MUL-A-11",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "entite_manquante_A",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "MUL-A-12",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "entite_manquante_A",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "MUL-A-13",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-A-14",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "A-001|RELATION|lot_m98 contient_unites 450|ANALYSE-DE-STOCK|2026-01-10|\nA-002|RELATION|lot_m98 depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nA-003|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui|PROCEDURE-STOCK|2026-01-05|nom=plafond\nA-004|REGLE|SI X est_bloque oui ET X demande_deblocage oui ALORS X passe_commission oui|PROCEDURE-STOCK|2026-01-05|\nA-005|RELATION|lot_m77 contient_unites 120|ANALYSE-DE-STOCK|2026-01-11|\nA-006|INCOMPLET|lot_m65 contient_unites ???|ANALYSE-DE-STOCK|2026-01-11|manquant=valeur\nA-007|RELATION|lot_m98 demande_deblocage oui|GESTIONNAIRE|2026-01-12|\nA-008|RELATION|lot_m98 depasse_plafond non|CONTRE-EXAMEN|2026-01-13|",
+    "sujet": "lot_m98",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-A-15",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XA-1|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui SAUF X possede_derogation oui|PROCEDURE-STOCK|2026-01-06|\nXA-2|RELATION|lot_ex contient_unites 900|ANALYSE-DE-STOCK|2026-01-10|\nXA-3|RELATION|lot_ex depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nXA-4|RELATION|lot_ex possede_derogation oui|COMMISSION|2026-01-12|",
+    "sujet": "lot_ex",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "MUL-A-16",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XA-1|REGLE|SI X depasse_plafond oui ALORS X est_bloque oui SAUF X possede_derogation oui|PROCEDURE-STOCK|2026-01-06|\nXA-2|RELATION|lot_ex contient_unites 900|ANALYSE-DE-STOCK|2026-01-10|\nXA-3|RELATION|lot_ex depasse_plafond oui|ANALYSE-DE-STOCK|2026-01-10|\nXA-4|RELATION|lot_ex possede_derogation oui|COMMISSION|2026-01-12|",
+    "sujet": "lot_ex",
+    "predicat": "est_bloque"
+   }
+  },
+  {
+   "case_id": "MUL-A-17",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-A-18",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-A-19",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-A-20",
+   "famille": "MUL",
+   "domaine": "A_mathematique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-B-01",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-02",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r7",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-03",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-04",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 3,
+   "type": "regles_concurrentes",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "est_hors_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-05",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que sonde_t1 mesure_tension 230|BRUIT|2026-01-01|",
+    "sujet": "sonde_t1",
+    "predicat": "mesure_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-06",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que sonde_t1 mesure_tension 230|BRUIT|2026-01-01|",
+    "sujet": "sonde_t1",
+    "predicat": "mesure_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-07",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que sonde_t1 mesure_tension 230|BRUIT|2026-01-01|",
+    "sujet": "sonde_t1",
+    "predicat": "mesure_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-08",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que sonde_t1 mesure_tension 230|BRUIT|2026-01-01|",
+    "sujet": "sonde_t1",
+    "predicat": "mesure_tension"
+   }
+  },
+  {
+   "case_id": "MUL-B-09",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "entite_manquante_B",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "MUL-B-10",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "entite_manquante_B",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "MUL-B-11",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "entite_manquante_B",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "MUL-B-12",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "entite_manquante_B",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "MUL-B-13",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-B-14",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "B-001|RELATION|circuit_r3 contient_court_circuit oui|RAPPORT-ELEC|2026-02-02|\nB-002|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui|MANUEL-ELEC|2026-01-20|\nB-003|REGLE|SI X declenche_disjoncteur oui ALORS X est_hors_tension oui|MANUEL-ELEC|2026-01-20|\nB-004|RELATION|circuit_r7 contient_court_circuit non|RAPPORT-ELEC|2026-02-03|\nB-005|RELATION|sonde_t1 mesure_tension 230|RAPPORT-ELEC|2026-02-02|\nB-006|INCOMPLET|circuit_r9 contient_court_circuit ???|RAPPORT-ELEC|2026-02-04|manquant=constat\nB-007|RELATION|circuit_r3 est_hors_tension non|CONTRE-RAPPORT|2026-02-05|\nB-008|RELATION|circuit_r3 est_hors_tension oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_r3",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-B-15",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XB-1|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui SAUF X possede_surge oui|MANUEL-ELEC|2026-01-21|\nXB-2|RELATION|circuit_ex contient_court_circuit oui|RAPPORT-ELEC|2026-02-06|\nXB-3|RELATION|circuit_ex possede_surge oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_ex",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "MUL-B-16",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XB-1|REGLE|SI X contient_court_circuit oui ALORS X declenche_disjoncteur oui SAUF X possede_surge oui|MANUEL-ELEC|2026-01-21|\nXB-2|RELATION|circuit_ex contient_court_circuit oui|RAPPORT-ELEC|2026-02-06|\nXB-3|RELATION|circuit_ex possede_surge oui|RAPPORT-ELEC|2026-02-06|",
+    "sujet": "circuit_ex",
+    "predicat": "declenche_disjoncteur"
+   }
+  },
+  {
+   "case_id": "MUL-B-17",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-B-18",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-B-19",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-B-20",
+   "famille": "MUL",
+   "domaine": "B_physique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-C-01",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "est_cultivable"
+   }
+  },
+  {
+   "case_id": "MUL-C-02",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v4",
+    "predicat": "est_cultivable"
+   }
+  },
+  {
+   "case_id": "MUL-C-03",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "tolere_gel"
+   }
+  },
+  {
+   "case_id": "MUL-C-04",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 3,
+   "type": "regles_concurrentes",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "tolere_gel"
+   }
+  },
+  {
+   "case_id": "MUL-C-05",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que variete_v2 pousse_zone montagne|BRUIT|2026-01-01|",
+    "sujet": "variete_v2",
+    "predicat": "pousse_zone"
+   }
+  },
+  {
+   "case_id": "MUL-C-06",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que variete_v2 pousse_zone montagne|BRUIT|2026-01-01|",
+    "sujet": "variete_v2",
+    "predicat": "pousse_zone"
+   }
+  },
+  {
+   "case_id": "MUL-C-07",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que variete_v2 pousse_zone montagne|BRUIT|2026-01-01|",
+    "sujet": "variete_v2",
+    "predicat": "pousse_zone"
+   }
+  },
+  {
+   "case_id": "MUL-C-08",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que variete_v2 pousse_zone montagne|BRUIT|2026-01-01|",
+    "sujet": "variete_v2",
+    "predicat": "pousse_zone"
+   }
+  },
+  {
+   "case_id": "MUL-C-09",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "entite_manquante_C",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "MUL-C-10",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "entite_manquante_C",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "MUL-C-11",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "entite_manquante_C",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "MUL-C-12",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "entite_manquante_C",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "MUL-C-13",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-C-14",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "BIO-001|RELATION|variete_v2 tolere_gel oui|FICHE-AGRO|2026-03-01|\nBIO-002|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute|FICHE-AGRO|2026-03-01|\nBIO-003|REGLE|SI X survit_altitude haute ET X pousse_zone montagne ALORS X est_cultivable oui|FICHE-AGRO|2026-03-01|\nBIO-004|RELATION|variete_v2 pousse_zone montagne|OBSERVATION-TERRAIN|2026-03-05|\nBIO-005|CONCEPT|variete_v2 est une variete cerealiere|FICHE-AGRO|2026-03-01|\nBIO-006|INCOMPLET|variete_v4 tolere_gel ???|FICHE-AGRO|2026-03-02|manquant=tolerance\nBIO-007|RELATION|variete_v2 tolere_gel non|NOTE-LOCALE|2026-03-07|",
+    "sujet": "variete_v2",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-C-15",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XC-1|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute SAUF X possede_mutation sensible|FICHE-AGRO|2026-03-02|\nXC-2|RELATION|variete_ex tolere_gel oui|FICHE-AGRO|2026-03-06|\nXC-3|RELATION|variete_ex possede_mutation sensible|LABO|2026-03-07|",
+    "sujet": "variete_ex",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "MUL-C-16",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XC-1|REGLE|SI X tolere_gel oui ALORS X survit_altitude haute SAUF X possede_mutation sensible|FICHE-AGRO|2026-03-02|\nXC-2|RELATION|variete_ex tolere_gel oui|FICHE-AGRO|2026-03-06|\nXC-3|RELATION|variete_ex possede_mutation sensible|LABO|2026-03-07|",
+    "sujet": "variete_ex",
+    "predicat": "survit_altitude"
+   }
+  },
+  {
+   "case_id": "MUL-C-17",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-C-18",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-C-19",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-C-20",
+   "famille": "MUL",
+   "domaine": "C_biologie",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-D-01",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "recoit_subvention"
+   }
+  },
+  {
+   "case_id": "MUL-D-02",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 1,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "MUL-D-03",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "controle_effectue"
+   }
+  },
+  {
+   "case_id": "MUL-D-04",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 3,
+   "type": "regles_concurrentes",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "controle_effectue"
+   }
+  },
+  {
+   "case_id": "MUL-D-05",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que dossier_201 complete_pieces vrai|BRUIT|2026-01-01|",
+    "sujet": "dossier_201",
+    "predicat": "complete_pieces"
+   }
+  },
+  {
+   "case_id": "MUL-D-06",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que dossier_201 complete_pieces vrai|BRUIT|2026-01-01|",
+    "sujet": "dossier_201",
+    "predicat": "complete_pieces"
+   }
+  },
+  {
+   "case_id": "MUL-D-07",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que dossier_201 complete_pieces vrai|BRUIT|2026-01-01|",
+    "sujet": "dossier_201",
+    "predicat": "complete_pieces"
+   }
+  },
+  {
+   "case_id": "MUL-D-08",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que dossier_201 complete_pieces vrai|BRUIT|2026-01-01|",
+    "sujet": "dossier_201",
+    "predicat": "complete_pieces"
+   }
+  },
+  {
+   "case_id": "MUL-D-09",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "entite_manquante_D",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "MUL-D-10",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "entite_manquante_D",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "MUL-D-11",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "entite_manquante_D",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "MUL-D-12",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "entite_manquante_D",
+    "predicat": "est_recevable"
+   }
+  },
+  {
+   "case_id": "MUL-D-13",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-D-14",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "D-001|RELATION|dossier_201 complete_pieces vrai|GUICHET|2026-04-02|\nD-002|RELATION|dossier_201 signe vrai|GUICHET|2026-04-02|\nD-003|REGLE|SI X complete_pieces vrai ET X signe vrai ALORS X est_recevable oui|REGLEMENT|2026-04-01|\nD-004|REGLE|SI X est_recevable oui ET X paiements_a_jour oui ALORS X est_valide oui|REGLEMENT|2026-04-01|\nD-005|REGLE|SI X est_valide oui ALORS X recoit_subvention oui|REGLEMENT|2026-04-01|\nD-006|RELATION|dossier_201 paiements_a_jour non|COMPTABILITE|2026-04-03|\nD-007|INCOMPLET|dossier_215 signe ???|GUICHET|2026-04-04|manquant=signature\nD-008|CONCEPT|dossier_201 est une demande subvention|REGISTRE|2026-04-02|\nD-011|RELATION|dossier_201 controle_effectue oui|CONTROLEUR|2026-04-05|\nD-012|RELATION|dossier_201 controle_effectue non|CONTRE-CONTROLE|2026-04-06|",
+    "sujet": "dossier_201",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-D-15",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XD-1|REGLE|SI X est_recevable oui ALORS X est_valide oui SAUF X possede_litige oui|REGLEMENT|2026-04-02|\nXD-2|RELATION|dossier_ex est_recevable oui|GUICHET|2026-04-05|\nXD-3|RELATION|dossier_ex possede_litige oui|TRIBUNAL|2026-04-06|",
+    "sujet": "dossier_ex",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "MUL-D-16",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XD-1|REGLE|SI X est_recevable oui ALORS X est_valide oui SAUF X possede_litige oui|REGLEMENT|2026-04-02|\nXD-2|RELATION|dossier_ex est_recevable oui|GUICHET|2026-04-05|\nXD-3|RELATION|dossier_ex possede_litige oui|TRIBUNAL|2026-04-06|",
+    "sujet": "dossier_ex",
+    "predicat": "est_valide"
+   }
+  },
+  {
+   "case_id": "MUL-D-17",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-D-18",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-D-19",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-D-20",
+   "famille": "MUL",
+   "domaine": "D_administration",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-E-01",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "MUL-E-02",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s3",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "MUL-E-03",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "contradiction",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "MUL-E-04",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 3,
+   "type": "regles_concurrentes",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s1",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "MUL-E-05",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que systeme_s1 possede_mode_defaillance oui|BRUIT|2026-01-01|",
+    "sujet": "systeme_s1",
+    "predicat": "possede_mode_defaillance"
+   }
+  },
+  {
+   "case_id": "MUL-E-06",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que systeme_s1 possede_mode_defaillance oui|BRUIT|2026-01-01|",
+    "sujet": "systeme_s1",
+    "predicat": "possede_mode_defaillance"
+   }
+  },
+  {
+   "case_id": "MUL-E-07",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que systeme_s1 possede_mode_defaillance oui|BRUIT|2026-01-01|",
+    "sujet": "systeme_s1",
+    "predicat": "possede_mode_defaillance"
+   }
+  },
+  {
+   "case_id": "MUL-E-08",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "bruit",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|\nBR-1|COMMENTAIRE|ligne sans valeur informative|BRUIT|2026-01-01|\nBR-2|OPINION|on pense que systeme_s1 possede_mode_defaillance oui|BRUIT|2026-01-01|",
+    "sujet": "systeme_s1",
+    "predicat": "possede_mode_defaillance"
+   }
+  },
+  {
+   "case_id": "MUL-E-09",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "entite_manquante_E",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "MUL-E-10",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "entite_manquante_E",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "MUL-E-11",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "entite_manquante_E",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "MUL-E-12",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "chaine",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "entite_manquante_E",
+    "predicat": "exige_redondance"
+   }
+  },
+  {
+   "case_id": "MUL-E-13",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-E-14",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "inconnu",
+   "donnees": {
+    "corpus": "E-001|RELATION|systeme_s1 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-02|\nE-002|REGLE|SI X possede_mode_defaillance oui ALORS X exige_redondance oui|NORME-SYS|2026-05-01|\nE-003|REGLE|SI X exige_redondance oui ET X redondance_absente oui ALORS X est_non_sure oui|NORME-SYS|2026-05-01|\nE-004|RELATION|systeme_s1 redondance_absente non|ANALYSE-SYS|2026-05-03|\nE-005|RELATION|systeme_s2 redondance_absente oui|ANALYSE-SYS|2026-05-04|\nE-006|INCOMPLET|systeme_s3 possede_mode_defaillance ???|ANALYSE-SYS|2026-05-05|manquant=analyse\nE-007|RELATION|systeme_s1 exige_redondance non|CONTRE-ANALYSE|2026-05-06|\nE-008|RELATION|systeme_s2 possede_mode_defaillance oui|ANALYSE-SYS|2026-05-07|\nE-009|RELATION|systeme_s1 exige_redondance oui|RAPPORT-AUDIT|2026-05-08|",
+    "sujet": "systeme_s2",
+    "predicat": "predicat_sans_preuve"
+   }
+  },
+  {
+   "case_id": "MUL-E-15",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XE-1|REGLE|SI X exige_redondance oui ALORS X est_non_sure oui SAUF X possede_certification oui|NORME-SYS|2026-05-02|\nXE-2|RELATION|systeme_ex exige_redondance oui|ANALYSE-SYS|2026-05-08|\nXE-3|RELATION|systeme_ex possede_certification oui|CERTIFICATEUR|2026-05-09|",
+    "sujet": "systeme_ex",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "MUL-E-16",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 2,
+   "type": "exception",
+   "donnees": {
+    "corpus": "XE-1|REGLE|SI X exige_redondance oui ALORS X est_non_sure oui SAUF X possede_certification oui|NORME-SYS|2026-05-02|\nXE-2|RELATION|systeme_ex exige_redondance oui|ANALYSE-SYS|2026-05-08|\nXE-3|RELATION|systeme_ex possede_certification oui|CERTIFICATEUR|2026-05-09|",
+    "sujet": "systeme_ex",
+    "predicat": "est_non_sure"
+   }
+  },
+  {
+   "case_id": "MUL-E-17",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-E-18",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  },
+  {
+   "case_id": "MUL-E-19",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|\nYC-2|RELATION|cas_contexte possede_premise oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_presente"
+   }
+  },
+  {
+   "case_id": "MUL-E-20",
+   "famille": "MUL",
+   "domaine": "E_logique",
+   "difficulte": 3,
+   "type": "contexte",
+   "donnees": {
+    "corpus": "YC-1|REGLE|SI X possede_premise oui ET X a_base oui ALORS X est_confirme oui|MODELE|2026-01-01|\nYC-3|RELATION|cas_contexte a_base oui|OBSERVATION|2026-01-01|",
+    "sujet": "cas_contexte",
+    "predicat": "est_confirme",
+    "variante": "premise_absente"
+   }
+  }
+ ]
+}

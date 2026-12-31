@@ -1,0 +1,8 @@
+2026-12-29T01:45:20.377Z | session=SMOKE | pid=5421 | OUVERTURE_MEMOIRE | mode=ram etiquette=s db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_s.db
+2026-12-29T01:45:26.393Z | session=SMOKE | pid=5425 | OUVERTURE_MEMOIRE | mode=ram etiquette=s db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_s.db
+2026-12-29T01:45:36.727Z | session=SMOKE | pid=5437 | OUVERTURE_MEMOIRE | mode=ram etiquette=s db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_s.db
+2026-12-29T01:45:56.327Z | session=SMOKE | pid=5447 | OUVERTURE_MEMOIRE | mode=ram etiquette=s db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_s.db
+2026-12-29T01:46:12.084Z | session=SMOKE | pid=5495 | OUVERTURE_MEMOIRE | mode=ram etiquette=s db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_s.db
+2026-12-29T01:46:12.090Z | session=SMOKE | pid=5495 | FERMETURE_MEMOIRE | etiquette=s
+2026-12-29T01:48:35.282Z | session=P | pid=5638 | OUVERTURE_MEMOIRE | mode=ram etiquette=s db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_s.db
+2026-12-29T01:48:35.284Z | session=P | pid=5638 | FERMETURE_MEMOIRE | etiquette=s

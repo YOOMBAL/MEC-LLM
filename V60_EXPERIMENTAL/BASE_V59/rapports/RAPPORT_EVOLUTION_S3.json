@@ -1,0 +1,533 @@
+{
+ "session": "S3",
+ "pid": 4907,
+ "restauration": {
+  "connaissances_avant": 36
+ },
+ "complements_ajoutes": {
+  "ajoutees": [
+   {
+    "ref": "CMP-001",
+    "type": "RELATION",
+    "contenu": "Feporn mange Luzule [methodologie=analyse stomacale n=40; resultat=38/40 fragments de Luzule; corrobore=OBS-014]",
+    "statut": "ACQUIS"
+   },
+   {
+    "ref": "CMP-002",
+    "type": "FAIT",
+    "contenu": "Moussom contient toxine L3 [methodologie=dosage feuilles n=25 en saison humide]",
+    "statut": "ACQUIS"
+   },
+   {
+    "ref": "CMP-003",
+    "type": "FAIT",
+    "contenu": "Vanth vit dans foret de Helm [complete=OBS-013]",
+    "statut": "ACQUIS"
+   },
+   {
+    "ref": "CMP-004",
+    "type": "FAIT",
+    "contenu": "Luzule contient toxine L3 dose=18 mg/kg [methodologie=dosage lot B]",
+    "statut": "ACQUIS"
+   },
+   {
+    "ref": "CMP-005",
+    "type": "FAIT",
+    "contenu": "Crapaudor possede filtre pour toxine L3 [methodologie=dissection n=12; corrobore=OBS-026]",
+    "statut": "ACQUIS"
+   }
+  ],
+  "refusees": [],
+  "doublons": [],
+  "sans_source": []
+ },
+ "decisions_revision": [
+  {
+   "conflit": {
+    "genre": "OPPOSITION",
+    "cle": [
+     "Feporn",
+     "mange",
+     "Luzule"
+    ],
+    "positifs": [
+     "CMP-001",
+     "OBS-014"
+    ],
+    "negatifs": [
+     "OBS-017"
+    ]
+   },
+   "resolution": {
+    "ok": true,
+    "gagnant": {
+     "ok": true,
+     "id": "OBS-014",
+     "ancien_statut": "CONTREDIT",
+     "nouveau_statut": "VALIDE",
+     "version": 3,
+     "historique_conserve": 2,
+     "motif": "évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée",
+     "preuves": [
+      "CMP-001",
+      "OBS-014"
+     ]
+    },
+    "perdant": {
+     "ok": true,
+     "id": "OBS-017",
+     "ancien_statut": "CONTREDIT",
+     "nouveau_statut": "REFUTE",
+     "version": 3,
+     "historique_conserve": 2,
+     "motif": "Réfuté par résolution de conflit : évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée",
+     "preuves": [
+      "CMP-001",
+      "OBS-014"
+     ]
+    },
+    "justification": {
+     "preuves": [
+      "CMP-001",
+      "OBS-014"
+     ],
+     "evaluation_gagnant": {
+      "id": "OBS-014",
+      "existe": true,
+      "statut": "CONTREDIT",
+      "sources": [
+       "SRC-A"
+      ],
+      "fiabilite_moyenne": 0.7,
+      "nb_sources": 1,
+      "date": "2026-09-15",
+      "confiance": 0.75,
+      "preuves_associees": []
+     },
+     "motif": "évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée"
+    }
+   },
+   "scores": {
+    "positif": 1.85,
+    "negatif": 0.5
+   }
+  },
+  {
+   "conditionnalisation": {
+    "contradiction": "X-CON-11",
+    "conditionne": "CMP-002",
+    "inconditionne_revise": "OBS-010"
+   }
+  },
+  {
+   "conflit": {
+    "genre": "QUANTITE_DIVERGENTE",
+    "cle": [
+     "Luzule",
+     "contient",
+     "toxine L3"
+    ],
+    "valeurs": [
+     12.0,
+     18.0
+    ],
+    "ids": [
+     "CMP-004",
+     "OBS-008"
+    ]
+   },
+   "resolution": {
+    "decision": "INCERTITUDE_CONSERVEE",
+    "contradiction": "X-CON-12"
+   }
+  },
+  {
+   "completion": {
+    "id": "OBS-013",
+    "via": "CMP-003"
+   }
+  },
+  {
+   "corroboration": {
+    "ok": true,
+    "id": "OBS-026",
+    "ancien_statut": "ACQUIS",
+    "nouveau_statut": "VALIDE",
+    "version": 2,
+    "historique_conserve": 1,
+    "motif": "corroborée par dissection n=12 (SRC-F, fiabilité 0.95)",
+    "preuves": [
+     "CMP-005",
+     "OBS-012"
+    ]
+   }
+  },
+  {
+   "validation_regles": {
+    "ok": true,
+    "id": "OBS-019",
+    "ancien_statut": "ACQUIS",
+    "nouveau_statut": "VALIDE",
+    "version": 2,
+    "historique_conserve": 1,
+    "motif": "validation expérimentale : prédiction scellée S3-1 conforme (RES-S3-1) + principe de source (SRC-P1)",
+    "preuves": [
+     "RES-S3-1",
+     "ENS-S3-1"
+    ]
+   }
+  }
+ ],
+ "experiences": {
+  "S3-1": {
+   "prediction_scellee": {
+    "ok": true,
+    "sceau": "6aecc0c1ee4e5943bb57501d5014765bc408dedca6069a1af1f70a6b283ac564",
+    "chemin_sceau": "/home/user/MEC-LLM/V59_EXPERIMENTAL/predictions_scellees/SCELLE_PRED-S3-1.json",
+    "contenu": {
+     "experience_id": "S3-1",
+     "prediction": 12.0,
+     "unite": "mg/kg",
+     "mode_de_calcul": "propagation par R1 : dose de la ressource Luzule (OBS-008, SRC-B) via Feporn mange Luzule",
+     "preuves_utilisees": [
+      "OBS-019",
+      "OBS-008",
+      "OBS-014"
+     ],
+     "incertitudes": [
+      "valeur conservative (pas de métabolisme modélisé)"
+     ],
+     "branche_hypothese": "MOD-A bioaccumulation_alimentaire"
+    }
+   },
+   "resultat": 9.5,
+   "comparaison": {
+    "ok": true,
+    "conforme": true,
+    "erreur": null,
+    "sceau_verifie": true,
+    "prediction": {
+     "experience_id": "S3-1",
+     "prediction": 12.0,
+     "unite": "mg/kg",
+     "mode_de_calcul": "propagation par R1 : dose de la ressource Luzule (OBS-008, SRC-B) via Feporn mange Luzule",
+     "preuves_utilisees": [
+      "OBS-019",
+      "OBS-008",
+      "OBS-014"
+     ],
+     "incertitudes": [
+      "valeur conservative (pas de métabolisme modélisé)"
+     ],
+     "branche_hypothese": "MOD-A bioaccumulation_alimentaire"
+    }
+   },
+   "enseignement": "ENS-S3-1"
+  },
+  "S3-2": {
+   "prediction_scellee": {
+    "ok": true,
+    "sceau": "64256e18ad23adcff6ef9b167f583b1913c389e71122c2529c2430c749b8e68a",
+    "chemin_sceau": "/home/user/MEC-LLM/V59_EXPERIMENTAL/predictions_scellees/SCELLE_PRED-S3-2.json",
+    "contenu": {
+     "experience_id": "S3-2",
+     "prediction": 0.5,
+     "unite": "mg/kg",
+     "mode_de_calcul": "exception filtre (OBS-026, VALIDE) : charge attendue très inférieure au seuil 8 mg/kg",
+     "preuves_utilisees": [
+      "OBS-026",
+      "OBS-024"
+     ],
+     "incertitudes": [
+      "valeur indicative, ordre de grandeur"
+     ],
+     "branche_hypothese": "exception E1 filtre"
+    }
+   },
+   "resultat": 0.4,
+   "comparaison": {
+    "ok": true,
+    "conforme": true,
+    "erreur": null,
+    "sceau_verifie": true,
+    "prediction": {
+     "experience_id": "S3-2",
+     "prediction": 0.5,
+     "unite": "mg/kg",
+     "mode_de_calcul": "exception filtre (OBS-026, VALIDE) : charge attendue très inférieure au seuil 8 mg/kg",
+     "preuves_utilisees": [
+      "OBS-026",
+      "OBS-024"
+     ],
+     "incertitudes": [
+      "valeur indicative, ordre de grandeur"
+     ],
+     "branche_hypothese": "exception E1 filtre"
+    }
+   },
+   "enseignement": "ENS-S3-2"
+  },
+  "horodatage_scellement": "2026-12-29T01:20:34.886Z",
+  "garde": "prédictions scellées AVANT lecture des résultats (chronologie enregistrée dans le journal et les fichiers de sceaux)"
+ },
+ "historiques_revision": {
+  "OBS-010": {
+   "id": "OBS-010",
+   "nb_revisions": 1,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "PARTIEL",
+     "motif": "conditionnalisé : la version conditionnée CMP-002 (condition : saison humide) complète cette connaissance ; hors condition, elle reste valable | preuves=[\"CMP-002\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:34.691Z",
+     "pid": 4907
+    }
+   ]
+  },
+  "OBS-013": {
+   "id": "OBS-013",
+   "nb_revisions": 2,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "OBSERVATION",
+     "apres_statut": "ACQUIS",
+     "motif": "complété par CMP-003 (SRC-G) : le champ manquant 'milieu de vie' est désormais documenté | preuves=[\"CMP-003\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:34.760Z",
+     "pid": 4907
+    },
+    {
+     "version": 3,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "ACQUIS",
+     "motif": "FUSION dans CMP-003 (statut gardien=ACQUIS ; sources réunies ; historique conservé)",
+     "session": "S1",
+     "horodatage": "2026-12-29T01:20:35.151Z",
+     "pid": 4907
+    }
+   ]
+  },
+  "OBS-014": {
+   "id": "OBS-014",
+   "nb_revisions": 3,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "CONTREDIT",
+     "motif": "CONFLIT_DETECTED_SANS_PREUVE_TRANCHANTE : les deux versions restent en mémoire (aucun effacement)",
+     "session": "S1",
+     "horodatage": "2026-12-29T01:20:33.514Z",
+     "pid": 4905
+    },
+    {
+     "version": 3,
+     "avant_statut": "CONTREDIT",
+     "apres_statut": "VALIDE",
+     "motif": "évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée | preuves=[\"CMP-001\", \"OBS-014\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:34.577Z",
+     "pid": 4907
+    },
+    {
+     "version": 4,
+     "avant_statut": "VALIDE",
+     "apres_statut": "VALIDE",
+     "motif": "CONSOLIDATION : sources réunies et corroborations conservées",
+     "session": "consolidation",
+     "horodatage": "2026-12-29T01:20:35.127Z",
+     "pid": 4907
+    }
+   ]
+  },
+  "OBS-017": {
+   "id": "OBS-017",
+   "nb_revisions": 2,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "CONTREDIT",
+     "motif": "CONFLIT_DETECTED_SANS_PREUVE_TRANCHANTE : les deux versions restent en mémoire (aucun effacement)",
+     "session": "S1",
+     "horodatage": "2026-12-29T01:20:33.554Z",
+     "pid": 4905
+    },
+    {
+     "version": 3,
+     "avant_statut": "CONTREDIT",
+     "apres_statut": "REFUTE",
+     "motif": "Réfuté par résolution de conflit : évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée | preuves=[\"CMP-001\", \"OBS-014\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:34.610Z",
+     "pid": 4907
+    }
+   ]
+  },
+  "OBS-019": {
+   "id": "OBS-019",
+   "nb_revisions": 1,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "VALIDE",
+     "motif": "validation expérimentale : prédiction scellée S3-1 conforme (RES-S3-1) + principe de source (SRC-P1) | preuves=[\"RES-S3-1\", \"ENS-S3-1\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:35.035Z",
+     "pid": 4907
+    }
+   ]
+  },
+  "OBS-026": {
+   "id": "OBS-026",
+   "nb_revisions": 2,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "VALIDE",
+     "motif": "corroborée par dissection n=12 (SRC-F, fiabilité 0.95) | preuves=[\"CMP-005\", \"OBS-012\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:34.799Z",
+     "pid": 4907
+    },
+    {
+     "version": 3,
+     "avant_statut": "VALIDE",
+     "apres_statut": "VALIDE",
+     "motif": "CONSOLIDATION : sources réunies et corroborations conservées",
+     "session": "consolidation",
+     "horodatage": "2026-12-29T01:20:35.268Z",
+     "pid": 4907
+    }
+   ]
+  },
+  "PRIN-01": {
+   "id": "PRIN-01",
+   "nb_revisions": 1,
+   "versions": [
+    {
+     "version": 2,
+     "avant_statut": "ACQUIS",
+     "apres_statut": "VALIDE",
+     "motif": "statut aligné sur la règle OBS-019 désormais validée expérimentalement | preuves=[\"RES-S3-1\"]",
+     "session": "S3",
+     "horodatage": "2026-12-29T01:20:35.069Z",
+     "pid": 4907
+    }
+   ]
+  }
+ },
+ "consolidation": {
+  "ok": true,
+  "rapport": {
+   "doublons_fusionnes": [
+    {
+     "gardien": "OBS-014",
+     "fusionne": "CMP-001",
+     "cle": [
+      "RELATION",
+      "Feporn",
+      "mange",
+      "Luzule",
+      "False"
+     ]
+    },
+    {
+     "gardien": "CMP-003",
+     "fusionne": "OBS-013",
+     "cle": [
+      "FAIT",
+      "Vanth",
+      "vit_dans",
+      "foret de Helm",
+      "False"
+     ]
+    },
+    {
+     "gardien": "CMP-004",
+     "fusionne": "OBS-008",
+     "cle": [
+      "FAIT",
+      "Luzule",
+      "contient",
+      "toxine L3",
+      "False"
+     ]
+    },
+    {
+     "gardien": "OBS-026",
+     "fusionne": "CMP-005",
+     "cle": [
+      "FAIT",
+      "Crapaudor",
+      "possede_filtre",
+      "toxine L3",
+      "False"
+     ]
+    }
+   ],
+   "relations_recurrentes": [
+    {
+     "predicat": "mange",
+     "occurrences": 5
+    },
+    {
+     "predicat": "contient",
+     "occurrences": 6
+    },
+    {
+     "predicat": "vit_dans",
+     "occurrences": 4
+    }
+   ],
+   "principes_produits": [],
+   "incertaines_conservees": [
+    {
+     "id": "H-REC-CONTIENT",
+     "statut": "A_VERIFIER"
+    },
+    {
+     "id": "H-REC-MANGE",
+     "statut": "A_VERIFIER"
+    },
+    {
+     "id": "H-REC-VIT_DANS",
+     "statut": "A_VERIFIER"
+    },
+    {
+     "id": "OBS-010",
+     "statut": "PARTIEL"
+    }
+   ],
+   "promotions_auto": [],
+   "regles_vs_observations": {
+    "regles": 5,
+    "observations": 2,
+    "note": "une REGLE ne peut provenir que d'une source explicite (ACQUIS) ou d'une validation expérimentale ; jamais d'une seule observation"
+   },
+   "garde_anti_promotion": "OK"
+  }
+ },
+ "memoire": {
+  "connaissances": 43,
+  "historique": 17,
+  "contradictions": 3,
+  "predictions": 2,
+  "resultats": 2,
+  "journal": 82,
+  "taille_db_octets": 114688,
+  "taille_export_octets": 60758,
+  "memoire_processus_ko": 20112
+ },
+ "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S3",
+ "empreintes_sha256": {
+  "db": "600266e8782587acbd9705e3e7299fac7e5b0a7ad92b65432291258b8a7ad391",
+  "export": "d0149f5089e87d172d353f6da9cd0aa235d5ca12d5a9c1376785de284eaea8bd"
+ },
+ "memoire_processus_ko": 20112
+}

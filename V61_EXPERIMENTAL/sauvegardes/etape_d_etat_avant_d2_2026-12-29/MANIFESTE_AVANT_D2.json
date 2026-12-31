@@ -1,0 +1,14 @@
+{
+ "objet": "MANIFESTE_AVANT_D2 — état de référence complet avant D2 (M14)",
+ "horodatage": "2026-12-29T20:37:02.857Z",
+ "fichiers": 521,
+ "note": "le dossier sauvegardes/ est exclu de la copie pour éviter l'auto-inclusion (leçon D2)",
+ "protections_verifiees": {
+  "gel_m13_d1": "6/6 conformes",
+  "gel_v61_etape_c": "8/8 conformes (M11/M12 intacts)",
+  "schema_c": "sha 6d93c156…6bfc inchangé",
+  "base_v60": "363/363 conformes",
+  "banc_evaluation_fige": "3/3 conformes (v1.0.1)",
+  "temoins": "v1.0.0 (8 fichiers) et v1.0.1 (4 fichiers) présents"
+ }
+}

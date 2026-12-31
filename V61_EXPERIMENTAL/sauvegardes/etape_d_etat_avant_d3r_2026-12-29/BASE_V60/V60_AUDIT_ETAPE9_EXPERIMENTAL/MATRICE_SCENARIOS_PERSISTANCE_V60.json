@@ -1,0 +1,144 @@
+{
+ "note": "chaque scénario sur instance isolée de l'espace d'audit ; l'absence de détection est comptabilisée comme échec",
+ "scenarios_officiels": [
+  {
+   "cycle": 4,
+   "evenement": "SIGKILL",
+   "detecte": true,
+   "preuve": "JSON cycle 4 + traces sauvegardes"
+  },
+  {
+   "cycle": 6,
+   "evenement": "corruption export",
+   "detecte": true,
+   "preuve": "EXPORT_ALTERE_SUR_DISQUE"
+  },
+  {
+   "cycle": 7,
+   "evenement": "restauration ancienne",
+   "detecte": true,
+   "preuve": "5 acquis perdus constatés puis repris"
+  },
+  {
+   "cycle": 9,
+   "evenement": "source disparue",
+   "detecte": false,
+   "preuve": "aucun statut de source (mécanisme absent)"
+  },
+  {
+   "cycle": 10,
+   "evenement": "corruption base",
+   "detecte": true,
+   "preuve": "verifier_integrite puis restauration"
+  }
+ ],
+ "scenarios_complementaires": [
+  {
+   "scenario": "doublon_contenu",
+   "cible": "ajout même triple, id neuf",
+   "action": "signalé sans 2ᵉ ligne",
+   "detection_attendue": "doublon=True",
+   "detection_obtenue": "doublon=True (X1), lignes 1->1",
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "doublon_identifiant",
+   "cible": "réutilisation d'un id avec contenu différent",
+   "action": "refus net",
+   "detection_attendue": "DoublonIdentifiant",
+   "detection_obtenue": "DoublonIdentifiant: DOUBLON_IDENTIFIANT: Y1 existe déjà (contenu=a b c)",
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "export_json_corrompu",
+   "cible": "export_P9-like altéré sur disque",
+   "action": "EXPORT_ALTERE_SUR_DISQUE",
+   "detection_attendue": true,
+   "detection_obtenue": [
+    "EXPORT_ALTERE_SUR_DISQUE"
+   ],
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "base_sqlite_corrompue",
+   "cible": "db altérée (512 octets nuls @8192)",
+   "action": "détection immédiate",
+   "detection_attendue": true,
+   "detection_obtenue": [
+    "OUVERTURE/LECTURE: database disk image is malformed"
+   ],
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "manifeste_incoherent",
+   "cible": "empreinte canonique du manifeste falsifiée",
+   "action": "CONTENU_MODIFIE_DEPUIS_MANIFESTE",
+   "detection_attendue": true,
+   "detection_obtenue": [
+    "CONTENU_MODIFIE_DEPUIS_MANIFESTE (connaissances/historique/contradictions)"
+   ],
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "sauvegarde_invalide",
+   "cible": "dossier de sauvegarde incomplet",
+   "action": "SAUVEGARDE_PARTIELLE",
+   "detection_attendue": "IncidentIntegrite",
+   "detection_obtenue": "IncidentIntegrite: SAUVEGARDE_PARTIELLE: /home/user/MEC-LLM/V60_EXPERIMENTAL/sa",
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "sauvegarde_ancienne",
+   "cible": "retour volontaire à une version antérieure",
+   "action": "restauration exacte v1 ; état mixte db(v1)/manifeste(v2) DÉTECTÉ puis resynchronisé",
+   "detection_attendue": "connaissances=1 ; mixte détecté ; intégrité ok après resynchronisation",
+   "detection_obtenue": "connaissances=2→1 ; mixte détecté=True ; intégrité après resync=True ; ids=['T1']",
+   "statut": "VÉRIFIÉ",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "interruption_pendant_sauvegarde",
+   "cible": "SIGKILL après copie db, avant export",
+   "action": "dossier incomplet -> refus",
+   "detection_attendue": "SAUVEGARDE_PARTIELLE",
+   "detection_obtenue": "IncidentIntegrite: SAUVEGARDE_PARTIELLE: /home/user/MEC-LLM/V60_EXPERIMENTAL/sauvegardes/",
+   "statut": "VÉRIFIÉ",
+   "trace": "trace"
+  },
+  {
+   "scenario": "interruption_pendant_restauration",
+   "cible": "SIGKILL après copie db, avant export",
+   "action": "état mixte détecté par intégrité",
+   "detection_attendue": "CONTENU_MODIFIE/EXPORT_ALTERE",
+   "detection_obtenue": [
+    "CONTENU_MODIFIE_DEPUIS_MANIFESTE (connaissances/historique/contradictions)"
+   ],
+   "statut": "VÉRIFIÉ",
+   "trace": "trace"
+  },
+  {
+   "scenario": "source_supprimee",
+   "cible": "fichier source supprimé après acquisition",
+   "action": "statut SOURCE_ABSENTE explicite",
+   "detection_attendue": "statut dédié",
+   "detection_obtenue": "aucun statut : provenance conservée telle quelle ([\"fichier:/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/sources/obs1.txt\"]), aucune détection",
+   "statut": "ÉCHOUÉ (mécanisme absent) — conservation de la connaissance VÉRIFIÉE",
+   "trace": "c7_trace"
+  },
+  {
+   "scenario": "source_modifiee",
+   "cible": "contenu du fichier source modifié après acquisition",
+   "action": "statut SOURCE_MODIFIÉE explicite (via empreinte de la source)",
+   "detection_attendue": "statut dédié",
+   "detection_obtenue": "aucune empreinte de la source n'avait été enregistrée -> modification indétectable pour le moteur",
+   "statut": "ÉCHOUÉ (mécanisme absent)",
+   "trace": "c7_trace"
+  }
+ ]
+}

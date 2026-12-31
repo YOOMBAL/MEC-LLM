@@ -1,0 +1,414 @@
+{
+ "genere_le": "audit AST réel BASE_V60/modules",
+ "modules": [
+  {
+   "fichier": "mec_acquisition_cognitive_v60.py",
+   "role_declare": "M01-acquisition",
+   "lignes": 242,
+   "docstring": "MEC-LLM V59 — M01 : Acquisition cognitive.\n\nCapacités :\n  - Recevoir des informations (corpus textuel structuré par lignes).\n  - Identifier les éléments importants (sujet, prédicat, objet, source, dat",
+   "classes": [
+    {
+     "nom": "AcquisitionCognitive",
+     "docstring": "",
+     "methodes": [
+      "analyser_corpus(texte, source_defaut)",
+      "preparer_structuration(analyse)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "re"
+   ]
+  },
+  {
+   "fichier": "mec_apprentissage_experientiel_v60.py",
+   "role_declare": "M07-apprentissage",
+   "lignes": 109,
+   "docstring": "MEC-LLM V59 — M07 : Apprentissage expérientiel.\n\nCapacités :\n  - Concevoir des expériences et identifier l'observation discriminante.\n  - Produire des prédictions AVANT de connaître les résultats, sce",
+   "classes": [
+    {
+     "nom": "ApprentissageExperientiel",
+     "docstring": "",
+     "methodes": [
+      "concevoir_experience(memoire, exp_id, question, hypotheses_ids, observation_discriminante, methode, session)",
+      "predire_avant_resultat(memoire, moteur, exp_id, prediction, session)",
+      "comparer_resultat(memoire, exp_id, observation, tolerance)",
+      "enseignement(memoire, exp_id, conforme, session, detail)",
+      "journal_experience(memoire, exp_id)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "json",
+    "os"
+   ]
+  },
+  {
+   "fichier": "mec_auditeur_independant_v60.py",
+   "role_declare": "M12-auditeur",
+   "lignes": 301,
+   "docstring": "MEC-LLM V59 — M12 : Auditeur indépendant.\n\nCet auditeur est DISTINCT du moteur cognitif :\n  - il ouvre lui-même la base SQLite avec ses propres requêtes (il n'utilise\n    aucune classe cognitive du mo",
+   "classes": [
+    {
+     "nom": "AuditeurIndependant",
+     "docstring": "",
+     "methodes": [
+      "ouvrir_base(chemin_db)",
+      "audit_memoire(chemin_db, etiquettes_attendues)",
+      "audit_pid(fichier_pids)",
+      "audit_sceaux_fichiers(dossier_sceaux, dossier_verites)",
+      "audit_base_v58()",
+      "audit_gel()",
+      "audit_transferts(memoire_db, session4_resume)",
+      "audit_historique_protege()",
+      "verifier_resultats_tests(chemin_resultats, minimums)",
+      "verdict()",
+      "produire_rapport(destination, contexte)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60",
+    "mec_garde_v60"
+   ],
+   "imports_externes": [
+    "os",
+    "re",
+    "json",
+    "glob",
+    "sqlite3",
+    "subprocess"
+   ]
+  },
+  {
+   "fichier": "mec_consolidation_v60.py",
+   "role_declare": "M09-consolidation",
+   "lignes": 145,
+   "docstring": "MEC-LLM V59 — M04 : Consolidation des connaissances.\n\nCapacités :\n  - Regrouper les connaissances compatibles, identifier les doublons (fusion\n    avec historique conservé, jamais d'effacement silenci",
+   "classes": [
+    {
+     "nom": "Consolidateur",
+     "docstring": "",
+     "methodes": [
+      "consolider(memoire, cfg)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "collections"
+   ]
+  },
+  {
+   "fichier": "mec_dialogue_explication_v60.py",
+   "role_declare": "M11-dialogue",
+   "lignes": 238,
+   "docstring": "MEC-LLM V59 — M11 : Dialogue et explication.\n\nCapacités :\n  - Comprendre des questions structurées (patrons de questions déclarés).\n  - Répondre UNIQUEMENT à partir de la mémoire persistante (M03) et ",
+   "classes": [
+    {
+     "nom": "Dialogue",
+     "docstring": "",
+     "methodes": [
+      "comprendre(texte)",
+      "repondre(question, memoire, moteur)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "re"
+   ]
+  },
+  {
+   "fichier": "mec_garde_v60.py",
+   "role_declare": "M12-garde",
+   "lignes": 158,
+   "docstring": "MEC-LLM V59 — Garde de protection des versions historiques et gel du code.\n\nResponsabilités :\n  1. Comparer systématiquement les empreintes SHA-256 de l'historique\n     (V24 à V58) avant et après chaq",
+   "classes": [],
+   "fonctions": [
+    "empreinte_arborescence(racine, exclure)",
+    "charger_baseline()",
+    "verifier_historique(baseline, nouveaux_autorises)",
+    "assert_ecriture_autorisee(chemin)",
+    "geler_code(liste_modules)",
+    "verifier_gel()",
+    "produire_rapport_incident(raison, details, destination)"
+   ],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "os",
+    "json",
+    "time"
+   ]
+  },
+  {
+   "fichier": "mec_identification_concepts_v60.py",
+   "role_declare": "M02-concepts",
+   "lignes": 137,
+   "docstring": "MEC-LLM V59 — M02 : Identité et conceptualisation.\n\nCapacités :\n  - Identifier chaque concept (identifiant unique C-xxx).\n  - Distinguer les concepts proches (propriétés différentes).\n  - Construire d",
+   "classes": [
+    {
+     "nom": "IdentificateurConcepts",
+     "docstring": "",
+     "methodes": [
+      "canonicaliser(nom)",
+      "declarer_alias(variante, canonique, motif)",
+      "identifier_concepts(items, memoire, session)",
+      "propriete(nom_concept, memoire)",
+      "relations(nom_concept, memoire)",
+      "distinguer(nom_a, nom_b)",
+      "rapport_confusions()"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "re"
+   ]
+  },
+  {
+   "fichier": "mec_memoire_persistante_v60.py",
+   "role_declare": "M03-memoire",
+   "lignes": 563,
+   "docstring": "MEC-LLM V59 — M03 : Mémoire persistante sur disque.\n\nPrincipes :\n  - Toute connaissance est écrite immédiatement sur disque (SQLite, commit\n    par opération). Aucune donnée importante ne dépend d'une",
+   "classes": [
+    {
+     "nom": "DoublonIdentifiant",
+     "docstring": "",
+     "methodes": []
+    },
+    {
+     "nom": "IncidentIntegrite",
+     "docstring": "",
+     "methodes": []
+    },
+    {
+     "nom": "MemoirePersistante",
+     "docstring": "Mémoire cognitive persistante (SQLite + export JSON + manifestes).",
+     "methodes": [
+      "journaliser(evenement, details, ecrire_log)",
+      "ajouter(con)",
+      "obtenir(con_id)",
+      "chercher(type, sujet, predicat, objet, negatif, statut, statuts)",
+      "modifier(con_id, changements, motif, session, preuves)",
+      "enregistrer_contradiction(idc, con_a, con_b, description, session, statut, resolution)",
+      "resoudre_contradiction(idc, resolution, session)",
+      "contradictions()",
+      "sceller_prediction(pred_id, contenu, session)",
+      "prediction(pred_id)",
+      "resultat(res_id)",
+      "enregistrer_resultat(res_id, pred_id, observation, conforme)",
+      "tout()",
+      "exporter_json()",
+      "manifeste_mettre_a_jour()",
+      "verifier_integrite()",
+      "sauvegarder(label)",
+      "restaurer_sauvegarde(dossier)",
+      "statistiques()",
+      "fermer()"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60",
+    "mec_garde_v60"
+   ],
+   "imports_externes": [
+    "os",
+    "json",
+    "shutil",
+    "sqlite3"
+   ]
+  },
+  {
+   "fichier": "mec_modelisation_v60.py",
+   "role_declare": "M05-modelisation",
+   "lignes": 126,
+   "docstring": "MEC-LLM V59 — M05 : Modélisation interne.\n\nCapacités :\n  - Construire des modèles (variables, dépendances, contraintes).\n  - Construire plusieurs modèles concurrents et les comparer sur les preuves.\n ",
+   "classes": [
+    {
+     "nom": "Modeleur",
+     "docstring": "",
+     "methodes": [
+      "construire_modeles(memoire, cible)",
+      "comparer_modeles(modeles, memoire)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": []
+  },
+  {
+   "fichier": "mec_noyau_v60.py",
+   "role_declare": "M00-fondations",
+   "lignes": 162,
+   "docstring": "MEC-LLM V59 — Noyau : statuts, types, configuration, utilitaires communs.\n\nRôle : définitions partagées par les 12 modules cognitifs.\nAucune connaissance n'est stockée ici : le noyau ne porte aucune d",
+   "classes": [],
+   "fonctions": [
+    "configuration(sans)",
+    "horodatage()",
+    "pid()",
+    "sha256_texte(texte)",
+    "sha256_fichier(chemin)",
+    "canon(objet)",
+    "mémoire_utilisée_ko()",
+    "creer_connaissance(idc, typec, source, session, statut, sujet, predicat, objet, negatif, contenu, quantites, conditions, exceptions, confiance, preuves, limites, domaine_validite, date, categorie, definition, proprietes)",
+    "verifier_provenance(con, cfg)"
+   ],
+   "imports_internes": [],
+   "imports_externes": [
+    "os",
+    "json",
+    "hashlib",
+    "datetime",
+    "resource"
+   ]
+  },
+  {
+   "fichier": "mec_planification_v60.py",
+   "role_declare": "M-planification",
+   "lignes": 87,
+   "docstring": "MEC-LLM V59 — M10 : Planification cognitive.\n\nCapacités :\n  - Décomposer un problème en étapes avec objectifs et ressources.\n  - Anticiper les difficultés.\n  - Vérifier les résultats de chaque étape.\n",
+   "classes": [
+    {
+     "nom": "Planificateur",
+     "docstring": "",
+     "methodes": [
+      "planifier(probleme, session)",
+      "marquer_etape(plan, nom, ok, observation)",
+      "adapter(plan, observation_contradictoire, raison)",
+      "verifier_plan(plan)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": []
+  },
+  {
+   "fichier": "mec_raisonnement_v60.py",
+   "role_declare": "M06-raisonnement",
+   "lignes": 404,
+   "docstring": "MEC-LLM V59 — M06 : Raisonnement intégré (chaînage avant avec exceptions).\n\nCapacités :\n  - Déduire des conclusions à partir des règles dont le statut permet\n    l'application (ACQUIS, VALIDE) et des ",
+   "classes": [
+    {
+     "nom": "MoteurRaisonnement",
+     "docstring": "",
+     "methodes": [
+      "charger_base()",
+      "chainer(max_profondeur)",
+      "connaitre(sujet, predicat, objet)",
+      "deduire_cible(sujet, predicat, objet)",
+      "comparer_hypotheses(ids_hypotheses)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "collections"
+   ]
+  },
+  {
+   "fichier": "mec_revision_v60.py",
+   "role_declare": "M08-revision",
+   "lignes": 175,
+   "docstring": "MEC-LLM V59 — M08 : Révision et correction.\n\nCapacités :\n  - Détecter les connaissances contradictoires (faits opposés, doses incohérentes).\n  - Identifier leur provenance.\n  - Évaluer les preuves (no",
+   "classes": [
+    {
+     "nom": "Reviseur",
+     "docstring": "",
+     "methodes": [
+      "fiabilite(source)",
+      "detecter_conflits(memoire)",
+      "evaluer_preuves(memoire, ids_connaissances)",
+      "reviser(memoire, con_id, nouveau_statut, motif, session, preuves, changements)",
+      "resoudre_conflit(memoire, conflit, gagnant, perdant, motif, session, preuves, statut_perdant, statut_gagnant)",
+      "historique_revision(memoire, con_id)"
+     ]
+    }
+   ],
+   "fonctions": [
+    "json_liste(x)",
+    "json_statut(texte_json)"
+   ],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "collections"
+   ]
+  },
+  {
+   "fichier": "mec_structureur_v60.py",
+   "role_declare": "M04-structuration",
+   "lignes": 112,
+   "docstring": "MEC-LLM V59 — Pont de structuration M01→M03.\n\nTransforme les éléments préparés par M01 en connaissances normalisées dans la\nmémoire persistante (M03), avec canonicalisation des noms par M02.\nChaque co",
+   "classes": [],
+   "fonctions": [
+    "ajouter_items(memoire, items, ident, session, cfg)",
+    "canonicaliser_faits(memoire, ident)"
+   ],
+   "imports_internes": [
+    "mec_noyau_v60"
+   ],
+   "imports_externes": [
+    "re"
+   ]
+  },
+  {
+   "fichier": "mec_transfert_v60.py",
+   "role_declare": "M10-transfert",
+   "lignes": 181,
+   "docstring": "MEC-LLM V59 — M09 : Transfert des connaissances.\n\nCapacités :\n  - Réutiliser les principes appris (statut ACQUIS/VALIDE uniquement).\n  - Identifier les ressemblances STRUCTURELLES (rôles et relations)",
+   "classes": [
+    {
+     "nom": "Transfert",
+     "docstring": "",
+     "methodes": [
+      "extraire_structure(memoire)",
+      "identifier_correspondances(structure, faits_probleme)",
+      "reperer_superficiel(faits_probleme, memoire)",
+      "preparer_memoire_probleme(memoire_session, faits_probleme, session)",
+      "resoudre_probleme(memoire_session, faits_probleme, questions, session)"
+     ]
+    }
+   ],
+   "fonctions": [],
+   "imports_internes": [
+    "mec_noyau_v60",
+    "mec_memoire_persistante_v60",
+    "mec_raisonnement_v60"
+   ],
+   "imports_externes": []
+  }
+ ]
+}

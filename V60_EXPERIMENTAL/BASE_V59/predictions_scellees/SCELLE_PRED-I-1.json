@@ -1,0 +1,20 @@
+{
+ "prediction_id": "PRED-I-1",
+ "contenu": {
+  "experience_id": "I-1",
+  "prediction": 12.0,
+  "unite": "mg/kg",
+  "mode_de_calcul": "propagation R1",
+  "preuves_utilisees": [
+   "R1-T"
+  ],
+  "incertitudes": [
+   "conservatif"
+  ],
+  "branche_hypothese": null
+ },
+ "sceau": "37c7eca807c0b0e5a083d32e386dd020fe2d3b9a7050b48e5a94413c4c0e1a1c",
+ "horodatage_scellement": "2026-12-29T01:20:51.302Z",
+ "session": "TEST",
+ "pid": 4971
+}

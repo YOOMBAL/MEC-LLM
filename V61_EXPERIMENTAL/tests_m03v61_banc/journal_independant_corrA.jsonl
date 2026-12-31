@@ -1,0 +1,10 @@
+{"details":"mode=complet etiquette=corrA db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrA.db","evenement":"OUVERTURE_MEMOIRE","horodatage":"2026-12-30T19:00:53.872Z","n":1,"prev":null}
+{"details":"A1 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-30T19:00:53.944Z","n":2,"prev":"9b0178568b18d4026eb227b28fa1fb83e2827f54c85a67c971d2844cb3cc1b71"}
+{"details":"A1 <- SRC-OBS-A (fichier, SOURCE_ACCESSIBLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-30T19:00:54.012Z","n":3,"prev":"340ba90058e1e0386cff896b59e6f156503917af3d1eaf1283b769bcdf060501"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T19:00:54.048Z","n":4,"prev":"557fc54806da0177394595ead8d9f5e2549b9d102e685f174a226621cb212fec"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ACCESSIBLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T19:00:54.191Z","n":5,"prev":"f6cc74e72977ae1ed3b55f02f9571c95e367585ed3a7a5cbd8a762a2928bdb8e"}
+{"details":"A1 : SRC-OBS-A=SOURCE_ABSENTE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T19:00:54.224Z","n":6,"prev":"ffd904e0825df8f8fac7d6008224a479fee6b60e59ce823cfb93c9c5476a43ed"}
+{"details":"A1 : SRC-OBS-A=SOURCE_MODIFIEE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T19:00:54.261Z","n":7,"prev":"13a1c8e0d41abfda7ef76d0c65efafe8ac846340c397ef2df35c9672a3f92d79"}
+{"details":"A2 (FAIT) statut=ACQUIS doublon=None","evenement":"AJOUT_CONNAISSANCE","horodatage":"2026-12-30T19:00:54.297Z","n":8,"prev":"e8cf8995f3bd584cb7bfa104a0ce7ec211979e6b74c0370318584ad410dcf1ca"}
+{"details":"A2 <- SRC-INTERNE-9 (interne, SOURCE_NON_VERIFIABLE)","evenement":"ENREGISTREMENT_SOURCE","horodatage":"2026-12-30T19:00:54.365Z","n":9,"prev":"5e41304713d073cb5e040430bda811437b67c1b4e18c9d18027914150f7d735f"}
+{"details":"A2 : SRC-INTERNE-9=SOURCE_NON_VERIFIABLE","evenement":"STATUT_SOURCE","horodatage":"2026-12-30T19:00:54.403Z","n":10,"prev":"eb229bf5585615b6e95997b979a4454e0a3d9387f889a22e9f365cf9612bd247"}

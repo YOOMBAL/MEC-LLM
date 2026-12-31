@@ -1,0 +1,154 @@
+{
+ "phrase": "Demba mangeait du riz quand le téléphone a sonné.",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "manger",
+    "temps": "imparfait",
+    "etat": "en_cours"
+   },
+   {
+    "verbe": "sonner",
+    "temps": "passe_compose",
+    "etat": "termine"
+   }
+  ],
+  "ordre": [
+   "manger",
+   "sonner"
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-037",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Demba mangeait du riz quand le téléphone a sonné.",
+   "reprise_textuelle": "Demba mangeait du riz quand le téléphone a sonné.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "demba",
+    "forme_originale": "Demba",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Demba"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "riz",
+    "forme_originale": "du riz",
+    "categorie": "lieu",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "du riz"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "telephone",
+    "forme_originale": "le téléphone",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "le téléphone"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "manger",
+    "forme_textuelle": "mangeait",
+    "temps": "imparfait",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": "E2",
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "sonner",
+    "forme_textuelle": "a sonné",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E3",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D4": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "manger",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "sonner",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "manger",
+     "sonner"
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

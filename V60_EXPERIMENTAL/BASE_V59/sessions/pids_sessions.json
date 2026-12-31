@@ -1,0 +1,22 @@
+{
+ "S1": {
+  "pid": 4905,
+  "arrete": true,
+  "duree_s": 1.264
+ },
+ "S2": {
+  "pid": 4906,
+  "arrete": true,
+  "duree_s": 0.316
+ },
+ "S3": {
+  "pid": 4907,
+  "arrete": true,
+  "duree_s": 1.334
+ },
+ "S4": {
+  "pid": 4909,
+  "arrete": true,
+  "duree_s": 0.328
+ }
+}

@@ -1,0 +1,719 @@
+{
+ "protocole": "mec_persistance_v60.py",
+ "metriques_par_cycle": [
+  {
+   "cycle": 1,
+   "integrite_ouverture": false,
+   "rappel": {
+    "attendus": 0,
+    "trouves": 0,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 0,
+    "reussies": 0,
+    "details": []
+   },
+   "apprentissage": {
+    "ajoutes": 3
+   },
+   "doublons_detectes": 0
+  },
+  {
+   "cycle": 2,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 3,
+    "trouves": 3,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 1,
+    "reussies": 1,
+    "details": [
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 3
+   },
+   "doublons_detectes": 0
+  },
+  {
+   "cycle": 3,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 6,
+    "trouves": 6,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 2,
+    "reussies": 2,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 2
+   },
+   "doublons_detectes": 0,
+   "doublons": {
+    "contenu_signales": 6,
+    "sur_lances": 6,
+    "meme_id_rejete": true,
+    "volumetrie_stable": true
+   }
+  },
+  {
+   "cycle": 4,
+   "evenement": "SIGKILL",
+   "sortie_enfant": [
+    "ENFANT_PRET"
+   ],
+   "integrite_apres_kill": false,
+   "anomalies_detectees": [
+    "CONTENU_MODIFIE_DEPUIS_MANIFESTE (connaissances/historique/contradictions)"
+   ],
+   "faits_survivants": [
+    "F-DORNOR-MANGE",
+    "F-VULPEE-T2"
+   ],
+   "faits_absents": [],
+   "integrite_apres_resynchronisation": true,
+   "rappel": {
+    "attendus": 10,
+    "trouves": 10,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 3,
+    "reussies": 3,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "cycle": 5,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 10,
+    "trouves": 10,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 4,
+    "reussies": 4,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 2
+   },
+   "doublons_detectes": 0
+  },
+  {
+   "cycle": 6,
+   "evenement": "CORRUPTION_EXPORT",
+   "integrite_ouverture": false,
+   "anomalies_detectees": [
+    "EXPORT_ALTERE_SUR_DISQUE"
+   ],
+   "corruption_detectee": true,
+   "restauration_cycle5": {
+    "integrite_ok": true
+   },
+   "rappel_apres_rest": {
+    "attendus": 12,
+    "trouves": 12,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 5,
+    "reussies": 5,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 1
+   }
+  },
+  {
+   "cycle": 7,
+   "evenement": "RESTAURATION_ANCIENNE_CYCLE3",
+   "integrite_post_rest": false,
+   "anomalies_post_rest": [
+    "CONTENU_MODIFIE_DEPUIS_MANIFESTE (connaissances/historique/contradictions)",
+    "EXPORT_ALTERE_SUR_DISQUE"
+   ],
+   "acquis_perdus_par_rewind": [
+    "F-DORNOR-MANGE",
+    "F-VULPEE-T2",
+    "F-ELIK-MANGE",
+    "F-RONDELLE-T1",
+    "F-ORNE-MANGE"
+   ],
+   "rappel": {
+    "attendus": 14,
+    "trouves": 14,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 6,
+    "reussies": 6,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Orne",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "cycle": 8,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 14,
+    "trouves": 14,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 7,
+    "reussies": 7,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Orne",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Piko",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 1
+   },
+   "doublons_detectes": 0,
+   "doublons": {
+    "contenu_signales": 14,
+    "sur_lances": 14,
+    "volumetrie_stable": true
+   }
+  },
+  {
+   "cycle": 9,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 15,
+    "trouves": 15,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 8,
+    "reussies": 8,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Orne",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Piko",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Tadi",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 1
+   },
+   "doublons_detectes": 0,
+   "source_disparue": {
+    "fichier_supprime": true,
+    "fait_conserve": true,
+    "provenance_intacte": true
+   }
+  },
+  {
+   "cycle": 10,
+   "evenement": "CORRUPTION_BASE",
+   "ouverture_ok": true,
+   "corruption_detectee": true,
+   "anomalies_detectees": [
+    "OUVERTURE_IMPOSSIBLE:database disk image is malformed"
+   ],
+   "integrite_apres_rest": true,
+   "rappel": {
+    "attendus": 16,
+    "trouves": 16,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 9,
+    "reussies": 9,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Nova",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Orne",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Piko",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Tadi",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "cycle": 11,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 17,
+    "trouves": 17,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 10,
+    "reussies": 10,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Loto",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Nova",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Orne",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Piko",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Tadi",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "apprentissage": {
+    "ajoutes": 2
+   },
+   "doublons_detectes": 0,
+   "doublons": {
+    "contenu_signales": 17,
+    "sur_lances": 17,
+    "volumetrie_stable": true
+   }
+  },
+  {
+   "cycle": 12,
+   "integrite_ouverture": true,
+   "rappel": {
+    "attendus": 19,
+    "trouves": 19,
+    "taux": 100.0,
+    "manquants": []
+   },
+   "reutilisation": {
+    "tentees": 11,
+    "reussies": 11,
+    "details": [
+     {
+      "sujet": "Bruna",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Colim",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Dornor",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Elik",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Loto",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Mira",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Nova",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Orne",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Piko",
+      "attendu": "NON",
+      "obtenu": "NON",
+      "ok": true
+     },
+     {
+      "sujet": "Tadi",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     },
+     {
+      "sujet": "Zorga",
+      "attendu": "OUI",
+      "obtenu": "OUI",
+      "ok": true
+     }
+    ]
+   },
+   "doublons_detectes": 0,
+   "integrite_finale": true,
+   "statistiques": {
+    "connaissances": 21,
+    "historique": 0,
+    "contradictions": 0,
+    "predictions": 0,
+    "resultats": 0,
+    "journal": 83,
+    "taille_db_octets": 69632,
+    "taille_export_octets": 13046,
+    "memoire_processus_ko": 20768
+   }
+  }
+ ],
+ "synthese": {
+  "cycles": 12,
+  "rappel_global": {
+   "trouves": 124,
+   "attendus": 124,
+   "taux": 100.0
+  },
+  "reutilisation_globale": {
+   "reussies": 61,
+   "tentees": 61,
+   "taux": 100.0
+  },
+  "evenements": {
+   "sigkill": "cycle 4",
+   "corruption_export": "cycle 6",
+   "restauration_ancienne": "cycle 7",
+   "source_disparue": "cycle 9",
+   "corruption_base": "cycle 10",
+   "doublons": "cycles 3/8/11 + tests même-id"
+  },
+  "note_volumetrie": "La volumétrie (statistiques) est relevée à titre informatif ; la preuve d'apprentissage est le rappel + la réutilisation effective dans le raisonnement, pas la taille.",
+  "debut": "2026-12-29T02:42:11Z"
+ }
+}

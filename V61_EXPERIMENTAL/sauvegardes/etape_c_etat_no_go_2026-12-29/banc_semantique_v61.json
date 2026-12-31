@@ -1,0 +1,2326 @@
+{
+ "banc": "DEV_ETAPE_C_V61",
+ "version": "1.0.0",
+ "date": "2026-12-29",
+ "note": "banc de DÉVELOPPEMENT de l'Étape C : attendus calculés des paramètres sémantiques des familles + annotés à la main pour les phrases imposées ; ce n'est PAS une évaluation générale",
+ "nb_cas": 100,
+ "cas": [
+  {
+   "id": "DEV-001",
+   "phrase": "Mamadou possède trois lampes. Il en donne une à son frère. Combien de lampes lui reste-t-il ?",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Mamadou"
+     },
+     {
+      "verbe": "donner",
+      "agent": "Mamadou",
+      "destinataire": "son frère"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "lampes",
+      "valeur": 3,
+      "role": "initiale"
+     },
+     {
+      "entite": "lampes",
+      "valeur": 1,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Mamadou"
+     },
+     {
+      "expression": "lui",
+      "referent": "Mamadou"
+     }
+    ]
+   },
+   "tags": [
+    "transfert",
+    "quantites",
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-002",
+   "phrase": "Awa possède cinq mangues. Elle en vend deux à Demba. Combien de mangues lui reste-t-il ?",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Awa"
+     },
+     {
+      "verbe": "vendre",
+      "agent": "Awa",
+      "destinataire": "Demba"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "mangues",
+      "valeur": 5,
+      "role": "initiale"
+     },
+     {
+      "entite": "mangues",
+      "valeur": 2,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "tags": [
+    "transfert",
+    "quantites",
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-003",
+   "phrase": "Moussa a sept cahiers. Il en prête trois à Ibrahima. Combien de cahiers lui reste-t-il ?",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "avoir",
+      "agent": "Moussa"
+     },
+     {
+      "verbe": "preter",
+      "agent": "Moussa",
+      "destinataire": "Ibrahima"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "cahiers",
+      "valeur": 7,
+      "role": "initiale"
+     },
+     {
+      "entite": "cahiers",
+      "valeur": 3,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "lui",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "tags": [
+    "transfert",
+    "quantites",
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-004",
+   "phrase": "Fatou possède dix poulets. Elle en vend cinq à Saliou. Combien de poulets lui reste-t-il ?",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Fatou"
+     },
+     {
+      "verbe": "vendre",
+      "agent": "Fatou",
+      "destinataire": "Saliou"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "poulets",
+      "valeur": 10,
+      "role": "initiale"
+     },
+     {
+      "entite": "poulets",
+      "valeur": 5,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Fatou"
+     },
+     {
+      "expression": "lui",
+      "referent": "Fatou"
+     }
+    ]
+   },
+   "tags": [
+    "transfert",
+    "quantites",
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-005",
+   "phrase": "Omar a quatre chevres. Il en donne deux à Bineta. Combien de chevres lui reste-t-il ?",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "avoir",
+      "agent": "Omar"
+     },
+     {
+      "verbe": "donner",
+      "agent": "Omar",
+      "destinataire": "Bineta"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "chevres",
+      "valeur": 4,
+      "role": "initiale"
+     },
+     {
+      "entite": "chevres",
+      "valeur": 2,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Omar"
+     },
+     {
+      "expression": "lui",
+      "referent": "Omar"
+     }
+    ]
+   },
+   "tags": [
+    "transfert",
+    "quantites",
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-006",
+   "phrase": "Demba possède douze marmites. Il en prête une à Awa. Combien de marmites lui reste-t-il ?",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Demba"
+     },
+     {
+      "verbe": "preter",
+      "agent": "Demba",
+      "destinataire": "Awa"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "marmites",
+      "valeur": 12,
+      "role": "initiale"
+     },
+     {
+      "entite": "marmites",
+      "valeur": 1,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Demba"
+     },
+     {
+      "expression": "lui",
+      "referent": "Demba"
+     }
+    ]
+   },
+   "tags": [
+    "transfert",
+    "quantites",
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-007",
+   "phrase": "Awa ne possède pas de voiture.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "posseder",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_simple"
+   ]
+  },
+  {
+   "id": "DEV-008",
+   "phrase": "Moussa ne mange jamais de viande.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "manger",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_simple"
+   ]
+  },
+  {
+   "id": "DEV-009",
+   "phrase": "Ibrahima ne boit plus de café.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "boire",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_simple"
+   ]
+  },
+  {
+   "id": "DEV-010",
+   "phrase": "Fatou n'a pas de radio.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_simple"
+   ]
+  },
+  {
+   "id": "DEV-011",
+   "phrase": "Saliou ne vend pas ses tapis.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "vendre",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_simple"
+   ]
+  },
+  {
+   "id": "DEV-012",
+   "phrase": "Il n'est pas faux que la Luzule contient une toxine.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "contenir",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ],
+    "negations": [
+     {
+      "verbe": "contenir",
+      "polarite": "affirmee"
+     }
+    ]
+   },
+   "tags": [
+    "double_negation"
+   ]
+  },
+  {
+   "id": "DEV-013",
+   "phrase": "Il n'est pas impossible que Demba gagne le match.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "gagner",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ],
+    "negations": [
+     {
+      "verbe": "gagner",
+      "polarite": "affirmee"
+     }
+    ]
+   },
+   "tags": [
+    "double_negation"
+   ]
+  },
+  {
+   "id": "DEV-014",
+   "phrase": "N'est-il pas vrai que Bineta chante bien ?",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "chanter",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ],
+    "negations": [
+     {
+      "verbe": "chanter",
+      "polarite": "affirmee"
+     }
+    ]
+   },
+   "tags": [
+    "double_negation"
+   ]
+  },
+  {
+   "id": "DEV-015",
+   "phrase": "Il n'est pas vrai que Moussa ne possède pas de vélo.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "posseder",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ],
+    "negations": [
+     {
+      "verbe": "posseder",
+      "polarite": "affirmee"
+     }
+    ]
+   },
+   "tags": [
+    "double_negation"
+   ]
+  },
+  {
+   "id": "DEV-016",
+   "phrase": "Si la température augmente, le liquide se dilate.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "température",
+      "consequence_contient": "dilate",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "tags": [
+    "condition"
+   ]
+  },
+  {
+   "id": "DEV-017",
+   "phrase": "Si Demba plante trois arbres, la cour sera ombragée.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "plante",
+      "consequence_contient": "ombragée",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "tags": [
+    "condition"
+   ]
+  },
+  {
+   "id": "DEV-018",
+   "phrase": "Si Awa étudie, elle réussira l'examen.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "étudie",
+      "consequence_contient": "réussira",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "tags": [
+    "condition"
+   ]
+  },
+  {
+   "id": "DEV-019",
+   "phrase": "Si le marché ferme tôt, les vendeurs rentrent chez eux.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "ferme",
+      "consequence_contient": "rentrent",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "tags": [
+    "condition"
+   ]
+  },
+  {
+   "id": "DEV-020",
+   "phrase": "Parce qu'il pleuvait, la terre était mouillée.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "pleuvait",
+      "consequence_contient": "mouillée",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "tags": [
+    "cause"
+   ]
+  },
+  {
+   "id": "DEV-021",
+   "phrase": "À cause du brouillard, le vol a été retardé.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "brouillard",
+      "consequence_contient": "retardé",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "tags": [
+    "cause"
+   ]
+  },
+  {
+   "id": "DEV-022",
+   "phrase": "Puisque la route est coupée, le camion revient.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "coupée",
+      "consequence_contient": "revient",
+      "causalite_explicite": true
+     }
+    ]
+   },
+   "tags": [
+    "cause"
+   ]
+  },
+  {
+   "id": "DEV-023",
+   "phrase": "Fatou a fermé la porte, puis elle a quitté la maison.",
+   "dimensions": [
+    "D6",
+    "D4"
+   ],
+   "attendu": {
+    "conditions": [],
+    "aucune_causalite": true,
+    "ordre": [
+     "fermer",
+     "quitter"
+    ]
+   },
+   "tags": [
+    "succession_sans_causalite"
+   ]
+  },
+  {
+   "id": "DEV-024",
+   "phrase": "Moussa a mangé et ensuite il a bu un thé.",
+   "dimensions": [
+    "D6",
+    "D4"
+   ],
+   "attendu": {
+    "conditions": [],
+    "aucune_causalite": true,
+    "ordre": [
+     "manger",
+     "boire"
+    ]
+   },
+   "tags": [
+    "succession_sans_causalite"
+   ]
+  },
+  {
+   "id": "DEV-025",
+   "phrase": "Ibrahima a bu de l'eau salée et ensuite il a eu soif.",
+   "dimensions": [
+    "D6",
+    "D4"
+   ],
+   "attendu": {
+    "conditions": [],
+    "aucune_causalite": true,
+    "ordre": [
+     "boire",
+     "avoir_soif"
+    ]
+   },
+   "tags": [
+    "succession_sans_causalite"
+   ]
+  },
+  {
+   "id": "DEV-026",
+   "phrase": "Moussa donne son livre à Ibrahima, puis il quitte la pièce.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "son",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-027",
+   "phrase": "Il dit à son frère qu'il doit partir.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     },
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-028",
+   "phrase": "Awa prête sa calculette à Bineta. Elle la rend le lendemain.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "ambigu": true
+     },
+     {
+      "expression": "la",
+      "referent": "calculette"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-029",
+   "phrase": "Le chien poursuit le chat. Il court vite.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-030",
+   "phrase": "Saliou achète des mangues. Il en mange trois.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Saliou"
+     },
+     {
+      "expression": "en",
+      "referent": "mangues"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-031",
+   "phrase": "Omar appelle sa sœur.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "sa",
+      "referent": "Omar"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-032",
+   "phrase": "Les élèves apportent leurs cahiers.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "leurs",
+      "referent": "élèves"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-033",
+   "phrase": "Demba soigne son poulet. Il est malade.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-034",
+   "phrase": "Awa donne la clef à son cousin, puis elle rentre.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-035",
+   "phrase": "Mamadou possède trois lampes. Il en donne une à son frère.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Mamadou"
+     },
+     {
+      "expression": "en",
+      "referent": "lampes"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-036",
+   "phrase": "Après avoir fermé la porte, Fatou quitte la maison.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "quitter",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "ordre": [
+     "fermer",
+     "quitter"
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-037",
+   "phrase": "Demba mangeait du riz quand le téléphone a sonné.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "manger",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "sonner",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ],
+    "ordre": [
+     "manger",
+     "sonner"
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-038",
+   "phrase": "Ibrahima vendra sa moto demain.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-039",
+   "phrase": "Awa a acheté une radio hier.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-040",
+   "phrase": "Moussa conduit un taxi.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "conduire",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-041",
+   "phrase": "Omar écrit une lettre, puis il l'envoie.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ecrire",
+      "temps": "present",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "envoyer",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "ordre": [
+     "ecrire",
+     "envoyer"
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-042",
+   "phrase": "Le camion rouge dépasse le camion bleu.",
+   "dimensions": [
+    "D7",
+    "D1"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "camion rouge",
+      "b": "camion bleu",
+      "operateur": "plus_que",
+      "dimension": "vitesse"
+     }
+    ],
+    "evenements": [
+     {
+      "verbe": "depasser",
+      "agent": "camion rouge",
+      "patient": "camion bleu"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-043",
+   "phrase": "Awa est plus grande que Bineta.",
+   "dimensions": [
+    "D7",
+    "D1"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Awa",
+      "b": "Bineta",
+      "operateur": "plus_que",
+      "dimension": "grande"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-044",
+   "phrase": "Moussa a autant de mangues que Fatou.",
+   "dimensions": [
+    "D7",
+    "D1"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Moussa",
+      "b": "Fatou",
+      "operateur": "egal_a",
+      "dimension": "nombre:mangues"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-045",
+   "phrase": "Ibrahima court plus vite que son frère.",
+   "dimensions": [
+    "D7",
+    "D1"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Ibrahima",
+      "b": "frère",
+      "operateur": "plus_que",
+      "dimension": "vite"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-046",
+   "phrase": "Cet immeuble est moins haut que l'autre.",
+   "dimensions": [
+    "D7",
+    "D1"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "immeuble",
+      "b": "autre",
+      "operateur": "moins_que",
+      "dimension": "haut"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-047",
+   "phrase": "Tous les élèves ont réussi sauf deux.",
+   "dimensions": [
+    "D3",
+    "D2"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "élèves",
+      "portee": "universelle"
+     },
+     {
+      "entite": "élèves",
+      "valeur": 2,
+      "portee": "exceptionnelle"
+     }
+    ]
+   },
+   "tags": [
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "DEV-048",
+   "phrase": "Certains travailleurs ne portent pas leurs gants.",
+   "dimensions": [
+    "D3",
+    "D2"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "travailleurs",
+      "portee": "partielle"
+     }
+    ]
+   },
+   "tags": [
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "DEV-049",
+   "phrase": "Aucun des deux candidats n'a répondu.",
+   "dimensions": [
+    "D3",
+    "D2"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 2,
+      "portee": "negative_universelle"
+     }
+    ]
+   },
+   "tags": [
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "DEV-050",
+   "phrase": "Chaque participant reçoit un badge.",
+   "dimensions": [
+    "D3",
+    "D2"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "participant",
+      "portee": "universelle"
+     }
+    ]
+   },
+   "tags": [
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "DEV-051",
+   "phrase": "Trois enfants dorment.",
+   "dimensions": [
+    "D3",
+    "D2"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "enfants",
+      "valeur": 3,
+      "role": "statique"
+     }
+    ]
+   },
+   "tags": [
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "DEV-052",
+   "phrase": "Plusieurs clients attendent.",
+   "dimensions": [
+    "D3",
+    "D2"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "clients",
+      "portee": "partielle"
+     }
+    ]
+   },
+   "tags": [
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "IMP-01",
+   "phrase": "Mamadou possède trois lampes. Il en donne une à son frère.",
+   "dimensions": [
+    "D1",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Mamadou"
+     },
+     {
+      "verbe": "donner",
+      "agent": "Mamadou",
+      "destinataire": "frère"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "lampes",
+      "valeur": 3,
+      "role": "initiale"
+     },
+     {
+      "entite": "lampes",
+      "valeur": 1,
+      "role": "transferee"
+     }
+    ],
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Mamadou"
+     },
+     {
+      "expression": "en",
+      "referent": "lampes"
+     }
+    ]
+   },
+   "tags": [
+    "imposee",
+    "epreuve_centrale_fondation"
+   ]
+  },
+  {
+   "id": "IMP-02",
+   "phrase": "Awa ne possède pas de voiture.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "posseder",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-03",
+   "phrase": "Si la température augmente, le liquide se dilate.",
+   "dimensions": [
+    "D6"
+   ],
+   "attendu": {
+    "conditions": [
+     {
+      "type": "condition",
+      "antecedent_contient": "augmente",
+      "consequence_contient": "dilate",
+      "causalite_explicite": false
+     }
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-04",
+   "phrase": "Moussa donne son livre à Ibrahima, puis il quitte la pièce.",
+   "dimensions": [
+    "D1",
+    "D4",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "donner",
+      "agent": "Moussa",
+      "destinataire": "Ibrahima"
+     },
+     {
+      "verbe": "quitter",
+      "agent": "Moussa"
+     }
+    ],
+    "ordre": [
+     "donner",
+     "quitter"
+    ],
+    "references": [
+     {
+      "expression": "son",
+      "referent": "Moussa"
+     },
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-05",
+   "phrase": "Tous les élèves ont réussi sauf deux.",
+   "dimensions": [
+    "D3"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "élèves",
+      "portee": "universelle"
+     },
+     {
+      "entite": "élèves",
+      "valeur": 2,
+      "portee": "exceptionnelle"
+     }
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-06",
+   "phrase": "Certains travailleurs ne portent pas leurs gants.",
+   "dimensions": [
+    "D2",
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "porter",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "travailleurs",
+      "portee": "partielle"
+     }
+    ],
+    "references": [
+     {
+      "expression": "leurs",
+      "referent": "travailleurs"
+     }
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-07",
+   "phrase": "Le camion rouge dépasse le camion bleu.",
+   "dimensions": [
+    "D1",
+    "D7"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "depasser",
+      "agent": "camion rouge",
+      "patient": "camion bleu"
+     }
+    ],
+    "comparaisons": []
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-08",
+   "phrase": "Après avoir fermé la porte, Fatou quitte la maison.",
+   "dimensions": [
+    "D4",
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "temps": "passe_compose"
+     },
+     {
+      "verbe": "quitter",
+      "agent": "Fatou"
+     }
+    ],
+    "ordre": [
+     "fermer",
+     "quitter"
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-09",
+   "phrase": "Aucun des deux candidats n'a répondu.",
+   "dimensions": [
+    "D2",
+    "D3"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "repondre",
+      "polarite": "niee"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "candidats",
+      "valeur": 2,
+      "portee": "negative_universelle"
+     }
+    ]
+   },
+   "tags": [
+    "imposee"
+   ]
+  },
+  {
+   "id": "IMP-10",
+   "phrase": "Il dit à son frère qu'il doit partir.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     },
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "tags": [
+    "imposee",
+    "ambigu_conserve"
+   ]
+  },
+  {
+   "id": "DEV-063",
+   "phrase": "Mamadou possede troi lampes. Il en donne une a son frere.",
+   "dimensions": [
+    "D1",
+    "D3"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Mamadou"
+     },
+     {
+      "verbe": "donner",
+      "agent": "Mamadou",
+      "destinataire": "frere"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "lampes",
+      "valeur": 3,
+      "role": "initiale"
+     }
+    ],
+    "incertitudes_origine": [
+     "faute_orthographe"
+    ]
+   },
+   "tags": [
+    "fautes"
+   ]
+  },
+  {
+   "id": "DEV-064",
+   "phrase": "Awa n'a pa de calculete.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ],
+    "incertitudes_origine": [
+     "faute_orthographe"
+    ]
+   },
+   "tags": [
+    "fautes"
+   ]
+  },
+  {
+   "id": "DEV-065",
+   "phrase": "Tous les eleves ont reussi sauf deux.",
+   "dimensions": [
+    "D3"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "eleves",
+      "portee": "universelle"
+     },
+     {
+      "entite": "eleves",
+      "valeur": 2,
+      "portee": "exceptionnelle"
+     }
+    ],
+    "incertitudes_origine": [
+     "faute_orthographe"
+    ]
+   },
+   "tags": [
+    "fautes",
+    "quantificateurs"
+   ]
+  },
+  {
+   "id": "DEV-066",
+   "phrase": "Awa possède une radio. Awa n'a pas de radio.",
+   "dimensions": [
+    "D7"
+   ],
+   "attendu": {
+    "ambiguis_conserves": [],
+    "incertitudes_origine": [
+     "contradiction"
+    ]
+   },
+   "tags": [
+    "contradictoire"
+   ]
+  },
+  {
+   "id": "DEV-067",
+   "phrase": "Mamadou met la clef dans",
+   "dimensions": [
+    "D7"
+   ],
+   "attendu": {
+    "incertitudes_origine": [
+     "information_absente"
+    ],
+    "inconnu_non_invente": true,
+    "champs_inconnus": [
+     {
+      "section": "evenements",
+      "champ": "lieu"
+     }
+    ]
+   },
+   "tags": [
+    "incomplete"
+   ]
+  },
+  {
+   "id": "DEV-068",
+   "phrase": "Il vit où, au juste, cet animal du marais ?",
+   "dimensions": [
+    "D7"
+   ],
+   "attendu": {
+    "incertitudes_origine": [
+     "formulation_inhabituelle",
+     "ambiguite_referentielle"
+    ]
+   },
+   "tags": [
+    "inhabituelle"
+   ]
+  },
+  {
+   "id": "DEV-069",
+   "phrase": "Le chef du village a annoncé que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine.",
+   "dimensions": [
+    "D5",
+    "D6"
+   ],
+   "attendu": {
+    "incertitudes_presentes": true
+   },
+   "tags": [
+    "longue",
+    "condition"
+   ]
+  },
+  {
+   "id": "DEV-070",
+   "phrase": "Fatou achète des mangues à Demba, puis elle les vend à Bineta, ensuite elle part au marché.",
+   "dimensions": [
+    "D1",
+    "D4",
+    "D5"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "acheter",
+      "agent": "Fatou",
+      "destinataire": "Demba"
+     },
+     {
+      "verbe": "vendre",
+      "agent": "Fatou",
+      "destinataire": "Bineta"
+     },
+     {
+      "verbe": "partir",
+      "agent": "Fatou"
+     }
+    ],
+    "ordre": [
+     "acheter",
+     "vendre",
+     "partir"
+    ],
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Fatou"
+     },
+     {
+      "expression": "les",
+      "referent": "mangues"
+     }
+    ]
+   },
+   "tags": [
+    "multi_actions"
+   ]
+  },
+  {
+   "id": "DEV-071",
+   "phrase": "Bineta et Awa chantent. Elle est contente.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "ambigu": true
+     }
+    ]
+   },
+   "tags": [
+    "multi_personnes"
+   ]
+  },
+  {
+   "id": "DEV-072",
+   "phrase": "Le vétérinaire a soigné deux chevres hier ; l'une d'elles était malade.",
+   "dimensions": [
+    "D3",
+    "D5"
+   ],
+   "attendu": {
+    "quantites": [
+     {
+      "entite": "chevres",
+      "valeur": 2,
+      "role": "statique"
+     }
+    ]
+   },
+   "tags": [
+    "longue",
+    "quantites"
+   ]
+  },
+  {
+   "id": "DEV-073",
+   "phrase": "Saliou, le frère de Awa, possède trois moutons blancs.",
+   "dimensions": [
+    "D1",
+    "D3"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "posseder",
+      "agent": "Saliou"
+     }
+    ],
+    "quantites": [
+     {
+      "entite": "moutons blancs",
+      "valeur": 3,
+      "role": "initiale"
+     }
+    ]
+   },
+   "tags": [
+    "apposition"
+   ]
+  },
+  {
+   "id": "DEV-074",
+   "phrase": "N'est-il pas vrai que les marchandes vendent des mangues mures ?",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "double_negations": [
+     {
+      "verbe": "vendre",
+      "polarite_finale": "affirmee",
+      "deduit_requis": true
+     }
+    ],
+    "incertitudes_origine": [
+     "double_negation"
+    ]
+   },
+   "tags": [
+    "double_negation"
+   ]
+  },
+  {
+   "id": "DEV-075",
+   "phrase": "Fatou chante.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "chanter",
+      "agent": "Fatou"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-076",
+   "phrase": "Omar écrit une lettre.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "ecrire",
+      "agent": "Omar",
+      "patient": "lettre"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-077",
+   "phrase": "Demba roule vite.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "rouler",
+      "agent": "Demba"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-078",
+   "phrase": "Bineta soigne le poulet.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "soigner",
+      "agent": "Bineta",
+      "patient": "poulet"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-079",
+   "phrase": "Saliou lit le journal.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "lire",
+      "agent": "Saliou",
+      "patient": "journal"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-080",
+   "phrase": "Awa vend des mangues.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "agent": "Awa",
+      "patient": "mangues"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-081",
+   "phrase": "Ibrahima ferme la porte.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "agent": "Ibrahima",
+      "patient": "porte"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-082",
+   "phrase": "Moussa conduit un taxi.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "conduire",
+      "agent": "Moussa",
+      "patient": "taxi"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-083",
+   "phrase": "Trois enfants jouent.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "jouer",
+      "agent": "enfants"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-084",
+   "phrase": "Deux clients attendent.",
+   "dimensions": [
+    "D1"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "attendre",
+      "agent": "clients"
+     }
+    ]
+   },
+   "tags": [
+    "simple"
+   ]
+  },
+  {
+   "id": "DEV-085",
+   "phrase": "Il n'y a aucun rapport entre ces deux affaires.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "avoir",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_lexicale"
+   ]
+  },
+  {
+   "id": "DEV-086",
+   "phrase": "Personne ne répond.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "repondre",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_lexicale"
+   ]
+  },
+  {
+   "id": "DEV-087",
+   "phrase": "Elle ne mange rien depuis ce matin.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "manger",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_lexicale"
+   ]
+  },
+  {
+   "id": "DEV-088",
+   "phrase": "Awa ne parle plus à Bineta.",
+   "dimensions": [
+    "D2"
+   ],
+   "attendu": {
+    "negations": [
+     {
+      "verbe": "parler",
+      "polarite": "niee"
+     }
+    ]
+   },
+   "tags": [
+    "negation_lexicale"
+   ]
+  },
+  {
+   "id": "DEV-089",
+   "phrase": "Awa appelle son cousin, puis elle lui parle.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "lui",
+      "referent": "cousin"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-090",
+   "phrase": "Moussa montre son jardin à Omar. Il admire les fleurs.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-091",
+   "phrase": "Bineta prête sa radio à Awa, puis elle la réclame.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Bineta"
+     },
+     {
+      "expression": "la",
+      "referent": "radio"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-092",
+   "phrase": "Le père de Mamadou achète des mangues. Il les lave.",
+   "dimensions": [
+    "D5"
+   ],
+   "attendu": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "père de Mamadou"
+     },
+     {
+      "expression": "les",
+      "referent": "mangues"
+     }
+    ]
+   },
+   "tags": [
+    "references"
+   ]
+  },
+  {
+   "id": "DEV-093",
+   "phrase": "Demba dormait quand l'enfant a pleuré.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "dormir",
+      "temps": "imparfait",
+      "etat": "en_cours"
+     },
+     {
+      "verbe": "pleurer",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-094",
+   "phrase": "Awa rentrera demain.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "rentrer",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-095",
+   "phrase": "Saliou est né en 1990.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "naitre",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-096",
+   "phrase": "Le train est arrivé à l'heure.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "arriver",
+      "temps": "passe_compose",
+      "etat": "termine"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-097",
+   "phrase": "Omar vendra sa maison en mars.",
+   "dimensions": [
+    "D4"
+   ],
+   "attendu": {
+    "evenements": [
+     {
+      "verbe": "vendre",
+      "temps": "futur",
+      "etat": "futur"
+     }
+    ]
+   },
+   "tags": [
+    "temps"
+   ]
+  },
+  {
+   "id": "DEV-098",
+   "phrase": "Awa a plus de mangues que Fatou.",
+   "dimensions": [
+    "D7"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "Awa",
+      "b": "Fatou",
+      "operateur": "plus_que",
+      "dimension": "nombre"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-099",
+   "phrase": "La moto est plus rapide que le vélo.",
+   "dimensions": [
+    "D7"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "moto",
+      "b": "vélo",
+      "operateur": "plus_que",
+      "dimension": "rapide"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  },
+  {
+   "id": "DEV-100",
+   "phrase": "Ce cahier est moins épais que celui-ci.",
+   "dimensions": [
+    "D7"
+   ],
+   "attendu": {
+    "comparaisons": [
+     {
+      "a": "cahier",
+      "b": "celui-ci",
+      "operateur": "moins_que",
+      "dimension": "epais"
+     }
+    ]
+   },
+   "tags": [
+    "comparaisons"
+   ]
+  }
+ ]
+}

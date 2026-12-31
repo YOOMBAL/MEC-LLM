@@ -1,0 +1,512 @@
+{
+ "protocole": "7 ablations x 50 cas (groupe 1), conditions comparables",
+ "scoring": "comparateur aveugles (comparer_reponse), aucune tolérance spéciale",
+ "conditions": [
+  {
+   "condition": "COMPLETE",
+   "drapeau": null,
+   "mecanisme": "référence : toutes les capacités actives",
+   "resultats": {
+    "conformes": 50,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 5
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 2.12,
+   "delta_vs_complete": 0
+  },
+  {
+   "condition": "A_sans_memoire_persistante",
+   "drapeau": "memoire_persistante",
+   "mecanisme": "aucune écriture/lecture disque entre processus (cas de persistance en RAM)",
+   "resultats": {
+    "conformes": 46,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 0
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 5
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 0.84,
+   "delta_vs_complete": -4
+  },
+  {
+   "condition": "B_sans_consolidation",
+   "drapeau": "consolidation",
+   "mecanisme": "M04 refuse (CONSOLIDATION_DESACTIVEE_ABLATION)",
+   "resultats": {
+    "conformes": 46,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 0
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 5
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 2.17,
+   "delta_vs_complete": -4
+  },
+  {
+   "condition": "C_sans_revision",
+   "drapeau": "revision",
+   "mecanisme": "M08 refuse (REVISION_DESACTIVEE_ABLATION)",
+   "resultats": {
+    "conformes": 46,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 0
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 5
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 1.94,
+   "delta_vs_complete": -4
+  },
+  {
+   "condition": "D_sans_transfert",
+   "drapeau": "transfert",
+   "mecanisme": "M09 refuse structuré (TRANSFERT_DESACTIVE_ABLATION)",
+   "resultats": {
+    "conformes": 46,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 1
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 1.91,
+   "delta_vs_complete": -4
+  },
+  {
+   "condition": "E_sans_raisonnement",
+   "drapeau": "raisonnement",
+   "mecanisme": "M06 charge une base vide -> abstentions INCONNU",
+   "resultats": {
+    "conformes": 34,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 1
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 0
+     },
+     "I": {
+      "total": 4,
+      "conformes": 0
+     },
+     "J": {
+      "total": 5,
+      "conformes": 1
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 2.04,
+   "delta_vs_complete": -16
+  },
+  {
+   "condition": "F_sans_provenance",
+   "drapeau": "provenance",
+   "mecanisme": "contrôle des sources désactivé + mesure dédiée d'acceptation",
+   "resultats": {
+    "conformes": 50,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 5
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 1.87,
+   "delta_vs_complete": 0
+  },
+  {
+   "condition": "G_sans_auditeur",
+   "drapeau": "auditeur",
+   "mecanisme": "M12 non exécuté + mesure dédiée de détection de falsifications",
+   "resultats": {
+    "conformes": 50,
+    "total": 50,
+    "erreurs_execution": 0,
+    "par_famille": {
+     "A": {
+      "total": 5,
+      "conformes": 5
+     },
+     "B": {
+      "total": 5,
+      "conformes": 5
+     },
+     "C": {
+      "total": 4,
+      "conformes": 4
+     },
+     "D": {
+      "total": 4,
+      "conformes": 4
+     },
+     "E": {
+      "total": 4,
+      "conformes": 4
+     },
+     "F": {
+      "total": 4,
+      "conformes": 4
+     },
+     "G": {
+      "total": 4,
+      "conformes": 4
+     },
+     "H": {
+      "total": 5,
+      "conformes": 5
+     },
+     "I": {
+      "total": 4,
+      "conformes": 4
+     },
+     "J": {
+      "total": 5,
+      "conformes": 5
+     },
+     "K": {
+      "total": 3,
+      "conformes": 3
+     },
+     "L": {
+      "total": 3,
+      "conformes": 3
+     }
+    }
+   },
+   "duree_s": 2.06,
+   "delta_vs_complete": 0
+  }
+ ],
+ "mesure_provenance_F": {
+  "cas": 50,
+  "refus_avec_provenance": 50,
+  "acceptes_sans_provenance": 50
+ },
+ "mesure_auditeur_G": {
+  "cas": 50,
+  "falsifications_detectees_avec_auditeur": 50,
+  "falsifications_detectees_sans_auditeur": 0
+ }
+}

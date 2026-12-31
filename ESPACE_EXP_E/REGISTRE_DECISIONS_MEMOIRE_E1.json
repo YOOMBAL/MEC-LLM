@@ -1,0 +1,468 @@
+{
+ "format": "MEC-LLM-memoire-E/1.0",
+ "nb_entrees": 7,
+ "entrees": {
+  "E-0001": {
+   "id": "E-0001",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "C08 : composant e5 (boucle expérimentale intégrée) développé, testé et validé sur domaine synthétique limité ; appel réels e1→e4 ; conclusion jamais un fait",
+    "composant": "e5",
+    "type": "technique",
+    "motif": "mandat C08 du décideur — observations→questions→hypothèses→expériences→décision",
+    "empreintes_fichiers": {
+     "boucle_experimentale_e5.py": "50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414",
+     "tests_boucle_e5.py": "1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62",
+     "tests_integration_e1_e5.py": "5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b",
+     "pilote_c08.py": "af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a",
+     "jeux_experimentaux/DEV_scenarios.json": "1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16",
+     "jeux_experimentaux/VAL_scenarios.json": "bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02",
+     "RESULTATS_C08_SCENARIOS.json": "6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0"
+    }
+   },
+   "source": "agent — cycle C08 (mandat §1-§8)",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"e5\", \"description\": \"C08 : composant e5 (boucle expérimentale intégrée) développé, testé et validé sur domaine synthétique limité ; appel réels e1→e4 ; conclusion jamais un fait\", \"empreintes_fichiers\": {\"RESULTATS_C08_SCENARIOS.json\": \"6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0\", \"boucle_experimentale_e5.py\": \"50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414\", \"jeux_experimentaux/DEV_scenarios.json\": \"1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16\", \"jeux_experimentaux/VAL_scenarios.json\": \"bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02\", \"pilote_c08.py\": \"af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a\", \"tests_boucle_e5.py\": \"1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62\", \"tests_integration_e1_e5.py\": \"5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b\"}, \"motif\": \"mandat C08 du décideur — observations→questions→hypothèses→expériences→décision\", \"registre\": \"e6\", \"type\": \"technique\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "C08 : composant e5 (boucle expérimentale intégrée) développé, testé et validé sur domaine synthétique limité ; appel réels e1→e4 ; conclusion jamais un fait",
+      "composant": "e5",
+      "type": "technique",
+      "motif": "mandat C08 du décideur — observations→questions→hypothèses→expériences→décision",
+      "empreintes_fichiers": {
+       "boucle_experimentale_e5.py": "50e2a3ece89a9b785e7414b0aa26a3e4c6f3496f36627f6dbc7acacb3994c414",
+       "tests_boucle_e5.py": "1ec06e1d06e089859ad555b6dfc9022c011e89f0053c181c9e8babb7bb247b62",
+       "tests_integration_e1_e5.py": "5da441bbe06e309b495d3779bb5815e4f6f26ed91c10d956c8ee7cd56f99d71b",
+       "pilote_c08.py": "af0e7d84d0f7d8fae35b0af51e4268f8323790c4e4f2c841c176ef395c1d053a",
+       "jeux_experimentaux/DEV_scenarios.json": "1e647af8db25f6ca6742cedad24621d00275924bbd817540acf0c0a8bd911b16",
+       "jeux_experimentaux/VAL_scenarios.json": "bf4fb3c14e5f43fde4a2a853fab5a63fbd5925d5e48a6d74b29f05f91648ff02",
+       "RESULTATS_C08_SCENARIOS.json": "6cdb8affd40aa40d223b5309ca153bc98df0250427cfa952ef4526949035f2e0"
+      }
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — cycle C08 (mandat §1-§8)",
+     "motif": null
+    }
+   ]
+  },
+  "E-0002": {
+   "id": "E-0002",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "approuver (ou corriger/rejeter) la candidate lexique v1.0.3",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "réserves levées par le contrôle C02 — décision réservée",
+    "empreintes_fichiers": {},
+    "options": [
+     "approuver",
+     "demander corrections",
+     "rejeter"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"approuver (ou corriger/rejeter) la candidate lexique v1.0.3\", \"empreintes_fichiers\": {}, \"motif\": \"réserves levées par le contrôle C02 — décision réservée\", \"options\": [\"approuver\", \"demander corrections\", \"rejeter\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "approuver (ou corriger/rejeter) la candidate lexique v1.0.3",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "réserves levées par le contrôle C02 — décision réservée",
+      "empreintes_fichiers": {},
+      "options": [
+       "approuver",
+       "demander corrections",
+       "rejeter"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0003": {
+   "id": "E-0003",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "ouvrir la phase 1 D3-R (révision lemmatisation)",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "point d'arrêt permanent — jamais auto-ouvrir",
+    "empreintes_fichiers": {},
+    "options": [
+     "ouvrir",
+     "maintenir le gel"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"ouvrir la phase 1 D3-R (révision lemmatisation)\", \"empreintes_fichiers\": {}, \"motif\": \"point d'arrêt permanent — jamais auto-ouvrir\", \"options\": [\"ouvrir\", \"maintenir le gel\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "ouvrir la phase 1 D3-R (révision lemmatisation)",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "point d'arrêt permanent — jamais auto-ouvrir",
+      "empreintes_fichiers": {},
+      "options": [
+       "ouvrir",
+       "maintenir le gel"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0004": {
+   "id": "E-0004",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "résolution externe C02 — candidate v1.0.3 inchangée",
+    "empreintes_fichiers": {},
+    "options": [
+     "ajouter en v1.0.4",
+     "ne pas ajouter"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4\", \"empreintes_fichiers\": {}, \"motif\": \"résolution externe C02 — candidate v1.0.3 inchangée\", \"options\": [\"ajouter en v1.0.4\", \"ne pas ajouter\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "ajouter la base évanouir (2ᵉ groupe) à une future v1.0.4",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "résolution externe C02 — candidate v1.0.3 inchangée",
+      "empreintes_fichiers": {},
+      "options": [
+       "ajouter en v1.0.4",
+       "ne pas ajouter"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0005": {
+   "id": "E-0005",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "description": "désigner un contrôleur indépendant",
+    "composant": "decideur",
+    "type": "proposition_decideur",
+    "motif": "toute validation reste interne sans contrôleur",
+    "empreintes_fichiers": {},
+    "options": [
+     "désigner",
+     "maintenir la qualification NON INDEPENDANTE"
+    ]
+   },
+   "source": "agent — miroir ETAT_REPRISE",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"composant\": \"decideur\", \"description\": \"désigner un contrôleur indépendant\", \"empreintes_fichiers\": {}, \"motif\": \"toute validation reste interne sans contrôleur\", \"options\": [\"désigner\", \"maintenir la qualification NON INDEPENDANTE\"], \"registre\": \"e6\", \"type\": \"proposition_decideur\"}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:16:23+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "description": "désigner un contrôleur indépendant",
+      "composant": "decideur",
+      "type": "proposition_decideur",
+      "motif": "toute validation reste interne sans contrôleur",
+      "empreintes_fichiers": {},
+      "options": [
+       "désigner",
+       "maintenir la qualification NON INDEPENDANTE"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — miroir ETAT_REPRISE",
+     "motif": null
+    }
+   ]
+  },
+  "E-0006": {
+   "id": "E-0006",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "version": 1,
+    "description": "C10 : e6 finalisé (mémoire des décisions complète) + contrôleur de reprise + campagnes de continuité — continuité décisionnelle et reprise vérifiable",
+    "composant": "e6",
+    "type": "technique",
+    "justification": "mandat C10 : continuité, fidélité de la mémoire, préservation des décisions",
+    "contexte": "ESPACE_EXP_E — 9 cycles terminés, 212 tests au départ",
+    "probleme": "le cœur e6 ne couvrait ni la continuité décisionnelle ni la reprise vérifiable",
+    "options": [
+     "finaliser e6 seulement",
+     "finaliser e6 + contrôleur de reprise",
+     "aller directement à e7"
+    ],
+    "option_retenue": "finaliser e6 + contrôleur de reprise",
+    "refus_de_decider": false,
+    "hypotheses_utilisees": [
+     "les empreintes et chaînes suffisent à détecter toute modification non autorisée des traces"
+    ],
+    "preuves": [
+     {
+      "description": "migration legacy vérifiée : 5 décisions, statuts conservés",
+      "source": "REGISTRE_DECISIONS_ETAT.json (format 1.0 → 2.0)",
+      "empreinte": null
+     },
+     {
+      "description": "campagne 10 cycles : 3 interruptions, contenus inchangés, propositions intactes, double exécution refusée",
+      "source": "tests_continuite_c10.py (exécution réelle)",
+      "empreinte": null
+     }
+    ],
+    "confiance": 0.9,
+    "statut": "appliquee",
+    "empreintes_fichiers": {
+     "decisions_e6.py": "122e8c08b0c3abcc74898a4f57c93aa5707c8ea67d9f50a7f04d719f7ced9cbc",
+     "tests_decisions_e6.py": "87d62df23c8b84796a5f70ba9bb605b1781ace82e9c1480806cd298fae19e76c",
+     "reprise_controlee_c10.py": "36c492918ada6ea94dfdb099a586304e1fd604b63275e2e8910add89565d3370",
+     "tests_continuite_c10.py": "1443cdddc044319a4a2278fd9a4fdecc62ee54a6facd252151678f28ff596ec1",
+     "sauvegardes/avant_c10_2026-12-30/MANIFESTE_SHA256.txt": "c113aebf7b0313864b283b0b0554b5d2ab5f83243dbacd91421abbc33ccfbed3"
+    },
+    "auteur": "agent — cycle C10 (mandat §1-§11)",
+    "cycle_origine": "C10",
+    "date_creation": "2026-12-30T20:41:34+00:00Z",
+    "liens": [
+     "D-0001"
+    ],
+    "remplace": null,
+    "remplace_par": null
+   },
+   "source": "agent — cycle C10 (mandat §1-§11)",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"auteur\": \"agent — cycle C10 (mandat §1-§11)\", \"composant\": \"e6\", \"confiance\": 0.9, \"contexte\": \"ESPACE_EXP_E — 9 cycles terminés, 212 tests au départ\", \"cycle_origine\": \"C10\", \"date_creation\": \"2026-12-30T20:41:34+00:00Z\", \"description\": \"C10 : e6 finalisé (mémoire des décisions complète) + contrôleur de reprise + campagnes de continuité — continuité décisionnelle et reprise vérifiable\", \"empreintes_fichiers\": {\"decisions_e6.py\": \"122e8c08b0c3abcc74898a4f57c93aa5707c8ea67d9f50a7f04d719f7ced9cbc\", \"reprise_controlee_c10.py\": \"36c492918ada6ea94dfdb099a586304e1fd604b63275e2e8910add89565d3370\", \"sauvegardes/avant_c10_2026-12-30/MANIFESTE_SHA256.txt\": \"c113aebf7b0313864b283b0b0554b5d2ab5f83243dbacd91421abbc33ccfbed3\", \"tests_continuite_c10.py\": \"1443cdddc044319a4a2278fd9a4fdecc62ee54a6facd252151678f28ff596ec1\", \"tests_decisions_e6.py\": \"87d62df23c8b84796a5f70ba9bb605b1781ace82e9c1480806cd298fae19e76c\"}, \"hypotheses_utilisees\": [\"les empreintes et chaînes suffisent à détecter toute modification non autorisée des traces\"], \"justification\": \"mandat C10 : continuité, fidélité de la mémoire, préservation des décisions\", \"liens\": [\"D-0001\"], \"option_retenue\": \"finaliser e6 + contrôleur de reprise\", \"options\": [\"finaliser e6 seulement\", \"finaliser e6 + contrôleur de reprise\", \"aller directement à e7\"], \"preuves\": [{\"description\": \"migration legacy vérifiée : 5 décisions, statuts conservés\", \"empreinte\": null, \"source\": \"REGISTRE_DECISIONS_ETAT.json (format 1.0 → 2.0)\"}, {\"description\": \"campagne 10 cycles : 3 interruptions, contenus inchangés, propositions intactes, double exécution refusée\", \"empreinte\": null, \"source\": \"tests_continuite_c10.py (exécution réelle)\"}], \"probleme\": \"le cœur e6 ne couvrait ni la continuité décisionnelle ni la reprise vérifiable\", \"refus_de_decider\": false, \"registre\": \"e6\", \"remplace\": null, \"remplace_par\": null, \"statut\": \"appliquee\", \"type\": \"technique\", \"version\": 1}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T20:41:34+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "version": 1,
+      "description": "C10 : e6 finalisé (mémoire des décisions complète) + contrôleur de reprise + campagnes de continuité — continuité décisionnelle et reprise vérifiable",
+      "composant": "e6",
+      "type": "technique",
+      "justification": "mandat C10 : continuité, fidélité de la mémoire, préservation des décisions",
+      "contexte": "ESPACE_EXP_E — 9 cycles terminés, 212 tests au départ",
+      "probleme": "le cœur e6 ne couvrait ni la continuité décisionnelle ni la reprise vérifiable",
+      "options": [
+       "finaliser e6 seulement",
+       "finaliser e6 + contrôleur de reprise",
+       "aller directement à e7"
+      ],
+      "option_retenue": "finaliser e6 + contrôleur de reprise",
+      "refus_de_decider": false,
+      "hypotheses_utilisees": [
+       "les empreintes et chaînes suffisent à détecter toute modification non autorisée des traces"
+      ],
+      "preuves": [
+       {
+        "description": "migration legacy vérifiée : 5 décisions, statuts conservés",
+        "source": "REGISTRE_DECISIONS_ETAT.json (format 1.0 → 2.0)",
+        "empreinte": null
+       },
+       {
+        "description": "campagne 10 cycles : 3 interruptions, contenus inchangés, propositions intactes, double exécution refusée",
+        "source": "tests_continuite_c10.py (exécution réelle)",
+        "empreinte": null
+       }
+      ],
+      "confiance": 0.9,
+      "statut": "appliquee",
+      "empreintes_fichiers": {
+       "decisions_e6.py": "122e8c08b0c3abcc74898a4f57c93aa5707c8ea67d9f50a7f04d719f7ced9cbc",
+       "tests_decisions_e6.py": "87d62df23c8b84796a5f70ba9bb605b1781ace82e9c1480806cd298fae19e76c",
+       "reprise_controlee_c10.py": "36c492918ada6ea94dfdb099a586304e1fd604b63275e2e8910add89565d3370",
+       "tests_continuite_c10.py": "1443cdddc044319a4a2278fd9a4fdecc62ee54a6facd252151678f28ff596ec1",
+       "sauvegardes/avant_c10_2026-12-30/MANIFESTE_SHA256.txt": "c113aebf7b0313864b283b0b0554b5d2ab5f83243dbacd91421abbc33ccfbed3"
+      },
+      "auteur": "agent — cycle C10 (mandat §1-§11)",
+      "cycle_origine": "C10",
+      "date_creation": "2026-12-30T20:41:34+00:00Z",
+      "liens": [
+       "D-0001"
+      ],
+      "remplace": null,
+      "remplace_par": null
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — cycle C10 (mandat §1-§11)",
+     "motif": null
+    }
+   ]
+  },
+  "E-0007": {
+   "id": "E-0007",
+   "type": "decision",
+   "contenu": {
+    "registre": "e6",
+    "version": 1,
+    "description": "C11 : mémoire longue, épisodique, sémantique et conservation inter-cycles (e7) + campagne DEV/VAL à volumes réels",
+    "composant": "e7",
+    "type": "technique",
+    "justification": "mandat C11 : conservation durable, traçabilité, récupération fidèle",
+    "contexte": "ESPACE_EXP_E — 10 cycles terminés, 246 tests au départ du cycle",
+    "probleme": "la mémoire e1–e6 ne couvrait ni la mémoire longue multi-catégories interconnectée ni la conservation inter-cycles avec contradictions coexistantes et récupération à raisons",
+    "options": [
+     "stockage parallèle séparé",
+     "couche e7 au-dessus de e1–e6 (interconnectée)",
+     "étendre e1 directement"
+    ],
+    "option_retenue": "couche e7 au-dessus de e1–e6 (interconnectée)",
+    "refus_de_decider": false,
+    "hypotheses_utilisees": [
+     "les catégories A–F peuvent partager les mêmes entrées e1 sans duplication incohérente"
+    ],
+    "preuves": [
+     {
+      "description": "23/23 tests e7 + suite complète 269/269 sur 9 suites (subprocess réels)",
+      "source": "tests_memoire_longue_e7.py",
+      "empreinte": null
+     },
+     {
+      "description": "campagne DEV (20261231) + VAL (31122026) : 1125 connaissances, 500 relations, 100 expériences, 100 décisions, 369 recherches, 5 sessions — récupération exacte après redémarrage, statuts inchangés",
+      "source": "RESULTATS_C11_CAMPAGNE.json",
+      "empreinte": null
+     },
+     {
+      "description": "30 contradictions consignées coexistantes ; 60 réfutées + 20 remplacées signalées sans suppression ; VAL jamais utilisé pour adapter le moteur",
+      "source": "campagne_c11.py (exécution réelle)",
+      "empreinte": null
+     }
+    ],
+    "confiance": 0.9,
+    "statut": "appliquee",
+    "empreintes_fichiers": {
+     "memoire_longue_e7.py": "7beb92c1d4b52ccd3859569e33d93b7bcbb65f71b189d41a894c00835657a818",
+     "tests_memoire_longue_e7.py": "a646818adebe54083508eeda55d05471f7294fe38ade38f56af65e3b456f8636",
+     "campagne_c11.py": "3b53c1d12c17ebcf02b33b116111662075d76ec4ccf5313a7ce4a6229b8514ec",
+     "RESULTATS_C11_CAMPAGNE.json": "d981e6f73b95e8653950f0211f1fd2df57444cfe3841284cc5fa3b006ecc76c8"
+    },
+    "auteur": "agent — cycle C11 (mandat §1-§14)",
+    "cycle_origine": "C11",
+    "date_creation": "2026-12-30T21:15:31+00:00Z",
+    "liens": [
+     "D-0001"
+    ],
+    "remplace": null,
+    "remplace_par": null
+   },
+   "source": "agent — cycle C11 (mandat §1-§14)",
+   "confiance": 0.9,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"auteur\": \"agent — cycle C11 (mandat §1-§14)\", \"composant\": \"e7\", \"confiance\": 0.9, \"contexte\": \"ESPACE_EXP_E — 10 cycles terminés, 246 tests au départ du cycle\", \"cycle_origine\": \"C11\", \"date_creation\": \"2026-12-30T21:15:31+00:00Z\", \"description\": \"C11 : mémoire longue, épisodique, sémantique et conservation inter-cycles (e7) + campagne DEV/VAL à volumes réels\", \"empreintes_fichiers\": {\"RESULTATS_C11_CAMPAGNE.json\": \"d981e6f73b95e8653950f0211f1fd2df57444cfe3841284cc5fa3b006ecc76c8\", \"campagne_c11.py\": \"3b53c1d12c17ebcf02b33b116111662075d76ec4ccf5313a7ce4a6229b8514ec\", \"memoire_longue_e7.py\": \"7beb92c1d4b52ccd3859569e33d93b7bcbb65f71b189d41a894c00835657a818\", \"tests_memoire_longue_e7.py\": \"a646818adebe54083508eeda55d05471f7294fe38ade38f56af65e3b456f8636\"}, \"hypotheses_utilisees\": [\"les catégories A–F peuvent partager les mêmes entrées e1 sans duplication incohérente\"], \"justification\": \"mandat C11 : conservation durable, traçabilité, récupération fidèle\", \"liens\": [\"D-0001\"], \"option_retenue\": \"couche e7 au-dessus de e1–e6 (interconnectée)\", \"options\": [\"stockage parallèle séparé\", \"couche e7 au-dessus de e1–e6 (interconnectée)\", \"étendre e1 directement\"], \"preuves\": [{\"description\": \"23/23 tests e7 + suite complète 269/269 sur 9 suites (subprocess réels)\", \"empreinte\": null, \"source\": \"tests_memoire_longue_e7.py\"}, {\"description\": \"campagne DEV (20261231) + VAL (31122026) : 1125 connaissances, 500 relations, 100 expériences, 100 décisions, 369 recherches, 5 sessions — récupération exacte après redémarrage, statuts inchangés\", \"empreinte\": null, \"source\": \"RESULTATS_C11_CAMPAGNE.json\"}, {\"description\": \"30 contradictions consignées coexistantes ; 60 réfutées + 20 remplacées signalées sans suppression ; VAL jamais utilisé pour adapter le moteur\", \"empreinte\": null, \"source\": \"campagne_c11.py (exécution réelle)\"}], \"probleme\": \"la mémoire e1–e6 ne couvrait ni la mémoire longue multi-catégories interconnectée ni la conservation inter-cycles avec contradictions coexistantes et récupération à raisons\", \"refus_de_decider\": false, \"registre\": \"e6\", \"remplace\": null, \"remplace_par\": null, \"statut\": \"appliquee\", \"type\": \"technique\", \"version\": 1}, \"t\": \"decision\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T21:15:31+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "registre": "e6",
+      "version": 1,
+      "description": "C11 : mémoire longue, épisodique, sémantique et conservation inter-cycles (e7) + campagne DEV/VAL à volumes réels",
+      "composant": "e7",
+      "type": "technique",
+      "justification": "mandat C11 : conservation durable, traçabilité, récupération fidèle",
+      "contexte": "ESPACE_EXP_E — 10 cycles terminés, 246 tests au départ du cycle",
+      "probleme": "la mémoire e1–e6 ne couvrait ni la mémoire longue multi-catégories interconnectée ni la conservation inter-cycles avec contradictions coexistantes et récupération à raisons",
+      "options": [
+       "stockage parallèle séparé",
+       "couche e7 au-dessus de e1–e6 (interconnectée)",
+       "étendre e1 directement"
+      ],
+      "option_retenue": "couche e7 au-dessus de e1–e6 (interconnectée)",
+      "refus_de_decider": false,
+      "hypotheses_utilisees": [
+       "les catégories A–F peuvent partager les mêmes entrées e1 sans duplication incohérente"
+      ],
+      "preuves": [
+       {
+        "description": "23/23 tests e7 + suite complète 269/269 sur 9 suites (subprocess réels)",
+        "source": "tests_memoire_longue_e7.py",
+        "empreinte": null
+       },
+       {
+        "description": "campagne DEV (20261231) + VAL (31122026) : 1125 connaissances, 500 relations, 100 expériences, 100 décisions, 369 recherches, 5 sessions — récupération exacte après redémarrage, statuts inchangés",
+        "source": "RESULTATS_C11_CAMPAGNE.json",
+        "empreinte": null
+       },
+       {
+        "description": "30 contradictions consignées coexistantes ; 60 réfutées + 20 remplacées signalées sans suppression ; VAL jamais utilisé pour adapter le moteur",
+        "source": "campagne_c11.py (exécution réelle)",
+        "empreinte": null
+       }
+      ],
+      "confiance": 0.9,
+      "statut": "appliquee",
+      "empreintes_fichiers": {
+       "memoire_longue_e7.py": "7beb92c1d4b52ccd3859569e33d93b7bcbb65f71b189d41a894c00835657a818",
+       "tests_memoire_longue_e7.py": "a646818adebe54083508eeda55d05471f7294fe38ade38f56af65e3b456f8636",
+       "campagne_c11.py": "3b53c1d12c17ebcf02b33b116111662075d76ec4ccf5313a7ce4a6229b8514ec",
+       "RESULTATS_C11_CAMPAGNE.json": "d981e6f73b95e8653950f0211f1fd2df57444cfe3841284cc5fa3b006ecc76c8"
+      },
+      "auteur": "agent — cycle C11 (mandat §1-§14)",
+      "cycle_origine": "C11",
+      "date_creation": "2026-12-30T21:15:31+00:00Z",
+      "liens": [
+       "D-0001"
+      ],
+      "remplace": null,
+      "remplace_par": null
+     },
+     "statut": "hypothese",
+     "confiance": 0.9,
+     "source": "agent — cycle C11 (mandat §1-§14)",
+     "motif": null
+    }
+   ]
+  }
+ },
+ "horodatage": "2026-12-30T22:10:47+00:00Z",
+ "empreinte_contenu": "723265c31b514748c7236ce970cb76bccebc7518f9f0889b9c0032ac92add663"
+}

@@ -1,0 +1,99 @@
+{
+ "phrase": "Le chef du village a annoncé que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine.",
+ "attendu": {
+  "incertitudes_presentes": true
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-069",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Le chef du village a annoncé que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine.",
+   "reprise_textuelle": "Le chef du village a annoncé que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "chef",
+    "forme_originale": "Le chef du village",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Le chef du village"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "que les enfants qui ont termine leurs devoirs recevront des mangues",
+    "forme_originale": "que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "annoncer",
+    "forme_textuelle": "a annoncé",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Le chef du village a annoncé que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine.",
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "incertitudes_presentes": true
+   }
+  },
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "incertitudes_presentes": true
+   }
+  }
+ },
+ "verdict": "OK"
+}

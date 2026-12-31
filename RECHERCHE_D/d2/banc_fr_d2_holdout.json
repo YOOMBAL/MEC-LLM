@@ -1,0 +1,117 @@
+[
+ {
+  "id": "H-01",
+  "cat": "assertion_simple",
+  "phrase": "Le planton a arrosé les tomates ce soir.",
+  "attendu": [
+   "OBJET: planton",
+   "OBJET: tomate",
+   "FAIT: arroser(tomate)",
+   "TEMPORALITE: ce soir"
+  ]
+ },
+ {
+  "id": "H-02",
+  "cat": "negation",
+  "phrase": "Les serres B et C n'ont pas été arrosées cette nuit.",
+  "attendu": [
+   "OBJET: serre_B",
+   "OBJET: serre_C",
+   "NEGATION: arroser(serre_B)",
+   "NEGATION: arroser(serre_C)",
+   "TEMPORALITE: cette nuit"
+  ]
+ },
+ {
+  "id": "H-03",
+  "cat": "phrases_complexes",
+  "phrase": "Le basilic qui a été traité est malade.",
+  "attendu": [
+   "OBJET: basilic",
+   "FAIT: traiter(basilic)",
+   "FAIT: malade(basilic)"
+  ]
+ },
+ {
+  "id": "H-04",
+  "cat": "question",
+  "phrase": "Combien de plants de tomates ont été récoltés ?",
+  "attendu": [
+   "OBJET: tomate",
+   "QUESTION: recolter(tomate,?V)"
+  ]
+ },
+ {
+  "id": "H-05",
+  "cat": "negation",
+  "phrase": "La serre A n'a jamais été ouverte depuis lundi dernier.",
+  "attendu": [
+   "OBJET: serre_A",
+   "NEGATION: ouvrir(serre_A)",
+   "TEMPORALITE: lundi dernier"
+  ]
+ },
+ {
+  "id": "H-06",
+  "cat": "expression_nouvelle",
+  "phrase": "Le vournel de la serre B a été traité.",
+  "attendu": [
+   "OBJET: serre_B",
+   "FAIT: traiter(vournel)",
+   "INCONNU: vournel"
+  ]
+ },
+ {
+  "id": "H-07",
+  "cat": "conditions",
+  "phrase": "Si la serre C est humide, alors elle doit être fermée.",
+  "attendu": [
+   "OBJET: serre_C",
+   "INCONNU: fermer"
+  ]
+ },
+ {
+  "id": "H-08",
+  "cat": "relations_propositions",
+  "phrase": "Les tomates ont été arrosées, le basilic a été traité et la serre A a été ouverte.",
+  "attendu": [
+   "OBJET: tomate",
+   "OBJET: basilic",
+   "OBJET: serre_A",
+   "FAIT: arroser(tomate)",
+   "FAIT: traiter(basilic)",
+   "FAIT: ouvrir(serre_A)"
+  ]
+ },
+ {
+  "id": "H-09",
+  "cat": "homonymie",
+  "phrase": "Le planton a ouvert la porte de la serre B ce soir.",
+  "attendu": [
+   "OBJET: planton",
+   "OBJET: porte_serre_B",
+   "FAIT: ouvrir(porte_serre_B)",
+   "TEMPORALITE: ce soir"
+  ]
+ },
+ {
+  "id": "H-10",
+  "cat": "valeur_numerique",
+  "phrase": "La serre D a été mesurée à 18 degrés ce matin.",
+  "attendu": [
+   "FAIT: mesurer(serre_D,18)",
+   "INCONNU: serre_D",
+   "TEMPORALITE: ce matin"
+  ]
+ },
+ {
+  "id": "H-11",
+  "cat": "negation",
+  "phrase": "Aucune tomate n'a été traitée hier.",
+  "attendu": [
+   "OBJET: tomate",
+   "NEGATION: traiter(tomate)",
+   "TEMPORALITE: hier"
+  ]
+ }
+]

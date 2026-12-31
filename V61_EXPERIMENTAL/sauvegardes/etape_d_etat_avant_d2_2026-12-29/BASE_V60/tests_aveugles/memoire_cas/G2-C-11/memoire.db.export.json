@@ -1,0 +1,63 @@
+{
+ "connaissances": [
+  {
+   "id": "K-000",
+   "type": "FAIT",
+   "sujet": "Sujet0",
+   "predicat": "vit_dans",
+   "objet": "Objet0",
+   "negatif": false,
+   "contenu": "Sujet0 vit_dans Objet0",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T01:46:30.788Z",
+   "session": "AV-ECRITURE",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "K-001",
+   "type": "FAIT",
+   "sujet": "Sujet1",
+   "predicat": "vit_dans",
+   "objet": "Objet1",
+   "negatif": false,
+   "contenu": "Sujet1 vit_dans Objet1",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T01:46:30.808Z",
+   "session": "AV-ECRITURE",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

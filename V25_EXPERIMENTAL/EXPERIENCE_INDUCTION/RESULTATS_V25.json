@@ -1,0 +1,1004 @@
+{
+  "version": "V25",
+  "date_execution": "2026-12-28T03:46:01.486128+00:00",
+  "environnement": {
+    "python": "3.13.18",
+    "plateforme": "Linux-6.1.190+-x86_64-with-glibc2.41",
+    "systeme": "Linux",
+    "repertoire": "/home/user/MEC-LLM/V25_EXPERIMENTAL/EXPERIENCE_INDUCTION",
+    "interprete": "/usr/local/bin/python3"
+  },
+  "corrections": {
+    "resultats": {
+      "ensemble": {
+        "realises": 35,
+        "REUSSI": 35,
+        "ECHOUE": 0,
+        "NON_CONCLUANT": 0,
+        "NON_EXECUTE": 0
+      },
+      "individuels": {
+        "realises": 1,
+        "REUSSI": 1,
+        "ECHOUE": 0,
+        "NON_CONCLUANT": 0,
+        "NON_EXECUTE": 34
+      },
+      "redemarrage": {
+        "realises": 1,
+        "REUSSI": 1,
+        "ECHOUE": 0,
+        "NON_CONCLUANT": 0,
+        "NON_EXECUTE": 34
+      },
+      "temps_ensemble_s": 0.21119,
+      "temps_individuels_s": 0.238282,
+      "temps_redemarrage_s": 0.135968,
+      "pic_memoire_mo": 0.363
+    },
+    "ok": true,
+    "bilan": {
+      "realises": 35,
+      "REUSSI": 35,
+      "ECHOUE": 0,
+      "NON_CONCLUANT": 0,
+      "NON_EXECUTE": 0
+    }
+  },
+  "experiences": {
+    "EXP_J1": {
+      "nom": "EXP_J1",
+      "tests_realises": 6,
+      "tests_reussis": 6,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "jeu": "J1",
+        "observations": 5,
+        "candidates": [
+          {
+            "id": "CAND_001",
+            "classe": "(aucune)",
+            "relation": "possede_propriete",
+            "objet": "ecaille",
+            "statut": "INSUFFISANT",
+            "support": 1,
+            "couverture": 0,
+            "contre_exemples": [],
+            "precision": 0.0,
+            "rappel": 0.0,
+            "observations_positives": [
+              "poisson"
+            ],
+            "classe_ancetre_commune": false,
+            "justification": [
+              "support 1 < seuil 3"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.278834+00:00",
+            "origine": "jeu_J1",
+            "validation_humaine": null,
+            "refutations": []
+          },
+          {
+            "id": "CAND_002",
+            "classe": "(aucune)",
+            "relation": "possede_propriete",
+            "objet": "plumes",
+            "statut": "INSUFFISANT",
+            "support": 1,
+            "couverture": 0,
+            "contre_exemples": [],
+            "precision": 0.0,
+            "rappel": 0.0,
+            "observations_positives": [
+              "canari"
+            ],
+            "classe_ancetre_commune": false,
+            "justification": [
+              "support 1 < seuil 3"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.278883+00:00",
+            "origine": "jeu_J1",
+            "validation_humaine": null,
+            "refutations": []
+          },
+          {
+            "id": "CAND_003",
+            "classe": "mammifère",
+            "relation": "possede_propriete",
+            "objet": "poil",
+            "statut": "HYPOTHESE",
+            "support": 3,
+            "couverture": 3,
+            "contre_exemples": [],
+            "precision": 1.0,
+            "rappel": 1.0,
+            "observations_positives": [
+              "dauphin",
+              "chien",
+              "chat"
+            ],
+            "classe_ancetre_commune": true,
+            "justification": [
+              "classe candidate: mammifère",
+              "ancetre commun: ['animal', 'mammifère']",
+              "couverture=3, contre_exemples=0, precision=1.00"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.279729+00:00",
+            "origine": "jeu_J1",
+            "validation_humaine": null,
+            "refutations": []
+          }
+        ],
+        "statuts": [
+          "INSUFFISANT",
+          "INSUFFISANT",
+          "HYPOTHESE"
+        ],
+        "temps_s": 0.001238,
+        "pic_memoire_mo": 0.014,
+        "test": {
+          "CAND_003": {
+            "candidat": "CAND_003",
+            "statut": "HYPOTHESE",
+            "classe": "mammifère",
+            "objet": "poil",
+            "predictions": [
+              {
+                "sujet": "vache",
+                "predit": true,
+                "reel": true
+              },
+              {
+                "sujet": "poisson",
+                "predit": false,
+                "reel": true
+              }
+            ],
+            "erreurs": [],
+            "faux_positifs": [],
+            "faux_negatifs": [
+              "poisson"
+            ],
+            "metriques": {
+              "predictions": 2,
+              "vrais_positifs": 1,
+              "vrais_negatifs": 0,
+              "faux_positifs": 0,
+              "faux_negatifs": 1,
+              "precision_test": 1.0
+            }
+          }
+        },
+        "etat_memoire": {
+          "connnaissances": 15,
+          "par_type": {
+            "ACQUIS": 15
+          },
+          "par_statut": {
+            "VALIDE": 15
+          },
+          "regles": 0,
+          "regles_negation": 0,
+          "candidates": 3,
+          "evenements_journal": 10,
+          "empreinte_memoire": "0781ffd32d8f1ac6311586d17b8d14ab1b0be99c53be48bf9f896a0887e7f294"
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP_J2": {
+      "nom": "EXP_J2",
+      "tests_realises": 3,
+      "tests_reussis": 3,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "jeu": "J2",
+        "observations": 3,
+        "candidates": [
+          {
+            "id": "CAND_001",
+            "classe": "oiseau",
+            "relation": "possede_propriete",
+            "objet": "voler",
+            "statut": "PARTIELLE",
+            "support": 3,
+            "couverture": 2,
+            "contre_exemples": [
+              "pingouin"
+            ],
+            "precision": 0.6667,
+            "rappel": 0.6667,
+            "observations_positives": [
+              "canari",
+              "moineau"
+            ],
+            "classe_ancetre_commune": true,
+            "justification": [
+              "classe candidate: oiseau",
+              "ancetre commun: ['animal', 'oiseau']",
+              "couverture=2, contre_exemples=1, precision=0.67"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.305467+00:00",
+            "origine": "jeu_J2",
+            "validation_humaine": null,
+            "refutations": []
+          }
+        ],
+        "statuts": [
+          "PARTIELLE"
+        ],
+        "temps_s": 0.000839,
+        "pic_memoire_mo": 0.011,
+        "test": {
+          "CAND_001": {
+            "candidat": "CAND_001",
+            "statut": "PARTIELLE",
+            "classe": "oiseau",
+            "objet": "voler",
+            "predictions": [
+              {
+                "sujet": "hirondelle",
+                "predit": true,
+                "reel": true
+              }
+            ],
+            "erreurs": [],
+            "faux_positifs": [],
+            "faux_negatifs": [],
+            "metriques": {
+              "predictions": 1,
+              "vrais_positifs": 1,
+              "vrais_negatifs": 0,
+              "faux_positifs": 0,
+              "faux_negatifs": 0,
+              "precision_test": 1.0
+            }
+          }
+        },
+        "etat_memoire": {
+          "connnaissances": 11,
+          "par_type": {
+            "ACQUIS": 11
+          },
+          "par_statut": {
+            "VALIDE": 11
+          },
+          "regles": 0,
+          "regles_negation": 0,
+          "candidates": 1,
+          "evenements_journal": 8,
+          "empreinte_memoire": "2b39d743b622914451342344149f0bd5d926394670924bd44d65180c84c8bd45"
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP_J3": {
+      "nom": "EXP_J3",
+      "tests_realises": 2,
+      "tests_reussis": 2,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "jeu": "J3",
+        "observations": 4,
+        "candidates": [
+          {
+            "id": "CAND_001",
+            "classe": "K",
+            "relation": "possede_propriete",
+            "objet": "P",
+            "statut": "PARTIELLE",
+            "support": 3,
+            "couverture": 2,
+            "contre_exemples": [
+              "A"
+            ],
+            "precision": 0.6667,
+            "rappel": 0.6667,
+            "observations_positives": [
+              "A",
+              "B",
+              "C"
+            ],
+            "classe_ancetre_commune": true,
+            "justification": [
+              "classe candidate: K",
+              "ancetre commun: ['K', 'animal']",
+              "couverture=2, contre_exemples=1, precision=0.67"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.325682+00:00",
+            "origine": "jeu_J3",
+            "validation_humaine": null,
+            "refutations": []
+          }
+        ],
+        "statuts": [
+          "PARTIELLE"
+        ],
+        "temps_s": 0.001091,
+        "pic_memoire_mo": 0.014,
+        "test": {},
+        "etat_memoire": {
+          "connnaissances": 8,
+          "par_type": {
+            "ACQUIS": 8
+          },
+          "par_statut": {
+            "VALIDE": 8
+          },
+          "regles": 0,
+          "regles_negation": 0,
+          "candidates": 1,
+          "evenements_journal": 7,
+          "empreinte_memoire": "b0f4a76ab097ff5a377f999993bdf7a9e9a6c9113f722a85556aec30edc35a72"
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP_J4": {
+      "nom": "EXP_J4",
+      "tests_realises": 2,
+      "tests_reussis": 2,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "jeu": "J4",
+        "observations": 6,
+        "candidates": [
+          {
+            "id": "CAND_001",
+            "classe": "(aucune)",
+            "relation": "possede_propriete",
+            "objet": "ecaille",
+            "statut": "INSUFFISANT",
+            "support": 1,
+            "couverture": 0,
+            "contre_exemples": [],
+            "precision": 0.0,
+            "rappel": 0.0,
+            "observations_positives": [
+              "poisson"
+            ],
+            "classe_ancetre_commune": false,
+            "justification": [
+              "support 1 < seuil 3"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.341594+00:00",
+            "origine": "jeu_J4",
+            "validation_humaine": null,
+            "refutations": []
+          },
+          {
+            "id": "CAND_002",
+            "classe": "(aucune)",
+            "relation": "possede_propriete",
+            "objet": "plumes",
+            "statut": "INSUFFISANT",
+            "support": 1,
+            "couverture": 0,
+            "contre_exemples": [],
+            "precision": 0.0,
+            "rappel": 0.0,
+            "observations_positives": [
+              "canari"
+            ],
+            "classe_ancetre_commune": false,
+            "justification": [
+              "support 1 < seuil 3"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.341637+00:00",
+            "origine": "jeu_J4",
+            "validation_humaine": null,
+            "refutations": []
+          },
+          {
+            "id": "CAND_003",
+            "classe": "(aucune)",
+            "relation": "possede_propriete",
+            "objet": "poil",
+            "statut": "INSUFFISANT",
+            "support": 1,
+            "couverture": 0,
+            "contre_exemples": [],
+            "precision": 0.0,
+            "rappel": 0.0,
+            "observations_positives": [
+              "dauphin"
+            ],
+            "classe_ancetre_commune": false,
+            "justification": [
+              "support 1 < seuil 3"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.341673+00:00",
+            "origine": "jeu_J4",
+            "validation_humaine": null,
+            "refutations": []
+          },
+          {
+            "id": "CAND_004",
+            "classe": "animal",
+            "relation": "possede_propriete",
+            "objet": "vivant",
+            "statut": "A_VERIFIER",
+            "support": 3,
+            "couverture": 3,
+            "contre_exemples": [],
+            "precision": 1.0,
+            "rappel": 1.0,
+            "observations_positives": [
+              "dauphin",
+              "canari",
+              "poisson"
+            ],
+            "classe_ancetre_commune": true,
+            "justification": [
+              "classe candidate: animal",
+              "ancetre commun: ['animal']",
+              "classe candidate a profondeur 0 : specificite insuffisante",
+              "couverture=3, contre_exemples=0, precision=1.00"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.342665+00:00",
+            "origine": "jeu_J4",
+            "validation_humaine": null,
+            "refutations": []
+          }
+        ],
+        "statuts": [
+          "INSUFFISANT",
+          "INSUFFISANT",
+          "INSUFFISANT",
+          "A_VERIFIER"
+        ],
+        "temps_s": 0.001626,
+        "pic_memoire_mo": 0.02,
+        "test": {},
+        "etat_memoire": {
+          "connnaissances": 12,
+          "par_type": {
+            "ACQUIS": 12
+          },
+          "par_statut": {
+            "VALIDE": 12
+          },
+          "regles": 0,
+          "regles_negation": 0,
+          "candidates": 4,
+          "evenements_journal": 8,
+          "empreinte_memoire": "2f7a6ef8f2863c111e758bf84a0d93d61a099fd55a16cd7ce34be6accd344d44"
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP_J5": {
+      "nom": "EXP_J5",
+      "tests_realises": 2,
+      "tests_reussis": 2,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "jeu": "J5",
+        "observations": 1,
+        "candidates": [
+          {
+            "id": "CAND_001",
+            "classe": "(aucune)",
+            "relation": "possede_propriete",
+            "objet": "poil",
+            "statut": "INSUFFISANT",
+            "support": 1,
+            "couverture": 0,
+            "contre_exemples": [],
+            "precision": 0.0,
+            "rappel": 0.0,
+            "observations_positives": [
+              "chat"
+            ],
+            "classe_ancetre_commune": false,
+            "justification": [
+              "support 1 < seuil 3"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.372702+00:00",
+            "origine": "jeu_J5",
+            "validation_humaine": null,
+            "refutations": []
+          }
+        ],
+        "statuts": [
+          "INSUFFISANT"
+        ],
+        "temps_s": 0.000176,
+        "pic_memoire_mo": 0.002,
+        "test": {},
+        "etat_memoire": {
+          "connnaissances": 4,
+          "par_type": {
+            "ACQUIS": 4
+          },
+          "par_statut": {
+            "VALIDE": 4
+          },
+          "regles": 0,
+          "regles_negation": 0,
+          "candidates": 1,
+          "evenements_journal": 5,
+          "empreinte_memoire": "cdfd8c973424e1f0c21f3f2b608c41d812a67bb41f05d2c1c21d9fc95088daed"
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP_J6": {
+      "nom": "EXP_J6",
+      "tests_realises": 6,
+      "tests_reussis": 6,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "jeu": "J6",
+        "observations": 3,
+        "candidates": [
+          {
+            "id": "CAND_001",
+            "classe": "canide",
+            "relation": "possede_propriete",
+            "objet": "fourrure",
+            "statut": "HYPOTHESE",
+            "support": 3,
+            "couverture": 3,
+            "contre_exemples": [],
+            "precision": 1.0,
+            "rappel": 1.0,
+            "observations_positives": [
+              "renard",
+              "loup",
+              "coyote"
+            ],
+            "classe_ancetre_commune": true,
+            "justification": [
+              "classe candidate: canide",
+              "ancetre commun: ['animal', 'canide', 'mammifère']",
+              "couverture=3, contre_exemples=0, precision=1.00"
+            ],
+            "date_proposition": "2026-12-28T03:46:01.389716+00:00",
+            "origine": "jeu_J6",
+            "validation_humaine": null,
+            "refutations": []
+          }
+        ],
+        "statuts": [
+          "HYPOTHESE"
+        ],
+        "temps_s": 0.001185,
+        "pic_memoire_mo": 0.017,
+        "test": {
+          "CAND_001": {
+            "candidat": "CAND_001",
+            "statut": "HYPOTHESE",
+            "classe": "canide",
+            "objet": "fourrure",
+            "predictions": [
+              {
+                "sujet": "chien",
+                "predit": true,
+                "reel": true
+              },
+              {
+                "sujet": "ours",
+                "predit": false,
+                "reel": true
+              }
+            ],
+            "erreurs": [],
+            "faux_positifs": [],
+            "faux_negatifs": [
+              "ours"
+            ],
+            "metriques": {
+              "predictions": 2,
+              "vrais_positifs": 1,
+              "vrais_negatifs": 0,
+              "faux_positifs": 0,
+              "faux_negatifs": 1,
+              "precision_test": 1.0
+            }
+          }
+        },
+        "etat_memoire": {
+          "connnaissances": 13,
+          "par_type": {
+            "ACQUIS": 13
+          },
+          "par_statut": {
+            "VALIDE": 13
+          },
+          "regles": 0,
+          "regles_negation": 0,
+          "candidates": 1,
+          "evenements_journal": 10,
+          "empreinte_memoire": "5b434188885336f0d26cac5e72302822824e163016f9414796e9a251913749b8"
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP_VALIDATION_HUMAINE": {
+      "nom": "EXP_VALIDATION_HUMAINE",
+      "tests_realises": 7,
+      "tests_reussis": 7,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "decision": {
+          "candidat": "CAND_001",
+          "decideur": "humain_V25",
+          "decision": "VALIDE",
+          "date": "2026-12-28T03:46:01.419297+00:00",
+          "regle_creée": "REGLE_001"
+        },
+        "statut_final_candidate": "REFUTEE"
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    }
+  },
+  "evaluateur": {
+    "par_jeu": {
+      "J1": {
+        "jeu": "J1",
+        "evaluations": [
+          {
+            "candidate": "CAND_001",
+            "classe": "(aucune)",
+            "propriete": "ecaille",
+            "statut_inducteur": "INSUFFISANT",
+            "recalcul": {
+              "classe": "(aucune)",
+              "propriete": "ecaille",
+              "membres_observés": [],
+              "support": 1,
+              "couverture": 0,
+              "contre_exemples": [],
+              "precision": 0.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          },
+          {
+            "candidate": "CAND_002",
+            "classe": "(aucune)",
+            "propriete": "plumes",
+            "statut_inducteur": "INSUFFISANT",
+            "recalcul": {
+              "classe": "(aucune)",
+              "propriete": "plumes",
+              "membres_observés": [],
+              "support": 1,
+              "couverture": 0,
+              "contre_exemples": [],
+              "precision": 0.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          },
+          {
+            "candidate": "CAND_003",
+            "classe": "mammifère",
+            "propriete": "poil",
+            "statut_inducteur": "HYPOTHESE",
+            "recalcul": {
+              "classe": "mammifère",
+              "propriete": "poil",
+              "membres_observés": [
+                "chat",
+                "chien",
+                "dauphin"
+              ],
+              "support": 3,
+              "couverture": 3,
+              "contre_exemples": [],
+              "precision": 1.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          }
+        ],
+        "conformes": 3,
+        "ecarts": 0
+      },
+      "J2": {
+        "jeu": "J2",
+        "evaluations": [
+          {
+            "candidate": "CAND_001",
+            "classe": "oiseau",
+            "propriete": "voler",
+            "statut_inducteur": "PARTIELLE",
+            "recalcul": {
+              "classe": "oiseau",
+              "propriete": "voler",
+              "membres_observés": [
+                "canari",
+                "moineau",
+                "pingouin"
+              ],
+              "support": 2,
+              "couverture": 2,
+              "contre_exemples": [
+                "pingouin"
+              ],
+              "precision": 0.6667
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          }
+        ],
+        "conformes": 1,
+        "ecarts": 0
+      },
+      "J3": {
+        "jeu": "J3",
+        "evaluations": [
+          {
+            "candidate": "CAND_001",
+            "classe": "K",
+            "propriete": "P",
+            "statut_inducteur": "PARTIELLE",
+            "recalcul": {
+              "classe": "K",
+              "propriete": "P",
+              "membres_observés": [
+                "A",
+                "B",
+                "C"
+              ],
+              "support": 3,
+              "couverture": 2,
+              "contre_exemples": [
+                "A"
+              ],
+              "precision": 0.6667
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          }
+        ],
+        "conformes": 1,
+        "ecarts": 0
+      },
+      "J4": {
+        "jeu": "J4",
+        "evaluations": [
+          {
+            "candidate": "CAND_001",
+            "classe": "(aucune)",
+            "propriete": "ecaille",
+            "statut_inducteur": "INSUFFISANT",
+            "recalcul": {
+              "classe": "(aucune)",
+              "propriete": "ecaille",
+              "membres_observés": [],
+              "support": 1,
+              "couverture": 0,
+              "contre_exemples": [],
+              "precision": 0.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          },
+          {
+            "candidate": "CAND_002",
+            "classe": "(aucune)",
+            "propriete": "plumes",
+            "statut_inducteur": "INSUFFISANT",
+            "recalcul": {
+              "classe": "(aucune)",
+              "propriete": "plumes",
+              "membres_observés": [],
+              "support": 1,
+              "couverture": 0,
+              "contre_exemples": [],
+              "precision": 0.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          },
+          {
+            "candidate": "CAND_003",
+            "classe": "(aucune)",
+            "propriete": "poil",
+            "statut_inducteur": "INSUFFISANT",
+            "recalcul": {
+              "classe": "(aucune)",
+              "propriete": "poil",
+              "membres_observés": [],
+              "support": 1,
+              "couverture": 0,
+              "contre_exemples": [],
+              "precision": 0.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          },
+          {
+            "candidate": "CAND_004",
+            "classe": "animal",
+            "propriete": "vivant",
+            "statut_inducteur": "A_VERIFIER",
+            "recalcul": {
+              "classe": "animal",
+              "propriete": "vivant",
+              "membres_observés": [
+                "canari",
+                "dauphin",
+                "poisson"
+              ],
+              "support": 3,
+              "couverture": 3,
+              "contre_exemples": [],
+              "precision": 1.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          }
+        ],
+        "conformes": 4,
+        "ecarts": 0
+      },
+      "J5": {
+        "jeu": "J5",
+        "evaluations": [
+          {
+            "candidate": "CAND_001",
+            "classe": "(aucune)",
+            "propriete": "poil",
+            "statut_inducteur": "INSUFFISANT",
+            "recalcul": {
+              "classe": "(aucune)",
+              "propriete": "poil",
+              "membres_observés": [],
+              "support": 1,
+              "couverture": 0,
+              "contre_exemples": [],
+              "precision": 0.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          }
+        ],
+        "conformes": 1,
+        "ecarts": 0
+      },
+      "J6": {
+        "jeu": "J6",
+        "evaluations": [
+          {
+            "candidate": "CAND_001",
+            "classe": "canide",
+            "propriete": "fourrure",
+            "statut_inducteur": "HYPOTHESE",
+            "recalcul": {
+              "classe": "canide",
+              "propriete": "fourrure",
+              "membres_observés": [
+                "coyote",
+                "loup",
+                "renard"
+              ],
+              "support": 3,
+              "couverture": 3,
+              "contre_exemples": [],
+              "precision": 1.0
+            },
+            "ecarts": [],
+            "verdict": "CONFORME"
+          }
+        ],
+        "conformes": 1,
+        "ecarts": 0
+      }
+    },
+    "conformes": 11,
+    "ecarts": 0
+  },
+  "verification": {
+    "controles": [
+      {
+        "controle": "structure du JSON V25",
+        "resultat": "OK",
+        "detail": "cles principales presentes"
+      },
+      {
+        "controle": "35 tests de corrections realises et tous reussis",
+        "resultat": "OK",
+        "detail": "35 realises, 35 reussis"
+      },
+      {
+        "controle": "aucun echec ni non concluant dans les corrections",
+        "resultat": "OK",
+        "detail": "ECHOUE=0, NON_CONCLUANT=0"
+      },
+      {
+        "controle": "coherence experiences: realise = reussi + echoue + non concluant",
+        "resultat": "OK",
+        "detail": "total 28, reussis 28, echoues 0"
+      },
+      {
+        "controle": "les six jeux ont ete traites",
+        "resultat": "OK",
+        "detail": "7 experiences"
+      },
+      {
+        "controle": "aucune candidate auto-validee",
+        "resultat": "OK",
+        "detail": "statut VALIDE absent des candidats non valides"
+      },
+      {
+        "controle": "J5 : une seule candidate INSUFFISANT",
+        "resultat": "OK",
+        "detail": "['INSUFFISANT']"
+      },
+      {
+        "controle": "J4 : aucune hypothese certaine",
+        "resultat": "OK",
+        "detail": "statuts=['INSUFFISANT', 'INSUFFISANT', 'INSUFFISANT', 'A_VERIFIER']"
+      },
+      {
+        "controle": "J2 : contre-exemple detecte",
+        "resultat": "OK",
+        "detail": "[('PARTIELLE', ['pingouin'])]"
+      },
+      {
+        "controle": "J3 : candidate non certaine",
+        "resultat": "OK",
+        "detail": "['PARTIELLE']"
+      },
+      {
+        "controle": "evaluateur independant : aucune candidate sans evaluation",
+        "resultat": "OK",
+        "detail": "11 conformes, 0 ecarts"
+      },
+      {
+        "controle": "J1 : precision recalculee = 1.0",
+        "resultat": "OK",
+        "detail": "precision=1.0, couverture=3"
+      },
+      {
+        "controle": "validation humaine tracee",
+        "resultat": "OK",
+        "detail": "humain_V25 -> VALIDE"
+      },
+      {
+        "controle": "journal : marqueurs [REUSSI] des experiences coherents",
+        "resultat": "OK",
+        "detail": "journal(experiences)=28, json=28"
+      }
+    ],
+    "nombre_controles": 14,
+    "controles_ok": 14,
+    "controles_ecarts": 0,
+    "verdict": "CONFORME"
+  },
+  "synthese": {
+    "corrections_ok": true,
+    "tests_corrections": {
+      "realises": 35,
+      "REUSSI": 35,
+      "ECHOUE": 0,
+      "NON_CONCLUANT": 0,
+      "NON_EXECUTE": 0
+    },
+    "experiences_reussies": 7,
+    "experiences_echouees": 0,
+    "evaluateur_conformes": 11,
+    "evaluateur_ecarts": 0,
+    "verification_ok": 14,
+    "verification_total": 14,
+    "verification_verdict": "CONFORME"
+  }
+}

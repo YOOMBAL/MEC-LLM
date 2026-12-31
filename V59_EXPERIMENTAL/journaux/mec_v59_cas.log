@@ -1,0 +1,1337 @@
+2026-12-29T00:45:03.493Z | session=AV-ECRITURE | pid=3005 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:45:03.556Z | session=AV-ECRITURE | pid=3005 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:03.648Z | session=AV-LECTURE | pid=3006 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:45:03.675Z | session=AV-LECTURE | pid=3006 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:03.812Z | session=AV-ECRITURE | pid=3007 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:45:03.887Z | session=AV-ECRITURE | pid=3007 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:03.986Z | session=AV-LECTURE | pid=3008 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:45:04.019Z | session=AV-LECTURE | pid=3008 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:04.181Z | session=AV-ECRITURE | pid=3009 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:45:04.275Z | session=AV-ECRITURE | pid=3009 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:04.374Z | session=AV-LECTURE | pid=3010 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:45:04.400Z | session=AV-LECTURE | pid=3010 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:04.538Z | session=AV-ECRITURE | pid=3011 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:45:04.674Z | session=AV-ECRITURE | pid=3011 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:04.758Z | session=AV-LECTURE | pid=3012 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:45:04.784Z | session=AV-LECTURE | pid=3012 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:05.006Z | session=AV-L | pid=3004 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:45:05.059Z | session=AV-L | pid=3004 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:05.119Z | session=AV-L2 | pid=3004 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:45:05.140Z | session=AV-L2 | pid=3004 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:05.167Z | session=AV-L | pid=3004 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:45:05.452Z | session=AV-ECRITURE | pid=3016 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:45:05.505Z | session=AV-ECRITURE | pid=3016 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:05.592Z | session=AV-LECTURE | pid=3017 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:45:05.617Z | session=AV-LECTURE | pid=3017 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:05.765Z | session=AV-ECRITURE | pid=3018 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:45:05.836Z | session=AV-ECRITURE | pid=3018 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:05.931Z | session=AV-LECTURE | pid=3019 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:45:05.958Z | session=AV-LECTURE | pid=3019 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:06.113Z | session=AV-ECRITURE | pid=3020 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:45:06.205Z | session=AV-ECRITURE | pid=3020 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:06.299Z | session=AV-LECTURE | pid=3021 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:45:06.325Z | session=AV-LECTURE | pid=3021 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:06.468Z | session=AV-ECRITURE | pid=3022 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:45:06.590Z | session=AV-ECRITURE | pid=3022 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:06.678Z | session=AV-LECTURE | pid=3023 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:45:06.706Z | session=AV-LECTURE | pid=3023 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:06.935Z | session=AV-L | pid=3015 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:45:06.992Z | session=AV-L | pid=3015 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:07.050Z | session=AV-L2 | pid=3015 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:45:07.070Z | session=AV-L2 | pid=3015 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:07.095Z | session=AV-L | pid=3015 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:45:07.394Z | session=AV-ECRITURE | pid=3027 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:45:07.453Z | session=AV-ECRITURE | pid=3027 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:07.541Z | session=AV-LECTURE | pid=3028 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:45:07.566Z | session=AV-LECTURE | pid=3028 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:07.707Z | session=AV-ECRITURE | pid=3029 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:45:07.777Z | session=AV-ECRITURE | pid=3029 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:07.872Z | session=AV-LECTURE | pid=3030 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:45:07.905Z | session=AV-LECTURE | pid=3030 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:08.046Z | session=AV-ECRITURE | pid=3031 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:45:08.159Z | session=AV-ECRITURE | pid=3031 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:08.259Z | session=AV-LECTURE | pid=3032 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:45:08.286Z | session=AV-LECTURE | pid=3032 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:08.448Z | session=AV-ECRITURE | pid=3033 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:45:08.564Z | session=AV-ECRITURE | pid=3033 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:08.657Z | session=AV-LECTURE | pid=3034 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:45:08.692Z | session=AV-LECTURE | pid=3034 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:08.933Z | session=AV-L | pid=3026 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:45:08.996Z | session=AV-L | pid=3026 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:09.055Z | session=AV-L2 | pid=3026 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:45:09.074Z | session=AV-L2 | pid=3026 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:09.100Z | session=AV-L | pid=3026 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:45:09.379Z | session=AV-ECRITURE | pid=3038 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:45:09.433Z | session=AV-ECRITURE | pid=3038 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:09.541Z | session=AV-LECTURE | pid=3039 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:45:09.577Z | session=AV-LECTURE | pid=3039 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:09.772Z | session=AV-ECRITURE | pid=3040 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:45:09.843Z | session=AV-ECRITURE | pid=3040 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:09.941Z | session=AV-LECTURE | pid=3041 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:45:09.981Z | session=AV-LECTURE | pid=3041 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:10.154Z | session=AV-ECRITURE | pid=3042 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:45:10.270Z | session=AV-ECRITURE | pid=3042 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:10.380Z | session=AV-LECTURE | pid=3044 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:45:10.410Z | session=AV-LECTURE | pid=3044 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:10.576Z | session=AV-ECRITURE | pid=3045 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:45:10.696Z | session=AV-ECRITURE | pid=3045 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:10.791Z | session=AV-LECTURE | pid=3046 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:45:10.819Z | session=AV-LECTURE | pid=3046 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:11.090Z | session=AV-L | pid=3037 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:45:11.144Z | session=AV-L | pid=3037 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:11.216Z | session=AV-L2 | pid=3037 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:45:11.238Z | session=AV-L2 | pid=3037 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:11.266Z | session=AV-L | pid=3037 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:45:11.596Z | session=AV-ECRITURE | pid=3051 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:45:11.660Z | session=AV-ECRITURE | pid=3051 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:11.764Z | session=AV-LECTURE | pid=3052 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:45:11.798Z | session=AV-LECTURE | pid=3052 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:11.980Z | session=AV-ECRITURE | pid=3053 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:45:12.057Z | session=AV-ECRITURE | pid=3053 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:12.149Z | session=AV-LECTURE | pid=3054 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:45:12.178Z | session=AV-LECTURE | pid=3054 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:12.346Z | session=AV-ECRITURE | pid=3055 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:45:12.484Z | session=AV-ECRITURE | pid=3055 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:12.588Z | session=AV-LECTURE | pid=3056 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:45:12.616Z | session=AV-LECTURE | pid=3056 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:12.795Z | session=AV-ECRITURE | pid=3057 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:45:12.927Z | session=AV-ECRITURE | pid=3057 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:13.028Z | session=AV-LECTURE | pid=3058 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:45:13.059Z | session=AV-LECTURE | pid=3058 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:13.314Z | session=AV-L | pid=3050 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:45:13.386Z | session=AV-L | pid=3050 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:13.439Z | session=AV-L2 | pid=3050 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:45:13.460Z | session=AV-L2 | pid=3050 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:45:13.511Z | session=AV-L | pid=3050 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:46:53.417Z | session=AV-ECRITURE | pid=3126 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:46:53.491Z | session=AV-ECRITURE | pid=3126 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:53.579Z | session=AV-LECTURE | pid=3128 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:46:53.607Z | session=AV-LECTURE | pid=3128 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:53.770Z | session=AV-ECRITURE | pid=3129 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:46:53.845Z | session=AV-ECRITURE | pid=3129 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:53.929Z | session=AV-LECTURE | pid=3130 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:46:53.968Z | session=AV-LECTURE | pid=3130 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:54.108Z | session=AV-ECRITURE | pid=3131 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:46:54.202Z | session=AV-ECRITURE | pid=3131 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:54.287Z | session=AV-LECTURE | pid=3132 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:46:54.313Z | session=AV-LECTURE | pid=3132 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:54.450Z | session=AV-ECRITURE | pid=3133 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:46:54.578Z | session=AV-ECRITURE | pid=3133 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:54.680Z | session=AV-LECTURE | pid=3134 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:46:54.706Z | session=AV-LECTURE | pid=3134 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:54.969Z | session=AV-L | pid=3125 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:46:55.026Z | session=AV-L | pid=3125 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:55.095Z | session=AV-L2 | pid=3125 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:46:55.114Z | session=AV-L2 | pid=3125 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:55.141Z | session=AV-L | pid=3125 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:46:55.456Z | session=AV-ECRITURE | pid=3138 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:46:55.507Z | session=AV-ECRITURE | pid=3138 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:55.601Z | session=AV-LECTURE | pid=3139 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:46:55.628Z | session=AV-LECTURE | pid=3139 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:55.777Z | session=AV-ECRITURE | pid=3140 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:46:55.850Z | session=AV-ECRITURE | pid=3140 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:55.948Z | session=AV-LECTURE | pid=3141 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:46:55.974Z | session=AV-LECTURE | pid=3141 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:56.127Z | session=AV-ECRITURE | pid=3142 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:46:56.248Z | session=AV-ECRITURE | pid=3142 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:56.349Z | session=AV-LECTURE | pid=3143 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:46:56.376Z | session=AV-LECTURE | pid=3143 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:56.550Z | session=AV-ECRITURE | pid=3144 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:46:56.685Z | session=AV-ECRITURE | pid=3144 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:56.802Z | session=AV-LECTURE | pid=3145 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:46:56.838Z | session=AV-LECTURE | pid=3145 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:57.132Z | session=AV-L | pid=3137 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:46:57.204Z | session=AV-L | pid=3137 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:57.276Z | session=AV-L2 | pid=3137 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:46:57.299Z | session=AV-L2 | pid=3137 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:57.327Z | session=AV-L | pid=3137 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:46:57.627Z | session=AV-ECRITURE | pid=3149 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:46:57.696Z | session=AV-ECRITURE | pid=3149 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:57.806Z | session=AV-LECTURE | pid=3150 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:46:57.836Z | session=AV-LECTURE | pid=3150 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:57.995Z | session=AV-ECRITURE | pid=3151 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:46:58.075Z | session=AV-ECRITURE | pid=3151 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:58.170Z | session=AV-LECTURE | pid=3152 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:46:58.197Z | session=AV-LECTURE | pid=3152 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:58.407Z | session=AV-ECRITURE | pid=3153 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:46:58.512Z | session=AV-ECRITURE | pid=3153 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:58.614Z | session=AV-LECTURE | pid=3154 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:46:58.642Z | session=AV-LECTURE | pid=3154 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:58.795Z | session=AV-ECRITURE | pid=3155 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:46:58.938Z | session=AV-ECRITURE | pid=3155 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:59.051Z | session=AV-LECTURE | pid=3156 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:46:59.081Z | session=AV-LECTURE | pid=3156 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:59.368Z | session=AV-L | pid=3148 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:46:59.432Z | session=AV-L | pid=3148 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:59.498Z | session=AV-L2 | pid=3148 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:46:59.519Z | session=AV-L2 | pid=3148 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:46:59.550Z | session=AV-L | pid=3148 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:46:59.897Z | session=AV-ECRITURE | pid=3160 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:46:59.955Z | session=AV-ECRITURE | pid=3160 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:00.055Z | session=AV-LECTURE | pid=3161 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:47:00.087Z | session=AV-LECTURE | pid=3161 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:00.268Z | session=AV-ECRITURE | pid=3162 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:47:00.361Z | session=AV-ECRITURE | pid=3162 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:00.467Z | session=AV-LECTURE | pid=3163 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:47:00.496Z | session=AV-LECTURE | pid=3163 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:00.669Z | session=AV-ECRITURE | pid=3164 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:47:00.770Z | session=AV-ECRITURE | pid=3164 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:00.863Z | session=AV-LECTURE | pid=3165 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:47:00.890Z | session=AV-LECTURE | pid=3165 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:01.056Z | session=AV-ECRITURE | pid=3166 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:47:01.181Z | session=AV-ECRITURE | pid=3166 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:01.296Z | session=AV-LECTURE | pid=3167 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:47:01.334Z | session=AV-LECTURE | pid=3167 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:01.649Z | session=AV-L | pid=3159 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:47:01.714Z | session=AV-L | pid=3159 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:01.778Z | session=AV-L2 | pid=3159 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:47:01.801Z | session=AV-L2 | pid=3159 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:01.839Z | session=AV-L | pid=3159 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:47:02.149Z | session=AV-ECRITURE | pid=3171 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:47:02.209Z | session=AV-ECRITURE | pid=3171 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:02.315Z | session=AV-LECTURE | pid=3172 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:47:02.349Z | session=AV-LECTURE | pid=3172 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:02.516Z | session=AV-ECRITURE | pid=3173 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:47:02.634Z | session=AV-ECRITURE | pid=3173 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:02.785Z | session=AV-LECTURE | pid=3174 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:47:02.820Z | session=AV-LECTURE | pid=3174 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:03.003Z | session=AV-ECRITURE | pid=3175 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:47:03.098Z | session=AV-ECRITURE | pid=3175 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:03.200Z | session=AV-LECTURE | pid=3176 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:47:03.228Z | session=AV-LECTURE | pid=3176 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:03.390Z | session=AV-ECRITURE | pid=3177 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:47:03.528Z | session=AV-ECRITURE | pid=3177 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:03.621Z | session=AV-LECTURE | pid=3178 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:47:03.649Z | session=AV-LECTURE | pid=3178 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:03.912Z | session=AV-L | pid=3170 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:47:03.973Z | session=AV-L | pid=3170 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:04.033Z | session=AV-L2 | pid=3170 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:47:04.054Z | session=AV-L2 | pid=3170 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:04.092Z | session=AV-L | pid=3170 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:47:43.194Z | session=AV-ECRITURE | pid=3213 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:47:43.250Z | session=AV-ECRITURE | pid=3213 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:43.347Z | session=AV-LECTURE | pid=3214 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:47:43.387Z | session=AV-LECTURE | pid=3214 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:43.549Z | session=AV-ECRITURE | pid=3215 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:47:43.635Z | session=AV-ECRITURE | pid=3215 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:43.744Z | session=AV-LECTURE | pid=3216 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:47:43.774Z | session=AV-LECTURE | pid=3216 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:43.927Z | session=AV-ECRITURE | pid=3217 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:47:44.042Z | session=AV-ECRITURE | pid=3217 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:44.135Z | session=AV-LECTURE | pid=3218 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:47:44.162Z | session=AV-LECTURE | pid=3218 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:44.322Z | session=AV-ECRITURE | pid=3219 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:47:44.437Z | session=AV-ECRITURE | pid=3219 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:44.533Z | session=AV-LECTURE | pid=3220 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:47:44.560Z | session=AV-LECTURE | pid=3220 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:44.831Z | session=AV-L | pid=3212 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:47:44.886Z | session=AV-L | pid=3212 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:44.959Z | session=AV-L2 | pid=3212 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:47:44.989Z | session=AV-L2 | pid=3212 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:45.018Z | session=AV-L | pid=3212 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:47:45.298Z | session=AV-ECRITURE | pid=3224 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:47:45.368Z | session=AV-ECRITURE | pid=3224 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:45.461Z | session=AV-LECTURE | pid=3225 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:47:45.486Z | session=AV-LECTURE | pid=3225 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:45.628Z | session=AV-ECRITURE | pid=3226 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:47:45.712Z | session=AV-ECRITURE | pid=3226 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:45.795Z | session=AV-LECTURE | pid=3227 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:47:45.818Z | session=AV-LECTURE | pid=3227 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:45.977Z | session=AV-ECRITURE | pid=3228 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:47:46.182Z | session=AV-ECRITURE | pid=3228 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:46.280Z | session=AV-LECTURE | pid=3229 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:47:46.306Z | session=AV-LECTURE | pid=3229 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:46.466Z | session=AV-ECRITURE | pid=3230 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:47:46.598Z | session=AV-ECRITURE | pid=3230 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:46.685Z | session=AV-LECTURE | pid=3231 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:47:46.712Z | session=AV-LECTURE | pid=3231 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:46.982Z | session=AV-L | pid=3223 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:47:47.045Z | session=AV-L | pid=3223 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:47.103Z | session=AV-L2 | pid=3223 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:47:47.122Z | session=AV-L2 | pid=3223 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:47.151Z | session=AV-L | pid=3223 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:47:47.463Z | session=AV-ECRITURE | pid=3235 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:47:47.518Z | session=AV-ECRITURE | pid=3235 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:47.631Z | session=AV-LECTURE | pid=3237 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:47:47.667Z | session=AV-LECTURE | pid=3237 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:47.824Z | session=AV-ECRITURE | pid=3238 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:47:47.901Z | session=AV-ECRITURE | pid=3238 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:48.000Z | session=AV-LECTURE | pid=3239 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:47:48.025Z | session=AV-LECTURE | pid=3239 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:48.166Z | session=AV-ECRITURE | pid=3240 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:47:48.274Z | session=AV-ECRITURE | pid=3240 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:48.401Z | session=AV-LECTURE | pid=3241 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:47:48.429Z | session=AV-LECTURE | pid=3241 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:48.585Z | session=AV-ECRITURE | pid=3242 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:47:48.697Z | session=AV-ECRITURE | pid=3242 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:48.788Z | session=AV-LECTURE | pid=3243 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:47:48.815Z | session=AV-LECTURE | pid=3243 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:49.088Z | session=AV-L | pid=3234 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:47:49.139Z | session=AV-L | pid=3234 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:49.192Z | session=AV-L2 | pid=3234 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:47:49.214Z | session=AV-L2 | pid=3234 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:49.249Z | session=AV-L | pid=3234 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:47:49.539Z | session=AV-ECRITURE | pid=3249 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:47:49.592Z | session=AV-ECRITURE | pid=3249 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:49.682Z | session=AV-LECTURE | pid=3250 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:47:49.707Z | session=AV-LECTURE | pid=3250 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:49.885Z | session=AV-ECRITURE | pid=3251 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:47:49.970Z | session=AV-ECRITURE | pid=3251 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:50.064Z | session=AV-LECTURE | pid=3252 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:47:50.093Z | session=AV-LECTURE | pid=3252 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:50.251Z | session=AV-ECRITURE | pid=3253 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:47:50.370Z | session=AV-ECRITURE | pid=3253 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:50.473Z | session=AV-LECTURE | pid=3254 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:47:50.512Z | session=AV-LECTURE | pid=3254 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:50.672Z | session=AV-ECRITURE | pid=3255 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:47:50.804Z | session=AV-ECRITURE | pid=3255 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:50.895Z | session=AV-LECTURE | pid=3256 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:47:50.924Z | session=AV-LECTURE | pid=3256 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:51.223Z | session=AV-L | pid=3248 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:47:51.291Z | session=AV-L | pid=3248 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:51.352Z | session=AV-L2 | pid=3248 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:47:51.376Z | session=AV-L2 | pid=3248 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:51.403Z | session=AV-L | pid=3248 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:47:51.693Z | session=AV-ECRITURE | pid=3260 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:47:51.742Z | session=AV-ECRITURE | pid=3260 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:51.846Z | session=AV-LECTURE | pid=3261 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:47:51.876Z | session=AV-LECTURE | pid=3261 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:52.054Z | session=AV-ECRITURE | pid=3262 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:47:52.123Z | session=AV-ECRITURE | pid=3262 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:52.229Z | session=AV-LECTURE | pid=3263 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:47:52.265Z | session=AV-LECTURE | pid=3263 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:52.453Z | session=AV-ECRITURE | pid=3264 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:47:52.563Z | session=AV-ECRITURE | pid=3264 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:52.651Z | session=AV-LECTURE | pid=3265 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:47:52.678Z | session=AV-LECTURE | pid=3265 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:52.841Z | session=AV-ECRITURE | pid=3266 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:47:52.959Z | session=AV-ECRITURE | pid=3266 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:53.057Z | session=AV-LECTURE | pid=3267 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:47:53.087Z | session=AV-LECTURE | pid=3267 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:53.372Z | session=AV-L | pid=3259 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:47:53.428Z | session=AV-L | pid=3259 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:53.501Z | session=AV-L2 | pid=3259 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:47:53.521Z | session=AV-L2 | pid=3259 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:47:53.557Z | session=AV-L | pid=3259 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:48:34.634Z | session=AV-ECRITURE | pid=3295 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:48:34.702Z | session=AV-ECRITURE | pid=3295 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:34.792Z | session=AV-LECTURE | pid=3296 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:48:34.819Z | session=AV-LECTURE | pid=3296 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:34.970Z | session=AV-ECRITURE | pid=3297 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:48:35.045Z | session=AV-ECRITURE | pid=3297 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:35.138Z | session=AV-LECTURE | pid=3298 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:48:35.175Z | session=AV-LECTURE | pid=3298 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:35.352Z | session=AV-ECRITURE | pid=3299 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:48:35.463Z | session=AV-ECRITURE | pid=3299 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:35.564Z | session=AV-LECTURE | pid=3300 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:48:35.596Z | session=AV-LECTURE | pid=3300 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:35.750Z | session=AV-ECRITURE | pid=3301 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:48:35.887Z | session=AV-ECRITURE | pid=3301 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:35.976Z | session=AV-LECTURE | pid=3302 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:48:36.008Z | session=AV-LECTURE | pid=3302 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:36.275Z | session=AV-L | pid=3294 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:48:36.336Z | session=AV-L | pid=3294 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:36.396Z | session=AV-L2 | pid=3294 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:48:36.417Z | session=AV-L2 | pid=3294 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:36.462Z | session=AV-L | pid=3294 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:48:36.747Z | session=AV-ECRITURE | pid=3306 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:48:36.801Z | session=AV-ECRITURE | pid=3306 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:36.906Z | session=AV-LECTURE | pid=3307 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:48:36.940Z | session=AV-LECTURE | pid=3307 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:37.086Z | session=AV-ECRITURE | pid=3308 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:48:37.174Z | session=AV-ECRITURE | pid=3308 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:37.267Z | session=AV-LECTURE | pid=3309 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:48:37.295Z | session=AV-LECTURE | pid=3309 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:37.458Z | session=AV-ECRITURE | pid=3310 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:48:37.552Z | session=AV-ECRITURE | pid=3310 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:37.641Z | session=AV-LECTURE | pid=3311 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:48:37.670Z | session=AV-LECTURE | pid=3311 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:37.830Z | session=AV-ECRITURE | pid=3312 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:48:37.947Z | session=AV-ECRITURE | pid=3312 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:38.046Z | session=AV-LECTURE | pid=3313 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:48:38.071Z | session=AV-LECTURE | pid=3313 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:38.340Z | session=AV-L | pid=3305 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:48:38.394Z | session=AV-L | pid=3305 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:38.458Z | session=AV-L2 | pid=3305 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:48:38.483Z | session=AV-L2 | pid=3305 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:38.512Z | session=AV-L | pid=3305 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:48:38.804Z | session=AV-ECRITURE | pid=3317 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:48:38.870Z | session=AV-ECRITURE | pid=3317 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:38.974Z | session=AV-LECTURE | pid=3318 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:48:39.002Z | session=AV-LECTURE | pid=3318 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:39.147Z | session=AV-ECRITURE | pid=3319 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:48:39.226Z | session=AV-ECRITURE | pid=3319 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:39.324Z | session=AV-LECTURE | pid=3320 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:48:39.354Z | session=AV-LECTURE | pid=3320 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:39.523Z | session=AV-ECRITURE | pid=3321 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:48:39.622Z | session=AV-ECRITURE | pid=3321 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:39.720Z | session=AV-LECTURE | pid=3322 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:48:39.748Z | session=AV-LECTURE | pid=3322 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:39.893Z | session=AV-ECRITURE | pid=3323 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:48:40.019Z | session=AV-ECRITURE | pid=3323 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:40.128Z | session=AV-LECTURE | pid=3324 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:48:40.156Z | session=AV-LECTURE | pid=3324 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:40.428Z | session=AV-L | pid=3316 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:48:40.508Z | session=AV-L | pid=3316 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:40.577Z | session=AV-L2 | pid=3316 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:48:40.600Z | session=AV-L2 | pid=3316 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:40.631Z | session=AV-L | pid=3316 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:48:40.955Z | session=AV-ECRITURE | pid=3328 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:48:41.008Z | session=AV-ECRITURE | pid=3328 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:41.097Z | session=AV-LECTURE | pid=3330 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:48:41.124Z | session=AV-LECTURE | pid=3330 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:41.275Z | session=AV-ECRITURE | pid=3331 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:48:41.367Z | session=AV-ECRITURE | pid=3331 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:41.468Z | session=AV-LECTURE | pid=3332 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:48:41.494Z | session=AV-LECTURE | pid=3332 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:41.675Z | session=AV-ECRITURE | pid=3333 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:48:41.780Z | session=AV-ECRITURE | pid=3333 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:41.874Z | session=AV-LECTURE | pid=3334 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:48:41.904Z | session=AV-LECTURE | pid=3334 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:42.074Z | session=AV-ECRITURE | pid=3335 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:48:42.213Z | session=AV-ECRITURE | pid=3335 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:42.326Z | session=AV-LECTURE | pid=3336 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:48:42.356Z | session=AV-LECTURE | pid=3336 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:42.666Z | session=AV-L | pid=3327 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:48:42.725Z | session=AV-L | pid=3327 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:42.790Z | session=AV-L2 | pid=3327 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:48:42.819Z | session=AV-L2 | pid=3327 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:42.855Z | session=AV-L | pid=3327 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:48:43.183Z | session=AV-ECRITURE | pid=3340 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:48:43.241Z | session=AV-ECRITURE | pid=3340 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:43.355Z | session=AV-LECTURE | pid=3341 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:48:43.382Z | session=AV-LECTURE | pid=3341 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:43.542Z | session=AV-ECRITURE | pid=3342 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:48:43.624Z | session=AV-ECRITURE | pid=3342 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:43.713Z | session=AV-LECTURE | pid=3343 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:48:43.741Z | session=AV-LECTURE | pid=3343 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:44.018Z | session=AV-ECRITURE | pid=3344 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:48:44.121Z | session=AV-ECRITURE | pid=3344 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:44.223Z | session=AV-LECTURE | pid=3345 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:48:44.252Z | session=AV-LECTURE | pid=3345 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:44.397Z | session=AV-ECRITURE | pid=3346 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:48:44.529Z | session=AV-ECRITURE | pid=3346 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:44.626Z | session=AV-LECTURE | pid=3347 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:48:44.653Z | session=AV-LECTURE | pid=3347 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:44.924Z | session=AV-L | pid=3339 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:48:44.988Z | session=AV-L | pid=3339 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:45.044Z | session=AV-L2 | pid=3339 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:48:45.066Z | session=AV-L2 | pid=3339 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:48:45.098Z | session=AV-L | pid=3339 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:08.406Z | session=AV-ECRITURE | pid=3372 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:49:08.477Z | session=AV-ECRITURE | pid=3372 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:08.586Z | session=AV-LECTURE | pid=3373 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:49:08.623Z | session=AV-LECTURE | pid=3373 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:08.793Z | session=AV-ECRITURE | pid=3374 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:49:08.887Z | session=AV-ECRITURE | pid=3374 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:08.992Z | session=AV-LECTURE | pid=3375 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:49:09.023Z | session=AV-LECTURE | pid=3375 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:09.227Z | session=AV-ECRITURE | pid=3376 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:49:09.347Z | session=AV-ECRITURE | pid=3376 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:09.444Z | session=AV-LECTURE | pid=3377 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:49:09.474Z | session=AV-LECTURE | pid=3377 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:09.646Z | session=AV-ECRITURE | pid=3378 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:49:09.782Z | session=AV-ECRITURE | pid=3378 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:09.882Z | session=AV-LECTURE | pid=3379 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:49:09.922Z | session=AV-LECTURE | pid=3379 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:10.210Z | session=AV-L | pid=3371 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:49:10.269Z | session=AV-L | pid=3371 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:10.343Z | session=AV-L2 | pid=3371 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:49:10.367Z | session=AV-L2 | pid=3371 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:10.396Z | session=AV-L | pid=3371 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:10.730Z | session=AV-ECRITURE | pid=3383 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:49:10.799Z | session=AV-ECRITURE | pid=3383 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:10.899Z | session=AV-LECTURE | pid=3384 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:49:10.931Z | session=AV-LECTURE | pid=3384 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:11.101Z | session=AV-ECRITURE | pid=3385 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:49:11.182Z | session=AV-ECRITURE | pid=3385 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:11.281Z | session=AV-LECTURE | pid=3386 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:49:11.308Z | session=AV-LECTURE | pid=3386 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:11.492Z | session=AV-ECRITURE | pid=3387 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:49:11.608Z | session=AV-ECRITURE | pid=3387 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:11.708Z | session=AV-LECTURE | pid=3388 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:49:11.737Z | session=AV-LECTURE | pid=3388 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:11.895Z | session=AV-ECRITURE | pid=3389 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:49:12.017Z | session=AV-ECRITURE | pid=3389 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:12.117Z | session=AV-LECTURE | pid=3390 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:49:12.143Z | session=AV-LECTURE | pid=3390 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:12.532Z | session=AV-L | pid=3382 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:49:12.603Z | session=AV-L | pid=3382 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:12.679Z | session=AV-L2 | pid=3382 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:49:12.704Z | session=AV-L2 | pid=3382 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:12.735Z | session=AV-L | pid=3382 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:13.145Z | session=AV-ECRITURE | pid=3394 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:49:13.202Z | session=AV-ECRITURE | pid=3394 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:13.298Z | session=AV-LECTURE | pid=3395 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:49:13.338Z | session=AV-LECTURE | pid=3395 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:13.480Z | session=AV-ECRITURE | pid=3396 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:49:13.563Z | session=AV-ECRITURE | pid=3396 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:13.654Z | session=AV-LECTURE | pid=3397 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:49:13.683Z | session=AV-LECTURE | pid=3397 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:13.854Z | session=AV-ECRITURE | pid=3398 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:49:13.955Z | session=AV-ECRITURE | pid=3398 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:14.041Z | session=AV-LECTURE | pid=3399 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:49:14.068Z | session=AV-LECTURE | pid=3399 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:14.221Z | session=AV-ECRITURE | pid=3400 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:49:14.367Z | session=AV-ECRITURE | pid=3400 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:14.470Z | session=AV-LECTURE | pid=3401 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:49:14.500Z | session=AV-LECTURE | pid=3401 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:14.778Z | session=AV-L | pid=3393 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:49:14.838Z | session=AV-L | pid=3393 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:14.916Z | session=AV-L2 | pid=3393 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:49:14.937Z | session=AV-L2 | pid=3393 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:14.966Z | session=AV-L | pid=3393 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:15.285Z | session=AV-ECRITURE | pid=3405 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:49:15.351Z | session=AV-ECRITURE | pid=3405 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:15.454Z | session=AV-LECTURE | pid=3406 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:49:15.482Z | session=AV-LECTURE | pid=3406 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:15.661Z | session=AV-ECRITURE | pid=3407 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:49:15.743Z | session=AV-ECRITURE | pid=3407 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:15.846Z | session=AV-LECTURE | pid=3408 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:49:15.876Z | session=AV-LECTURE | pid=3408 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:16.057Z | session=AV-ECRITURE | pid=3409 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:49:16.172Z | session=AV-ECRITURE | pid=3409 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:16.289Z | session=AV-LECTURE | pid=3410 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:49:16.317Z | session=AV-LECTURE | pid=3410 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:16.481Z | session=AV-ECRITURE | pid=3411 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:49:16.629Z | session=AV-ECRITURE | pid=3411 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:16.742Z | session=AV-LECTURE | pid=3412 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:49:16.773Z | session=AV-LECTURE | pid=3412 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:17.046Z | session=AV-L | pid=3404 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:49:17.112Z | session=AV-L | pid=3404 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:17.170Z | session=AV-L2 | pid=3404 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:49:17.191Z | session=AV-L2 | pid=3404 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:17.219Z | session=AV-L | pid=3404 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:17.541Z | session=AV-ECRITURE | pid=3416 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:49:17.593Z | session=AV-ECRITURE | pid=3416 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:17.687Z | session=AV-LECTURE | pid=3417 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:49:17.721Z | session=AV-LECTURE | pid=3417 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:17.880Z | session=AV-ECRITURE | pid=3418 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:49:17.960Z | session=AV-ECRITURE | pid=3418 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:18.056Z | session=AV-LECTURE | pid=3419 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:49:18.083Z | session=AV-LECTURE | pid=3419 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:18.248Z | session=AV-ECRITURE | pid=3420 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:49:18.356Z | session=AV-ECRITURE | pid=3420 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:18.449Z | session=AV-LECTURE | pid=3421 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:49:18.478Z | session=AV-LECTURE | pid=3421 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:18.638Z | session=AV-ECRITURE | pid=3422 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:49:18.783Z | session=AV-ECRITURE | pid=3422 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:18.890Z | session=AV-LECTURE | pid=3423 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:49:18.916Z | session=AV-LECTURE | pid=3423 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:19.179Z | session=AV-L | pid=3415 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:49:19.234Z | session=AV-L | pid=3415 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:19.302Z | session=AV-L2 | pid=3415 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:49:19.327Z | session=AV-L2 | pid=3415 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:19.356Z | session=AV-L | pid=3415 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:31.959Z | session=AV-ECRITURE | pid=3448 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:49:32.022Z | session=AV-ECRITURE | pid=3448 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:32.120Z | session=AV-LECTURE | pid=3449 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T00:49:32.150Z | session=AV-LECTURE | pid=3449 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:32.310Z | session=AV-ECRITURE | pid=3450 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:49:32.390Z | session=AV-ECRITURE | pid=3450 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:32.486Z | session=AV-LECTURE | pid=3451 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T00:49:32.524Z | session=AV-LECTURE | pid=3451 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:32.683Z | session=AV-ECRITURE | pid=3452 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:49:32.805Z | session=AV-ECRITURE | pid=3452 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:32.893Z | session=AV-LECTURE | pid=3453 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T00:49:32.920Z | session=AV-LECTURE | pid=3453 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:33.073Z | session=AV-ECRITURE | pid=3454 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:49:33.192Z | session=AV-ECRITURE | pid=3454 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:33.287Z | session=AV-LECTURE | pid=3455 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T00:49:33.323Z | session=AV-LECTURE | pid=3455 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:33.609Z | session=AV-L | pid=3447 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:49:33.663Z | session=AV-L | pid=3447 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:33.723Z | session=AV-L2 | pid=3447 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T00:49:33.744Z | session=AV-L2 | pid=3447 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:33.772Z | session=AV-L | pid=3447 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:34.067Z | session=AV-ECRITURE | pid=3459 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:49:34.120Z | session=AV-ECRITURE | pid=3459 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:34.207Z | session=AV-LECTURE | pid=3460 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T00:49:34.238Z | session=AV-LECTURE | pid=3460 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:34.393Z | session=AV-ECRITURE | pid=3461 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:49:34.472Z | session=AV-ECRITURE | pid=3461 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:34.564Z | session=AV-LECTURE | pid=3462 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T00:49:34.591Z | session=AV-LECTURE | pid=3462 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:34.738Z | session=AV-ECRITURE | pid=3463 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:49:34.840Z | session=AV-ECRITURE | pid=3463 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:34.927Z | session=AV-LECTURE | pid=3464 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T00:49:34.952Z | session=AV-LECTURE | pid=3464 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:35.104Z | session=AV-ECRITURE | pid=3465 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:49:35.230Z | session=AV-ECRITURE | pid=3465 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:35.326Z | session=AV-LECTURE | pid=3466 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T00:49:35.355Z | session=AV-LECTURE | pid=3466 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:35.627Z | session=AV-L | pid=3458 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:49:35.682Z | session=AV-L | pid=3458 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:35.754Z | session=AV-L2 | pid=3458 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T00:49:35.774Z | session=AV-L2 | pid=3458 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:35.801Z | session=AV-L | pid=3458 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:36.079Z | session=AV-ECRITURE | pid=3470 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:49:36.148Z | session=AV-ECRITURE | pid=3470 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:36.236Z | session=AV-LECTURE | pid=3471 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T00:49:36.262Z | session=AV-LECTURE | pid=3471 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:36.411Z | session=AV-ECRITURE | pid=3472 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:49:36.494Z | session=AV-ECRITURE | pid=3472 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:36.593Z | session=AV-LECTURE | pid=3473 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T00:49:36.621Z | session=AV-LECTURE | pid=3473 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:36.774Z | session=AV-ECRITURE | pid=3474 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:49:36.895Z | session=AV-ECRITURE | pid=3474 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:36.986Z | session=AV-LECTURE | pid=3475 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T00:49:37.014Z | session=AV-LECTURE | pid=3475 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:37.167Z | session=AV-ECRITURE | pid=3476 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:49:37.295Z | session=AV-ECRITURE | pid=3476 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:37.385Z | session=AV-LECTURE | pid=3477 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T00:49:37.411Z | session=AV-LECTURE | pid=3477 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:37.711Z | session=AV-L | pid=3469 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:49:37.787Z | session=AV-L | pid=3469 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:37.854Z | session=AV-L2 | pid=3469 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T00:49:37.877Z | session=AV-L2 | pid=3469 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:37.906Z | session=AV-L | pid=3469 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:38.220Z | session=AV-ECRITURE | pid=3481 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:49:38.283Z | session=AV-ECRITURE | pid=3481 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:38.384Z | session=AV-LECTURE | pid=3482 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T00:49:38.426Z | session=AV-LECTURE | pid=3482 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:38.598Z | session=AV-ECRITURE | pid=3483 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:49:38.675Z | session=AV-ECRITURE | pid=3483 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:38.776Z | session=AV-LECTURE | pid=3484 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T00:49:38.812Z | session=AV-LECTURE | pid=3484 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:38.961Z | session=AV-ECRITURE | pid=3485 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:49:39.077Z | session=AV-ECRITURE | pid=3485 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:39.171Z | session=AV-LECTURE | pid=3486 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T00:49:39.207Z | session=AV-LECTURE | pid=3486 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:39.374Z | session=AV-ECRITURE | pid=3487 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:49:39.513Z | session=AV-ECRITURE | pid=3487 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:39.646Z | session=AV-LECTURE | pid=3488 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T00:49:39.691Z | session=AV-LECTURE | pid=3488 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:40.049Z | session=AV-L | pid=3480 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:49:40.137Z | session=AV-L | pid=3480 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:40.220Z | session=AV-L2 | pid=3480 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T00:49:40.245Z | session=AV-L2 | pid=3480 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:40.273Z | session=AV-L | pid=3480 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:49:40.578Z | session=AV-ECRITURE | pid=3492 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:49:40.650Z | session=AV-ECRITURE | pid=3492 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:40.754Z | session=AV-LECTURE | pid=3493 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T00:49:40.783Z | session=AV-LECTURE | pid=3493 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:40.954Z | session=AV-ECRITURE | pid=3494 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:49:41.029Z | session=AV-ECRITURE | pid=3494 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:41.120Z | session=AV-LECTURE | pid=3495 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T00:49:41.148Z | session=AV-LECTURE | pid=3495 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:41.315Z | session=AV-ECRITURE | pid=3496 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:49:41.425Z | session=AV-ECRITURE | pid=3496 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:41.522Z | session=AV-LECTURE | pid=3497 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T00:49:41.547Z | session=AV-LECTURE | pid=3497 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:41.708Z | session=AV-ECRITURE | pid=3498 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:49:41.844Z | session=AV-ECRITURE | pid=3498 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:41.944Z | session=AV-LECTURE | pid=3499 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T00:49:41.977Z | session=AV-LECTURE | pid=3499 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:42.284Z | session=AV-L | pid=3491 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:49:42.360Z | session=AV-L | pid=3491 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:42.424Z | session=AV-L2 | pid=3491 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T00:49:42.447Z | session=AV-L2 | pid=3491 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:49:42.477Z | session=AV-L | pid=3491 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T00:53:41.686Z | session=C-ECR | pid=3513 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:41.840Z | session=C-ECR | pid=3513 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T00:53:41.864Z | session=C-ECR | pid=3513 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T00:53:41.885Z | session=C-ECR | pid=3513 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T00:53:41.896Z | session=C-ECR | pid=3513 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:53:41.999Z | session=C-LIT | pid=3514 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:42.032Z | session=C-LIT | pid=3514 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:53:42.128Z | session=C-LIT | pid=3515 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:42.160Z | session=C-LIT | pid=3515 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:53:42.263Z | session=C-LIT | pid=3516 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:42.301Z | session=C-LIT | pid=3516 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:53:42.399Z | session=C-LIT | pid=3517 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:42.433Z | session=C-LIT | pid=3517 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:53:42.521Z | session=C-LIT | pid=3518 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:42.553Z | session=C-LIT | pid=3518 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T00:53:42.642Z | session=C-LIT | pid=3519 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests/memoire_tests/famC/memoire.db
+2026-12-29T00:53:42.673Z | session=C-LIT | pid=3519 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:30.143Z | session=AV-ECRITURE | pid=3916 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:04:30.210Z | session=AV-ECRITURE | pid=3916 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:30.298Z | session=AV-LECTURE | pid=3917 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:04:30.329Z | session=AV-LECTURE | pid=3917 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:30.493Z | session=AV-ECRITURE | pid=3918 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:04:30.567Z | session=AV-ECRITURE | pid=3918 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:30.666Z | session=AV-LECTURE | pid=3919 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:04:30.693Z | session=AV-LECTURE | pid=3919 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:30.853Z | session=AV-ECRITURE | pid=3920 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:04:30.950Z | session=AV-ECRITURE | pid=3920 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:31.045Z | session=AV-LECTURE | pid=3921 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:04:31.070Z | session=AV-LECTURE | pid=3921 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:31.219Z | session=AV-ECRITURE | pid=3922 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:04:31.344Z | session=AV-ECRITURE | pid=3922 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:31.449Z | session=AV-LECTURE | pid=3923 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:04:31.474Z | session=AV-LECTURE | pid=3923 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:31.742Z | session=AV-L | pid=3915 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:04:31.799Z | session=AV-L | pid=3915 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:31.859Z | session=AV-L2 | pid=3915 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:04:31.881Z | session=AV-L2 | pid=3915 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:31.915Z | session=AV-L | pid=3915 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:04:32.226Z | session=AV-ECRITURE | pid=3927 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:04:32.279Z | session=AV-ECRITURE | pid=3927 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:32.387Z | session=AV-LECTURE | pid=3928 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:04:32.410Z | session=AV-LECTURE | pid=3928 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:32.576Z | session=AV-ECRITURE | pid=3929 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:04:32.681Z | session=AV-ECRITURE | pid=3929 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:32.778Z | session=AV-LECTURE | pid=3930 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:04:32.806Z | session=AV-LECTURE | pid=3930 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:32.986Z | session=AV-ECRITURE | pid=3931 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:04:33.095Z | session=AV-ECRITURE | pid=3931 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:33.201Z | session=AV-LECTURE | pid=3932 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:04:33.229Z | session=AV-LECTURE | pid=3932 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:33.395Z | session=AV-ECRITURE | pid=3933 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:04:33.526Z | session=AV-ECRITURE | pid=3933 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:33.624Z | session=AV-LECTURE | pid=3934 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:04:33.667Z | session=AV-LECTURE | pid=3934 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:34.038Z | session=AV-L | pid=3926 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:04:34.113Z | session=AV-L | pid=3926 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:34.173Z | session=AV-L2 | pid=3926 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:04:34.195Z | session=AV-L2 | pid=3926 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:34.223Z | session=AV-L | pid=3926 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:04:34.588Z | session=AV-ECRITURE | pid=3938 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:04:34.639Z | session=AV-ECRITURE | pid=3938 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:34.725Z | session=AV-LECTURE | pid=3939 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:04:34.751Z | session=AV-LECTURE | pid=3939 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:34.900Z | session=AV-ECRITURE | pid=3940 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:04:34.968Z | session=AV-ECRITURE | pid=3940 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:35.073Z | session=AV-LECTURE | pid=3941 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:04:35.105Z | session=AV-LECTURE | pid=3941 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:35.263Z | session=AV-ECRITURE | pid=3942 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:04:35.366Z | session=AV-ECRITURE | pid=3942 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:35.451Z | session=AV-LECTURE | pid=3943 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:04:35.476Z | session=AV-LECTURE | pid=3943 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:35.627Z | session=AV-ECRITURE | pid=3944 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:04:35.741Z | session=AV-ECRITURE | pid=3944 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:35.843Z | session=AV-LECTURE | pid=3945 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:04:35.870Z | session=AV-LECTURE | pid=3945 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:36.128Z | session=AV-L | pid=3937 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:04:36.181Z | session=AV-L | pid=3937 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:36.242Z | session=AV-L2 | pid=3937 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:04:36.261Z | session=AV-L2 | pid=3937 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:36.299Z | session=AV-L | pid=3937 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:04:36.592Z | session=AV-ECRITURE | pid=3949 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:04:36.645Z | session=AV-ECRITURE | pid=3949 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:36.754Z | session=AV-LECTURE | pid=3950 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:04:36.783Z | session=AV-LECTURE | pid=3950 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:36.938Z | session=AV-ECRITURE | pid=3951 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:04:37.021Z | session=AV-ECRITURE | pid=3951 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:37.116Z | session=AV-LECTURE | pid=3952 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:04:37.144Z | session=AV-LECTURE | pid=3952 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:37.328Z | session=AV-ECRITURE | pid=3953 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:04:37.429Z | session=AV-ECRITURE | pid=3953 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:37.522Z | session=AV-LECTURE | pid=3954 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:04:37.556Z | session=AV-LECTURE | pid=3954 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:37.707Z | session=AV-ECRITURE | pid=3955 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:04:37.836Z | session=AV-ECRITURE | pid=3955 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:37.932Z | session=AV-LECTURE | pid=3956 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:04:37.961Z | session=AV-LECTURE | pid=3956 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:38.242Z | session=AV-L | pid=3948 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:04:38.309Z | session=AV-L | pid=3948 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:38.377Z | session=AV-L2 | pid=3948 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:04:38.400Z | session=AV-L2 | pid=3948 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:38.431Z | session=AV-L | pid=3948 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:04:38.753Z | session=AV-ECRITURE | pid=3960 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:04:38.808Z | session=AV-ECRITURE | pid=3960 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:38.902Z | session=AV-LECTURE | pid=3961 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:04:38.928Z | session=AV-LECTURE | pid=3961 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:39.086Z | session=AV-ECRITURE | pid=3962 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:04:39.159Z | session=AV-ECRITURE | pid=3962 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:39.252Z | session=AV-LECTURE | pid=3963 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:04:39.283Z | session=AV-LECTURE | pid=3963 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:39.445Z | session=AV-ECRITURE | pid=3964 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:04:39.551Z | session=AV-ECRITURE | pid=3964 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:39.643Z | session=AV-LECTURE | pid=3965 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:04:39.669Z | session=AV-LECTURE | pid=3965 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:39.819Z | session=AV-ECRITURE | pid=3966 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:04:39.934Z | session=AV-ECRITURE | pid=3966 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:40.046Z | session=AV-LECTURE | pid=3967 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:04:40.074Z | session=AV-LECTURE | pid=3967 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:40.336Z | session=AV-L | pid=3959 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:04:40.389Z | session=AV-L | pid=3959 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:40.443Z | session=AV-L2 | pid=3959 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:04:40.462Z | session=AV-L2 | pid=3959 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:04:40.488Z | session=AV-L | pid=3959 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:05:32.021Z | session=AV-ECRITURE | pid=4014 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:05:32.085Z | session=AV-ECRITURE | pid=4014 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:32.183Z | session=AV-LECTURE | pid=4015 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:05:32.210Z | session=AV-LECTURE | pid=4015 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:32.364Z | session=AV-ECRITURE | pid=4016 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:05:32.444Z | session=AV-ECRITURE | pid=4016 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:32.552Z | session=AV-LECTURE | pid=4017 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:05:32.581Z | session=AV-LECTURE | pid=4017 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:32.736Z | session=AV-ECRITURE | pid=4018 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:05:32.839Z | session=AV-ECRITURE | pid=4018 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:32.943Z | session=AV-LECTURE | pid=4019 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:05:32.973Z | session=AV-LECTURE | pid=4019 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:33.136Z | session=AV-ECRITURE | pid=4020 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:05:33.281Z | session=AV-ECRITURE | pid=4020 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:33.379Z | session=AV-LECTURE | pid=4021 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:05:33.406Z | session=AV-LECTURE | pid=4021 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:33.680Z | session=AV-L | pid=4013 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:05:33.750Z | session=AV-L | pid=4013 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:33.812Z | session=AV-L2 | pid=4013 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:05:33.848Z | session=AV-L2 | pid=4013 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:33.880Z | session=AV-L | pid=4013 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:05:34.176Z | session=AV-ECRITURE | pid=4025 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:05:34.230Z | session=AV-ECRITURE | pid=4025 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:34.325Z | session=AV-LECTURE | pid=4026 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:05:34.350Z | session=AV-LECTURE | pid=4026 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:34.528Z | session=AV-ECRITURE | pid=4027 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:05:34.608Z | session=AV-ECRITURE | pid=4027 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:34.709Z | session=AV-LECTURE | pid=4028 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:05:34.738Z | session=AV-LECTURE | pid=4028 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:34.902Z | session=AV-ECRITURE | pid=4029 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:05:35.004Z | session=AV-ECRITURE | pid=4029 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:35.096Z | session=AV-LECTURE | pid=4030 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:05:35.126Z | session=AV-LECTURE | pid=4030 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:35.297Z | session=AV-ECRITURE | pid=4031 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:05:35.415Z | session=AV-ECRITURE | pid=4031 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:35.524Z | session=AV-LECTURE | pid=4032 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:05:35.552Z | session=AV-LECTURE | pid=4032 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:35.817Z | session=AV-L | pid=4024 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:05:35.876Z | session=AV-L | pid=4024 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:35.936Z | session=AV-L2 | pid=4024 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:05:35.963Z | session=AV-L2 | pid=4024 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:35.993Z | session=AV-L | pid=4024 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:05:36.312Z | session=AV-ECRITURE | pid=4036 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:05:36.378Z | session=AV-ECRITURE | pid=4036 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:36.471Z | session=AV-LECTURE | pid=4037 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:05:36.500Z | session=AV-LECTURE | pid=4037 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:36.651Z | session=AV-ECRITURE | pid=4038 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:05:36.737Z | session=AV-ECRITURE | pid=4038 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:36.833Z | session=AV-LECTURE | pid=4039 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:05:36.861Z | session=AV-LECTURE | pid=4039 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:37.036Z | session=AV-ECRITURE | pid=4040 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:05:37.144Z | session=AV-ECRITURE | pid=4040 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:37.240Z | session=AV-LECTURE | pid=4041 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:05:37.268Z | session=AV-LECTURE | pid=4041 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:37.423Z | session=AV-ECRITURE | pid=4042 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:05:37.551Z | session=AV-ECRITURE | pid=4042 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:37.649Z | session=AV-LECTURE | pid=4043 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:05:37.694Z | session=AV-LECTURE | pid=4043 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:37.976Z | session=AV-L | pid=4035 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:05:38.046Z | session=AV-L | pid=4035 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:38.112Z | session=AV-L2 | pid=4035 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:05:38.135Z | session=AV-L2 | pid=4035 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:38.167Z | session=AV-L | pid=4035 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:05:38.487Z | session=AV-ECRITURE | pid=4047 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:05:38.543Z | session=AV-ECRITURE | pid=4047 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:38.629Z | session=AV-LECTURE | pid=4048 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:05:38.657Z | session=AV-LECTURE | pid=4048 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:38.817Z | session=AV-ECRITURE | pid=4049 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:05:38.890Z | session=AV-ECRITURE | pid=4049 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:38.986Z | session=AV-LECTURE | pid=4050 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:05:39.011Z | session=AV-LECTURE | pid=4050 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:39.187Z | session=AV-ECRITURE | pid=4051 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:05:39.305Z | session=AV-ECRITURE | pid=4051 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:39.420Z | session=AV-LECTURE | pid=4052 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:05:39.453Z | session=AV-LECTURE | pid=4052 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:39.619Z | session=AV-ECRITURE | pid=4053 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:05:39.739Z | session=AV-ECRITURE | pid=4053 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:39.843Z | session=AV-LECTURE | pid=4054 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:05:39.890Z | session=AV-LECTURE | pid=4054 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:40.167Z | session=AV-L | pid=4046 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:05:40.229Z | session=AV-L | pid=4046 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:40.290Z | session=AV-L2 | pid=4046 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:05:40.314Z | session=AV-L2 | pid=4046 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:40.354Z | session=AV-L | pid=4046 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:05:40.650Z | session=AV-ECRITURE | pid=4058 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:05:40.704Z | session=AV-ECRITURE | pid=4058 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:40.802Z | session=AV-LECTURE | pid=4059 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:05:40.829Z | session=AV-LECTURE | pid=4059 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:40.980Z | session=AV-ECRITURE | pid=4060 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:05:41.067Z | session=AV-ECRITURE | pid=4060 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:41.160Z | session=AV-LECTURE | pid=4061 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:05:41.187Z | session=AV-LECTURE | pid=4061 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:41.390Z | session=AV-ECRITURE | pid=4062 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:05:41.506Z | session=AV-ECRITURE | pid=4062 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:41.603Z | session=AV-LECTURE | pid=4063 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:05:41.640Z | session=AV-LECTURE | pid=4063 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:41.800Z | session=AV-ECRITURE | pid=4064 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:05:41.939Z | session=AV-ECRITURE | pid=4064 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:42.066Z | session=AV-LECTURE | pid=4065 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:05:42.201Z | session=AV-LECTURE | pid=4065 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:42.489Z | session=AV-L | pid=4057 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:05:42.547Z | session=AV-L | pid=4057 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:42.620Z | session=AV-L2 | pid=4057 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:05:42.641Z | session=AV-L2 | pid=4057 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:42.671Z | session=AV-L | pid=4057 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:05:47.827Z | session=C-ECR | pid=4073 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:47.970Z | session=C-ECR | pid=4073 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T01:05:47.991Z | session=C-ECR | pid=4073 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T01:05:48.012Z | session=C-ECR | pid=4073 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T01:05:48.022Z | session=C-ECR | pid=4073 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:48.113Z | session=C-LIT | pid=4074 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:48.143Z | session=C-LIT | pid=4074 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:48.246Z | session=C-LIT | pid=4075 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:48.278Z | session=C-LIT | pid=4075 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:48.369Z | session=C-LIT | pid=4076 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:48.409Z | session=C-LIT | pid=4076 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:48.495Z | session=C-LIT | pid=4077 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:48.526Z | session=C-LIT | pid=4077 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:48.613Z | session=C-LIT | pid=4078 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:48.644Z | session=C-LIT | pid=4078 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:05:48.746Z | session=C-LIT | pid=4079 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:05:48.778Z | session=C-LIT | pid=4079 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:32.309Z | session=C-ECR | pid=4110 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:32.445Z | session=C-ECR | pid=4110 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T01:06:32.467Z | session=C-ECR | pid=4110 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T01:06:32.501Z | session=C-ECR | pid=4110 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T01:06:32.519Z | session=C-ECR | pid=4110 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:32.606Z | session=C-LIT | pid=4111 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:32.637Z | session=C-LIT | pid=4111 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:32.724Z | session=C-LIT | pid=4112 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:32.762Z | session=C-LIT | pid=4112 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:32.873Z | session=C-LIT | pid=4113 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:32.906Z | session=C-LIT | pid=4113 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:33.003Z | session=C-LIT | pid=4114 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:33.034Z | session=C-LIT | pid=4114 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:33.120Z | session=C-LIT | pid=4115 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:33.157Z | session=C-LIT | pid=4115 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:33.251Z | session=C-LIT | pid=4116 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:33.283Z | session=C-LIT | pid=4116 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:47.711Z | session=C-ECR | pid=4126 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:47.854Z | session=C-ECR | pid=4126 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T01:06:47.881Z | session=C-ECR | pid=4126 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T01:06:47.901Z | session=C-ECR | pid=4126 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T01:06:47.912Z | session=C-ECR | pid=4126 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:48.010Z | session=C-LIT | pid=4127 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:48.041Z | session=C-LIT | pid=4127 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:48.137Z | session=C-LIT | pid=4128 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:48.174Z | session=C-LIT | pid=4128 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:48.271Z | session=C-LIT | pid=4129 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:48.304Z | session=C-LIT | pid=4129 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:48.398Z | session=C-LIT | pid=4130 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:48.430Z | session=C-LIT | pid=4130 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:48.526Z | session=C-LIT | pid=4131 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:48.557Z | session=C-LIT | pid=4131 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:06:48.662Z | session=C-LIT | pid=4132 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:06:48.693Z | session=C-LIT | pid=4132 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:57.780Z | session=C-ECR | pid=4229 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:57.919Z | session=C-ECR | pid=4229 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T01:11:57.941Z | session=C-ECR | pid=4229 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T01:11:57.962Z | session=C-ECR | pid=4229 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T01:11:57.974Z | session=C-ECR | pid=4229 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:58.072Z | session=C-LIT | pid=4230 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:58.110Z | session=C-LIT | pid=4230 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:58.210Z | session=C-LIT | pid=4231 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:58.245Z | session=C-LIT | pid=4231 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:58.353Z | session=C-LIT | pid=4232 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:58.386Z | session=C-LIT | pid=4232 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:58.478Z | session=C-LIT | pid=4233 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:58.516Z | session=C-LIT | pid=4233 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:58.601Z | session=C-LIT | pid=4234 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:58.635Z | session=C-LIT | pid=4234 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:11:58.730Z | session=C-LIT | pid=4235 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:11:58.764Z | session=C-LIT | pid=4235 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:04.428Z | session=AV-ECRITURE | pid=4252 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:04.491Z | session=AV-ECRITURE | pid=4252 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:04.601Z | session=AV-LECTURE | pid=4253 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:04.631Z | session=AV-LECTURE | pid=4253 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:04.797Z | session=AV-ECRITURE | pid=4254 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:04.875Z | session=AV-ECRITURE | pid=4254 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:04.979Z | session=AV-LECTURE | pid=4255 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:05.007Z | session=AV-LECTURE | pid=4255 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:05.174Z | session=AV-ECRITURE | pid=4256 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:05.290Z | session=AV-ECRITURE | pid=4256 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:05.392Z | session=AV-LECTURE | pid=4257 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:05.417Z | session=AV-LECTURE | pid=4257 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:05.600Z | session=AV-ECRITURE | pid=4258 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:05.740Z | session=AV-ECRITURE | pid=4258 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:05.839Z | session=AV-LECTURE | pid=4259 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:05.866Z | session=AV-LECTURE | pid=4259 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:06.163Z | session=AV-L | pid=4251 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:06.242Z | session=AV-L | pid=4251 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:06.313Z | session=AV-L2 | pid=4251 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:06.340Z | session=AV-L2 | pid=4251 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:06.371Z | session=AV-L | pid=4251 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:06.706Z | session=AV-ECRITURE | pid=4263 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:12:06.778Z | session=AV-ECRITURE | pid=4263 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:06.879Z | session=AV-LECTURE | pid=4264 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:12:06.920Z | session=AV-LECTURE | pid=4264 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:07.084Z | session=AV-ECRITURE | pid=4265 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:12:07.169Z | session=AV-ECRITURE | pid=4265 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:07.264Z | session=AV-LECTURE | pid=4266 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:12:07.293Z | session=AV-LECTURE | pid=4266 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:07.488Z | session=AV-ECRITURE | pid=4267 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:12:07.614Z | session=AV-ECRITURE | pid=4267 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:07.724Z | session=AV-LECTURE | pid=4268 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:12:07.759Z | session=AV-LECTURE | pid=4268 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:07.926Z | session=AV-ECRITURE | pid=4269 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:12:08.061Z | session=AV-ECRITURE | pid=4269 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:08.161Z | session=AV-LECTURE | pid=4270 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:12:08.194Z | session=AV-LECTURE | pid=4270 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:08.507Z | session=AV-L | pid=4262 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:12:08.570Z | session=AV-L | pid=4262 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:08.651Z | session=AV-L2 | pid=4262 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:12:08.675Z | session=AV-L2 | pid=4262 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:08.704Z | session=AV-L | pid=4262 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:09.009Z | session=AV-ECRITURE | pid=4274 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:12:09.094Z | session=AV-ECRITURE | pid=4274 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:09.197Z | session=AV-LECTURE | pid=4275 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:12:09.237Z | session=AV-LECTURE | pid=4275 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:09.424Z | session=AV-ECRITURE | pid=4276 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:12:09.509Z | session=AV-ECRITURE | pid=4276 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:09.600Z | session=AV-LECTURE | pid=4277 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:12:09.628Z | session=AV-LECTURE | pid=4277 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:09.796Z | session=AV-ECRITURE | pid=4278 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:12:09.914Z | session=AV-ECRITURE | pid=4278 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:10.007Z | session=AV-LECTURE | pid=4279 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:12:10.033Z | session=AV-LECTURE | pid=4279 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:10.191Z | session=AV-ECRITURE | pid=4280 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:12:10.323Z | session=AV-ECRITURE | pid=4280 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:10.419Z | session=AV-LECTURE | pid=4281 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:12:10.455Z | session=AV-LECTURE | pid=4281 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:10.838Z | session=AV-L | pid=4273 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:12:10.897Z | session=AV-L | pid=4273 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:10.956Z | session=AV-L2 | pid=4273 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:12:10.976Z | session=AV-L2 | pid=4273 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:11.004Z | session=AV-L | pid=4273 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:11.330Z | session=AV-ECRITURE | pid=4285 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:12:11.407Z | session=AV-ECRITURE | pid=4285 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:11.494Z | session=AV-LECTURE | pid=4286 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:12:11.528Z | session=AV-LECTURE | pid=4286 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:11.667Z | session=AV-ECRITURE | pid=4287 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:12:11.744Z | session=AV-ECRITURE | pid=4287 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:11.826Z | session=AV-LECTURE | pid=4288 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:12:11.849Z | session=AV-LECTURE | pid=4288 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:12.012Z | session=AV-ECRITURE | pid=4289 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:12:12.129Z | session=AV-ECRITURE | pid=4289 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:12.238Z | session=AV-LECTURE | pid=4290 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:12:12.275Z | session=AV-LECTURE | pid=4290 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:12.456Z | session=AV-ECRITURE | pid=4291 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:12:12.575Z | session=AV-ECRITURE | pid=4291 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:12.660Z | session=AV-LECTURE | pid=4292 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:12:12.689Z | session=AV-LECTURE | pid=4292 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:12.984Z | session=AV-L | pid=4284 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:12:13.053Z | session=AV-L | pid=4284 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:13.124Z | session=AV-L2 | pid=4284 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:12:13.149Z | session=AV-L2 | pid=4284 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:13.181Z | session=AV-L | pid=4284 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:13.492Z | session=AV-ECRITURE | pid=4296 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:12:13.561Z | session=AV-ECRITURE | pid=4296 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:13.648Z | session=AV-LECTURE | pid=4297 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:12:13.675Z | session=AV-LECTURE | pid=4297 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:13.835Z | session=AV-ECRITURE | pid=4298 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:12:13.914Z | session=AV-ECRITURE | pid=4298 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:14.011Z | session=AV-LECTURE | pid=4299 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:12:14.038Z | session=AV-LECTURE | pid=4299 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:14.200Z | session=AV-ECRITURE | pid=4300 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:12:14.316Z | session=AV-ECRITURE | pid=4300 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:14.428Z | session=AV-LECTURE | pid=4301 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:12:14.458Z | session=AV-LECTURE | pid=4301 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:14.622Z | session=AV-ECRITURE | pid=4302 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:12:14.748Z | session=AV-ECRITURE | pid=4302 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:14.843Z | session=AV-LECTURE | pid=4303 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:12:14.880Z | session=AV-LECTURE | pid=4303 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:15.153Z | session=AV-L | pid=4295 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:12:15.215Z | session=AV-L | pid=4295 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:15.278Z | session=AV-L2 | pid=4295 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:12:15.301Z | session=AV-L2 | pid=4295 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:15.334Z | session=AV-L | pid=4295 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:48.415Z | session=AV-ECRITURE | pid=4340 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:48.475Z | session=AV-ECRITURE | pid=4340 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:48.579Z | session=AV-LECTURE | pid=4341 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:48.607Z | session=AV-LECTURE | pid=4341 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:48.755Z | session=AV-ECRITURE | pid=4342 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:48.849Z | session=AV-ECRITURE | pid=4342 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:48.931Z | session=AV-LECTURE | pid=4343 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:48.972Z | session=AV-LECTURE | pid=4343 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:49.146Z | session=AV-ECRITURE | pid=4344 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:49.245Z | session=AV-ECRITURE | pid=4344 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:49.345Z | session=AV-LECTURE | pid=4345 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:49.381Z | session=AV-LECTURE | pid=4345 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:49.540Z | session=AV-ECRITURE | pid=4346 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:49.687Z | session=AV-ECRITURE | pid=4346 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:49.779Z | session=AV-LECTURE | pid=4347 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:49.810Z | session=AV-LECTURE | pid=4347 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.125Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:50.196Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.300Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:50.345Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.405Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.463Z | session=AV-ECRITURE-A | pid=4348 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.466Z | session=AV-ECRITURE-A | pid=4348 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.521Z | session=AV-LECTURE-A | pid=4349 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.524Z | session=AV-LECTURE-A | pid=4349 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.573Z | session=AV-ECRITURE-A | pid=4350 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.576Z | session=AV-ECRITURE-A | pid=4350 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.627Z | session=AV-LECTURE-A | pid=4351 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.629Z | session=AV-LECTURE-A | pid=4351 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.672Z | session=AV-ECRITURE-A | pid=4352 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.681Z | session=AV-ECRITURE-A | pid=4352 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.728Z | session=AV-LECTURE-A | pid=4353 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.735Z | session=AV-LECTURE-A | pid=4353 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.776Z | session=AV-ECRITURE-A | pid=4354 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.779Z | session=AV-ECRITURE-A | pid=4354 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:50.819Z | session=AV-LECTURE-A | pid=4355 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:50.821Z | session=AV-LECTURE-A | pid=4355 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:51.059Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:51.119Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:51.188Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:51.210Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:51.244Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:51.421Z | session=AV-ECRITURE | pid=4356 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:51.489Z | session=AV-ECRITURE | pid=4356 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:51.577Z | session=AV-LECTURE | pid=4357 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:51.603Z | session=AV-LECTURE | pid=4357 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:51.757Z | session=AV-ECRITURE | pid=4358 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:51.846Z | session=AV-ECRITURE | pid=4358 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:51.934Z | session=AV-LECTURE | pid=4359 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:51.960Z | session=AV-LECTURE | pid=4359 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:52.122Z | session=AV-ECRITURE | pid=4360 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:52.233Z | session=AV-ECRITURE | pid=4360 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:52.334Z | session=AV-LECTURE | pid=4361 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:52.360Z | session=AV-LECTURE | pid=4361 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:52.608Z | session=AV-ECRITURE | pid=4362 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:52.736Z | session=AV-ECRITURE | pid=4362 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:52.830Z | session=AV-LECTURE | pid=4363 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:52.857Z | session=AV-LECTURE | pid=4363 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:53.221Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:53.283Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:53.350Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:53.378Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:53.409Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:53.533Z | session=AV-ECRITURE | pid=4364 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:53.611Z | session=AV-ECRITURE | pid=4364 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:53.699Z | session=AV-LECTURE | pid=4365 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:53.725Z | session=AV-LECTURE | pid=4365 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:53.890Z | session=AV-ECRITURE | pid=4366 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:53.978Z | session=AV-ECRITURE | pid=4366 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:54.072Z | session=AV-LECTURE | pid=4367 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:54.099Z | session=AV-LECTURE | pid=4367 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:54.259Z | session=AV-ECRITURE | pid=4368 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:54.384Z | session=AV-ECRITURE | pid=4368 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:54.471Z | session=AV-LECTURE | pid=4369 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:54.497Z | session=AV-LECTURE | pid=4369 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:54.655Z | session=AV-ECRITURE | pid=4370 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:54.786Z | session=AV-ECRITURE | pid=4370 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:54.876Z | session=AV-LECTURE | pid=4371 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:54.909Z | session=AV-LECTURE | pid=4371 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:55.175Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:55.241Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:55.301Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:55.325Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:55.353Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:55.484Z | session=AV-ECRITURE | pid=4372 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:55.550Z | session=AV-ECRITURE | pid=4372 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:55.659Z | session=AV-LECTURE | pid=4373 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:55.691Z | session=AV-LECTURE | pid=4373 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:55.840Z | session=AV-ECRITURE | pid=4374 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:55.914Z | session=AV-ECRITURE | pid=4374 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:56.008Z | session=AV-LECTURE | pid=4375 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:56.033Z | session=AV-LECTURE | pid=4375 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:56.179Z | session=AV-ECRITURE | pid=4376 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:56.307Z | session=AV-ECRITURE | pid=4376 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:56.407Z | session=AV-LECTURE | pid=4377 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:56.431Z | session=AV-LECTURE | pid=4377 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:56.577Z | session=AV-ECRITURE | pid=4378 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:56.694Z | session=AV-ECRITURE | pid=4378 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:56.791Z | session=AV-LECTURE | pid=4379 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:56.817Z | session=AV-LECTURE | pid=4379 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:57.076Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:57.132Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:57.194Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:57.220Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:57.264Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:57.409Z | session=AV-ECRITURE | pid=4380 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:57.461Z | session=AV-ECRITURE | pid=4380 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:57.568Z | session=AV-LECTURE | pid=4381 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:57.597Z | session=AV-LECTURE | pid=4381 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:57.755Z | session=AV-ECRITURE | pid=4382 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:57.838Z | session=AV-ECRITURE | pid=4382 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:57.934Z | session=AV-LECTURE | pid=4383 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:57.962Z | session=AV-LECTURE | pid=4383 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:58.120Z | session=AV-ECRITURE | pid=4384 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:58.214Z | session=AV-ECRITURE | pid=4384 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:58.331Z | session=AV-LECTURE | pid=4385 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:12:58.376Z | session=AV-LECTURE | pid=4385 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:58.517Z | session=AV-ECRITURE | pid=4386 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:58.639Z | session=AV-ECRITURE | pid=4386 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:58.739Z | session=AV-LECTURE | pid=4387 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:12:58.765Z | session=AV-LECTURE | pid=4387 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:59.129Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:59.184Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:59.252Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:12:59.275Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:59.304Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:12:59.441Z | session=AV-ECRITURE | pid=4388 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:59.499Z | session=AV-ECRITURE | pid=4388 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:59.580Z | session=AV-LECTURE | pid=4389 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:12:59.607Z | session=AV-LECTURE | pid=4389 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:59.767Z | session=AV-ECRITURE | pid=4390 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:59.840Z | session=AV-ECRITURE | pid=4390 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:12:59.930Z | session=AV-LECTURE | pid=4391 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:12:59.955Z | session=AV-LECTURE | pid=4391 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:00.101Z | session=AV-ECRITURE | pid=4392 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:13:00.193Z | session=AV-ECRITURE | pid=4392 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:00.291Z | session=AV-LECTURE | pid=4393 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:13:00.326Z | session=AV-LECTURE | pid=4393 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:00.494Z | session=AV-ECRITURE | pid=4394 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:13:00.614Z | session=AV-ECRITURE | pid=4394 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:00.698Z | session=AV-LECTURE | pid=4395 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:13:00.722Z | session=AV-LECTURE | pid=4395 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:00.997Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:13:01.071Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:01.129Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:13:01.149Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:01.177Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:13:01.328Z | session=AV-ECRITURE | pid=4396 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:13:01.382Z | session=AV-ECRITURE | pid=4396 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:01.476Z | session=AV-LECTURE | pid=4397 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:13:01.507Z | session=AV-LECTURE | pid=4397 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:01.670Z | session=AV-ECRITURE | pid=4398 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:13:01.774Z | session=AV-ECRITURE | pid=4398 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:01.890Z | session=AV-LECTURE | pid=4399 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:13:01.933Z | session=AV-LECTURE | pid=4399 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:02.094Z | session=AV-ECRITURE | pid=4400 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:13:02.215Z | session=AV-ECRITURE | pid=4400 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:02.306Z | session=AV-LECTURE | pid=4401 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:13:02.339Z | session=AV-LECTURE | pid=4401 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:02.487Z | session=AV-ECRITURE | pid=4402 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:13:02.628Z | session=AV-ECRITURE | pid=4402 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:02.727Z | session=AV-LECTURE | pid=4403 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:13:02.753Z | session=AV-LECTURE | pid=4403 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:03.021Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:13:03.100Z | session=AV-L | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:03.185Z | session=AV-L2 | pid=4338 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:13:03.210Z | session=AV-L2 | pid=4338 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:13:03.239Z | session=AV-L | pid=4338 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:17:03.857Z | session=C-ECR | pid=4811 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.008Z | session=C-ECR | pid=4811 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T01:17:04.032Z | session=C-ECR | pid=4811 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T01:17:04.055Z | session=C-ECR | pid=4811 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T01:17:04.066Z | session=C-ECR | pid=4811 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:17:04.165Z | session=C-LIT | pid=4812 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.199Z | session=C-LIT | pid=4812 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:17:04.326Z | session=C-LIT | pid=4813 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.360Z | session=C-LIT | pid=4813 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:17:04.458Z | session=C-LIT | pid=4814 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.493Z | session=C-LIT | pid=4814 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:17:04.586Z | session=C-LIT | pid=4815 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.619Z | session=C-LIT | pid=4815 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:17:04.720Z | session=C-LIT | pid=4816 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.749Z | session=C-LIT | pid=4816 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:17:04.833Z | session=C-LIT | pid=4817 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:17:04.865Z | session=C-LIT | pid=4817 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:36.446Z | session=AV-ECRITURE | pid=4916 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:20:36.501Z | session=AV-ECRITURE | pid=4916 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:36.597Z | session=AV-LECTURE | pid=4917 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-11/memoire.db
+2026-12-29T01:20:36.631Z | session=AV-LECTURE | pid=4917 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:36.823Z | session=AV-ECRITURE | pid=4918 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:20:36.901Z | session=AV-ECRITURE | pid=4918 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:37.004Z | session=AV-LECTURE | pid=4919 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-12/memoire.db
+2026-12-29T01:20:37.034Z | session=AV-LECTURE | pid=4919 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:37.202Z | session=AV-ECRITURE | pid=4920 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:20:37.311Z | session=AV-ECRITURE | pid=4920 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:37.413Z | session=AV-LECTURE | pid=4921 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-13/memoire.db
+2026-12-29T01:20:37.439Z | session=AV-LECTURE | pid=4921 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:37.626Z | session=AV-ECRITURE | pid=4922 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:20:37.741Z | session=AV-ECRITURE | pid=4922 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:37.837Z | session=AV-LECTURE | pid=4923 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-C-14/memoire.db
+2026-12-29T01:20:37.863Z | session=AV-LECTURE | pid=4923 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:38.129Z | session=AV-L | pid=4915 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:20:38.209Z | session=AV-L | pid=4915 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:38.275Z | session=AV-L2 | pid=4915 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G1-L-48/memoire.db
+2026-12-29T01:20:38.304Z | session=AV-L2 | pid=4915 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:38.335Z | session=AV-L | pid=4915 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:20:38.647Z | session=AV-ECRITURE | pid=4927 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:20:38.702Z | session=AV-ECRITURE | pid=4927 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:38.802Z | session=AV-LECTURE | pid=4928 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-11/memoire.db
+2026-12-29T01:20:38.827Z | session=AV-LECTURE | pid=4928 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:38.977Z | session=AV-ECRITURE | pid=4929 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:20:39.054Z | session=AV-ECRITURE | pid=4929 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:39.150Z | session=AV-LECTURE | pid=4930 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-12/memoire.db
+2026-12-29T01:20:39.178Z | session=AV-LECTURE | pid=4930 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:39.334Z | session=AV-ECRITURE | pid=4931 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:20:39.427Z | session=AV-ECRITURE | pid=4931 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:39.522Z | session=AV-LECTURE | pid=4932 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-13/memoire.db
+2026-12-29T01:20:39.555Z | session=AV-LECTURE | pid=4932 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:39.805Z | session=AV-ECRITURE | pid=4933 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:20:39.935Z | session=AV-ECRITURE | pid=4933 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:40.037Z | session=AV-LECTURE | pid=4934 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-C-14/memoire.db
+2026-12-29T01:20:40.066Z | session=AV-LECTURE | pid=4934 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:40.330Z | session=AV-L | pid=4926 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:20:40.393Z | session=AV-L | pid=4926 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:40.452Z | session=AV-L2 | pid=4926 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G2-L-48/memoire.db
+2026-12-29T01:20:40.472Z | session=AV-L2 | pid=4926 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:40.502Z | session=AV-L | pid=4926 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:20:40.818Z | session=AV-ECRITURE | pid=4938 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:20:40.877Z | session=AV-ECRITURE | pid=4938 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:40.969Z | session=AV-LECTURE | pid=4939 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-11/memoire.db
+2026-12-29T01:20:40.995Z | session=AV-LECTURE | pid=4939 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:41.154Z | session=AV-ECRITURE | pid=4940 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:20:41.230Z | session=AV-ECRITURE | pid=4940 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:41.343Z | session=AV-LECTURE | pid=4941 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-12/memoire.db
+2026-12-29T01:20:41.387Z | session=AV-LECTURE | pid=4941 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:41.555Z | session=AV-ECRITURE | pid=4942 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:20:41.671Z | session=AV-ECRITURE | pid=4942 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:41.778Z | session=AV-LECTURE | pid=4943 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-13/memoire.db
+2026-12-29T01:20:41.815Z | session=AV-LECTURE | pid=4943 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:41.972Z | session=AV-ECRITURE | pid=4944 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:20:42.093Z | session=AV-ECRITURE | pid=4944 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:42.185Z | session=AV-LECTURE | pid=4945 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-C-14/memoire.db
+2026-12-29T01:20:42.212Z | session=AV-LECTURE | pid=4945 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:42.528Z | session=AV-L | pid=4937 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:20:42.588Z | session=AV-L | pid=4937 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:42.647Z | session=AV-L2 | pid=4937 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G3-L-48/memoire.db
+2026-12-29T01:20:42.673Z | session=AV-L2 | pid=4937 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:42.701Z | session=AV-L | pid=4937 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:20:43.003Z | session=AV-ECRITURE | pid=4949 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:20:43.067Z | session=AV-ECRITURE | pid=4949 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:43.162Z | session=AV-LECTURE | pid=4950 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-11/memoire.db
+2026-12-29T01:20:43.188Z | session=AV-LECTURE | pid=4950 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:43.359Z | session=AV-ECRITURE | pid=4951 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:20:43.444Z | session=AV-ECRITURE | pid=4951 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:43.546Z | session=AV-LECTURE | pid=4952 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-12/memoire.db
+2026-12-29T01:20:43.575Z | session=AV-LECTURE | pid=4952 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:43.720Z | session=AV-ECRITURE | pid=4953 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:20:43.826Z | session=AV-ECRITURE | pid=4953 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:43.925Z | session=AV-LECTURE | pid=4954 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-13/memoire.db
+2026-12-29T01:20:43.952Z | session=AV-LECTURE | pid=4954 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:44.097Z | session=AV-ECRITURE | pid=4955 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:20:44.218Z | session=AV-ECRITURE | pid=4955 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:44.308Z | session=AV-LECTURE | pid=4956 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-C-14/memoire.db
+2026-12-29T01:20:44.361Z | session=AV-LECTURE | pid=4956 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:44.621Z | session=AV-L | pid=4948 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:20:44.681Z | session=AV-L | pid=4948 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:44.740Z | session=AV-L2 | pid=4948 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G4-L-48/memoire.db
+2026-12-29T01:20:44.762Z | session=AV-L2 | pid=4948 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:44.790Z | session=AV-L | pid=4948 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:20:45.068Z | session=AV-ECRITURE | pid=4960 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:20:45.118Z | session=AV-ECRITURE | pid=4960 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:45.209Z | session=AV-LECTURE | pid=4961 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-11/memoire.db
+2026-12-29T01:20:45.236Z | session=AV-LECTURE | pid=4961 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:45.387Z | session=AV-ECRITURE | pid=4962 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:20:45.466Z | session=AV-ECRITURE | pid=4962 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:45.550Z | session=AV-LECTURE | pid=4963 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-12/memoire.db
+2026-12-29T01:20:45.597Z | session=AV-LECTURE | pid=4963 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:45.758Z | session=AV-ECRITURE | pid=4964 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:20:45.868Z | session=AV-ECRITURE | pid=4964 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:45.985Z | session=AV-LECTURE | pid=4965 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-13/memoire.db
+2026-12-29T01:20:46.017Z | session=AV-LECTURE | pid=4965 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:46.235Z | session=AV-ECRITURE | pid=4966 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:20:46.376Z | session=AV-ECRITURE | pid=4966 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:46.488Z | session=AV-LECTURE | pid=4967 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-C-14/memoire.db
+2026-12-29T01:20:46.517Z | session=AV-LECTURE | pid=4967 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:46.815Z | session=AV-L | pid=4959 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:20:46.888Z | session=AV-L | pid=4959 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:46.962Z | session=AV-L2 | pid=4959 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/tests_aveugles/memoire_cas/G5-L-48/memoire.db
+2026-12-29T01:20:46.995Z | session=AV-L2 | pid=4959 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:47.033Z | session=AV-L | pid=4959 | OUVERTURE_MEMOIRE | mode=ram etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_cas.db
+2026-12-29T01:20:48.533Z | session=C-ECR | pid=4973 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:48.803Z | session=C-ECR | pid=4973 | MODIFICATION | PC-000 v2 motif=test historique
+2026-12-29T01:20:48.830Z | session=C-ECR | pid=4973 | PREDICTION_SCELLEE | PRED-C sceau=9d8383707bf7c6c3
+2026-12-29T01:20:48.854Z | session=C-ECR | pid=4973 | CONTRADICTION | X-C (PC-000 / PC-001) statut=OUVERTE
+2026-12-29T01:20:48.871Z | session=C-ECR | pid=4973 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:49.014Z | session=C-LIT | pid=4974 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:49.065Z | session=C-LIT | pid=4974 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:49.181Z | session=C-LIT | pid=4975 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:49.225Z | session=C-LIT | pid=4975 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:49.401Z | session=C-LIT | pid=4976 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:49.451Z | session=C-LIT | pid=4976 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:49.583Z | session=C-LIT | pid=4977 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:49.626Z | session=C-LIT | pid=4977 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:49.740Z | session=C-LIT | pid=4978 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:49.780Z | session=C-LIT | pid=4978 | FERMETURE_MEMOIRE | etiquette=cas
+2026-12-29T01:20:49.896Z | session=C-LIT | pid=4979 | OUVERTURE_MEMOIRE | mode=complet etiquette=cas db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/tests_iso/famC/memoire.db
+2026-12-29T01:20:49.935Z | session=C-LIT | pid=4979 | FERMETURE_MEMOIRE | etiquette=cas

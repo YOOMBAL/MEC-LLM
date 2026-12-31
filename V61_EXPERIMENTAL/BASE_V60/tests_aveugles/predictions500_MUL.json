@@ -1,0 +1,801 @@
+{
+ "famille": "MUL",
+ "nb": 100,
+ "reponses": [
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-A-01",
+   "famille": "MUL",
+   "difficulte": 1,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-02",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "MUL-A-03",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "detecte": true,
+   "case_id": "MUL-A-04",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "450",
+   "case_id": "MUL-A-05",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "450",
+   "case_id": "MUL-A-06",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "450",
+   "case_id": "MUL-A-07",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "450",
+   "case_id": "MUL-A-08",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-A-09",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-A-10",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-A-11",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-A-12",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-13",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-14",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-15",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-16",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-A-17",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-18",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-A-19",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-A-20",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "A_mathematique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "MUL-B-01",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-02",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "MUL-B-03",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "detecte": true,
+   "case_id": "MUL-B-04",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "230",
+   "case_id": "MUL-B-05",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "230",
+   "case_id": "MUL-B-06",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "230",
+   "case_id": "MUL-B-07",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "230",
+   "case_id": "MUL-B-08",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-B-09",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-B-10",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-B-11",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-B-12",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-13",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-14",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-15",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-16",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-B-17",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-18",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-B-19",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-B-20",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "B_physique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-C-01",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-02",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "MUL-C-03",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "detecte": true,
+   "case_id": "MUL-C-04",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "montagne",
+   "case_id": "MUL-C-05",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "montagne",
+   "case_id": "MUL-C-06",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "montagne",
+   "case_id": "MUL-C-07",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "montagne",
+   "case_id": "MUL-C-08",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-C-09",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-C-10",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-C-11",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-C-12",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-13",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-14",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-15",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-16",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-C-17",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-18",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-C-19",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-C-20",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "C_biologie"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-01",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-D-02",
+   "famille": "MUL",
+   "difficulte": 1,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "MUL-D-03",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "detecte": true,
+   "case_id": "MUL-D-04",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "vrai",
+   "case_id": "MUL-D-05",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "vrai",
+   "case_id": "MUL-D-06",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "vrai",
+   "case_id": "MUL-D-07",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "vrai",
+   "case_id": "MUL-D-08",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-D-09",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-D-10",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-D-11",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-D-12",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-13",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-14",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-15",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-16",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-D-17",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-18",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-D-19",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-D-20",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "D_administration"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-01",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-02",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "CONTRADICTION_NON_RESOLUE",
+   "case_id": "MUL-E-03",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "detecte": true,
+   "case_id": "MUL-E-04",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-05",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-06",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-07",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-08",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-E-09",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-E-10",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-E-11",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "ENTITE_INCONNUE",
+   "case_id": "MUL-E-12",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-13",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-14",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-15",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-16",
+   "famille": "MUL",
+   "difficulte": 2,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-17",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-18",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "OUI",
+   "valeur": "oui",
+   "case_id": "MUL-E-19",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "E_logique"
+  },
+  {
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "case_id": "MUL-E-20",
+   "famille": "MUL",
+   "difficulte": 3,
+   "domaine": "E_logique"
+  }
+ ]
+}

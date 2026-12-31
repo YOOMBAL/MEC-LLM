@@ -1,0 +1,2 @@
+ac3f364bd0be75da3dbe54b8b373ec66acbacbcf23b2887a0a158c2d85460b75  banc_VAL.json
+scellé avant toute exécution — VAL jamais utilisé pour adapter le moteur

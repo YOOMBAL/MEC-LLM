@@ -1,0 +1,565 @@
+{
+  "projet": "MEC-LLM",
+  "espace": "V24_EXPERIMENTAL/EXPERIENCE_CAPACITES",
+  "date_execution": "2026-12-28T03:03:25.866690+00:00",
+  "environnement": {
+    "python": "3.13.18",
+    "plateforme": "Linux-6.1.190+-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "systeme": "Linux",
+    "repertoire": "/home/user/MEC-LLM/V24_EXPERIMENTAL/EXPERIENCE_CAPACITES",
+    "interprete": "/usr/local/bin/python3"
+  },
+  "experiences": {
+    "EXP1_MEMOIRE_ET_CONSERVATION": {
+      "nom": "EXP1_MEMOIRE_ET_CONSERVATION",
+      "tests_realises": 8,
+      "tests_reussis": 8,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "faits_enregistres": 100,
+        "faits_retrouves": 100,
+        "faits_perdus": 0,
+        "doublons": 0,
+        "taux_recuperation_pct": 100.0,
+        "temps_enregistrement_s": 0.006283,
+        "temps_recuperation_s": 2.7e-05,
+        "pic_memoire_enregistrement_mo": 0.107,
+        "pic_memoire_recuperation_mo": 0.001,
+        "identifiants_uniques": true,
+        "concordance_donnees": true,
+        "integrite_memoire": true
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP2_RAISONNEMENT_ET_DEDUCTION": {
+      "nom": "EXP2_RAISONNEMENT_ET_DEDUCTION",
+      "tests_realises": 13,
+      "tests_reussis": 13,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "connaissances_depart": 3,
+        "connaissances_supplementaires": 3,
+        "questions_posees": 6,
+        "deductions_attendues": 6,
+        "deductions_correctes": 6,
+        "deductions_incorrectes": 0,
+        "controles_negatifs": 3,
+        "controles_negatifs_ok": 3,
+        "preuves": {
+          "canari|est_un|animal": {
+            "preuve": {
+              "conclusion": [
+                "canari",
+                "est_un",
+                "animal"
+              ],
+              "statut": "DEDUIT",
+              "regle": "R1_TRANSITIVITE_EST_UN",
+              "premices": [
+                "FAIT_0001",
+                "FAIT_0002"
+              ],
+              "etapes": [
+                "canari est_un oiseau [FAIT_0001]",
+                "oiseau est_un animal [FAIT_0002]",
+                "=> canari est_un animal (transitivite)"
+              ],
+              "profondeur": 2,
+              "date": "2026-12-28T03:03:25.457023+00:00",
+              "detail": {
+                "chemin": [
+                  "canari",
+                  "oiseau",
+                  "animal"
+                ],
+                "ids_premices": [
+                  "FAIT_0001",
+                  "FAIT_0002"
+                ]
+              }
+            },
+            "temps_s": 0.00016,
+            "pic_mo": 0.002
+          },
+          "canari|possede_propriete|vivant": {
+            "preuve": {
+              "conclusion": [
+                "canari",
+                "possede_propriete",
+                "vivant"
+              ],
+              "statut": "DEDUIT",
+              "regle": "R2_HERITAGE_PROPRIETE_DESCENDANT",
+              "premices": [
+                "FAIT_0001",
+                "FAIT_0002",
+                "FAIT_0003"
+              ],
+              "etapes": [
+                "canari est_un oiseau [FAIT_0001]",
+                "oiseau est_un animal [FAIT_0002]",
+                "animal possede_propriete vivant [FAIT_0003]",
+                "=> canari possede_propriete vivant"
+              ],
+              "profondeur": 3,
+              "date": "2026-12-28T03:03:25.474680+00:00",
+              "detail": {
+                "chemin": [
+                  "canari",
+                  "oiseau",
+                  "animal"
+                ],
+                "ancetre": "animal",
+                "ids_premices": [
+                  "FAIT_0001",
+                  "FAIT_0002",
+                  "FAIT_0003"
+                ]
+              }
+            },
+            "temps_s": 0.000187,
+            "pic_mo": 0.002
+          }
+        },
+        "taille_memoire_fin": 6
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP3_GENERALISATION": {
+      "nom": "EXP3_GENERALISATION",
+      "tests_realises": 13,
+      "tests_reussis": 13,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "regles_enregistrees": 2,
+        "instances_testees": [
+          "éléphant",
+          "dauphin",
+          "chien",
+          "chat"
+        ],
+        "avant_regle": {
+          "conclusion": [
+            "éléphant",
+            "est_un",
+            "animal"
+          ],
+          "statut": "INCONNU",
+          "regle": "AUCUNE",
+          "premices": [],
+          "etapes": [],
+          "profondeur": 0,
+          "date": "2026-12-28T03:03:25.530754+00:00",
+          "detail": {
+            "raison": "aucun fait ni regle ne permet de conclure"
+          }
+        },
+        "apres_regle": {
+          "conclusion": [
+            "éléphant",
+            "est_un",
+            "animal"
+          ],
+          "statut": "DEDUIT",
+          "regle": "R3_INSTANCIATION_REGLE_EXPLICITE",
+          "premices": [
+            "REGLE_001",
+            "FAIT_0005"
+          ],
+          "etapes": [
+            "REGLE REGLE_001: tout mammifère est_un animal",
+            "éléphant --est_un--> mammifère observe [FAIT_0005]",
+            "=> éléphant est_un animal (instanciation de REGLE_001)"
+          ],
+          "profondeur": 1,
+          "date": "2026-12-28T03:03:25.533477+00:00",
+          "detail": {
+            "regle": {
+              "id": "REGLE_001",
+              "classe": "mammifère",
+              "relation": "est_un",
+              "objet": "animal",
+              "origine": "experience_3_regle",
+              "date_enregistrement": "2026-12-28T03:03:25.532141+00:00",
+              "type": "REGLE_GENERALE",
+              "meta": {}
+            },
+            "preuve_classe": {
+              "conclusion": [
+                "éléphant",
+                "est_un",
+                "mammifère"
+              ],
+              "statut": "ACQUIS",
+              "regle": "OBSERVATION_DIRECTE",
+              "premices": [
+                "FAIT_0005"
+              ],
+              "etapes": [
+                "éléphant --est_un--> mammifère observe [FAIT_0005]"
+              ],
+              "profondeur": 0,
+              "date": "2026-12-28T03:03:25.533397+00:00",
+              "detail": {
+                "fait": {
+                  "id": "FAIT_0005",
+                  "sujet": "éléphant",
+                  "relation": "est_un",
+                  "objet": "mammifère",
+                  "origine": "experience_3",
+                  "date_enregistrement": "2026-12-28T03:03:25.533357+00:00",
+                  "statut": "VALIDE",
+                  "type": "ACQUIS",
+                  "confiance": 1.0,
+                  "justification": "",
+                  "regle": "",
+                  "premices": [],
+                  "meta": {}
+                }
+              }
+            }
+          }
+        },
+        "temps_avant_s": 9.9e-05,
+        "temps_apres_s": 0.00012
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP4_APPRENTISSAGE_CONTINU": {
+      "nom": "EXP4_APPRENTISSAGE_CONTINU",
+      "tests_realises": 7,
+      "tests_reussis": 7,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "connaissances_initiales": 101,
+        "nouvelles_connaissances": 100,
+        "total_connaissances": 202,
+        "connaissances_perdues": 0,
+        "conclusions_rejouees": 2,
+        "conclusions_conservees": 2,
+        "anciens_accessibles": true,
+        "anciens_contenus_intacts": true,
+        "nouveaux_accessibles": true,
+        "anciens_presents_apres": true,
+        "nouveaux_presents_apres": true,
+        "temps_integration_s": 0.008871,
+        "temps_recuperation_apres_s": 3.7e-05,
+        "pic_memoire_integration_mo": 0.105,
+        "empreinte_initiale": "13197e85e2b48ce54048a260621d66d23fd95e9480f4e299e85e6b54856a8b0f",
+        "empreinte_finale": "65773f8547b15c1f1be7642842191ac504fcb69268e2a28fd683e1826bed9c18",
+        "empreinte_modifiee": true
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP5_DETECTION_CONTRADICTIONS": {
+      "nom": "EXP5_DETECTION_CONTRADICTIONS",
+      "tests_realises": 17,
+      "tests_reussis": 17,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "contradictions_construites": 3,
+        "contradictions_detectees": 3,
+        "types_detectes": [
+          "CLASSE_NON_APPARTENANCE",
+          "IDENTITE_OPPOSEE",
+          "PROPRIETE_OPPOSEE"
+        ],
+        "faux_positifs": 0,
+        "temps_detection_s": 0.000316,
+        "pic_memoire_mo": 0.004,
+        "faits_apres_detection": 6,
+        "resolution": {
+          "contradiction": "CONTRADICTION_001",
+          "option": "conserver_A_rejeter_B",
+          "date": "2026-12-28T03:03:25.675785+00:00",
+          "modifications": [
+            {
+              "id": "FAIT_0001",
+              "statut": "VALIDE"
+            },
+            {
+              "id": "FAIT_0002",
+              "statut": "REJETE"
+            }
+          ]
+        }
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    },
+    "EXP6_RECUPERATION_ET_TRACABILITE": {
+      "nom": "EXP6_RECUPERATION_ET_TRACABILITE",
+      "tests_realises": 13,
+      "tests_reussis": 13,
+      "tests_echoues": 0,
+      "tests_non_concluants": 0,
+      "mesures": {
+        "conclusions_testees": 2,
+        "rejux": 10,
+        "reproductibilite": true,
+        "deduction_enregistree": "FAIT_0004"
+      },
+      "details": [],
+      "resultat": "REUSSI"
+    }
+  },
+  "tests_unite": {
+    "bilan": {
+      "realises": 26,
+      "reussis": 26,
+      "echoues": 0,
+      "non_concluants": 0,
+      "non_executes": 0
+    },
+    "tests": [
+      {
+        "test": "U01_ENREGISTREMENT_RECUPERATION",
+        "statut": "REUSSI",
+        "duree_s": 8.2e-05,
+        "detail": ""
+      },
+      {
+        "test": "U02_IDENTIFIANTS_UNIQUES_100",
+        "statut": "REUSSI",
+        "duree_s": 0.001889,
+        "detail": ""
+      },
+      {
+        "test": "U03_DOUBLON_REFUSE",
+        "statut": "REUSSI",
+        "duree_s": 4.8e-05,
+        "detail": ""
+      },
+      {
+        "test": "U04_DONNEES_MALFORMEES",
+        "statut": "REUSSI",
+        "duree_s": 4.4e-05,
+        "detail": ""
+      },
+      {
+        "test": "U05_PERSISTANCE_JSON",
+        "statut": "REUSSI",
+        "duree_s": 0.002329,
+        "detail": ""
+      },
+      {
+        "test": "U06_PERSISTANCE_SQLITE",
+        "statut": "REUSSI",
+        "duree_s": 0.001328,
+        "detail": ""
+      },
+      {
+        "test": "U07_TRANSITIVITE_EST_UN",
+        "statut": "REUSSI",
+        "duree_s": 0.00011,
+        "detail": ""
+      },
+      {
+        "test": "U08_HERITAGE_PROPRIETE",
+        "statut": "REUSSI",
+        "duree_s": 0.000112,
+        "detail": ""
+      },
+      {
+        "test": "U09_HERITAGE_NON_ABUSIF",
+        "statut": "REUSSI",
+        "duree_s": 0.000112,
+        "detail": ""
+      },
+      {
+        "test": "U10_DEDUCTION_TYPE_DEDUIT",
+        "statut": "REUSSI",
+        "duree_s": 9.4e-05,
+        "detail": ""
+      },
+      {
+        "test": "U11_RELATION_CIRCULAIRE",
+        "statut": "REUSSI",
+        "duree_s": 7e-05,
+        "detail": ""
+      },
+      {
+        "test": "U12_LIMITE_PROFONDEUR",
+        "statut": "REUSSI",
+        "duree_s": 0.005509,
+        "detail": ""
+      },
+      {
+        "test": "U13_REGLE_EXPLICITE",
+        "statut": "REUSSI",
+        "duree_s": 0.000175,
+        "detail": ""
+      },
+      {
+        "test": "U14_GENERALISATION_NON_ABUSIVE",
+        "statut": "REUSSI",
+        "duree_s": 0.000104,
+        "detail": ""
+      },
+      {
+        "test": "U15_NEGATION_BLOQUEE",
+        "statut": "REUSSI",
+        "duree_s": 7.9e-05,
+        "detail": ""
+      },
+      {
+        "test": "U16_IDENTITE_PROPAGE_EST_UN",
+        "statut": "REUSSI",
+        "duree_s": 0.000145,
+        "detail": ""
+      },
+      {
+        "test": "U17_FAIT_INEXISTANT",
+        "statut": "REUSSI",
+        "duree_s": 8e-05,
+        "detail": ""
+      },
+      {
+        "test": "U18_RELATION_NON_INVERSEE",
+        "statut": "REUSSI",
+        "duree_s": 9.4e-05,
+        "detail": ""
+      },
+      {
+        "test": "U19_RECHARGE_PRESERVE_TOUT",
+        "statut": "REUSSI",
+        "duree_s": 0.002878,
+        "detail": ""
+      },
+      {
+        "test": "U20_DEDUCTION_REPRODUCTIBLE",
+        "statut": "REUSSI",
+        "duree_s": 0.000193,
+        "detail": ""
+      },
+      {
+        "test": "U21_CONTRADICTION_DIAGNOSTIC",
+        "statut": "REUSSI",
+        "duree_s": 0.000149,
+        "detail": ""
+      },
+      {
+        "test": "U22_SANS_CONTRADICTION",
+        "statut": "REUSSI",
+        "duree_s": 7.7e-05,
+        "detail": ""
+      },
+      {
+        "test": "U23_RESOLUTION_HUMAINE",
+        "statut": "REUSSI",
+        "duree_s": 0.000151,
+        "detail": ""
+      },
+      {
+        "test": "U24_INTEGRITE_APRES_ERREURS",
+        "statut": "REUSSI",
+        "duree_s": 0.000288,
+        "detail": ""
+      },
+      {
+        "test": "U25_PAS_DE_PROPRIETE_INVENTEE",
+        "statut": "REUSSI",
+        "duree_s": 0.000234,
+        "detail": ""
+      },
+      {
+        "test": "U26_NON_REFLEXIVITE",
+        "statut": "REUSSI",
+        "duree_s": 7.1e-05,
+        "detail": ""
+      }
+    ]
+  },
+  "tests_robustesse": {
+    "bilan": {
+      "realises": 10,
+      "reussis": 10,
+      "echoues": 0,
+      "non_concluants": 0,
+      "non_executes": 0
+    },
+    "tests": [
+      {
+        "test": "R01_FAIT_INEXISTANT",
+        "statut": "REUSSI",
+        "duree_s": 0.000126,
+        "detail": ""
+      },
+      {
+        "test": "R02_CONCEPT_INCONNU",
+        "statut": "REUSSI",
+        "duree_s": 8.6e-05,
+        "detail": ""
+      },
+      {
+        "test": "R03_RELATION_INCORRECTE",
+        "statut": "REUSSI",
+        "duree_s": 0.00013,
+        "detail": ""
+      },
+      {
+        "test": "R04_IDENTIFIANT_EN_DOUBLON",
+        "statut": "REUSSI",
+        "duree_s": 7.8e-05,
+        "detail": ""
+      },
+      {
+        "test": "R05_DONNEE_MALFORMEE",
+        "statut": "REUSSI",
+        "duree_s": 6.6e-05,
+        "detail": ""
+      },
+      {
+        "test": "R06_PROPRIETE_CONTRADICTOIRE",
+        "statut": "REUSSI",
+        "duree_s": 0.000125,
+        "detail": ""
+      },
+      {
+        "test": "R07_RELATION_CIRCULAIRE",
+        "statut": "REUSSI",
+        "duree_s": 0.00013,
+        "detail": ""
+      },
+      {
+        "test": "R08_AJOUT_REPETE",
+        "statut": "REUSSI",
+        "duree_s": 9.8e-05,
+        "detail": ""
+      },
+      {
+        "test": "R09_REDÉMARRAGE_PROGRAMME",
+        "statut": "REUSSI",
+        "duree_s": 0.062235,
+        "detail": ""
+      },
+      {
+        "test": "R10_RECHARGEMENT_DISQUE",
+        "statut": "REUSSI",
+        "duree_s": 0.002056,
+        "detail": ""
+      }
+    ]
+  },
+  "synthese": {
+    "experiences_reussies": 6,
+    "experiences_echouees": 0,
+    "experiences_non_concluantes": 0,
+    "tests_unite_reussis": 26,
+    "tests_unite_echoues": 0,
+    "tests_unite_non_concluants": 0,
+    "tests_robustesse_reussis": 10,
+    "tests_robustesse_echoues": 0,
+    "tests_robustesse_non_concluants": 0
+  }
+}

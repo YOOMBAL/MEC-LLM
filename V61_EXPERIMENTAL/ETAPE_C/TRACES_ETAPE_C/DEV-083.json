@@ -1,0 +1,103 @@
+{
+ "phrase": "Trois enfants jouent.",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "jouer",
+    "agent": "enfants"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-083",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Trois enfants jouent.",
+   "reprise_textuelle": "Trois enfants jouent.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "enfants",
+    "forme_originale": "Trois enfants",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Trois enfants"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "jouer",
+    "forme_textuelle": "jouent",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 3,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E1",
+    "portee_quantification": "exacte",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D1": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "jouer",
+      "agent": "enfants"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

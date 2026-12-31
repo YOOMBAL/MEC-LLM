@@ -1,0 +1,122 @@
+{
+ "phrase": "À cause du brouillard, le vol a été retardé.",
+ "attendu": {
+  "conditions": [
+   {
+    "type": "cause",
+    "antecedent_contient": "brouillard",
+    "consequence_contient": "retardé",
+    "causalite_explicite": true
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-021",
+   "version_schema": "1.0.0",
+   "phrase_originale": "À cause du brouillard, le vol a été retardé.",
+   "reprise_textuelle": "À cause du brouillard, le vol a été retardé.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "vol",
+    "forme_originale": "le vol",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "le vol"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "avoir",
+    "forme_textuelle": "À",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": null,
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "retarder",
+    "forme_textuelle": "a été retardé",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [
+   {
+    "type": "cause",
+    "antecedent": "À cause du brouillard",
+    "consequence": "le vol a été retardé.",
+    "modalite": "necessaire",
+    "portee": "propositionnelle",
+    "informations_manquantes": [],
+    "causalite_explicite": true,
+    "statut": "EXPLICITE",
+    "identifiant": "C1"
+   }
+  ],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D6": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "conditions": [
+     {
+      "type": "cause",
+      "antecedent_contient": "brouillard",
+      "consequence_contient": "retardé",
+      "causalite_explicite": true
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

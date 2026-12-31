@@ -1,0 +1,8 @@
+{
+ "famille": "DOC",
+ "fichier_predictions": "/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/predictions500_DOC.json",
+ "sceau": "76809642edbbec10ac3cfbb7b8a1d11e8aa01613db0b2470abe1afdeae209ae6",
+ "horodatage_scellement": "2026-12-29T02:07:59.551Z",
+ "pid": 6060,
+ "garde": "les vérités ne sont publiées qu'après contrôle de ce sceau"
+}

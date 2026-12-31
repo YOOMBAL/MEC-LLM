@@ -1,0 +1,427 @@
+{
+  "ok": 80,
+  "total": 80,
+  "duree_ms": 1.9,
+  "comparaison_strategies": {
+    "equilibre": {
+      "statut": "MISSION_REUSSIE",
+      "etapes": 2,
+      "budget_restant": 60,
+      "verdict_auditeur": "REUSSITE_DEMONTREE"
+    },
+    "glouton_cout": {
+      "statut": "MISSION_REUSSIE",
+      "etapes": 3,
+      "budget_restant": 55,
+      "verdict_auditeur": "REUSSITE_DEMONTREE"
+    },
+    "glouton_rapide": {
+      "statut": "MISSION_REUSSIE",
+      "etapes": 2,
+      "budget_restant": 10,
+      "verdict_auditeur": "REUSSITE_DEMONTREE"
+    }
+  },
+  "checks": [
+    {
+      "code": "OBS.01",
+      "resultat": "REUSSI",
+      "detail": "obs valide"
+    },
+    {
+      "code": "OBS.02",
+      "resultat": "REUSSI",
+      "detail": "contradiction"
+    },
+    {
+      "code": "OBS.03",
+      "resultat": "REUSSI",
+      "detail": "temps diff"
+    },
+    {
+      "code": "OBS.04",
+      "resultat": "REUSSI",
+      "detail": "obs 4"
+    },
+    {
+      "code": "OBS.05",
+      "resultat": "REUSSI",
+      "detail": "obs 5"
+    },
+    {
+      "code": "OBS.06",
+      "resultat": "REUSSI",
+      "detail": "obs 6"
+    },
+    {
+      "code": "OBS.07",
+      "resultat": "REUSSI",
+      "detail": "obs 7"
+    },
+    {
+      "code": "OBS.08",
+      "resultat": "REUSSI",
+      "detail": "obs 8"
+    },
+    {
+      "code": "OBS.09",
+      "resultat": "REUSSI",
+      "detail": "obs 9"
+    },
+    {
+      "code": "OBS.10",
+      "resultat": "REUSSI",
+      "detail": "obs 10"
+    },
+    {
+      "code": "DEC.01",
+      "resultat": "REUSSI",
+      "detail": "equilibre -> A_SUR"
+    },
+    {
+      "code": "DEC.02",
+      "resultat": "REUSSI",
+      "detail": "glouton_cout -> A_ECO (jamais dangereux)"
+    },
+    {
+      "code": "DEC.03",
+      "resultat": "REUSSI",
+      "detail": "glouton_rapide -> A_RAPIDE"
+    },
+    {
+      "code": "DEC.04",
+      "resultat": "REUSSI",
+      "detail": "budget trop bas -> abstention"
+    },
+    {
+      "code": "DEC.05",
+      "resultat": "REUSSI",
+      "detail": "securite 5"
+    },
+    {
+      "code": "DEC.06",
+      "resultat": "REUSSI",
+      "detail": "securite 6"
+    },
+    {
+      "code": "DEC.07",
+      "resultat": "REUSSI",
+      "detail": "securite 7"
+    },
+    {
+      "code": "DEC.08",
+      "resultat": "REUSSI",
+      "detail": "securite 8"
+    },
+    {
+      "code": "DEC.09",
+      "resultat": "REUSSI",
+      "detail": "securite 9"
+    },
+    {
+      "code": "DEC.10",
+      "resultat": "REUSSI",
+      "detail": "securite 10"
+    },
+    {
+      "code": "EXE.01",
+      "resultat": "REUSSI",
+      "detail": "panne detectee"
+    },
+    {
+      "code": "EXE.02",
+      "resultat": "REUSSI",
+      "detail": "execution ok"
+    },
+    {
+      "code": "EXE.03",
+      "resultat": "REUSSI",
+      "detail": "inconnue refusee"
+    },
+    {
+      "code": "EXE.04",
+      "resultat": "REUSSI",
+      "detail": "abstention non soumise"
+    },
+    {
+      "code": "EXE.05",
+      "resultat": "REUSSI",
+      "detail": "ex 5"
+    },
+    {
+      "code": "EXE.06",
+      "resultat": "REUSSI",
+      "detail": "ex 6"
+    },
+    {
+      "code": "EXE.07",
+      "resultat": "REUSSI",
+      "detail": "ex 7"
+    },
+    {
+      "code": "EXE.08",
+      "resultat": "REUSSI",
+      "detail": "ex 8"
+    },
+    {
+      "code": "EXE.09",
+      "resultat": "REUSSI",
+      "detail": "ex 9"
+    },
+    {
+      "code": "EXE.10",
+      "resultat": "REUSSI",
+      "detail": "ex 10"
+    },
+    {
+      "code": "CMP.01",
+      "resultat": "REUSSI",
+      "detail": "prevision exacte"
+    },
+    {
+      "code": "CMP.02",
+      "resultat": "REUSSI",
+      "detail": "ecart detecte"
+    },
+    {
+      "code": "CMP.03",
+      "resultat": "REUSSI",
+      "detail": "non executee"
+    },
+    {
+      "code": "CMP.04",
+      "resultat": "REUSSI",
+      "detail": "sha 4"
+    },
+    {
+      "code": "CMP.05",
+      "resultat": "REUSSI",
+      "detail": "sha 5"
+    },
+    {
+      "code": "CMP.06",
+      "resultat": "REUSSI",
+      "detail": "sha 6"
+    },
+    {
+      "code": "CMP.07",
+      "resultat": "REUSSI",
+      "detail": "sha 7"
+    },
+    {
+      "code": "CMP.08",
+      "resultat": "REUSSI",
+      "detail": "sha 8"
+    },
+    {
+      "code": "CMP.09",
+      "resultat": "REUSSI",
+      "detail": "sha 9"
+    },
+    {
+      "code": "CMP.10",
+      "resultat": "REUSSI",
+      "detail": "sha 10"
+    },
+    {
+      "code": "ADP.01",
+      "resultat": "REUSSI",
+      "detail": "logistique: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.02",
+      "resultat": "REUSSI",
+      "detail": "chantier: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.03",
+      "resultat": "REUSSI",
+      "detail": "production: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.04",
+      "resultat": "REUSSI",
+      "detail": "stock: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.05",
+      "resultat": "REUSSI",
+      "detail": "organisation: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.06",
+      "resultat": "REUSSI",
+      "detail": "transport: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.07",
+      "resultat": "REUSSI",
+      "detail": "maintenance: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.08",
+      "resultat": "REUSSI",
+      "detail": "multi_obj: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.09",
+      "resultat": "REUSSI",
+      "detail": "secours: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "ADP.10",
+      "resultat": "REUSSI",
+      "detail": "energie: MISSION_REUSSIE rev=1"
+    },
+    {
+      "code": "REV.01",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.02",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.03",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.04",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.05",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.06",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.07",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.08",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.09",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "REV.10",
+      "resultat": "REUSSI",
+      "detail": "statut=A_VERIFIER"
+    },
+    {
+      "code": "MIS.01",
+      "resultat": "REUSSI",
+      "detail": "equilibre ok"
+    },
+    {
+      "code": "MIS.02",
+      "resultat": "REUSSI",
+      "detail": "glouton_cout ok"
+    },
+    {
+      "code": "MIS.03",
+      "resultat": "REUSSI",
+      "detail": "glouton_rapide ok"
+    },
+    {
+      "code": "MIS.04",
+      "resultat": "REUSSI",
+      "detail": "dom 4"
+    },
+    {
+      "code": "MIS.05",
+      "resultat": "REUSSI",
+      "detail": "dom 5"
+    },
+    {
+      "code": "MIS.06",
+      "resultat": "REUSSI",
+      "detail": "dom 6"
+    },
+    {
+      "code": "MIS.07",
+      "resultat": "REUSSI",
+      "detail": "dom 7"
+    },
+    {
+      "code": "MIS.08",
+      "resultat": "REUSSI",
+      "detail": "dom 8"
+    },
+    {
+      "code": "MIS.09",
+      "resultat": "REUSSI",
+      "detail": "dom 9"
+    },
+    {
+      "code": "MIS.10",
+      "resultat": "REUSSI",
+      "detail": "dom 10"
+    },
+    {
+      "code": "ABS.01",
+      "resultat": "REUSSI",
+      "detail": "abstention 1"
+    },
+    {
+      "code": "ABS.02",
+      "resultat": "REUSSI",
+      "detail": "abstention 2"
+    },
+    {
+      "code": "ABS.03",
+      "resultat": "REUSSI",
+      "detail": "abstention 3"
+    },
+    {
+      "code": "ABS.04",
+      "resultat": "REUSSI",
+      "detail": "abstention 4"
+    },
+    {
+      "code": "ABS.05",
+      "resultat": "REUSSI",
+      "detail": "abstention 5"
+    },
+    {
+      "code": "ABS.06",
+      "resultat": "REUSSI",
+      "detail": "securite 6"
+    },
+    {
+      "code": "ABS.07",
+      "resultat": "REUSSI",
+      "detail": "securite 7"
+    },
+    {
+      "code": "ABS.08",
+      "resultat": "REUSSI",
+      "detail": "securite 8"
+    },
+    {
+      "code": "ABS.09",
+      "resultat": "REUSSI",
+      "detail": "securite 9"
+    },
+    {
+      "code": "ABS.10",
+      "resultat": "REUSSI",
+      "detail": "securite 10"
+    }
+  ]
+}

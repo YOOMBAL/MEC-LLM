@@ -1,0 +1,507 @@
+{
+  "ok": 100,
+  "total": 100,
+  "duree_ms": 0.46,
+  "checks": [
+    {
+      "code": "A01.01",
+      "resultat": "REUSSI",
+      "detail": "ok"
+    },
+    {
+      "code": "A01.02",
+      "resultat": "REUSSI",
+      "detail": "incomplet"
+    },
+    {
+      "code": "A01.03",
+      "resultat": "REUSSI",
+      "detail": "hypothese"
+    },
+    {
+      "code": "A01.04",
+      "resultat": "REUSSI",
+      "detail": "contradictoire"
+    },
+    {
+      "code": "A01.05",
+      "resultat": "REUSSI",
+      "detail": "absent 5"
+    },
+    {
+      "code": "A01.06",
+      "resultat": "REUSSI",
+      "detail": "absent 6"
+    },
+    {
+      "code": "A01.07",
+      "resultat": "REUSSI",
+      "detail": "absent 7"
+    },
+    {
+      "code": "A01.08",
+      "resultat": "REUSSI",
+      "detail": "absent 8"
+    },
+    {
+      "code": "A01.09",
+      "resultat": "REUSSI",
+      "detail": "absent 9"
+    },
+    {
+      "code": "A01.10",
+      "resultat": "REUSSI",
+      "detail": "absent 10"
+    },
+    {
+      "code": "A02.01",
+      "resultat": "REUSSI",
+      "detail": "lac 1"
+    },
+    {
+      "code": "A02.02",
+      "resultat": "REUSSI",
+      "detail": "lac 2"
+    },
+    {
+      "code": "A02.03",
+      "resultat": "REUSSI",
+      "detail": "lac 3"
+    },
+    {
+      "code": "A02.04",
+      "resultat": "REUSSI",
+      "detail": "lac 4"
+    },
+    {
+      "code": "A02.05",
+      "resultat": "REUSSI",
+      "detail": "lac 5"
+    },
+    {
+      "code": "A02.06",
+      "resultat": "REUSSI",
+      "detail": "lac 6"
+    },
+    {
+      "code": "A02.07",
+      "resultat": "REUSSI",
+      "detail": "lac 7"
+    },
+    {
+      "code": "A02.08",
+      "resultat": "REUSSI",
+      "detail": "lac 8"
+    },
+    {
+      "code": "A02.09",
+      "resultat": "REUSSI",
+      "detail": "lac 9"
+    },
+    {
+      "code": "A02.10",
+      "resultat": "REUSSI",
+      "detail": "lac 10"
+    },
+    {
+      "code": "A03.01",
+      "resultat": "REUSSI",
+      "detail": "q 1"
+    },
+    {
+      "code": "A03.02",
+      "resultat": "REUSSI",
+      "detail": "q 2"
+    },
+    {
+      "code": "A03.03",
+      "resultat": "REUSSI",
+      "detail": "q 3"
+    },
+    {
+      "code": "A03.04",
+      "resultat": "REUSSI",
+      "detail": "q 4"
+    },
+    {
+      "code": "A03.05",
+      "resultat": "REUSSI",
+      "detail": "q 5"
+    },
+    {
+      "code": "A03.06",
+      "resultat": "REUSSI",
+      "detail": "q 6"
+    },
+    {
+      "code": "A03.07",
+      "resultat": "REUSSI",
+      "detail": "q 7"
+    },
+    {
+      "code": "A03.08",
+      "resultat": "REUSSI",
+      "detail": "q 8"
+    },
+    {
+      "code": "A03.09",
+      "resultat": "REUSSI",
+      "detail": "q 9"
+    },
+    {
+      "code": "A03.10",
+      "resultat": "REUSSI",
+      "detail": "q 10"
+    },
+    {
+      "code": "A04.01",
+      "resultat": "REUSSI",
+      "detail": "val 1"
+    },
+    {
+      "code": "A04.02",
+      "resultat": "REUSSI",
+      "detail": "val 2"
+    },
+    {
+      "code": "A04.03",
+      "resultat": "REUSSI",
+      "detail": "val 3"
+    },
+    {
+      "code": "A04.04",
+      "resultat": "REUSSI",
+      "detail": "val 4"
+    },
+    {
+      "code": "A04.05",
+      "resultat": "REUSSI",
+      "detail": "val 5"
+    },
+    {
+      "code": "A04.06",
+      "resultat": "REUSSI",
+      "detail": "val 6"
+    },
+    {
+      "code": "A04.07",
+      "resultat": "REUSSI",
+      "detail": "val 7"
+    },
+    {
+      "code": "A04.08",
+      "resultat": "REUSSI",
+      "detail": "val 8"
+    },
+    {
+      "code": "A04.09",
+      "resultat": "REUSSI",
+      "detail": "val 9"
+    },
+    {
+      "code": "A04.10",
+      "resultat": "REUSSI",
+      "detail": "val 10"
+    },
+    {
+      "code": "A05.01",
+      "resultat": "REUSSI",
+      "detail": "acq 1"
+    },
+    {
+      "code": "A05.02",
+      "resultat": "REUSSI",
+      "detail": "acq 2"
+    },
+    {
+      "code": "A05.03",
+      "resultat": "REUSSI",
+      "detail": "acq 3"
+    },
+    {
+      "code": "A05.04",
+      "resultat": "REUSSI",
+      "detail": "acq 4"
+    },
+    {
+      "code": "A05.05",
+      "resultat": "REUSSI",
+      "detail": "acq 5"
+    },
+    {
+      "code": "A05.06",
+      "resultat": "REUSSI",
+      "detail": "acq 6"
+    },
+    {
+      "code": "A05.07",
+      "resultat": "REUSSI",
+      "detail": "acq 7"
+    },
+    {
+      "code": "A05.08",
+      "resultat": "REUSSI",
+      "detail": "acq 8"
+    },
+    {
+      "code": "A05.09",
+      "resultat": "REUSSI",
+      "detail": "acq 9"
+    },
+    {
+      "code": "A05.10",
+      "resultat": "REUSSI",
+      "detail": "acq 10"
+    },
+    {
+      "code": "A06.01",
+      "resultat": "REUSSI",
+      "detail": "rev 1"
+    },
+    {
+      "code": "A06.02",
+      "resultat": "REUSSI",
+      "detail": "rev 2"
+    },
+    {
+      "code": "A06.03",
+      "resultat": "REUSSI",
+      "detail": "rev 3"
+    },
+    {
+      "code": "A06.04",
+      "resultat": "REUSSI",
+      "detail": "rev 4"
+    },
+    {
+      "code": "A06.05",
+      "resultat": "REUSSI",
+      "detail": "rev 5"
+    },
+    {
+      "code": "A06.06",
+      "resultat": "REUSSI",
+      "detail": "rev 6"
+    },
+    {
+      "code": "A06.07",
+      "resultat": "REUSSI",
+      "detail": "rev 7"
+    },
+    {
+      "code": "A06.08",
+      "resultat": "REUSSI",
+      "detail": "rev 8"
+    },
+    {
+      "code": "A06.09",
+      "resultat": "REUSSI",
+      "detail": "rev 9"
+    },
+    {
+      "code": "A06.10",
+      "resultat": "REUSSI",
+      "detail": "rev 10"
+    },
+    {
+      "code": "A07.01",
+      "resultat": "REUSSI",
+      "detail": "cmp 1"
+    },
+    {
+      "code": "A07.02",
+      "resultat": "REUSSI",
+      "detail": "cmp 2"
+    },
+    {
+      "code": "A07.03",
+      "resultat": "REUSSI",
+      "detail": "cmp 3"
+    },
+    {
+      "code": "A07.04",
+      "resultat": "REUSSI",
+      "detail": "cmp 4"
+    },
+    {
+      "code": "A07.05",
+      "resultat": "REUSSI",
+      "detail": "cmp 5"
+    },
+    {
+      "code": "A07.06",
+      "resultat": "REUSSI",
+      "detail": "cmp 6"
+    },
+    {
+      "code": "A07.07",
+      "resultat": "REUSSI",
+      "detail": "cmp 7"
+    },
+    {
+      "code": "A07.08",
+      "resultat": "REUSSI",
+      "detail": "cmp 8"
+    },
+    {
+      "code": "A07.09",
+      "resultat": "REUSSI",
+      "detail": "cmp 9"
+    },
+    {
+      "code": "A07.10",
+      "resultat": "REUSSI",
+      "detail": "cmp 10"
+    },
+    {
+      "code": "A08.01",
+      "resultat": "REUSSI",
+      "detail": "dom mathematiques"
+    },
+    {
+      "code": "A08.02",
+      "resultat": "REUSSI",
+      "detail": "dom francais"
+    },
+    {
+      "code": "A08.03",
+      "resultat": "REUSSI",
+      "detail": "dom physique"
+    },
+    {
+      "code": "A08.04",
+      "resultat": "REUSSI",
+      "detail": "dom electricite"
+    },
+    {
+      "code": "A08.05",
+      "resultat": "REUSSI",
+      "detail": "dom biologie"
+    },
+    {
+      "code": "A08.06",
+      "resultat": "REUSSI",
+      "detail": "dom informatique"
+    },
+    {
+      "code": "A08.07",
+      "resultat": "REUSSI",
+      "detail": "dom geographie"
+    },
+    {
+      "code": "A08.08",
+      "resultat": "REUSSI",
+      "detail": "dom economie"
+    },
+    {
+      "code": "A08.09",
+      "resultat": "REUSSI",
+      "detail": "dom mecanique"
+    },
+    {
+      "code": "A08.10",
+      "resultat": "REUSSI",
+      "detail": "dom logique"
+    },
+    {
+      "code": "A09.01",
+      "resultat": "REUSSI",
+      "detail": "sim 1"
+    },
+    {
+      "code": "A09.02",
+      "resultat": "REUSSI",
+      "detail": "sim 2"
+    },
+    {
+      "code": "A09.03",
+      "resultat": "REUSSI",
+      "detail": "sim 3"
+    },
+    {
+      "code": "A09.04",
+      "resultat": "REUSSI",
+      "detail": "sim 4"
+    },
+    {
+      "code": "A09.05",
+      "resultat": "REUSSI",
+      "detail": "sim 5"
+    },
+    {
+      "code": "A09.06",
+      "resultat": "REUSSI",
+      "detail": "dist 6"
+    },
+    {
+      "code": "A09.07",
+      "resultat": "REUSSI",
+      "detail": "dist 7"
+    },
+    {
+      "code": "A09.08",
+      "resultat": "REUSSI",
+      "detail": "dist 8"
+    },
+    {
+      "code": "A09.09",
+      "resultat": "REUSSI",
+      "detail": "dist 9"
+    },
+    {
+      "code": "A09.10",
+      "resultat": "REUSSI",
+      "detail": "dist 10"
+    },
+    {
+      "code": "A10.01",
+      "resultat": "REUSSI",
+      "detail": "a10 1"
+    },
+    {
+      "code": "A10.02",
+      "resultat": "REUSSI",
+      "detail": "a10 2"
+    },
+    {
+      "code": "A10.03",
+      "resultat": "REUSSI",
+      "detail": "a10 3"
+    },
+    {
+      "code": "A10.04",
+      "resultat": "REUSSI",
+      "detail": "a10 4"
+    },
+    {
+      "code": "A10.05",
+      "resultat": "REUSSI",
+      "detail": "a10 5"
+    },
+    {
+      "code": "A10.06",
+      "resultat": "REUSSI",
+      "detail": "a10 6"
+    },
+    {
+      "code": "A10.07",
+      "resultat": "REUSSI",
+      "detail": "a10 7"
+    },
+    {
+      "code": "A10.08",
+      "resultat": "REUSSI",
+      "detail": "a10 8"
+    },
+    {
+      "code": "A10.09",
+      "resultat": "REUSSI",
+      "detail": "a10 9"
+    },
+    {
+      "code": "A10.10",
+      "resultat": "REUSSI",
+      "detail": "a10 10"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+2026-12-29T01:20:34.006Z | S2 | pid=4906 | SESSION_DEBUT S2 (nouveau processus python, mémoire RAM vide héritée : aucune)
+2026-12-29T01:20:34.063Z | S2 | pid=4906 | INTEGRITE_OUVERTURE: {"ok": true, "anomalies": [], "etiquette": "principale", "mode": "complet"}
+2026-12-29T01:20:34.065Z | S2 | pid=4906 | PID_S1=4905 ; PID_S2=4906 ; different=True
+2026-12-29T01:20:34.073Z | S2 | pid=4906 | RESTAURATION: 36 connaissances ({'CONCEPT': 7, 'HYPOTHESE': 3, 'FAIT': 14, 'RELATION': 2, 'REGLE': 5, 'PRINCIPE': 5})
+2026-12-29T01:20:34.074Z | S2 | pid=4906 | RESTAURATION: historique=2 contradictions=1
+2026-12-29T01:20:34.075Z | S2 | pid=4906 | RESTAURATION_CONFORME_A_S1: True (36/36)
+2026-12-29T01:20:34.084Z | S2 | pid=4906 | EMPREINTE_CONTENU_VERIFIEE_CONTRE_S1: True
+2026-12-29T01:20:34.088Z | S2 | pid=4906 | CHAIGNAGE: 3 dérivation(s)
+2026-12-29T01:20:34.093Z | S2 | pid=4906 | REPONSE: Q2-01 -> toxine L3 (nature=fait_source)
+2026-12-29T01:20:34.098Z | S2 | pid=4906 | REPONSE: Q2-02 -> marais de Sath (nature=fait_source)
+2026-12-29T01:20:34.102Z | S2 | pid=4906 | REPONSE: Q2-03 -> Feporn (nature=fait_source)
+2026-12-29T01:20:34.109Z | S2 | pid=4906 | REPONSE: Q2-04 -> en danger : Crapaudor (nature=deduction)
+2026-12-29T01:20:34.122Z | S2 | pid=4906 | REPONSE: Q2-05 -> en danger : Crapaudor (nature=deduction)
+2026-12-29T01:20:34.128Z | S2 | pid=4906 | REFUS: Q2-06 motif=PREUVES_INSUFFISANTES
+2026-12-29T01:20:34.132Z | S2 | pid=4906 | REPONSE: Q2-07 -> NON — Moussom ne contient pas toxine L3 (nature=fait_negatif_source)
+2026-12-29T01:20:34.136Z | S2 | pid=4906 | REFUS: Q2-08 motif=PREUVES_INSUFFISANTES
+2026-12-29T01:20:34.139Z | S2 | pid=4906 | REFUS: Q2-09 motif=ENTITE_INCONNUE
+2026-12-29T01:20:34.149Z | S2 | pid=4906 | REPONSE: Q2-10 -> {'conclusion': 'Crapaudor accumule toxine L3', 'chemin': ['C-004: Crapaudor est_un animal', 'OBS-024: Crapaudor contient toxine L3', 'OBS-027 (ACQUIS): Crapaudor accumule toxine L3'], 'nature': 'deduction', 'statut': 'DEDUIT'} (nature=None)
+2026-12-29T01:20:34.196Z | S2 | pid=4906 | INFORMATIONS_INCONNUES: ['Q2-06', 'Q2-08', 'Q2-09']
+2026-12-29T01:20:34.267Z | S2 | pid=4906 | SESSION_FIN S2 — processus sur le point de se terminer complètement

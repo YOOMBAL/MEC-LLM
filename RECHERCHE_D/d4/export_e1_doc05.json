@@ -1,0 +1,76 @@
+{
+ "format": "MEC-LLM-memoire-E/1.0",
+ "nb_entrees": 2,
+ "entrees": {
+  "E-0001": {
+   "id": "E-0001",
+   "type": "fait",
+   "contenu": {
+    "fragment": "FAIT: arroser(serre_A)",
+    "document": "doc_05",
+    "date_document": "2026-12-26",
+    "temporalites": [
+     "ce matin"
+    ]
+   },
+   "source": "Notes contradictoires (2026-12-26) « La serre A a été arrosée ce matin. »",
+   "confiance": 0.4,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"date_document\": \"2026-12-26\", \"document\": \"doc_05\", \"fragment\": \"FAIT: arroser(serre_A)\", \"temporalites\": [\"ce matin\"]}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T23:27:08+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "fragment": "FAIT: arroser(serre_A)",
+      "document": "doc_05",
+      "date_document": "2026-12-26",
+      "temporalites": [
+       "ce matin"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.4,
+     "source": "Notes contradictoires (2026-12-26) « La serre A a été arrosée ce matin. »",
+     "motif": null
+    }
+   ]
+  },
+  "E-0002": {
+   "id": "E-0002",
+   "type": "fait",
+   "contenu": {
+    "fragment": "NEGATION: arroser(serre_A)",
+    "document": "doc_05",
+    "date_document": "2026-12-26",
+    "temporalites": [
+     "ce matin"
+    ]
+   },
+   "source": "Notes contradictoires (2026-12-26) « La serre A n'a pas été arrosée ce matin. »",
+   "confiance": 0.4,
+   "statut": "hypothese",
+   "_cle": "{\"c\": {\"date_document\": \"2026-12-26\", \"document\": \"doc_05\", \"fragment\": \"NEGATION: arroser(serre_A)\", \"temporalites\": [\"ce matin\"]}, \"t\": \"fait\"}",
+   "historique": [
+    {
+     "horodatage": "2026-12-30T23:27:08+00:00Z",
+     "operation": "creation",
+     "contenu": {
+      "fragment": "NEGATION: arroser(serre_A)",
+      "document": "doc_05",
+      "date_document": "2026-12-26",
+      "temporalites": [
+       "ce matin"
+      ]
+     },
+     "statut": "hypothese",
+     "confiance": 0.4,
+     "source": "Notes contradictoires (2026-12-26) « La serre A n'a pas été arrosée ce matin. »",
+     "motif": null
+    }
+   ]
+  }
+ },
+ "horodatage": "2026-12-30T23:27:08+00:00Z",
+ "empreinte_contenu": "4edbb86133c57d4cabc2e45a12319cb0a154d21518291ea923ce2b5bb83505b8"
+}

@@ -1,0 +1,2 @@
+2026-12-29T01:06:07.023Z | session=T | pid=4086 | OUVERTURE_MEMOIRE | mode=ram etiquette=f14 db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_f14.db
+2026-12-29T01:06:07.027Z | session=T | pid=4086 | FERMETURE_MEMOIRE | etiquette=f14

@@ -1,0 +1,11 @@
+{
+ "etape": "C",
+ "decision_utilisateur": "NO-GO",
+ "horodatage": "2026-12-29T10:05:32Z",
+ "motifs": "non fournis au moment de la décision — en attente",
+ "consequences": [
+  "Étape D non démarrée",
+  "aucune modification du schéma, du banc, du constructeur ou du validateur sans motifs explicites",
+  "rapport RAPPORT_ETAPE_C.md : décision VALIDÉ SOUS RÉSERVE supercedée par NO-GO (addendum ajouté)"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "connaissances": [
+  {
+   "id": "SRC1",
+   "type": "FAIT",
+   "sujet": "a",
+   "predicat": "b",
+   "objet": "c",
+   "negatif": false,
+   "contenu": "a b c",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "fichier:/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/sources/obs1.txt"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T03:00:40.469Z",
+   "session": "AUDIT7",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

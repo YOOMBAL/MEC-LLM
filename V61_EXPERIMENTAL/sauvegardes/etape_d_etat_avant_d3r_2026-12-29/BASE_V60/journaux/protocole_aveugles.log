@@ -1,0 +1,23 @@
+2026-12-29T01:46:28.190Z | AVEUGLES | pid=5513 | GEL VERIFIE : 29 fichiers ; horodatage=2026-12-29T01:46:21.803Z
+2026-12-29T01:46:28.257Z | AVEUGLES | pid=5513 | G1 génération: Groupe 1 : 50 cas écrits (/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/cases_groupe_1.json) empreinte=839c12aceeed
+2026-12-29T01:46:30.496Z | AVEUGLES | pid=5513 | G1 réponses: Groupe 1 : 50 réponses (0 erreurs d'exécution) scellées d55180c774641068
+2026-12-29T01:46:30.547Z | AVEUGLES | pid=5513 | G1 vérités: Groupe 1 : 50 vérités écrites après contrôle du sceau (/home/user/MEC-LLM/V60_EXPERIMENTAL/verites_reference/verites_gro
+2026-12-29T01:46:30.550Z | AVEUGLES | pid=5513 | G1 chronologie sceau<vérités: True
+2026-12-29T01:46:30.593Z | AVEUGLES | pid=5513 | G2 génération: Groupe 2 : 50 cas écrits (/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/cases_groupe_2.json) empreinte=fdfd21802532
+2026-12-29T01:46:32.762Z | AVEUGLES | pid=5513 | G2 réponses: Groupe 2 : 50 réponses (0 erreurs d'exécution) scellées 3583e55114777679
+2026-12-29T01:46:32.810Z | AVEUGLES | pid=5513 | G2 vérités: Groupe 2 : 50 vérités écrites après contrôle du sceau (/home/user/MEC-LLM/V60_EXPERIMENTAL/verites_reference/verites_gro
+2026-12-29T01:46:32.813Z | AVEUGLES | pid=5513 | G2 chronologie sceau<vérités: True
+2026-12-29T01:46:32.862Z | AVEUGLES | pid=5513 | G3 génération: Groupe 3 : 50 cas écrits (/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/cases_groupe_3.json) empreinte=4ebc3f2d0f36
+2026-12-29T01:46:35.011Z | AVEUGLES | pid=5513 | G3 réponses: Groupe 3 : 50 réponses (0 erreurs d'exécution) scellées 91921c5cdd81fa97
+2026-12-29T01:46:35.055Z | AVEUGLES | pid=5513 | G3 vérités: Groupe 3 : 50 vérités écrites après contrôle du sceau (/home/user/MEC-LLM/V60_EXPERIMENTAL/verites_reference/verites_gro
+2026-12-29T01:46:35.059Z | AVEUGLES | pid=5513 | G3 chronologie sceau<vérités: True
+2026-12-29T01:46:35.103Z | AVEUGLES | pid=5513 | G4 génération: Groupe 4 : 50 cas écrits (/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/cases_groupe_4.json) empreinte=e6a1c4637a53
+2026-12-29T01:46:37.178Z | AVEUGLES | pid=5513 | G4 réponses: Groupe 4 : 50 réponses (0 erreurs d'exécution) scellées 737b07d323809bb8
+2026-12-29T01:46:37.237Z | AVEUGLES | pid=5513 | G4 vérités: Groupe 4 : 50 vérités écrites après contrôle du sceau (/home/user/MEC-LLM/V60_EXPERIMENTAL/verites_reference/verites_gro
+2026-12-29T01:46:37.239Z | AVEUGLES | pid=5513 | G4 chronologie sceau<vérités: True
+2026-12-29T01:46:37.285Z | AVEUGLES | pid=5513 | G5 génération: Groupe 5 : 50 cas écrits (/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/cases_groupe_5.json) empreinte=3fda4cbd87e8
+2026-12-29T01:46:39.485Z | AVEUGLES | pid=5513 | G5 réponses: Groupe 5 : 50 réponses (0 erreurs d'exécution) scellées 8b04e024c95709c9
+2026-12-29T01:46:39.533Z | AVEUGLES | pid=5513 | G5 vérités: Groupe 5 : 50 vérités écrites après contrôle du sceau (/home/user/MEC-LLM/V60_EXPERIMENTAL/verites_reference/verites_gro
+2026-12-29T01:46:39.536Z | AVEUGLES | pid=5513 | G5 chronologie sceau<vérités: True
+2026-12-29T01:46:39.575Z | AVEUGLES | pid=5513 | Comparaison: AVEUGLES : 250/250 conformes (100.0%) ; FP=0 FN=0 abstentions OK=25 erreurs=0
+Résultats -> /home/user/MEC-LLM/V60_EXPERIMENTAL/rapports/RESULTATS_AVEUGLES_V59.json

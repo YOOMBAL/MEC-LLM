@@ -1,0 +1,68 @@
+{
+ "id": "TRACE_D0",
+ "date": "2026-12-29",
+ "decision_autorisante": "GO D0 (addendum obligatoire intégré)",
+ "actions": [
+  "registre des modules réel (docstrings + grep + AST) — tableau livré dans RAPPORT_PREPARATION_D0.md",
+  "cahier des charges consolidé v2 (addendum §1-6 intégré ; proposition M12 retirée — collision documentée)",
+  "rédaction des 130 phrases du banc d'évaluation SANS exécuter de code (6 parties, relecture séparée des 71 cas difficiles)",
+  "contrôle de couverture D0 -> CORRECTION-CONSTRUCTION-D0-01 (EVL-079 ce dernier -> celui-ci ; v1.0.0 conservée au témoin)",
+  "gel v1.0.1 du banc : manifeste SHA-256 + témoin externe v1.0.0 ET v1.0.1",
+  "banc de développement initial (20 phrases, journalisé, jamais preuve)",
+  "JOURNAL_REGLES_M13M14M15.md initialisé (0 règle)",
+  "SPEC_MULTI_ENONCES_V61.md (représentation + 6 compteurs)",
+  "PLAN_TESTS_ETAPE_D.md (fichiers de tests par sous-étape + critères)"
+ ],
+ "stats_banc": {
+  "nb_cas": 130,
+  "version": "1.0.1",
+  "dimensions": {
+   "D1": 21,
+   "D2": 18,
+   "D3": 18,
+   "D4": 15,
+   "D5": 28,
+   "D6": 12,
+   "D7": 18
+  },
+  "multi_phrases": 15,
+  "classification": {
+   "unique": 127,
+   "ambigue": 3
+  },
+  "difficulte": {
+   "normale": 59,
+   "difficile": 71
+  }
+ },
+ "point_d_arret_respecte": {
+  "aucun_module_code": true,
+  "m11_intact": true,
+  "schema_c_intact": true,
+  "attendus_existants_intacts": true,
+  "gel_v61": "2026-12-29T13:10:16.081Z"
+ },
+ "limites_declarees": [
+  "rédaction ET relecture par le même agent (pas de relecteur humain indépendant) — contre-vérification externe possible",
+  "le banc n'a subi AUCUN run moteur : la faisabilité des attendus sera mesurée pour la première fois en D2 (run journalisé)"
+ ],
+ "empreintes": {
+  "CAHIER_DES_CHARGES_ETAPE_D.md": "4018176acf21642e894483019b9e40525cd7f705467d2fa0a796483317b44574",
+  "JOURNAL_REDACTION_BANC_EVALUATION.md": "1a1c546d290d1556bdc790d76620ec59421c73130d5860407954a9245230c26b",
+  "JOURNAL_REGLES_M13M14M15.md": "77d5378b032f217dea4a7ce8332c6e3f11dc6f5a516ea51d2b6f0b49cc05f86a",
+  "PLAN_TESTS_ETAPE_D.md": "eadfbfaa008d869a9a591925c1b8960037824d16387dad516b64d1fa0e2c78de",
+  "RAPPORT_PREPARATION_D0.md": "2b301f9be9a96d2e9d2ee2950c445576481ad5ad2575b75638f623c40ebfcb9d",
+  "SPEC_MULTI_ENONCES_V61.md": "6aed149da47623ab06850a79a6aad5a1cc992edcff61201a7c6a870223a8de4d",
+  "banc_developpement_d0.json": "8b2f868c043a4dfc8dcfe0c4f8ce736486f18620715ced632ee14cbc2e71501a",
+  "banc_evaluation/BANC_EVALUATION_FIGE.json": "ebd8c2f0fd35706649aa37f39904eb02fc532608f661caf554cb1b4fb67f10f1",
+  "banc_evaluation/CORRECTION_CONSTRUCTION_D0_01.json": "589b028c05e55a1622b806f790f443d8c0839eacc51174781f491c55999e84f5",
+  "banc_evaluation/MANIFESTE_GEL_BANC_EVALUATION.json": "f69de8a4de2fabbc1a7397ec47c8f7ac35140dce6630e459f6689d783d94ce03",
+  "banc_evaluation/partie1_D1.json": "4c074791c00c1aceb6181321e6bca4346d8a392b2f778f8f176e65ecfd79c2d7",
+  "banc_evaluation/partie2_D2.json": "cdfe0226418c3ba382b03f65d544893b3eb69b581c7e46c8f36f4d84e21165e2",
+  "banc_evaluation/partie3_D3.json": "bf64381971088ec345b1fc4e55bf200365aa9ef7ada5e18c8beb5af9b9809b74",
+  "banc_evaluation/partie4_D4.json": "22ca72d946262de5674e3e790bbbcb73f058242c8285838acc5f29a7627610c5",
+  "banc_evaluation/partie5_D5.json": "0abca9907892da5b91a77fda32ce858c8b6bc1aa719cf172b7a3846678dbd733",
+  "banc_evaluation/partie6_D6_D7_particuliers.json": "97dc4191909c5c834a5a257f250060b294ed62810c8f287d56bfca58cae612b8"
+ },
+ "note_empreintes": "TRACE_D0.json elle-même exclue (auto-référence)"
+}

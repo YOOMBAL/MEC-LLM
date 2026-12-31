@@ -1,0 +1,10 @@
+SCELLEMENT D2-TER — banc français inédit 104 items (scellé AVANT toute exécution H1–H4)
+date : 2026-12-31
+banc_fr_d2_ter.json  : 75e9f409f32c922f878320328c9ec36accc07381bc08186ce6ef08eaf9eb0604
+prototypes_d2.py     : 8859c67bfc69c2d1af6374760abc73da772eb7fa782375b3732d6b8d9a408b8c (empreinte AVANT évaluation — aucune modification entre scellement et mesure)
+répartition          : 13 catégories × 8 items — négation, ambiguite, pronoms, accords_conjugaisons,
+                       nominalisations, conditions, causalite (dont 2 supposées T-152/T-156),
+                       propositions_coordonnees, phrases_longues, synonymie_paraphrase (2 hors lexique
+                       T-177/T-179), informations_absentes, contradictions, expressions_nouvelles
+engagement           : ce banc ne servira JAMAIS à corriger le code ; toute correction ultérieure
+                       sera évaluée sur un autre jeu inédit.

@@ -1,0 +1,78 @@
+{
+ "objet": "GEL_D3 — empreintes de fin de campagne d'évaluation D3 (dernière opération)",
+ "horodatage": "2026-12-29T22:43:19.253Z",
+ "point_arret": "fin D3 : M14 non modifié ; ni M15, ni D4, ni D5 ; banc et résultats originaux conservés ; toute correction = nouvelle autorisation + nouvelle campagne",
+ "reserve": "absence de relecture humaine indépendante ; résultats rapportés par Arena AI, non reproduits indépendamment",
+ "verdict_rapport": "NO-GO sur la fidélité sémantique au seuil strict (20/101) — structure 101/101, inventions 0, abstentions honnêtes",
+ "fichiers": [
+  {
+   "chemin": "ETAPE_D/PLAN_EVAL_D3.md",
+   "sha256": "3bf50cabf0419d62c5dd828b301197c09aca3f433287a63445ba46914525c7fd",
+   "octets": 6537
+  },
+  {
+   "chemin": "ETAPE_D/manifestes/CASES_D3_MONO.json",
+   "sha256": "e80ea7fe369ffda9877c5e764d29ceda5f8bdd85d2840843907e3e46e386de26",
+   "octets": 19872
+  },
+  {
+   "chemin": "ETAPE_D/manifestes/EMPREINTES_AVANT_D3.json",
+   "sha256": "daa9a2f70a5641ce41a48423fa53343076f295eb3fce67c3aeef6aa47e461fe6",
+   "octets": 1480
+  },
+  {
+   "chemin": "ETAPE_D/TRACES_D3_M14_SORTIES.json",
+   "sha256": "e352ca1e697fd079e08b05a39ae71518d7e476c8b3266988168c56c1a9f035fa",
+   "octets": 286854
+  },
+  {
+   "chemin": "ETAPE_D/TRACES_D3_M11_SORTIES.json",
+   "sha256": "978f03037118019a16e64e20d5b6b36ddd7aa44b4cf1c82138e21cf9c6ccf828",
+   "octets": 205117
+  },
+  {
+   "chemin": "ETAPE_D/RESULTATS_D3.json",
+   "sha256": "bcef0cb4111f4cf077ec1db8b29a3a9373704fd89f19c5cd888163bac67291e7",
+   "octets": 99954
+  },
+  {
+   "chemin": "ETAPE_D/comparateur_d3.py",
+   "sha256": "86be734900a9143af548dce4c46f0cf2c0e78ddda4744a754dd3d4809196d66a",
+   "octets": 18838
+  },
+  {
+   "chemin": "ETAPE_D/RAPPORT_D3.md",
+   "sha256": "6794ff1a9fd1ee881a06a4c7b832ece85f83dd08b21d65e7970a7ab8d931a9de",
+   "octets": 12984
+  }
+ ],
+ "moteurs_inchanges": {
+  "modules/mec_m14_semantique_v61.py": {
+   "avant": "e6b2c0c0161feb36",
+   "apres": "e6b2c0c0161feb36",
+   "identique": true
+  },
+  "modules/mec_m13_perception_v61.py": {
+   "avant": "085ba302b5a18d9a",
+   "apres": "085ba302b5a18d9a",
+   "identique": true
+  },
+  "modules/mec_semantique_v61.py": {
+   "avant": "91aff036b228dac5",
+   "apres": "91aff036b228dac5",
+   "identique": true
+  },
+  "modules/mec_validateur_semantique_v61.py": {
+   "avant": "12ffc6d138204af4",
+   "apres": "12ffc6d138204af4",
+   "identique": true
+  }
+ },
+ "schema_inchange": true,
+ "banc_inchange": true,
+ "sorties_scellees_avant_comparaison": {
+  "TRACES_D3_M14_SORTIES.json": "e352ca1e697fd079…",
+  "TRACES_D3_M11_SORTIES.json": "978f03037118019a…"
+ },
+ "attendus": "JAMAIS modifiés ; consultés uniquement après le scellé des sorties (protocole GO §3)"
+}

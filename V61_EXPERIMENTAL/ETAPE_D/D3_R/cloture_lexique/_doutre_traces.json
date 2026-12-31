@@ -1,0 +1,19 @@
+{
+ "v1.0.0": {
+  "sha": "8d887a6462a667185eb74b9bb1e7aafc67b789efd3a494d9a8656319ea8e421b",
+  "doutre_donnees": "troisieme_groupe ('doutre', sans espace)",
+  "metadonnee_nettoyage_v2": "supprimes=['brompre', ' doutre', 'dé molir'] (revendication NON reflétée dans les données)"
+ },
+ "v1.0.1": {
+  "sha": "3a4cf52d82b3a60a6c447e5be827706004724e4a13970fa4d73c6dac29327f4a",
+  "doutre_donnees": "troisieme_groupe"
+ },
+ "v1.0.2": {
+  "sha": "bae136e13cda849868f113653d2449fc82ff4373b32b4633208aff000fe01e78",
+  "doutre_donnees": "troisieme_groupe"
+ },
+ "audit_complementaire": {
+  "rapport_claim": "« doutre : NON (retirée avant v1.0.0) » — CONTRADICTION avec les données",
+  "csv_row_287": "doutre;troisieme_groupe;3e;…;verbe_atteste_courant;expertise_interne_haute_confiance;conserver — incohérence interne du CSV"
+ }
+}

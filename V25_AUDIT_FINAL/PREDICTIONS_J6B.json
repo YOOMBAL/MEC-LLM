@@ -1,0 +1,496 @@
+{
+  "candidates": [
+    {
+      "id": "CAND_001",
+      "classe": "canide",
+      "relation": "possede_propriete",
+      "objet": "fourrure",
+      "statut": "HYPOTHESE",
+      "support": 3,
+      "couverture": 3,
+      "contre_exemples": [],
+      "precision": 1.0,
+      "rappel": 1.0,
+      "observations_positives": [
+        "renard",
+        "loup",
+        "coyote"
+      ],
+      "classe_ancetre_commune": true,
+      "justification": [
+        "classe candidate: canide",
+        "ancetre commun: ['animal', 'canide', 'mammifère']",
+        "couverture=3, contre_exemples=0, precision=1.00"
+      ],
+      "date_proposition": "2026-12-28T04:01:38.565974+00:00",
+      "origine": "espace_A",
+      "validation_humaine": {
+        "candidat": "CAND_001",
+        "decideur": "audit_humain_J6B",
+        "decision": "VALIDE",
+        "date": "2026-12-28T04:01:38.565994+00:00",
+        "regle_creée": "REGLE_001"
+      },
+      "refutations": []
+    }
+  ],
+  "regles_validees": [
+    "REGLE_001"
+  ],
+  "predictions": [
+    {
+      "sujet": "chien",
+      "propriete": "fourrure",
+      "statut": "DEDUIT",
+      "regle": "R3_INSTANCIATION_REGLE_EXPLICITE",
+      "preuve": {
+        "conclusion": [
+          "chien",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "DEDUIT",
+        "regle": "R3_INSTANCIATION_REGLE_EXPLICITE",
+        "premices": [
+          "REGLE_001",
+          "FAIT_0009"
+        ],
+        "etapes": [
+          "REGLE REGLE_001: tout canide possede_propriete fourrure",
+          "chien --est_un--> canide observe [FAIT_0009]",
+          "=> chien possede_propriete fourrure (regle validee REGLE_001)"
+        ],
+        "profondeur": 1,
+        "date": "2026-12-28T04:01:38.566135+00:00",
+        "detail": {
+          "regle": {
+            "id": "REGLE_001",
+            "classe": "canide",
+            "relation": "possede_propriete",
+            "objet": "fourrure",
+            "origine": "validation_humaine:audit_humain_J6B",
+            "date_enregistrement": "2026-12-28T04:01:38.566005+00:00",
+            "type": "REGLE_GENERALE",
+            "meta": {
+              "candidate": {
+                "id": "CAND_001",
+                "classe": "canide",
+                "relation": "possede_propriete",
+                "objet": "fourrure",
+                "statut": "HYPOTHESE",
+                "support": 3,
+                "couverture": 3,
+                "contre_exemples": [],
+                "precision": 1.0,
+                "rappel": 1.0,
+                "observations_positives": [
+                  "renard",
+                  "loup",
+                  "coyote"
+                ],
+                "classe_ancetre_commune": true,
+                "justification": [
+                  "classe candidate: canide",
+                  "ancetre commun: ['animal', 'canide', 'mammifère']",
+                  "couverture=3, contre_exemples=0, precision=1.00"
+                ],
+                "date_proposition": "2026-12-28T04:01:38.565974+00:00",
+                "origine": "espace_A",
+                "validation_humaine": {
+                  "candidat": "CAND_001",
+                  "decideur": "audit_humain_J6B",
+                  "decision": "VALIDE",
+                  "date": "2026-12-28T04:01:38.565994+00:00",
+                  "regle_creée": "REGLE_001"
+                },
+                "refutations": []
+              }
+            }
+          },
+          "preuve_classe": {
+            "conclusion": [
+              "chien",
+              "est_un",
+              "canide"
+            ],
+            "statut": "ACQUIS",
+            "regle": "OBSERVATION_DIRECTE",
+            "premices": [
+              "FAIT_0009"
+            ],
+            "etapes": [
+              "chien --est_un--> canide observe [FAIT_0009]"
+            ],
+            "profondeur": 0,
+            "date": "2026-12-28T04:01:38.566122+00:00",
+            "detail": {
+              "fait": {
+                "id": "FAIT_0009",
+                "sujet": "chien",
+                "relation": "est_un",
+                "objet": "canide",
+                "origine": "espace_B",
+                "date_enregistrement": "2026-12-28T04:01:38.566026+00:00",
+                "statut": "VALIDE",
+                "type": "ACQUIS",
+                "confiance": 1.0,
+                "justification": "",
+                "regle": "",
+                "premices": [],
+                "meta": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "sujet": "chien_nu",
+      "propriete": "fourrure",
+      "statut": "DEDUIT",
+      "regle": "R3_INSTANCIATION_REGLE_EXPLICITE",
+      "preuve": {
+        "conclusion": [
+          "chien_nu",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "DEDUIT",
+        "regle": "R3_INSTANCIATION_REGLE_EXPLICITE",
+        "premices": [
+          "REGLE_001",
+          "FAIT_0010"
+        ],
+        "etapes": [
+          "REGLE REGLE_001: tout canide possede_propriete fourrure",
+          "chien_nu --est_un--> canide observe [FAIT_0010]",
+          "=> chien_nu possede_propriete fourrure (regle validee REGLE_001)"
+        ],
+        "profondeur": 1,
+        "date": "2026-12-28T04:01:38.566190+00:00",
+        "detail": {
+          "regle": {
+            "id": "REGLE_001",
+            "classe": "canide",
+            "relation": "possede_propriete",
+            "objet": "fourrure",
+            "origine": "validation_humaine:audit_humain_J6B",
+            "date_enregistrement": "2026-12-28T04:01:38.566005+00:00",
+            "type": "REGLE_GENERALE",
+            "meta": {
+              "candidate": {
+                "id": "CAND_001",
+                "classe": "canide",
+                "relation": "possede_propriete",
+                "objet": "fourrure",
+                "statut": "HYPOTHESE",
+                "support": 3,
+                "couverture": 3,
+                "contre_exemples": [],
+                "precision": 1.0,
+                "rappel": 1.0,
+                "observations_positives": [
+                  "renard",
+                  "loup",
+                  "coyote"
+                ],
+                "classe_ancetre_commune": true,
+                "justification": [
+                  "classe candidate: canide",
+                  "ancetre commun: ['animal', 'canide', 'mammifère']",
+                  "couverture=3, contre_exemples=0, precision=1.00"
+                ],
+                "date_proposition": "2026-12-28T04:01:38.565974+00:00",
+                "origine": "espace_A",
+                "validation_humaine": {
+                  "candidat": "CAND_001",
+                  "decideur": "audit_humain_J6B",
+                  "decision": "VALIDE",
+                  "date": "2026-12-28T04:01:38.565994+00:00",
+                  "regle_creée": "REGLE_001"
+                },
+                "refutations": []
+              }
+            }
+          },
+          "preuve_classe": {
+            "conclusion": [
+              "chien_nu",
+              "est_un",
+              "canide"
+            ],
+            "statut": "ACQUIS",
+            "regle": "OBSERVATION_DIRECTE",
+            "premices": [
+              "FAIT_0010"
+            ],
+            "etapes": [
+              "chien_nu --est_un--> canide observe [FAIT_0010]"
+            ],
+            "profondeur": 0,
+            "date": "2026-12-28T04:01:38.566152+00:00",
+            "detail": {
+              "fait": {
+                "id": "FAIT_0010",
+                "sujet": "chien_nu",
+                "relation": "est_un",
+                "objet": "canide",
+                "origine": "espace_B",
+                "date_enregistrement": "2026-12-28T04:01:38.566039+00:00",
+                "statut": "VALIDE",
+                "type": "ACQUIS",
+                "confiance": 1.0,
+                "justification": "",
+                "regle": "",
+                "premices": [],
+                "meta": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "sujet": "chat",
+      "propriete": "fourrure",
+      "statut": "INCONNU",
+      "regle": "AUCUNE",
+      "preuve": {
+        "conclusion": [
+          "chat",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "INCONNU",
+        "regle": "AUCUNE",
+        "premices": [],
+        "etapes": [],
+        "profondeur": 0,
+        "date": "2026-12-28T04:01:38.566234+00:00",
+        "detail": {
+          "raison": "chat n'est pas canide"
+        }
+      }
+    },
+    {
+      "sujet": "mysterieux",
+      "propriete": "fourrure",
+      "statut": "INCONNU",
+      "regle": "AUCUNE",
+      "preuve": {
+        "conclusion": [
+          "mysterieux",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "INCONNU",
+        "regle": "AUCUNE",
+        "premices": [],
+        "etapes": [],
+        "profondeur": 0,
+        "date": "2026-12-28T04:01:38.566258+00:00",
+        "detail": {
+          "raison": "mysterieux n'est pas canide"
+        }
+      }
+    },
+    {
+      "sujet": "loup_nu",
+      "propriete": "fourrure",
+      "statut": "CONTREDIT",
+      "regle": "R5_NEGATION_BLOQUE",
+      "preuve": {
+        "conclusion": [
+          "loup_nu",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "CONTREDIT",
+        "regle": "R5_NEGATION_BLOQUE",
+        "premices": [
+          "REGLE_001",
+          "FAIT_0013"
+        ],
+        "etapes": [
+          "REGLE REGLE_001: tout canide possede_propriete fourrure",
+          "loup_nu ne_possede_pas_propriete fourrure [FAIT_0013]",
+          "=> application bloquee par F1 (negation explicite)"
+        ],
+        "profondeur": 0,
+        "date": "2026-12-28T04:01:38.566265+00:00",
+        "detail": {
+          "regle": {
+            "id": "REGLE_001",
+            "classe": "canide",
+            "relation": "possede_propriete",
+            "objet": "fourrure",
+            "origine": "validation_humaine:audit_humain_J6B",
+            "date_enregistrement": "2026-12-28T04:01:38.566005+00:00",
+            "type": "REGLE_GENERALE",
+            "meta": {
+              "candidate": {
+                "id": "CAND_001",
+                "classe": "canide",
+                "relation": "possede_propriete",
+                "objet": "fourrure",
+                "statut": "HYPOTHESE",
+                "support": 3,
+                "couverture": 3,
+                "contre_exemples": [],
+                "precision": 1.0,
+                "rappel": 1.0,
+                "observations_positives": [
+                  "renard",
+                  "loup",
+                  "coyote"
+                ],
+                "classe_ancetre_commune": true,
+                "justification": [
+                  "classe candidate: canide",
+                  "ancetre commun: ['animal', 'canide', 'mammifère']",
+                  "couverture=3, contre_exemples=0, precision=1.00"
+                ],
+                "date_proposition": "2026-12-28T04:01:38.565974+00:00",
+                "origine": "espace_A",
+                "validation_humaine": {
+                  "candidat": "CAND_001",
+                  "decideur": "audit_humain_J6B",
+                  "decision": "VALIDE",
+                  "date": "2026-12-28T04:01:38.565994+00:00",
+                  "regle_creée": "REGLE_001"
+                },
+                "refutations": []
+              }
+            }
+          },
+          "negation": {
+            "id": "FAIT_0013",
+            "sujet": "loup_nu",
+            "relation": "ne_possede_pas_propriete",
+            "objet": "fourrure",
+            "origine": "espace_B",
+            "date_enregistrement": "2026-12-28T04:01:38.566070+00:00",
+            "statut": "VALIDE",
+            "type": "ACQUIS",
+            "confiance": 1.0,
+            "justification": "",
+            "regle": "",
+            "premices": [],
+            "meta": {}
+          }
+        }
+      }
+    },
+    {
+      "sujet": "extraterrestre",
+      "propriete": "fourrure",
+      "statut": "INCONNU",
+      "regle": "AUCUNE",
+      "preuve": {
+        "conclusion": [
+          "extraterrestre",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "INCONNU",
+        "regle": "AUCUNE",
+        "premices": [],
+        "etapes": [],
+        "profondeur": 0,
+        "date": "2026-12-28T04:01:38.566296+00:00",
+        "detail": {
+          "raison": "extraterrestre n'est pas canide"
+        }
+      }
+    },
+    {
+      "sujet": "contradictoire",
+      "propriete": "fourrure",
+      "statut": "CONTREDIT",
+      "regle": "R5_NEGATION_BLOQUE",
+      "preuve": {
+        "conclusion": [
+          "contradictoire",
+          "possede_propriete",
+          "fourrure"
+        ],
+        "statut": "CONTREDIT",
+        "regle": "R5_NEGATION_BLOQUE",
+        "premices": [
+          "REGLE_001",
+          "FAIT_0016"
+        ],
+        "etapes": [
+          "REGLE REGLE_001: tout canide possede_propriete fourrure",
+          "contradictoire ne_possede_pas_propriete fourrure [FAIT_0016]",
+          "=> application bloquee par F1 (negation explicite)"
+        ],
+        "profondeur": 0,
+        "date": "2026-12-28T04:01:38.566304+00:00",
+        "detail": {
+          "regle": {
+            "id": "REGLE_001",
+            "classe": "canide",
+            "relation": "possede_propriete",
+            "objet": "fourrure",
+            "origine": "validation_humaine:audit_humain_J6B",
+            "date_enregistrement": "2026-12-28T04:01:38.566005+00:00",
+            "type": "REGLE_GENERALE",
+            "meta": {
+              "candidate": {
+                "id": "CAND_001",
+                "classe": "canide",
+                "relation": "possede_propriete",
+                "objet": "fourrure",
+                "statut": "HYPOTHESE",
+                "support": 3,
+                "couverture": 3,
+                "contre_exemples": [],
+                "precision": 1.0,
+                "rappel": 1.0,
+                "observations_positives": [
+                  "renard",
+                  "loup",
+                  "coyote"
+                ],
+                "classe_ancetre_commune": true,
+                "justification": [
+                  "classe candidate: canide",
+                  "ancetre commun: ['animal', 'canide', 'mammifère']",
+                  "couverture=3, contre_exemples=0, precision=1.00"
+                ],
+                "date_proposition": "2026-12-28T04:01:38.565974+00:00",
+                "origine": "espace_A",
+                "validation_humaine": {
+                  "candidat": "CAND_001",
+                  "decideur": "audit_humain_J6B",
+                  "decision": "VALIDE",
+                  "date": "2026-12-28T04:01:38.565994+00:00",
+                  "regle_creée": "REGLE_001"
+                },
+                "refutations": []
+              }
+            }
+          },
+          "negation": {
+            "id": "FAIT_0016",
+            "sujet": "contradictoire",
+            "relation": "ne_possede_pas_propriete",
+            "objet": "fourrure",
+            "origine": "espace_B",
+            "date_enregistrement": "2026-12-28T04:01:38.566105+00:00",
+            "statut": "VALIDE",
+            "type": "ACQUIS",
+            "confiance": 1.0,
+            "justification": "",
+            "regle": "",
+            "premices": [],
+            "meta": {}
+          }
+        }
+      }
+    }
+  ],
+  "fuites_detectees": [],
+  "memoire_taille": 16
+}

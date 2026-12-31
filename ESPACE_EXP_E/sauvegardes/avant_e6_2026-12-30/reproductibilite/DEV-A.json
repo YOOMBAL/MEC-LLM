@@ -1,0 +1,986 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 7,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "sol_parterre",
+     "etat": "mouille"
+    },
+    "source": "constat visuel jardinier",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"mouille\", \"objet\": \"sol_parterre\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "sol_parterre",
+       "etat": "mouille"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "constat visuel jardinier",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "fait",
+    "contenu": {
+     "objet": "capteur_pluie",
+     "etat": "bande_seche"
+    },
+    "source": "constat visuel jardinier",
+    "confiance": 0.6,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"bande_seche\", \"objet\": \"capteur_pluie\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "capteur_pluie",
+       "etat": "bande_seche"
+      },
+      "statut": "hypothese",
+      "confiance": 0.6,
+      "source": "constat visuel jardinier",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "fait",
+    "contenu": {
+     "objet": "arroseur",
+     "etat": "traces_recentes_bac"
+    },
+    "source": "constat visuel jardinier",
+    "confiance": 0.8,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"traces_recentes_bac\", \"objet\": \"arroseur\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "arroseur",
+       "etat": "traces_recentes_bac"
+      },
+      "statut": "hypothese",
+      "confiance": 0.8,
+      "source": "constat visuel jardinier",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "experience",
+    "contenu": {
+     "objet": "capteur_pluie",
+     "mesure": "bande_seche_confirnee"
+    },
+    "source": "protocole bande reactive",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"bande_seche_confirnee\", \"objet\": \"capteur_pluie\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "capteur_pluie",
+       "mesure": "bande_seche_confirnee"
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "protocole bande reactive",
+      "motif": null
+     }
+    ]
+   },
+   "E-0005": {
+    "id": "E-0005",
+    "type": "experience",
+    "contenu": {
+     "objet": "arroseur",
+     "mesure": "traces_confirmees_photo"
+    },
+    "source": "analyse photographique",
+    "confiance": 0.85,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"traces_confirmees_photo\", \"objet\": \"arroseur\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "arroseur",
+       "mesure": "traces_confirmees_photo"
+      },
+      "statut": "hypothese",
+      "confiance": 0.85,
+      "source": "analyse photographique",
+      "motif": null
+     }
+    ]
+   },
+   "E-0006": {
+    "id": "E-0006",
+    "type": "experience",
+    "contenu": {
+     "objet": "jardin",
+     "mesure": "eau_detectee_papier"
+    },
+    "source": "test humidite",
+    "confiance": 0.95,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"eau_detectee_papier\", \"objet\": \"jardin\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "jardin",
+       "mesure": "eau_detectee_papier"
+      },
+      "statut": "hypothese",
+      "confiance": 0.95,
+      "source": "test humidite",
+      "motif": null
+     }
+    ]
+   },
+   "E-0007": {
+    "id": "E-0007",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "conclusion_provisoire",
+     "enonce": "« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade",
+     "statut_epistemique": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "soutien": 2.4
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.74,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"enonce\": \"« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade\", \"issue\": \"conclusion_provisoire\", \"niveau\": \"provisoire\", \"soutien\": 2.4, \"statut_epistemique\": \"hypothese_mieux_soutenue\"}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "conclusion_provisoire",
+       "enonce": "« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade",
+       "statut_epistemique": "hypothese_mieux_soutenue",
+       "niveau": "provisoire",
+       "soutien": 2.4
+      },
+      "statut": "hypothese",
+      "confiance": 0.74,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "122ef9c9dfbc70e6895e80ee020617f93ed51f74690c4cee4f51e179eb82d2df"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 4,
+  "compteur": 5,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {
+   "R-0001": {
+    "id": "R-0001",
+    "type": "CAUSALITE",
+    "source_id": "E-0003",
+    "cible_id": "E-0001",
+    "preuves": [
+     {
+      "description": "les traces jouxtent la zone mouillee",
+      "source": "constat visuel jardinier",
+      "confiance": 0.7,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": "aspersion nocturne automatique",
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "CAUSALITE",
+      "source_id": "E-0003",
+      "cible_id": "E-0001",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "875b2c6ead4789cf7dcdf8b7234c4c3a6c49e6ecad85bb41f37e018e5f503801"
+     }
+    ],
+    "_cle": [
+     "CAUSALITE",
+     "DIR",
+     "E-0003",
+     "E-0001"
+    ],
+    "confiance": 0.7,
+    "documentation": {
+     "suffisante": false,
+     "manquants": [
+      "preuves : 1/2",
+      "sources distinctes : 1/2"
+     ]
+    },
+    "empreinte": "6de14d4e30c74b166cfb349887aa7491f6529bd934bc5f3c2af8b4e224d6cfb7"
+   },
+   "R-0002": {
+    "id": "R-0002",
+    "type": "ASSOCIATION",
+    "source_id": "E-0007",
+    "cible_id": "E-0001",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0007",
+      "cible_id": "E-0001",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "29d0650df5eb61d6bb3ab3a360f5da8403e9020aec18657d193329b146b4a2f2"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0001",
+     "E-0007"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "b92ddf6eef594f40f7223d0e0bd69216649e4686ba062d1fd566bba175a9497a"
+   },
+   "R-0003": {
+    "id": "R-0003",
+    "type": "ASSOCIATION",
+    "source_id": "E-0007",
+    "cible_id": "E-0002",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0007",
+      "cible_id": "E-0002",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "3deaa3d766ada884a1fc797dfa343d39e7fb7d9df7eef475afcbb47b21ba3430"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0002",
+     "E-0007"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "956089e95326c649196b11533aea36752239bc6f5e3e3a823bd3b13dc2bf200e"
+   },
+   "R-0004": {
+    "id": "R-0004",
+    "type": "ASSOCIATION",
+    "source_id": "E-0007",
+    "cible_id": "E-0003",
+    "preuves": [
+     {
+      "description": "observation d'ancrage appuyant la conclusion du cycle C-0001",
+      "source": "boucle e5",
+      "confiance": 0.8,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "mecanisme": null,
+    "note": null,
+    "statut": "hypothese",
+    "contradictions": [],
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "type": "ASSOCIATION",
+      "source_id": "E-0007",
+      "cible_id": "E-0003",
+      "nb_preuves": 1,
+      "statut": "hypothese",
+      "forcee": false,
+      "contradictions": [],
+      "hash": "fa536a65fa9b1dc021b8ae1ecacac3b2dc5eaf2629dd6cafed20ba5ceb3c5048"
+     }
+    ],
+    "_cle": [
+     "ASSOCIATION",
+     "SYM",
+     "E-0003",
+     "E-0007"
+    ],
+    "confiance": 0.8,
+    "documentation": {
+     "suffisante": true,
+     "manquants": []
+    },
+    "empreinte": "7a4a6a41f337894d4194ad425af12461cc8eae6307a5d04e1fa5a21273466fcc"
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "193c302a20047fcab15e66136fae2fdb383778d90e1c20b852f9d77611fb2169"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 4,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"mouille\", \"objet\": \"sol_parterre\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.1,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0002": {
+    "id": "Q-0002",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"bande_seche\", \"objet\": \"capteur_pluie\"} » ?",
+    "ancrages": [
+     "E-0002"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.4,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   },
+   "Q-0003": {
+    "id": "Q-0003",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"traces_recentes_bac\", \"objet\": \"arroseur\"} » ?",
+    "ancrages": [
+     "E-0003"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.2,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002",
+     "E-0003"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "une averse a mouille le parterre",
+      "preuves_pour": [
+       {
+        "description": "le sol mouille ressemble a une averse",
+        "source": "impression jardinier",
+        "confiance": 0.4,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0003 : prédiction « de l'eau est presente dans le jardin » — résultat « observee »",
+        "source": "test humidite",
+        "confiance": 0.95,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « la bande reactive du capteur est mouillee » — résultat « absente »",
+        "source": "protocole bande reactive",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0001 : prédiction « la bande reactive du capteur est mouillee » — résultat « absente »",
+        "source": "résultat d'expérience XP-0001",
+        "confiance": 0.9,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "la bande reactive du capteur est mouillee",
+       "de l'eau est presente dans le jardin"
+      ],
+      "statut": "refutee"
+     },
+     {
+      "id": "H2",
+      "enonce": "l'arroseur automatique a mouille le parterre",
+      "preuves_pour": [
+       {
+        "description": "traces humides fraiches pres du bac",
+        "source": "constat visuel jardinier",
+        "confiance": 0.6,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0002 : prédiction « des traces d'arroseur recentes sont visibles » — résultat « observee »",
+        "source": "analyse photographique",
+        "confiance": 0.85,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       },
+       {
+        "description": "XP-0003 : prédiction « de l'eau est presente dans le jardin » — résultat « observee »",
+        "source": "test humidite",
+        "confiance": 0.95,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "des traces d'arroseur recentes sont visibles",
+       "de l'eau est presente dans le jardin"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "conclu",
+    "conclusion": {
+     "enonce": "« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade",
+     "hypothese": "H2",
+     "statut": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "jamais_un_fait": true,
+     "soutien": 2.4,
+     "concurrentes_eliminees": [
+      "H1"
+     ]
+    },
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001",
+       "E-0002",
+       "E-0003"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "0721422cda1f4451edf9f33e6b3af33b2194db3d586a65e0cecbf9dd3ca97209"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « la bande reactive du capteur est mouillee » — résultat « absente »",
+       "source": "protocole bande reactive",
+       "confiance": 0.9
+      },
+      "hash": "f51f44a7e61ccc1fa6e5020c590025e86beccb554cc2ec7012234efb957d985c"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0002 : prédiction « des traces d'arroseur recentes sont visibles » — résultat « observee »",
+       "source": "analyse photographique",
+       "confiance": 0.85
+      },
+      "hash": "8048fef4ed4b0774e762da0e2465fa057aabb25e60e8e3f1d35886b5900251bd"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0003 : prédiction « de l'eau est presente dans le jardin » — résultat « observee »",
+       "source": "test humidite",
+       "confiance": 0.95
+      },
+      "hash": "19533e1cc9ffdabb8aa6cd0a5c981e08213a4c2cabdb369f3ff8cca52ada7c6e"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0003 : prédiction « de l'eau est presente dans le jardin » — résultat « observee »",
+       "source": "test humidite",
+       "confiance": 0.95
+      },
+      "hash": "537a557d38f75e203b84e4e0b6366b407779e3b30479cace426d8961575647cf"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "elimination",
+      "hypothese": "H1",
+      "preuve": {
+       "description": "XP-0001 : prédiction « la bande reactive du capteur est mouillee » — résultat « absente »",
+       "source": "résultat d'expérience XP-0001",
+       "confiance": 0.9
+      },
+      "motif": "XP-0001 : prédiction discriminante « la bande reactive du capteur est mouillee » absente (confiance 0.90 ≥ seuil 0.70)",
+      "hash": "26a3a06b94692e8632a4d47c3d5ba8869540b47fa07a196ac7f6d829b511fb10"
+     },
+     {
+      "index": 7,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "conclusion",
+      "hypothese": "H2",
+      "soutien": 2.4,
+      "hash": "d40f938123084dc89cc92287b02da417abb30191ea5234e6590a71cd354a05ef"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "8369ccc5bc909ceb6ad1d6063a2d5f11dd78cee1ae46c7a6433ad3a2b8a9608f"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 4
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "DEV-A",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001",
+     "E-0002",
+     "E-0003"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "une averse a mouille le parterre",
+      "predictions": [
+       "la bande reactive du capteur est mouillee",
+       "de l'eau est presente dans le jardin"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "l'arroseur automatique a mouille le parterre",
+      "predictions": [
+       "des traces d'arroseur recentes sont visibles",
+       "de l'eau est presente dans le jardin"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "la bande reactive du capteur est mouillee"
+     ],
+     "H2": [
+      "des traces d'arroseur recentes sont visibles"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "la bande reactive du capteur est mouillee",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0004",
+       "resultat": "absente",
+       "confiance": 0.9,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0002",
+      "prediction": "des traces d'arroseur recentes sont visibles",
+      "porteurs": [
+       "H2"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0005",
+       "resultat": "observee",
+       "confiance": 0.85,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0003",
+      "prediction": "de l'eau est presente dans le jardin",
+      "porteurs": [
+       "H1",
+       "H2"
+      ],
+      "discriminante": false,
+      "resultat": {
+       "observation_id": "E-0006",
+       "resultat": "observee",
+       "confiance": 0.95,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0004",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0002",
+      "observation_id": "E-0005",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H2"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0003",
+      "observation_id": "E-0006",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H1",
+       "H2"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "conclusion_provisoire",
+      "raisons": [],
+      "eliminations": [
+       {
+        "hypothese": "H1",
+        "experience": "XP-0001",
+        "confiance": 0.9,
+        "motif": "XP-0001 : prédiction discriminante « la bande reactive du capteur est mouillee » absente (confiance 0.90 ≥ seuil 0.70)"
+       }
+      ],
+      "conclusion": {
+       "enonce": "« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade",
+       "hypothese": "H2",
+       "statut": "hypothese_mieux_soutenue",
+       "niveau": "provisoire",
+       "jamais_un_fait": true,
+       "soutien": 2.4,
+       "concurrentes_eliminees": [
+        "H1"
+       ]
+      },
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "conclusion_provisoire",
+    "conclusion": {
+     "enonce": "« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade",
+     "hypothese": "H2",
+     "statut": "hypothese_mieux_soutenue",
+     "niveau": "provisoire",
+     "jamais_un_fait": true,
+     "soutien": 2.4,
+     "concurrentes_eliminees": [
+      "H1"
+     ]
+    },
+    "dossier_empreinte_decision": "08bb4db107861269dfa416125a7e5a4b971d93cbe4ee0b72c5fb548800b68708",
+    "memoire": {
+     "entree_decision": "E-0007",
+     "associations": 3,
+     "e4_prevision": "PR-0002",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 3,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "c315bf8717d288cb293efccec90e3bc7f270e5dfea25f90d00749810bcb2e03e"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "la bande reactive du capteur est mouillee",
+      "discriminante": true,
+      "hash": "0530bb5278342222fbba38f1dcae801f97f82c4327e263cac65f62c6c8b23cc4"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0002",
+      "prediction": "des traces d'arroseur recentes sont visibles",
+      "discriminante": true,
+      "hash": "b7ecf5fedb61e045824ecea76826cf2de01c9702328fd37fcc6b8b10f0ee810c"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0003",
+      "prediction": "de l'eau est presente dans le jardin",
+      "discriminante": false,
+      "hash": "53e4bd7420dcd8d9e07c1e97e57ff1298cd19aa7092278bac4fb89b8d19ff9ca"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0004",
+      "orientation": "contre",
+      "hash": "4621d4e397ec132877b4921d324a9da86d8bf1a1d72b70ef208e6b2bb3d68ddd"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0002",
+      "resultat": "observee",
+      "observation": "E-0005",
+      "orientation": "pour",
+      "hash": "332169daba62cb18f0c512a88809e392556395638b719b6e41f5e3d9f809a0b8"
+     },
+     {
+      "index": 7,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0003",
+      "resultat": "observee",
+      "observation": "E-0006",
+      "orientation": "pour",
+      "hash": "da7a58d792aaca8aa6a5ef299ec38cf1aa2177b44d58955ca63f586170dd1783"
+     },
+     {
+      "index": 8,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "conclusion_provisoire",
+      "eliminations": [
+       "H1"
+      ],
+      "raisons": [],
+      "hash": "a9c85dfe6c697b36211caae87a9a213f674e0135ddf61f5ec1150d7df38e2806"
+     },
+     {
+      "index": 9,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0007",
+      "verdict": "conclusion_provisoire",
+      "hash": "2b319116cb35951c8c74e8e0581f3dc5618c4f5b624d976897fd2b8759b4438e"
+     }
+    ],
+    "incertitudes": {
+     "soutien_leader": 2.4,
+     "sources_pour": 3,
+     "seuil_refutation": 0.7,
+     "concurrentes_eliminees": 1,
+     "conflits_non_resolus": []
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "e2d0215280b35bfa2bb3e201c1a5cb7d7b07013703ca35d5232a947d48c57987"
+ },
+ "empreinte_globale": "b80f6e68d9406f7af48b32e915ba3fbc84e2b1e938064f6b438662b90ab9327e"
+}

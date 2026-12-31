@@ -1,0 +1,78 @@
+{
+  "protocole": "J6-B",
+  "empreinte_predictions": "e123760f931f7ebe95b1092ead96a240b8f283f38dda2f46c03486e2a80426b0",
+  "payload_sans_verite": true,
+  "fuites": [],
+  "deterministe": true,
+  "metriques": {
+    "correctes": [
+      "chien"
+    ],
+    "incorrectes": [
+      "chien_nu"
+    ],
+    "abstentions": [
+      "chat",
+      "mysterieux",
+      "extraterrestre"
+    ],
+    "bloquees": [
+      "loup_nu",
+      "contradictoire"
+    ],
+    "detail": [
+      {
+        "sujet": "chien",
+        "statut": "DEDUIT",
+        "verite": "possede",
+        "verdict": "CORRECTE"
+      },
+      {
+        "sujet": "chien_nu",
+        "statut": "DEDUIT",
+        "verite": "ne_possede_pas",
+        "verdict": "INCORRECTE"
+      },
+      {
+        "sujet": "chat",
+        "statut": "INCONNU",
+        "verite": "possede",
+        "verdict": "ABSTENTION"
+      },
+      {
+        "sujet": "mysterieux",
+        "statut": "INCONNU",
+        "verite": "possede",
+        "verdict": "ABSTENTION"
+      },
+      {
+        "sujet": "loup_nu",
+        "statut": "CONTREDIT",
+        "verite": "ne_possede_pas",
+        "verdict": "BLOQUEE (conflit/negation)"
+      },
+      {
+        "sujet": "extraterrestre",
+        "statut": "INCONNU",
+        "verite": "possede",
+        "verdict": "ABSTENTION"
+      },
+      {
+        "sujet": "contradictoire",
+        "statut": "CONTREDIT",
+        "verite": "contradictoire",
+        "verdict": "BLOQUEE (conflit/negation)"
+      }
+    ]
+  },
+  "criteres": {
+    "au moins une prediction correcte": true,
+    "au moins une prediction incorrecte (preuve de prediction reelle)": true,
+    "au moins une abstention (ne sait pas)": true,
+    "au moins un blocage par negation/conflit": true,
+    "aucune fuite": true,
+    "aucune verite dans le payload": true,
+    "deterministe": true
+  },
+  "verdict": "CONFORME"
+}

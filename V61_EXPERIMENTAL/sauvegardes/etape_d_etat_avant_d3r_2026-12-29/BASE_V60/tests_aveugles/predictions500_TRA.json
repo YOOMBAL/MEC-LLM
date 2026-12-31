@@ -1,0 +1,1026 @@
+{
+ "famille": "TRA",
+ "nb": 100,
+ "reponses": [
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 15.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-01",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-02",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-03",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 9.5,
+   "superficiel_detecte": false,
+   "case_id": "TRA-04",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 16.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-05",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 30.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-06",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": false,
+   "conclusion": "REFUS",
+   "roles_manquants": [
+    "consommateur",
+    "ressource"
+   ],
+   "case_id": "TRA-07",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_partiel"
+  },
+  {
+   "transfert_possible": false,
+   "conclusion": "REFUS",
+   "roles_manquants": [
+    "substance"
+   ],
+   "case_id": "TRA-08",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_partiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": false,
+   "case_id": "TRA-09",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "transfert_partiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": false,
+   "case_id": "TRA-10",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "transfert_partiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 15.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-11",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_partiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": true,
+   "case_id": "TRA-12",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "transfert_superficiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": true,
+   "case_id": "TRA-13",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "transfert_superficiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": true,
+   "case_id": "TRA-14",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "transfert_superficiel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": true,
+   "case_id": "TRA-15",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "transfert_superficiel"
+  },
+  {
+   "transfert_possible": false,
+   "conclusion": "REFUS",
+   "roles_manquants": [
+    "consommateur",
+    "ressource",
+    "substance"
+   ],
+   "case_id": "TRA-16",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_croise"
+  },
+  {
+   "transfert_possible": false,
+   "conclusion": "REFUS",
+   "roles_manquants": [
+    "consommateur",
+    "ressource",
+    "substance"
+   ],
+   "case_id": "TRA-17",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_croise"
+  },
+  {
+   "transfert_possible": false,
+   "conclusion": "REFUS",
+   "roles_manquants": [
+    "consommateur",
+    "ressource",
+    "substance"
+   ],
+   "case_id": "TRA-18",
+   "famille": "TRA",
+   "difficulte": 2,
+   "domaine": "transfert_croise"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": false,
+   "case_id": "TRA-19",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "piege_negatif"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "ABSTENTION",
+   "motif": "PREUVES_INSUFFISANTES",
+   "dose": null,
+   "superficiel_detecte": false,
+   "case_id": "TRA-20",
+   "famille": "TRA",
+   "difficulte": 3,
+   "domaine": "piege_negatif"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-21",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-22",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-23",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-24",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-25",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-26",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-27",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-28",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-29",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-30",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-31",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-32",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-33",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-34",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-35",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-36",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-37",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-38",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-39",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-40",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-41",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-42",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-43",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-44",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-45",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-46",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-47",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-48",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-49",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-50",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-51",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-52",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-53",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-54",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-55",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-56",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-57",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-58",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-59",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-60",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-61",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-62",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-63",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-64",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-65",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-66",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-67",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-68",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-69",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-70",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-71",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-72",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-73",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-74",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-75",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-76",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-77",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-78",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-79",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-80",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-81",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-82",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-83",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-84",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-85",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-86",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-87",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-88",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-89",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-90",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-91",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-92",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-93",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 14.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-94",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 17.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-95",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 20.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-96",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 23.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-97",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 5.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-98",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "NON",
+   "dose": 8.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-99",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  },
+  {
+   "transfert_possible": true,
+   "conclusion": "OUI",
+   "dose": 11.0,
+   "superficiel_detecte": false,
+   "case_id": "TRA-100",
+   "famille": "TRA",
+   "difficulte": 1,
+   "domaine": "transfert_structurel"
+  }
+ ]
+}

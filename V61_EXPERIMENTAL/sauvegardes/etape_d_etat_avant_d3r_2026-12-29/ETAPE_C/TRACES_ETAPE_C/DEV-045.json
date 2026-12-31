@@ -1,0 +1,129 @@
+{
+ "phrase": "Ibrahima court plus vite que son frère.",
+ "attendu": {
+  "comparaisons": [
+   {
+    "a": "Ibrahima",
+    "b": "frère",
+    "operateur": "plus_que",
+    "dimension": "vite"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-045",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Ibrahima court plus vite que son frère.",
+   "reprise_textuelle": "Ibrahima court plus vite que son frère.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "ibrahima",
+    "forme_originale": "Ibrahima",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Ibrahima"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "frere",
+    "forme_originale": "son frere",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "son frere"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "courir",
+    "forme_textuelle": "court",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [
+   {
+    "a": "E1",
+    "b": "E2",
+    "operateur": "plus_que",
+    "dimension": "vite",
+    "statut": "EXPLICITE",
+    "identifiant": "CMP1"
+   }
+  ],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D7": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "Ibrahima",
+      "b": "frère",
+      "operateur": "plus_que",
+      "dimension": "vite"
+     }
+    ]
+   }
+  },
+  "D1": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "comparaisons": [
+     {
+      "a": "Ibrahima",
+      "b": "frère",
+      "operateur": "plus_que",
+      "dimension": "vite"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

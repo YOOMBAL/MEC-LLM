@@ -1,0 +1,88 @@
+2026-12-29T03:24:56.601Z | session=T61 | pid=7650 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:24:56.763Z | session=T61 | pid=7650 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:24:56.791Z | session=T61 | pid=7650 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:24:56.984Z | session=T61 | pid=7650 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:27:33.006Z | session=T61 | pid=7674 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:27:33.159Z | session=T61 | pid=7674 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:27:33.185Z | session=T61 | pid=7674 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:27:33.493Z | session=T61 | pid=7674 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:27:46.450Z | session=T61 | pid=7682 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:27:46.603Z | session=T61 | pid=7682 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:27:46.629Z | session=T61 | pid=7682 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:27:46.855Z | session=T61 | pid=7682 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:27:57.084Z | session=T61 | pid=7692 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:27:57.241Z | session=T61 | pid=7692 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:27:57.286Z | session=T61 | pid=7692 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:27:57.498Z | session=T61 | pid=7692 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:29:27.949Z | session=T61 | pid=7707 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:29:28.109Z | session=T61 | pid=7707 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:29:28.131Z | session=T61 | pid=7707 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:29:28.333Z | session=T61 | pid=7707 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:29:43.554Z | session=T61 | pid=7714 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:29:43.712Z | session=T61 | pid=7714 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:29:43.740Z | session=T61 | pid=7714 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:29:43.946Z | session=T61 | pid=7714 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:29:56.068Z | session=T61 | pid=7721 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:29:56.222Z | session=T61 | pid=7721 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:29:56.246Z | session=T61 | pid=7721 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:29:56.442Z | session=T61 | pid=7721 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:31:13.542Z | session=T61 | pid=7736 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:31:13.704Z | session=T61 | pid=7736 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:31:13.733Z | session=T61 | pid=7736 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:31:13.958Z | session=T61 | pid=7736 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:31:42.430Z | session=T61 | pid=7746 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:31:42.598Z | session=T61 | pid=7746 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:31:42.623Z | session=T61 | pid=7746 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:31:42.844Z | session=T61 | pid=7746 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:32:47.189Z | session=T61 | pid=7776 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:32:47.363Z | session=T61 | pid=7776 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:32:47.390Z | session=T61 | pid=7776 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:32:47.581Z | session=T61 | pid=7776 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T03:40:09.331Z | session=T61 | pid=7944 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T03:40:09.496Z | session=T61 | pid=7944 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T03:40:09.522Z | session=T61 | pid=7944 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T03:40:09.751Z | session=T61 | pid=7944 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T04:39:14.574Z | session=T61 | pid=8427 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T04:39:14.738Z | session=T61 | pid=8427 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T04:39:14.771Z | session=T61 | pid=8427 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T04:39:15.007Z | session=T61 | pid=8427 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T12:26:24.058Z | session=T61 | pid=2162 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T12:26:24.191Z | session=T61 | pid=2162 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T12:26:24.214Z | session=T61 | pid=2162 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T12:26:24.576Z | session=T61 | pid=2162 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T20:11:02.462Z | session=T61 | pid=2782 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T20:11:02.573Z | session=T61 | pid=2782 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T20:11:02.603Z | session=T61 | pid=2782 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T20:11:02.798Z | session=T61 | pid=2782 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T20:12:09.632Z | session=T61 | pid=2801 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T20:12:09.769Z | session=T61 | pid=2801 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T20:12:09.790Z | session=T61 | pid=2801 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T20:12:09.976Z | session=T61 | pid=2801 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T20:14:11.650Z | session=T61 | pid=2894 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T20:14:11.772Z | session=T61 | pid=2894 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T20:14:11.792Z | session=T61 | pid=2894 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T20:14:11.992Z | session=T61 | pid=2894 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T20:14:25.952Z | session=T61 | pid=2906 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T20:14:26.074Z | session=T61 | pid=2906 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T20:14:26.099Z | session=T61 | pid=2906 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T20:14:26.291Z | session=T61 | pid=2906 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T20:19:27.111Z | session=T61 | pid=2985 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T20:19:27.251Z | session=T61 | pid=2985 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T20:19:27.275Z | session=T61 | pid=2985 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T20:19:27.470Z | session=T61 | pid=2985 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T21:42:30.018Z | session=T61 | pid=3755 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T21:42:30.142Z | session=T61 | pid=3755 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T21:42:30.166Z | session=T61 | pid=3755 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T21:42:30.360Z | session=T61 | pid=3755 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T22:43:23.357Z | session=T61 | pid=2360 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T22:43:23.514Z | session=T61 | pid=2360 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T22:43:23.542Z | session=T61 | pid=2360 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T22:43:23.771Z | session=T61 | pid=2360 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-29T23:02:15.287Z | session=T61 | pid=2684 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-29T23:02:15.444Z | session=T61 | pid=2684 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-29T23:02:15.476Z | session=T61 | pid=2684 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-29T23:02:15.743Z | session=T61 | pid=2684 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))
+2026-12-30T00:32:39.122Z | session=T61 | pid=2152 | OUVERTURE_MEMOIRE | mode=complet etiquette=corrC db=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/mec_memoire_v60_corrC.db
+2026-12-30T00:32:39.275Z | session=T61 | pid=2152 | SAUVEGARDE | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1
+2026-12-30T00:32:39.301Z | session=T61 | pid=2152 | SAUVEGARDE_V61 | corrC -> /home/user/MEC-LLM/V61_EXPERIMENTAL/sauvegardes/c_corr_v1 (complète)
+2026-12-30T00:32:39.506Z | session=T61 | pid=2152 | REPRISE | F3 -> F3@R1 (motif=restauration ancienne (rewind volontaire))

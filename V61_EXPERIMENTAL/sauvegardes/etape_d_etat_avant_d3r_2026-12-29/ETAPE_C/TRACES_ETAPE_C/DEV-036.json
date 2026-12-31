@@ -1,0 +1,168 @@
+{
+ "phrase": "Après avoir fermé la porte, Fatou quitte la maison.",
+ "attendu": {
+  "evenements": [
+   {
+    "verbe": "fermer",
+    "temps": "passe_compose",
+    "etat": "termine"
+   },
+   {
+    "verbe": "quitter",
+    "temps": "present",
+    "etat": "en_cours"
+   }
+  ],
+  "ordre": [
+   "fermer",
+   "quitter"
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-036",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Après avoir fermé la porte, Fatou quitte la maison.",
+   "reprise_textuelle": "Après avoir fermé la porte, Fatou quitte la maison.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "apres avoir",
+    "forme_originale": "Après avoir",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Après avoir"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "porte",
+    "forme_originale": "la porte",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "la porte"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   },
+   {
+    "nom": "fatou",
+    "forme_originale": "Fatou",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Fatou"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E3"
+   },
+   {
+    "nom": "maison",
+    "forme_originale": "la maison",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "la maison"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E4"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "fermer",
+    "forme_textuelle": "fermé",
+    "temps": "passe_compose",
+    "etat": "termine",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "quitter",
+    "forme_textuelle": "quitte",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E3",
+    "patient": "E4",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 3,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D4": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "evenements": [
+     {
+      "verbe": "fermer",
+      "temps": "passe_compose",
+      "etat": "termine"
+     },
+     {
+      "verbe": "quitter",
+      "temps": "present",
+      "etat": "en_cours"
+     }
+    ],
+    "ordre": [
+     "fermer",
+     "quitter"
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

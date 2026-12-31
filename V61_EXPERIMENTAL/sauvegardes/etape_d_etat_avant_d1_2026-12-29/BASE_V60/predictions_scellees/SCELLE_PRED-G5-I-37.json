@@ -1,0 +1,20 @@
+{
+ "prediction_id": "PRED-G5-I-37",
+ "contenu": {
+  "experience_id": "G5-I-37",
+  "prediction": 15.0,
+  "unite": "mg/kg",
+  "mode_de_calcul": "propagation R1",
+  "preuves_utilisees": [
+   "R1-AV",
+   "AV-002",
+   "AV-001"
+  ],
+  "incertitudes": [],
+  "branche_hypothese": null
+ },
+ "sceau": "5e74b5512274660062f1c19b75ecaac38724b841fad07862f6e3e581d64c7ace",
+ "horodatage_scellement": "2026-12-29T01:46:39.138Z",
+ "session": "AVEUGLE",
+ "pid": 5560
+}

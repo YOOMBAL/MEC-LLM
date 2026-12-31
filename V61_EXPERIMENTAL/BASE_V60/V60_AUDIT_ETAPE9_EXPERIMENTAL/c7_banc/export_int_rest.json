@@ -1,0 +1,63 @@
+{
+ "connaissances": [
+  {
+   "id": "R1",
+   "type": "FAIT",
+   "sujet": "a",
+   "predicat": "b",
+   "objet": "c",
+   "negatif": false,
+   "contenu": "a b c",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T03:00:40.174Z",
+   "session": "AUDIT7",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "R2",
+   "type": "FAIT",
+   "sujet": "d",
+   "predicat": "e",
+   "objet": "f",
+   "negatif": false,
+   "contenu": "d e f",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T03:00:40.251Z",
+   "session": "AUDIT7",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

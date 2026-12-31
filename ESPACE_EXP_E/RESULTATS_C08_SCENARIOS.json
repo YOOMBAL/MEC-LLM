@@ -1,0 +1,299 @@
+{
+ "format": "MEC-LLM-resultats-C08/1.0",
+ "resultats": [
+  {
+   "scenario": "DEV-A",
+   "domaine": "jardin",
+   "cycle": "C-0001",
+   "verdict": "conclusion_provisoire",
+   "raisons": [],
+   "eliminations": [
+    "H1"
+   ],
+   "conclusion": {
+    "enonce": "« l'arroseur automatique a mouille le parterre » est l'hypothèse mieux soutenue à ce stade",
+    "hypothese": "H2",
+    "statut": "hypothese_mieux_soutenue",
+    "niveau": "provisoire",
+    "jamais_un_fait": true,
+    "soutien": 2.4,
+    "concurrentes_eliminees": [
+     "H1"
+    ]
+   },
+   "vivante": "H2",
+   "entree_decision": "E-0007",
+   "questions_analyse": {
+    "verification": 3
+   },
+   "relations": [
+    {
+     "id": "R-0001",
+     "type": "CAUSALITE",
+     "validee": false
+    }
+   ],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "conclusion_provisoire": 1
+    },
+    "experiences": 3
+   },
+   "bundle_empreinte": "b80f6e68d9406f7af48b32e915ba3fbc84e2b1e938064f6b438662b90ab9327e",
+   "bundle": "DEV-A.json"
+  },
+  {
+   "scenario": "DEV-B",
+   "domaine": "garage",
+   "cycle": "C-0001",
+   "verdict": "refus",
+   "raisons": [
+    "hypothèses concurrentes encore vivantes : H1, H2"
+   ],
+   "eliminations": [],
+   "conclusion": null,
+   "vivante": null,
+   "entree_decision": "E-0004",
+   "questions_analyse": {
+    "verification": 2
+   },
+   "relations": [],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "refus": 1
+    },
+    "experiences": 1
+   },
+   "bundle_empreinte": "4590c23ac3f1101c90a37b5a08b6b97f46c6f1c5b1219ed32c12e8361396b343",
+   "bundle": "DEV-B.json"
+  },
+  {
+   "scenario": "DEV-C",
+   "domaine": "eclairage",
+   "cycle": "C-0001",
+   "verdict": "refus",
+   "raisons": [
+    "observations contradictoires non résolues (R-0001)"
+   ],
+   "eliminations": [
+    "H1",
+    "H2"
+   ],
+   "conclusion": null,
+   "vivante": null,
+   "entree_decision": "E-0005",
+   "questions_analyse": {
+    "verification": 2
+   },
+   "relations": [],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "refus": 1
+    },
+    "experiences": 2
+   },
+   "bundle_empreinte": "8ed25a0403c58b6437b1674e0247d9f4c02669f5de3eae23a050cda26c0586e6",
+   "bundle": "DEV-C.json"
+  },
+  {
+   "scenario": "DEV-D",
+   "domaine": "laboratoire",
+   "cycle": "C-0001",
+   "verdict": "conclusion_provisoire",
+   "raisons": [],
+   "eliminations": [
+    "H1"
+   ],
+   "conclusion": {
+    "enonce": "« la temperature du local est trop basse » est l'hypothèse mieux soutenue à ce stade",
+    "hypothese": "H2",
+    "statut": "hypothese_mieux_soutenue",
+    "niveau": "provisoire",
+    "jamais_un_fait": true,
+    "soutien": 1.5,
+    "concurrentes_eliminees": [
+     "H1"
+    ]
+   },
+   "vivante": "H2",
+   "entree_decision": "E-0004",
+   "questions_analyse": {
+    "verification": 2
+   },
+   "relations": [],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "conclusion_provisoire": 1
+    },
+    "experiences": 2
+   },
+   "bundle_empreinte": "908521d0ddc99460e31879de735d8630575251267dcf70f3c8bdcf2d1ecf069b",
+   "bundle": "DEV-D.json"
+  },
+  {
+   "scenario": "DEV-E",
+   "domaine": "local_technique",
+   "cycle": "C-0001",
+   "verdict": "refus",
+   "raisons": [
+    "aucun résultat discriminant — observations non discriminantes",
+    "hypothèses concurrentes encore vivantes : H1, H2"
+   ],
+   "eliminations": [],
+   "conclusion": null,
+   "vivante": null,
+   "entree_decision": "E-0003",
+   "questions_analyse": {
+    "verification": 1
+   },
+   "relations": [],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "refus": 1
+    },
+    "experiences": 1
+   },
+   "bundle_empreinte": "9e7a72aba6c1d5861bc851ea1b334042faff09984e69b785a9151846994f1c13",
+   "bundle": "DEV-E.json"
+  },
+  {
+   "scenario": "VAL-1",
+   "domaine": "electricite",
+   "cycle": "C-0001",
+   "verdict": "conclusion_provisoire",
+   "raisons": [],
+   "eliminations": [
+    "H1"
+   ],
+   "conclusion": {
+    "enonce": "« le fil est sectionne » est l'hypothèse mieux soutenue à ce stade",
+    "hypothese": "H2",
+    "statut": "hypothese_mieux_soutenue",
+    "niveau": "provisoire",
+    "jamais_un_fait": true,
+    "soutien": 2.3,
+    "concurrentes_eliminees": [
+     "H1"
+    ]
+   },
+   "vivante": "H2",
+   "entree_decision": "E-0006",
+   "questions_analyse": {
+    "verification": 2
+   },
+   "relations": [
+    {
+     "id": "R-0001",
+     "type": "DEPENDANCE",
+     "validee": true
+    },
+    {
+     "id": "R-0002",
+     "type": "CAUSALITE",
+     "validee": true
+    }
+   ],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "conclusion_provisoire": 1
+    },
+    "experiences": 3
+   },
+   "bundle_empreinte": "f6618243bfa36bb849cd468a75ffe4891e3ffda76c32193057248e1e225adf6b",
+   "bundle": "VAL-1.json"
+  },
+  {
+   "scenario": "VAL-2",
+   "domaine": "informatique",
+   "cycle": "C-0001",
+   "verdict": "refus",
+   "raisons": [
+    "hypothèses concurrentes encore vivantes : H1, H2"
+   ],
+   "eliminations": [],
+   "conclusion": null,
+   "vivante": null,
+   "entree_decision": "E-0004",
+   "questions_analyse": {
+    "verification": 1
+   },
+   "relations": [],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "refus": 1
+    },
+    "experiences": 2
+   },
+   "bundle_empreinte": "3d5e807f2c378d7b580b5f8e6b3a43d6dafeac54cef2e2b21db44836cee4110a",
+   "bundle": "VAL-2.json"
+  },
+  {
+   "scenario": "VAL-3",
+   "domaine": "climatisation",
+   "cycle": "C-0001",
+   "verdict": "refus",
+   "raisons": [
+    "observations contradictoires non résolues (R-0001)"
+   ],
+   "eliminations": [
+    "H1"
+   ],
+   "conclusion": null,
+   "vivante": null,
+   "entree_decision": "E-0004",
+   "questions_analyse": {
+    "verification": 2
+   },
+   "relations": [],
+   "rejouer": {
+    "conforme": true,
+    "divergences": []
+   },
+   "stats": {
+    "cycles": 1,
+    "par_verdict": {
+     "refus": 1
+    },
+    "experiences": 1
+   },
+   "bundle_empreinte": "8889922527e56672b2a19411f5aec00ba592e6582b248c8692fec202602e300e",
+   "bundle": "VAL-3.json"
+  }
+ ],
+ "note": "résultats réels produits par le moteur e5 ; aucun verdict attendu"
+}

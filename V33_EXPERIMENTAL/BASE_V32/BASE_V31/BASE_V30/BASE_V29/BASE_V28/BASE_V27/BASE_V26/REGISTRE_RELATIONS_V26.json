@@ -1,0 +1,135 @@
+[
+  {
+    "id_acquisition": "ACQ_0001",
+    "sujet": "avocat",
+    "relation": "designe_concept",
+    "objet": "avocat_metier",
+    "statut": "ACQUIS",
+    "provenance": "lexique_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0002",
+    "sujet": "avocat",
+    "relation": "designe_concept",
+    "objet": "avocat_fruit",
+    "statut": "ACQUIS",
+    "provenance": "lexique_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0003",
+    "id_memoire": "FAIT_0001",
+    "sujet": "chat",
+    "relation": "est_un",
+    "objet": "felin",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0004",
+    "id_memoire": "FAIT_0002",
+    "sujet": "felin",
+    "relation": "est_un",
+    "objet": "mammifere",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0005",
+    "id_memoire": "FAIT_0003",
+    "sujet": "mammifere",
+    "relation": "possede_propriete",
+    "objet": "sang_chaud",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0006",
+    "id_memoire": "FAIT_0004",
+    "sujet": "tigre",
+    "relation": "est_un",
+    "objet": "felin",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0007",
+    "id_memoire": "FAIT_0005",
+    "sujet": "tigre",
+    "relation": "possede_propriete",
+    "objet": "rayures",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0008",
+    "id_memoire": "FAIT_0006",
+    "sujet": "chauve_souris",
+    "relation": "est_un",
+    "objet": "mammifere",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0009",
+    "id_memoire": "FAIT_0007",
+    "sujet": "chauve_souris",
+    "relation": "possede_propriete",
+    "objet": "vole",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0010",
+    "id_memoire": "FAIT_0008",
+    "sujet": "baleine",
+    "relation": "est_un",
+    "objet": "mammifere",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0011",
+    "id_memoire": "FAIT_0009",
+    "sujet": "baleine",
+    "relation": "ne_possede_pas_propriete",
+    "objet": "poils_abondants",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0012",
+    "id_memoire": "FAIT_0010",
+    "sujet": "mammifere",
+    "relation": "possede_propriete",
+    "objet": "poils_abondants",
+    "statut": "ACQUIS",
+    "provenance": "corpus_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0013",
+    "id_memoire": "FAIT_0011",
+    "sujet": "licorne",
+    "relation": "est_un",
+    "objet": "mammifere",
+    "statut": "HYPOTHESE",
+    "provenance": "hypothese_fr"
+  },
+  {
+    "id_acquisition": "ACQ_0014",
+    "id_memoire": "FAIT_0012",
+    "sujet": "pingouin",
+    "relation": "possede_propriete",
+    "objet": "vole",
+    "statut": "ACQUIS",
+    "provenance": "src1"
+  },
+  {
+    "id_acquisition": "ACQ_0015",
+    "id_memoire": "FAIT_0013",
+    "sujet": "pingouin",
+    "relation": "ne_possede_pas_propriete",
+    "objet": "vole",
+    "statut": "ACQUIS",
+    "provenance": "src2"
+  }
+]

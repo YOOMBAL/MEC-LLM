@@ -1,0 +1,182 @@
+{
+ "phrase": "Saliou achète des mangues. Il en mange trois.",
+ "attendu": {
+  "references": [
+   {
+    "expression": "il",
+    "referent": "Saliou"
+   },
+   {
+    "expression": "en",
+    "referent": "mangues"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-030",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Saliou achète des mangues. Il en mange trois.",
+   "reprise_textuelle": "Saliou achète des mangues. Il en mange trois.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "saliou",
+    "forme_originale": "Saliou",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Saliou"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "mangues",
+    "forme_originale": "des mangues",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "des mangues"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "acheter",
+    "forme_textuelle": "achète",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": "E2",
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   },
+   {
+    "verbe": "manger",
+    "forme_textuelle": "mange",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 2,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV2"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": 3,
+    "unite": null,
+    "operateur": "egal",
+    "entite_ref": "E2",
+    "portee_quantification": "exacte",
+    "role": "transferee",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [
+   {
+    "expression": "Il",
+    "forme_pronom": "sujet",
+    "candidats": [
+     "E1"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E1",
+    "justification": "animéité : le sujet d'un verbe d'action est humain/animal",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF1"
+   },
+   {
+    "expression": "en",
+    "forme_pronom": "partitive",
+    "candidats": [
+     "E2"
+    ],
+    "criteres_resolution": [
+     "genre",
+     "nombre",
+     "categorie",
+     "continuite du sujet",
+     "salience"
+    ],
+    "referent_retenu": "E2",
+    "justification": "unique objet compatible",
+    "ambigu": false,
+    "statut": "DEDUIT",
+    "identifiant": "REF2"
+   }
+  ],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D5": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Saliou"
+     },
+     {
+      "expression": "en",
+      "referent": "mangues"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

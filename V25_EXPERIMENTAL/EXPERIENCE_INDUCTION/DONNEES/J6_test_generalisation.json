@@ -1,0 +1,29 @@
+{
+  "id": "J6",
+  "description": "Jeu de TEST distinct, jamais utilise pendant l'apprentissage des candidats.",
+  "hierarchie": [
+    ["renard", "est_un", "canide"],
+    ["loup", "est_un", "canide"],
+    ["coyote", "est_un", "canide"],
+    ["canide", "est_un", "mammifère"],
+    ["ours", "est_un", "mammifère"],
+    ["mammifère", "est_un", "animal"]
+  ],
+  "observations": [
+    {"sujet": "renard", "relation": "possede_propriete", "objet": "fourrure"},
+    {"sujet": "loup", "relation": "possede_propriete", "objet": "fourrure"},
+    {"sujet": "coyote", "relation": "possede_propriete", "objet": "fourrure"}
+  ],
+  "observations_test": [
+    {"sujet": "chien", "relation": "est_un", "objet": "canide"},
+    {"sujet": "chien", "relation": "possede_propriete", "objet": "fourrure"},
+    {"sujet": "ours", "relation": "possede_propriete", "objet": "fourrure"},
+    {"sujet": "renard", "relation": "ne_possede_pas_propriete", "objet": "fourrure"}
+  ],
+  "attendu": {
+    "statut": "HYPOTHESE",
+    "precision": 1.0,
+    "faux_positifs_test": 0,
+    "note": "le test final sur donnees inconnues doit confirmer ou infirmer la candidate"
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "connaissances": [
+  {
+   "id": "K-SMOK-001",
+   "type": "FAIT",
+   "sujet": "Feporn",
+   "predicat": "mange",
+   "objet": "Luzule",
+   "negatif": false,
+   "contenu": "Feporn mange Luzule",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-TST"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T00:13:57.511Z",
+   "session": "SMOKE-A",
+   "confiance": 0.9,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 2,
+   "actif": true
+  }
+ ],
+ "historique": [
+  {
+   "id": 1,
+   "con_id": "K-SMOK-001",
+   "version": 2,
+   "avant": "{\"id\": \"K-SMOK-001\", \"type\": \"FAIT\", \"sujet\": \"Feporn\", \"predicat\": \"mange\", \"objet\": \"Luzule\", \"negatif\": false, \"contenu\": \"Feporn mange Luzule\", \"quantites\": {}, \"conditions\": [], \"exceptions\": [], \"source\": [\"SRC-TST\"], \"date\": null, \"date_acquisition\": \"2026-12-29T00:13:57.511Z\", \"session\": \"SMOKE-A\", \"confiance\": 0.8, \"statut\": \"ACQUIS\", \"preuves\": [], \"limites\": [], \"domaine_validite\": [], \"categorie\": null, \"definition\": null, \"proprietes\": [], \"version\": 1, \"actif\": true}",
+   "apres": "{\"id\": \"K-SMOK-001\", \"type\": \"FAIT\", \"sujet\": \"Feporn\", \"predicat\": \"mange\", \"objet\": \"Luzule\", \"negatif\": false, \"contenu\": \"Feporn mange Luzule\", \"quantites\": {}, \"conditions\": [], \"exceptions\": [], \"source\": [\"SRC-TST\"], \"date\": null, \"date_acquisition\": \"2026-12-29T00:13:57.511Z\", \"session\": \"SMOKE-A\", \"confiance\": 0.9, \"statut\": \"ACQUIS\", \"preuves\": [], \"limites\": [], \"domaine_validite\": [], \"categorie\": null, \"definition\": null, \"proprietes\": [], \"version\": 2, \"actif\": true}",
+   "motif": "test historique",
+   "preuves": "[]",
+   "session": "SMOKE-A",
+   "horodatage": "2026-12-29T00:13:57.593Z",
+   "pid": 2354
+  }
+ ],
+ "contradictions": [
+  {
+   "id": "X-SMOK-1",
+   "con_a": "K-SMOK-001",
+   "con_b": "K-SMOK-001b",
+   "description": "test",
+   "statut": "OUVERTE",
+   "resolution": null,
+   "session": "SMOKE-A",
+   "horodatage": "2026-12-29T00:13:57.615Z"
+  }
+ ],
+ "metadonnees": {}
+}

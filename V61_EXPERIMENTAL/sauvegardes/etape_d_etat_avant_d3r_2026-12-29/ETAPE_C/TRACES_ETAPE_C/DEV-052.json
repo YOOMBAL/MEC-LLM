@@ -1,0 +1,115 @@
+{
+ "phrase": "Plusieurs clients attendent.",
+ "attendu": {
+  "quantites": [
+   {
+    "entite": "clients",
+    "portee": "partielle"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-DEV-052",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Plusieurs clients attendent.",
+   "reprise_textuelle": "Plusieurs clients attendent.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "clients",
+    "forme_originale": "Plusieurs clients",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "plur",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Plusieurs clients"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "attendre",
+    "forme_textuelle": "attendent",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "affirmee",
+    "negation": false,
+    "portee_negation": null,
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [
+     "Q1"
+    ],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [],
+  "conditions": [],
+  "quantites": [
+   {
+    "grandeur": "nombre",
+    "valeur": null,
+    "unite": null,
+    "operateur": "au_moins",
+    "entite_ref": "E1",
+    "portee_quantification": "partielle",
+    "role": "statique",
+    "permis_negatif": false,
+    "statut": "EXPLICITE",
+    "identifiant": "Q1"
+   }
+  ],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D3": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "clients",
+      "portee": "partielle"
+     }
+    ]
+   }
+  },
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "quantites": [
+     {
+      "entite": "clients",
+      "portee": "partielle"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

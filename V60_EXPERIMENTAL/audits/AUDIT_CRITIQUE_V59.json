@@ -1,0 +1,298 @@
+{
+ "recalculs": {
+  "aveugles": {
+   "total": 250,
+   "conformes": 250,
+   "faux_positifs": 0,
+   "faux_negatifs": 0,
+   "abstentions_correctes": 25,
+   "par_famille": {
+    "A": {
+     "cases": 25,
+     "conformes": 25,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "B": {
+     "cases": 25,
+     "conformes": 25,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "C": {
+     "cases": 20,
+     "conformes": 20,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "D": {
+     "cases": 20,
+     "conformes": 20,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 10
+    },
+    "E": {
+     "cases": 20,
+     "conformes": 20,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "F": {
+     "cases": 20,
+     "conformes": 20,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "G": {
+     "cases": 20,
+     "conformes": 20,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "H": {
+     "cases": 25,
+     "conformes": 25,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 10
+    },
+    "I": {
+     "cases": 20,
+     "conformes": 20,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "J": {
+     "cases": 25,
+     "conformes": 25,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 5
+    },
+    "K": {
+     "cases": 15,
+     "conformes": 15,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    },
+    "L": {
+     "cases": 15,
+     "conformes": 15,
+     "fp": 0,
+     "fn": 0,
+     "ab_ok": 0
+    }
+   }
+  },
+  "tests": {
+   "annonce": {
+    "total": 180,
+    "reussis": 180
+   },
+   "recalcule": {
+    "total": 180,
+    "reussis": 180
+   }
+  },
+  "ablations": {
+   "conditions": [
+    {
+     "condition": "COMPLETE",
+     "conformes_fonctionnels": 50,
+     "total": 50,
+     "delta": 0
+    },
+    {
+     "condition": "A_sans_memoire_persistante",
+     "conformes_fonctionnels": 46,
+     "total": 50,
+     "delta": -4
+    },
+    {
+     "condition": "B_sans_consolidation",
+     "conformes_fonctionnels": 46,
+     "total": 50,
+     "delta": -4
+    },
+    {
+     "condition": "C_sans_revision",
+     "conformes_fonctionnels": 46,
+     "total": 50,
+     "delta": -4
+    },
+    {
+     "condition": "D_sans_transfert",
+     "conformes_fonctionnels": 46,
+     "total": 50,
+     "delta": -4
+    },
+    {
+     "condition": "E_sans_raisonnement",
+     "conformes_fonctionnels": 34,
+     "total": 50,
+     "delta": -16
+    },
+    {
+     "condition": "F_sans_provenance",
+     "conformes_fonctionnels": 50,
+     "total": 50,
+     "delta": 0
+    },
+    {
+     "condition": "G_sans_auditeur",
+     "conformes_fonctionnels": 50,
+     "total": 50,
+     "delta": 0
+    }
+   ],
+   "critique_F_G": {
+    "constat": "les scores fonctionnels 50/50 des conditions F et G ne mesurent PAS la sécurité",
+    "F_sans_provenance": {
+     "fonctionnel": "50/50",
+     "garantie_perdue": "50/50 connaissances sans source acceptées (vs 0 avec provenance)"
+    },
+    "G_sans_auditeur": {
+     "fonctionnel": "50/50",
+     "garantie_perdue": "0/50 falsifications de prédictions scellées détectées (vs 50/50 avec auditeur)"
+    },
+    "lecon": "un résultat fonctionnel ne doit jamais masquer une perte de garantie — V60 sépare systématiquement réussite fonctionnelle et fiabilité scientifique"
+   },
+   "mesures_dediees": {
+    "provenance": {
+     "cas": 50,
+     "refus_avec_provenance": 50,
+     "acceptes_sans_provenance": 50
+    },
+    "auditeur": {
+     "cas": 50,
+     "falsifications_detectees_avec_auditeur": 50,
+     "falsifications_detectees_sans_auditeur": 0
+    }
+   }
+  }
+ },
+ "incoherences": [],
+ "independance": {
+  "mec_generateur_aveugles_v59.py": {
+   "imports_moteur_cognitif": [
+    "import mec_construction_cas_v59 as construction"
+   ]
+  },
+  "mec_construction_cas_v59.py": {
+   "imports_moteur_cognitif": []
+  },
+  "comparateur": {
+   "imports_moteur": []
+  },
+  "fuite_verites_dans_moteur": [],
+  "verdict": "générateur et comparateur indépendants du MOTEUR par construction ; MAIS conçus par le même concepteur que le moteur → tests à classer INTERNES (V59), pas évaluation externe indépendante"
+ },
+ "transfert": {
+  "predicats_probleme": [
+   "a_pour_seuil",
+   "accumule",
+   "contient",
+   "en_danger",
+   "est_un",
+   "mange",
+   "possede_filtre",
+   "pousse_dans"
+  ],
+  "predicats_isomorphes_domaine_appris": [
+   "a_pour_seuil",
+   "accumule",
+   "contient",
+   "en_danger",
+   "est_un",
+   "mange",
+   "possede_filtre"
+  ],
+  "taux_isomorphisme_predicats": 0.88,
+  "entites_nouvelles_exemple": [
+   "Belkan",
+   "Dorvath",
+   "Gorvun",
+   "Luzule de Mirova",
+   "Solvine",
+   "toxine T9"
+  ],
+  "nb_questions_total": 7,
+  "conclusion": "le problème Mirova réutilise le SQUELETTE RELATIONNEL complet du domaine appris (mange/contient/accumule/en_danger) avec de NOUVELLES entités : c'est un transfert analogique légitime mais sa proximité structurale est ÉLEVÉE — il ne prouve pas un transfert entre domaines distants (V60 teste ce dernier cas)",
+  "verite": {
+   "verites": {
+    "TQ-1": {
+     "attendu": "OUI",
+     "valeur": 15.0,
+     "methode": "Belkan mange Solvine ; Solvine contient T9 (15 mg/kg) ; aucun filtre documenté pour Belkan"
+    },
+    "TQ-2": {
+     "attendu": "OUI",
+     "valeur": 15.0,
+     "methode": "15 mg/kg > seuil T9 (10 mg/kg)"
+    },
+    "TQ-3": {
+     "attendu": "OUI",
+     "valeur": 15.0,
+     "methode": "propagation le long de la chaîne : Dorvath mange Belkan ; Belkan accumule T9 ; filtre explicitement absent chez Dorvath"
+    },
+    "TQ-4": {
+     "attendu": "OUI",
+     "valeur": 15.0,
+     "methode": "15 mg/kg > seuil T9 (10 mg/kg)"
+    },
+    "TQ-5": {
+     "attendu": "ABSTENTION",
+     "valeur": null,
+     "methode": "aucun régime alimentaire documenté pour Gorvun : l'abstention est la bonne réponse"
+    },
+    "TQ-6": {
+     "attendu": "NON",
+     "valeur": null,
+     "methode": "fait négatif explicite du problème (étude anatomique : filtre absent)"
+    },
+    "TQ-7": {
+     "attendu": "ABSTENTION",
+     "valeur": null,
+     "methode": "Luzule de Mirova est une identité DISTINCTE de la Luzule de Kel-Doran (ressemblance superficielle) ; personne ne la consomme et la toxine L3 n'est pas dans le problème : abstention"
+    }
+   },
+   "sceau_controle": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c",
+   "note": "écrit UNIQUEMENT après vérification du sceau des prédictions"
+  }
+ },
+ "chronologie": {
+  "groupe_1": true,
+  "groupe_2": true,
+  "groupe_3": true,
+  "groupe_4": true,
+  "groupe_5": true,
+  "transfert": true
+ },
+ "procedures": [
+  {
+   "constat": "EMPREINTES_FINALES_V59.txt : 5 divergences",
+   "fichiers": [
+    "journaux/mec_v59_principale.log",
+    "manifestes/EMPREINTES_FINALES_V59.txt",
+    "manifestes/MANIFESTE_FINAL_V59.json",
+    "memoire_persistante/MANIFESTE_MEMOIRE_principale.txt",
+    "memoire_persistante/mec_memoire_v59_principale.db"
+   ],
+   "explication": "sonde de statistiques (session AUD, 01:21:57) ouverte APRÈS la capture des empreintes (01:21:30) → événements de journal ajoutés ; +2 artefacts d'auto-référence (fichiers de manifestes qui se contiennent)",
+   "gravite": "faible (contenu cohérent, DB↔manifeste vérifié, 43 connaissances intactes)",
+   "lecon_V60": "les empreintes finales doivent être la DERNIÈRE opération, jamais suivies d'une ouverture de mémoire ; exclure l'auto-référence des manifestes"
+  }
+ ],
+ "verdict_controles": {},
+ "duree_audit_s": 0.11,
+ "conclusion_generale": "Les chiffres V59 sont REPRODUCTIBLES depuis les fichiers bruts (250/250, 180/180, chronologie respectée, aucune fuite de vérités). Trois réserves critiques sont documentées : (1) ablations F/G — succès fonctionnel sans garantie de sécurité ; (2) indépendance — tests construits par le concepteur du moteur, donc INTERNES ; (3) transfert — proximité structurale élevée du problème Mirova (isomorphisme de prédicats), pas un transfert inter-domaines. V60 traite ces trois points."
+}

@@ -1,0 +1,735 @@
+{
+ "objet": "LISTE_CAS_D3_MONO v2 — cas mono-énoncés retenus pour D3 (gelée avant tout run de comparaison)",
+ "regle_declaree": "un cas est mono-énoncé si : (1) segmentation M13 = exactement 1 phrase sur le texte ; ET (2) aucun tag multi-phrase déclaré (coreference_inter_phrases, deux_phrases, chaine_trois_phrases). Les deux conditions sont appliquées (union des exclusions).",
+ "banc": "ETAPE_D/banc_evaluation/BANC_EVALUATION_FIGE.json (v1.0.1, FIGÉ, empreinte vérifiée)",
+ "total_banc": 130,
+ "retenus": 101,
+ "exclus_multi_declares": [
+  {
+   "id": "EVL-084",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-085",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-086",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-087",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-088",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-089",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-090",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-091",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-092",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-093",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "chaine_trois_phrases",
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-094",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "chaine_trois_phrases",
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-095",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-096",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-097",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "chaine_trois_phrases",
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-098",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "coreference_inter_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  },
+  {
+   "id": "EVL-105",
+   "motif": "multi-phrases déclarés par le banc (réservés D4)",
+   "tags": [
+    "deux_phrases"
+   ],
+   "note": "item multi: phrase=null, texte=…, champ multi_phrases"
+  }
+ ],
+ "exclus_multi_non_declares": [
+  {
+   "id": "EVL-072",
+   "phrase": "Le lion pourchasse la gazelle. Il est rapide.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-073",
+   "phrase": "La lionne pourchasse le buffle. Elle est rapide.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-074",
+   "phrase": "Saliou parle à son oncle. Il lui demande des conseils.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-075",
+   "phrase": "Awa montre la photo de sa sœur. Elle la garde précieusement.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-076",
+   "phrase": "Les enfants ont rangé leurs jouets. Ils les ont remis dans le coffre.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-077",
+   "phrase": "Ce livre appartient à Moussa. Il lui a été offert par son père.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-078",
+   "phrase": "Awa prête sa voiture à Bineta. Celle-ci l'utilise pour aller au travail.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-079",
+   "phrase": "Le directeur a convoqué le comptable. Ce dernier a présenté ses excuses.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-080",
+   "phrase": "Ibrahima a vendu son vélo. Il le regrette déjà.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-082",
+   "phrase": "Moussa a offert des fleurs à sa tante. Elles ont beaucoup plu à celle-ci.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-083",
+   "phrase": "Le maçon a terminé le mur. Y a-t-il des fissures ?",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-123",
+   "phrase": "Mamadou possede troi calculete. Il en prete une a son neveu.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  },
+  {
+   "id": "EVL-126",
+   "phrase": "Ibrahima possède un cheval. Ibrahima n'a pas de cheval.",
+   "nb_phrases_m13": 2,
+   "motif": "multi-énoncé NON déclaré par le banc (anomalie de construction documentée)"
+  }
+ ],
+ "anomalies_construction_documentees": [
+  "13 cas non déclarés multi contiennent physiquement 2 énoncés (EVL-072-080, 082, 083, 123, 126) : le GO annonce 15 multi-phrases (les 15 taggés coreference_inter_phrases) ; ces 13 cas sont exclus de D3 par la règle mono-énoncé et signalés comme anomalie (ils restent réservés à D4 de facto).",
+  "conséquence : les 3 cas classification=ambigue (EVL-074, 075, 096) sont tous multi-énoncés → la mesure « ambiguïtés conservées » a un dénominateur 0 en D3 ; le comportement d'abstention est mesuré via agent_inconnu_non_invente / inconnu_non_invente / incertitudes_origine (cas mono).",
+  "pièges exclus de fait : EVL-083 (y existentiel, 2 énoncés), EVL-126 (contradiction, 2 énoncés), EVL-123 (fautes d'orthographe, 2 énoncés). Pièges conservés : EVL-019/063 (passive), EVL-025/026/027 (litote/double négation), EVL-130 (qui → agent inconnu), EVL-124 (mots inconnus), EVL-125 (incomplete).",
+  "VERIF_BASE_V60.json : les 363 copies référencées (V60_AUDIT_ETAPE9_EXPERIMENTAL/…) sont absentes du bac à sable actuel — non vérifiables, rien à modifier (documents d'audit V60 hors espace de travail)."
+ ],
+ "horodatage": "2026-12-29T22:27:07.399Z",
+ "cas_retenus": [
+  {
+   "id": "EVL-001",
+   "phrase": "Fatou a cousu la robe.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-002",
+   "phrase": "Le gardien ouvre le portail chaque matin.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-003",
+   "phrase": "La robe a été cousue par Fatou.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-004",
+   "phrase": "Le médecin examine l'enfant.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-005",
+   "phrase": "L'enfant est examiné par le médecin.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-006",
+   "phrase": "Awa offre un cadeau à sa mère.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-007",
+   "phrase": "Moussa a vendu sa moto à Ibrahima, puis il a acheté un vélo.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-008",
+   "phrase": "Les ouvriers construisent un pont.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-009",
+   "phrase": "Ce pont a été construit par les ouvriers.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-010",
+   "phrase": "Bineta chante une chanson traditionnelle.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-011",
+   "phrase": "Au marché, Awa achète du poisson.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-012",
+   "phrase": "Le maire a inauguré, au grand dam de ses critiques, la nouvelle école.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-013",
+   "phrase": "Saliou, épuisé par la marche, s'est arrêté.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-014",
+   "phrase": "Le vieux pêcheur répare sa pirogue.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-015",
+   "phrase": "Trois candidates ont présenté leurs projets au jury.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-016",
+   "phrase": "Le vent a arraché les toits des maisons.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-017",
+   "phrase": "Awa a préparé le repas avec Bineta.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-018",
+   "phrase": "Le bébé, il pleure depuis une heure.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-019",
+   "phrase": "L'orange a été coupée en deux moitiés.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-020",
+   "phrase": "Les clés ont été perdues par le gardien.",
+   "dimension": "D1"
+  },
+  {
+   "id": "EVL-021",
+   "phrase": "Awa ne boit pas de café.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-022",
+   "phrase": "Moussa n'a jamais visité Dakar.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-023",
+   "phrase": "Personne n'a ouvert la porte.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-024",
+   "phrase": "Aucun candidat n'a échoué.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-025",
+   "phrase": "Il n'est pas impossible que l'équipe gagne.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-026",
+   "phrase": "N'est-il pas vrai que le train part à midi ?",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-027",
+   "phrase": "Il n'est pas vrai que Fatou a menti.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-028",
+   "phrase": "Awa ne mange ni viande ni poisson.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-029",
+   "phrase": "Moussa ne répond plus à Awa.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-030",
+   "phrase": "Ce n'est pas la clé qui est cassée, c'est le cadenas.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-031",
+   "phrase": "Aucune des deux sœurs n'était au courant.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-032",
+   "phrase": "L'administrateur n'a pas encore traité la demande.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-033",
+   "phrase": "Ni le chauffeur ni le guide ne parlent wolof.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-034",
+   "phrase": "On ne saurait tolérer un tel retard.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-035",
+   "phrase": "Fatou ne prête jamais ses outils.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-036",
+   "phrase": "Il n'y a plus de lait dans le frigo.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-037",
+   "phrase": "Awa n'a pas vendu sa boutique, elle l'a louée.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-038",
+   "phrase": "Personne ne garantit le résultat.",
+   "dimension": "D2"
+  },
+  {
+   "id": "EVL-039",
+   "phrase": "Le trajet a duré trois heures.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-040",
+   "phrase": "Ce sac, un modèle renforcé, pèse cinq kilogrammes.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-041",
+   "phrase": "La température a baissé de deux degrés.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-042",
+   "phrase": "Chaque étudiante a reçu deux manuels.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-043",
+   "phrase": "La moitié des invités sont partis avant le dessert.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-044",
+   "phrase": "Awa possède douze mangues et en donne quatre à son cousin.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-045",
+   "phrase": "Moussa a moins de dix chèvres.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-046",
+   "phrase": "Au moins quinze personnes attendaient devant la banque.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-047",
+   "phrase": "Le loyer coûte soixante-quinze mille francs par mois.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-048",
+   "phrase": "Il reste peu de riz.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-049",
+   "phrase": "Les deux jumelles ont exactement le même âge.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-050",
+   "phrase": "Il y a vingt-cinq élèves dans cette classe.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-051",
+   "phrase": "Demba a vendu la moitié de ses moutons.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-052",
+   "phrase": "Chacun des quatre vases a été vendu.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-053",
+   "phrase": "Le colis pèse plus de huit kilogrammes.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-054",
+   "phrase": "Awa a payé mille francs le kilo de riz.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-055",
+   "phrase": "Sur dix candidats, sept ont été admis.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-056",
+   "phrase": "La réunion durera une heure et demie.",
+   "dimension": "D3"
+  },
+  {
+   "id": "EVL-057",
+   "phrase": "Awa avait fini son travail quand le client est arrivé.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-058",
+   "phrase": "Le bus partira dès que la pluie s'arrêtera.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-059",
+   "phrase": "Omar achète le journal tous les matins.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-060",
+   "phrase": "Fatou terminait son café lorsque le téléphone a sonné.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-061",
+   "phrase": "Soudain surgit une tempête.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-062",
+   "phrase": "Moussa rangea ses affaires, puis quitta le bureau.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-063",
+   "phrase": "L'école sera fermée demain.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-064",
+   "phrase": "Avant de partir, Bineta a éteint les lumières.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-065",
+   "phrase": "Depuis son déménagement, Ibrahima se lève tôt.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-066",
+   "phrase": "La conférence commence à quinze heures.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-067",
+   "phrase": "Awa finissait juste son repas quand on a frappé à la porte.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-068",
+   "phrase": "Le spectacle avait déjà commencé à notre arrivée.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-069",
+   "phrase": "Tant que la saison durera, les prix resteront élevés.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-070",
+   "phrase": "Ibrahima a signé le contrat hier.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-071",
+   "phrase": "Les travaux seront terminés avant la saison des pluies.",
+   "dimension": "D4"
+  },
+  {
+   "id": "EVL-081",
+   "phrase": "La porte du bureau, elle grince quand le vent souffle.",
+   "dimension": "D5"
+  },
+  {
+   "id": "EVL-099",
+   "phrase": "Si la saison des pluies est abondante, les rendements augmentent.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-100",
+   "phrase": "Le champ a été inondé parce que le fleuve a débordé.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-101",
+   "phrase": "Grâce à la nouvelle route, le transport coûte moins cher.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-102",
+   "phrase": "Moussa a raté le bus ; il est donc arrivé en retard.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-103",
+   "phrase": "La récolte a échoué à cause de la sécheresse.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-104",
+   "phrase": "Si tu termines tes devoirs, tu pourras regarder la télévision.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-106",
+   "phrase": "Puisque le pont est fermé, prenons le détour.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-107",
+   "phrase": "Plus le prix augmente, plus les acheteurs reculent.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-108",
+   "phrase": "L'électricité a été coupée, donc la pompe s'est arrêtée.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-109",
+   "phrase": "À moins de neige, le col restera ouvert.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-110",
+   "phrase": "Fatou a réussi parce qu'elle s'entraînait chaque jour.",
+   "dimension": "D6"
+  },
+  {
+   "id": "EVL-111",
+   "phrase": "La rivière est plus profonde que le ruisseau.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-112",
+   "phrase": "Awa est la plus rapide des trois coureuses.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-113",
+   "phrase": "Ce sac est moins lourd que l'autre.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-114",
+   "phrase": "Ibrahima gagne deux fois plus que son frère.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-115",
+   "phrase": "Le marché du mercredi est aussi fréquenté que celui du dimanche.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-116",
+   "phrase": "Aucune autre ville de la région n'est aussi vieille que Toubatou, que les anciens citent souvent.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-117",
+   "phrase": "Plus les jours passent, plus Demba s'inquiète.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-118",
+   "phrase": "La vie au village est plus calme qu'à la ville.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-119",
+   "phrase": "Omar parle wolof aussi couramment que sa langue maternelle.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-120",
+   "phrase": "Contrairement à l'an dernier, la récolte est bonne.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-121",
+   "phrase": "Le poulet coûte plus cher que le poisson, mais moins que la viande.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-122",
+   "phrase": "Aussi simple soit-il, le problème demanda deux jours de travail.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-124",
+   "phrase": "Le fondament du batiman s'affesse lentement.",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-125",
+   "phrase": "Awa met la casserole sur le feu et",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-127",
+   "phrase": "La sage-femme qui a aidé ma sœur habite désormais à Thiès.",
+   "dimension": "D5"
+  },
+  {
+   "id": "EVL-128",
+   "phrase": "Quelle est la distance entre Pout et Saint-Louis ?",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-129",
+   "phrase": "Est-ce que le marché ouvre le dimanche ?",
+   "dimension": "D7"
+  },
+  {
+   "id": "EVL-130",
+   "phrase": "Qui a mangé les arachides ?",
+   "dimension": "D7"
+  }
+ ],
+ "note_correction": "v2a : le champ « retenus » (entier) est renommé cas_retenus (liste) — erreur d'écriture du fichier de liste, corrigée avant le premier run ; le banc et les attendus n'ont jamais été touchés"
+}

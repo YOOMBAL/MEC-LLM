@@ -1,0 +1,9 @@
+2026-12-29T00:55:29.351Z | session=T | pid=3531 | OUVERTURE_MEMOIRE | mode=ram etiquette=e db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_e.db
+2026-12-29T00:55:29.352Z | session=T | pid=3531 | MODIFICATION | T-999 v2 motif=validation
+2026-12-29T00:55:29.354Z | session=T | pid=3531 | MODIFICATION | T-001 v2 motif=FUSION dans T-999 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T00:55:29.356Z | session=T | pid=3531 | MODIFICATION | T-999 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:02:01.186Z | session=T | pid=3772 | OUVERTURE_MEMOIRE | mode=ram etiquette=e db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_e.db
+2026-12-29T01:02:01.188Z | session=T | pid=3772 | MODIFICATION | T-002 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:02:01.190Z | session=T | pid=3772 | MODIFICATION | T-003 v2 motif=FUSION dans T-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:02:01.192Z | session=T | pid=3772 | MODIFICATION | T-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:02:01.196Z | session=T | pid=3772 | FERMETURE_MEMOIRE | etiquette=e

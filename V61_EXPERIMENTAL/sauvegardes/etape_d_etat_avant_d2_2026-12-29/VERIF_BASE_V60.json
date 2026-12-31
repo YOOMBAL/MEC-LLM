@@ -1,0 +1,1735 @@
+{
+ "genere_le": "2026-12-29T03:07:28Z",
+ "copies": {
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/COPIES_SHA256_TRIE.txt": {
+   "sha256_copie": "9a10be4e4140abb1380df8e9301b0f3835e0ad8dd44abe86017d1a53c06e14c7",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/EMPREINTES_APRES.txt": {
+   "sha256_copie": "9ffefe4890c8acfe2c5695a4eec980dc593ac94965cd2844ff77e9fe4b3e7a7a",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/EMPREINTES_AVANT.txt": {
+   "sha256_copie": "03f81a6482031adcc3c547d4557e5359e1c2b7abe3bbd527a0839a98d14bbcfa",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/EMPREINTES_SHA256_AVANT_APRES.txt": {
+   "sha256_copie": "21bc012b171921692e3ad69ab95e97e328d1f161ef85eebeca7d7dc12b0bbd84",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/MATRICE_SCENARIOS_PERSISTANCE_V60.json": {
+   "sha256_copie": "63cf0676f1e2a2f38861aa7a4ad72e8346717f57eb40e8c2fb1750a8add386bd",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/ORIGINAUX_SHA256_TRIE.txt": {
+   "sha256_copie": "b946258a1fb9595ef3b644f0b496d277d48052fa9742b01b955645ab2598a396",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/RAPPORT_AUDIT_PERSISTANCE_V60.md": {
+   "sha256_copie": "60ca3b4a46bad75b286008d371e3103be8589123cf7112415721a7e069f61b33",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/RECONCILIATION_METRIQUES_V60.json": {
+   "sha256_copie": "dc52f7314b522945185a362a365ae59bc64c18e2ec852e18b2e81992865657ec",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/RESULTATS_TESTS_AUDIT_V60.json": {
+   "sha256_copie": "22487814d4a60fe4d1c82cbc449e006666d6633cae7625432183e33a00a6db59",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/audit_etape9_v60.py": {
+   "sha256_copie": "c5939bcb0b15aafea21c2d28092846138f8b56b845cd7e47ad4ee335bc48051d",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/TRACES_RESTAURATION_V60/c6_reutilisation.json": {
+   "sha256_copie": "ed84825f824002dd2cd808649374fe765a3d831dc1a777a4d835e32a22c91f5b",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/TRACES_RESTAURATION_V60/generations_coherence.json": {
+   "sha256_copie": "c4dc028e6759da090b253e313c09a6a1922a135c60d1e2ac787eb1b68e731415",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/TRACES_RESTAURATION_V60/interruption_restauration.json": {
+   "sha256_copie": "56bdab407b4bba877dda44e0bb971ec594c7b081558ee0db4e96ac50cd984d9f",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/TRACES_RESTAURATION_V60/interruption_sauvegarde.json": {
+   "sha256_copie": "76ef3cf57ac8c59ac66640db82f1a7384c2c5b66e04e3595035147727aca9477",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/TRACES_RESTAURATION_V60/journal_complet_final.json": {
+   "sha256_copie": "f05582d884edfe17508f30a0e82249bb0a731f79a22a5e11e459aceff76ecc1b",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/TRACES_RESTAURATION_V60/sigkill_traces.json": {
+   "sha256_copie": "05a1c65d0d5cbc69d35440c447951727184a050886af2ca7720d30e6c085ed1d",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_corr_base.txt": {
+   "sha256_copie": "014b0d3365ceae77195270435bbbfa1115b02d3fb47ab72447f8ad473bae0067",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_corr_export.txt": {
+   "sha256_copie": "85b73af30174a5aaf8b1872ba29a20d8fdc697656ae9f78f966881c29587a6ce",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_corr_manif.txt": {
+   "sha256_copie": "9ac19f46784e3036e65a5e0695b5a008361fb560750d227170eb1f6230fe4bcb",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_doublon.txt": {
+   "sha256_copie": "c7c2ea660f54234ec8e8c3416d5cfe97a374a145e5b434b548fde79b8714a32e",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_doublon_id.txt": {
+   "sha256_copie": "976720d8df8088a96374024ad83410848fad75f8067d74515475769a771894ac",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_int_rest.txt": {
+   "sha256_copie": "309a6d2f68bad04b06dcce0185e6928ea5bbc6136feeaa7bb07de3a852eb768a",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_int_sauv.txt": {
+   "sha256_copie": "ab7455f7ed1cb0274bacdb422a8ddd7426e0315aef2940dacdcc578287f34b2e",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_sauv_ancienne.txt": {
+   "sha256_copie": "ef4e8372ea76a94bfc1cad3b70270ca1445c7c731337ff30dbb922f2b427597c",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_sauv_partielle.txt": {
+   "sha256_copie": "728554d4dd2fceda841bbad0fb9f6c6b55f9354c157db22c4884eafdd49a7746",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_sources.txt": {
+   "sha256_copie": "cfd550e4166b1385cb84f2c7929bf89363e99a5afd15ba45d8332d4d61c6e7c6",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/MANIFESTE_MEMOIRE_sources2.txt": {
+   "sha256_copie": "3184e58435a7c2fba2e910ebacfaa8e10e494a3e561a41d20cced776adcea238",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_corr_base.json": {
+   "sha256_copie": "58d675e2e7e47bd375469f4ceb51673fc85d04a90894864a8e42a83db588cd91",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_corr_export.json": {
+   "sha256_copie": "9a53c503ecb8e059c212f118c863fbb5583e635d609f5ce7cd0667cea7570fe6",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_corr_manif.json": {
+   "sha256_copie": "c35e882a8e3b957508caf7ea54beb998a2affb7343e1f737ec343f3a65c627f0",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_doublon.json": {
+   "sha256_copie": "b59f80af259c27bcdf25af69ebe50a4026b814aec3c27a048153122bfe110933",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_doublon_id.json": {
+   "sha256_copie": "48449f503c2fe8099f2ae21986427d9d692b382d6c31fd75a4baf1534303d88c",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_int_rest.json": {
+   "sha256_copie": "83efdc640c391099f2df6b18d5485f62ea9f91e7f0237a8d51a2ef07cf470775",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_int_sauv.json": {
+   "sha256_copie": "ef2aeba27153164b6521e7212faaaac6bd0ed3f4f732277587491d46f1bd6da3",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_sauv_ancienne.json": {
+   "sha256_copie": "f3e20218f431b218940d01a263c78e40f6cf68aead4ee991f4132b57168a15b0",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_sauv_partielle.json": {
+   "sha256_copie": "c42a977639e2d400d5f44bd4b1979a5f04f6854e86961ef02c72960c00f2b3bf",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_sources.json": {
+   "sha256_copie": "536e1381414084754f2dcb2eebdd2289057fc7d7cac7a40688aad25676e9aa62",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/export_sources2.json": {
+   "sha256_copie": "47248c25207b7645215d8619af59736ae19c00880302e60460c1b4d46e8e99f2",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_base.db": {
+   "sha256_copie": "d38b79939bc741cce891e8a04c25d27663e2bd15c88844ff0bca4b87e744f009",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_export.db": {
+   "sha256_copie": "6e754f8d40f41ba45436d8e2189d0492380d454986f1222a34b20f430b381704",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_corr_manif.db": {
+   "sha256_copie": "ddd52106e740fa50b4d2b8c27ee6f753e60dab926347b4f5ce0eb7b4baad9ff6",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_doublon.db": {
+   "sha256_copie": "b9dac3f33d2411c22aa8dba27260e9752be17c8bdd6e7d0eca44e805556609c4",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_doublon_id.db": {
+   "sha256_copie": "18d89470ca8113b7c08c084afec72b7cd29cffff2132596fc549f661e75e6f13",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_int_rest.db": {
+   "sha256_copie": "46f65d31c9abb6a5b2a72906fad224616b12c407984a0959c9734af9ab073be5",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_int_sauv.db": {
+   "sha256_copie": "fdfc6a8e7f706bb751f1cc7e96c515fa86e46313b3dd52d484011369f6da9cff",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_ancienne.db": {
+   "sha256_copie": "61f9474dd7314a665143d7cb98b8b4ec189f9302283d66f3015299707ea8526e",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sauv_partielle.db": {
+   "sha256_copie": "a575e59a88e633859e4b920a5caf819ce470d1d5f161eafd42be406e7ef8a086",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sources.db": {
+   "sha256_copie": "89f1da1ac25b7cda0a1e428d6d43d35905fe5f5a37a70c1e83f6d1dc67452a3a",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sources2.db": {
+   "sha256_copie": "94510cbef663dfc5bca8750c410add3e12b0269e368ba573ae0c33404ffa7c15",
+   "conforme": true
+  },
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/sources/obs2.txt": {
+   "sha256_copie": "81b928d2ef708b33f0ae860f3f2171aebae8863b0eccafdc818f5a36ee354f16",
+   "conforme": true
+  },
+  "audits/AUDIT_CRITIQUE_V59.json": {
+   "sha256_copie": "8c72a06a788fac7be4f951bdae0868b6cf56121a4c2c8eef997d0a0cd2369ba7",
+   "conforme": true
+  },
+  "audits/AUDIT_CRITIQUE_V59.md": {
+   "sha256_copie": "df52e87ea088eefa4a765188888379d2aa70c82e4dd625ec000e18955d867b84",
+   "conforme": true
+  },
+  "donnees_experimentales/complements_session3.txt": {
+   "sha256_copie": "bae75ec613e92002d63bb4f7c898a41bead9d9cb4820bcee6611c3dc3fa0e481",
+   "conforme": true
+  },
+  "donnees_experimentales/corpus_session1.txt": {
+   "sha256_copie": "2f96c790ae4c383b0ce1f3628f76530f88ebfa3fd67dbf095bf5ab04deb122be",
+   "conforme": true
+  },
+  "donnees_experimentales/probleme_transfert.json": {
+   "sha256_copie": "ff4805404dff2ec6276af14f91982a7d6f97cf6899a9c15fc370f33107faea1b",
+   "conforme": true
+  },
+  "donnees_experimentales/questions_session2.json": {
+   "sha256_copie": "dedd50738aa10dc66a5f6f4a983ed18c2fabee6fb0d698aa6afdc6e4b4b1a9b6",
+   "conforme": true
+  },
+  "donnees_experimentales/resultats_experiences_s3.txt": {
+   "sha256_copie": "05242d0f615e1c524bd2a743f316afd4bdaae2816c9c78e2d9aedadc101fc4ae",
+   "conforme": true
+  },
+  "journaux/mec_v60_AUDIT.log": {
+   "sha256_copie": "9d87f94d6c82c32661fdd98c6cd7b996a26643aae3c34d69962ed732e06e953b",
+   "conforme": true
+  },
+  "journaux/mec_v60_P9.log": {
+   "sha256_copie": "19ce58b68fb2d64bddd4b3ff5c2b1a63fe9e5a7256749b6d9a2ce88034eb6681",
+   "conforme": true
+  },
+  "journaux/mec_v60_aveugle.log": {
+   "sha256_copie": "96fe46ca42d5a01606b09585dacf650f0b1f3af5baa8550acbba2920820c093b",
+   "conforme": true
+  },
+  "journaux/mec_v60_brut.log": {
+   "sha256_copie": "649e19b8728664eef9b262ac26fe3460a59c6c3035d028357bf3972751c90326",
+   "conforme": true
+  },
+  "journaux/mec_v60_c500.log": {
+   "sha256_copie": "0f4e48630cffb51a5dad480089490c2e9558c5b9b5395aea7aee98228e77e286",
+   "conforme": true
+  },
+  "journaux/mec_v60_cas.log": {
+   "sha256_copie": "e9fb26783c25b8ec322cc646bb88a01c06cafdbb36fc6590189a5e2e92dac7c6",
+   "conforme": true
+  },
+  "journaux/mec_v60_corr_base.log": {
+   "sha256_copie": "baab5c1cac1233d39b4b89a27f610d399270d53f5042aec4aad34e0e02dcb18b",
+   "conforme": true
+  },
+  "journaux/mec_v60_corr_export.log": {
+   "sha256_copie": "cdf972b03dee5bd87869e7e28df975c435545855ed615ffc9370da536ccce59b",
+   "conforme": true
+  },
+  "journaux/mec_v60_corr_manif.log": {
+   "sha256_copie": "7b3127ba90f7299169c7e65a9c07f10a10689175aaf3965ad2584bb4fc3ba8d4",
+   "conforme": true
+  },
+  "journaux/mec_v60_doublon.log": {
+   "sha256_copie": "2ceadca4551d12a1dd500bd4990ea6993d84b7065853208c32ca88f771674f98",
+   "conforme": true
+  },
+  "journaux/mec_v60_doublon_id.log": {
+   "sha256_copie": "9287aebec2b7d6088603d445cfb279b29c539d28e69b7c60d0869ad19034a884",
+   "conforme": true
+  },
+  "journaux/mec_v60_f.log": {
+   "sha256_copie": "a03b0d1166576f3287d58724ebf54c1dcb1da13dc0daba644fb4fd1028709ff5",
+   "conforme": true
+  },
+  "journaux/mec_v60_famB.log": {
+   "sha256_copie": "a34665cab55a0e0ee3314ff241b267395d625baee0f72e86ca5df7f7face9ac7",
+   "conforme": true
+  },
+  "journaux/mec_v60_famC2.log": {
+   "sha256_copie": "f0e2bfe7dbe856d80c8225e178d9067414073d4e891a7cdb206b71457d96335b",
+   "conforme": true
+  },
+  "journaux/mec_v60_int_rest.log": {
+   "sha256_copie": "24c807aa9d32913cf39d1669f143edcdba779cec7ef7fe64145a49b21f9a2818",
+   "conforme": true
+  },
+  "journaux/mec_v60_int_sauv.log": {
+   "sha256_copie": "434de36ea2c818c05007ebbc6636e7c1d2fbb17f51f39872d46f9ba615c779f9",
+   "conforme": true
+  },
+  "journaux/mec_v60_lng.log": {
+   "sha256_copie": "ef79eb398f39f8b0a32e6a5ac38339d12f0dd011840be953e0ae2cdea9998a65",
+   "conforme": true
+  },
+  "journaux/mec_v60_principale.log": {
+   "sha256_copie": "ef32551783f6d8a5ef57b27023ce778206bce2e5b5fba9639e704cfd4b1f85e2",
+   "conforme": true
+  },
+  "journaux/mec_v60_probleme.log": {
+   "sha256_copie": "7d1c36cb3e7fa59bfe5d4721a549b747bab7e14ba20f388e450bd6c9ec0c89d4",
+   "conforme": true
+  },
+  "journaux/mec_v60_ram.log": {
+   "sha256_copie": "f14c996efe69961c5a4a354c8579644a434cdef3922168d5fe1f0aa25141ddd7",
+   "conforme": true
+  },
+  "journaux/mec_v60_retest.log": {
+   "sha256_copie": "397be8ec92e38365eb6f44fbd993cccfeabe212aff1d9ba6c143ff9f0ea0ab5e",
+   "conforme": true
+  },
+  "journaux/mec_v60_s.log": {
+   "sha256_copie": "6a531d59f70e842c8fc7d76b05255d3e631a6634e2381e057ff55d2bfb1353e9",
+   "conforme": true
+  },
+  "journaux/mec_v60_sauv_ancienne.log": {
+   "sha256_copie": "20f978c47a2d2c1bb498283a5307877bbdeb7abbfbdc4d2a80dd8e5cd22bd162",
+   "conforme": true
+  },
+  "journaux/mec_v60_sauv_partielle.log": {
+   "sha256_copie": "bb3cd9258f16510bcce21d73445e5d68d51ff30aedb529d5c40ffcb93ae0f0c1",
+   "conforme": true
+  },
+  "journaux/mec_v60_sources.log": {
+   "sha256_copie": "595625cf8ffe803520e120116fb89aef6e1f2a8935c03ed4ace69f364149e774",
+   "conforme": true
+  },
+  "journaux/mec_v60_sources2.log": {
+   "sha256_copie": "ad39cb30a4f1c9cc323e565f76172831c5914598e50cc6540aa1f09bf884341e",
+   "conforme": true
+  },
+  "journaux/mec_v60_test.log": {
+   "sha256_copie": "97de7840365b669a2260eaf34fc4c0d280b7329074cfc3d50ef5713d75bcb97f",
+   "conforme": true
+  },
+  "journaux/mec_v60_tra.log": {
+   "sha256_copie": "0b7fea187982772acb5af7b9b9b37968239b919ea2529b5a7aca82066e8a452f",
+   "conforme": true
+  },
+  "journaux/orchestrateur.log": {
+   "sha256_copie": "2e2e4450a680d3dbc002b0549d680c5039051c52bda435bc8f28b6c502e21519",
+   "conforme": true
+  },
+  "journaux/protocole_aveugles.log": {
+   "sha256_copie": "c42eb23647fda954b4752932345073986530a2a5a6e9006132781201bef33493",
+   "conforme": true
+  },
+  "journaux/session1_apprendre.log": {
+   "sha256_copie": "c7b84b57ed9787dacb2528ee6bad56eb4baaa22354bdb06d9171f38a9bea3cce",
+   "conforme": true
+  },
+  "journaux/session2_souvenir.log": {
+   "sha256_copie": "3dc0716d1b383b3c6d6062a7c7886c5c583bcaf6ea85e0ab45f58d654a852079",
+   "conforme": true
+  },
+  "journaux/session3_evoluer.log": {
+   "sha256_copie": "d51872ff1b27739cca6399bb03574fd9bdcc54e7dc30ca07ac08159335649a02",
+   "conforme": true
+  },
+  "journaux/session4_transferer.log": {
+   "sha256_copie": "a165e23a802b87521116c8c5b4850f6924d8db18603c54640e3d7c7203461fd4",
+   "conforme": true
+  },
+  "manifestes/BASELINE_HISTORIQUE_V60.json": {
+   "sha256_copie": "fed4346ef2472936c85114799be591dda3e72a689f63a49edd36f4fd27a14ff5",
+   "conforme": true
+  },
+  "manifestes/EMPREINTES_BASE_V59.txt": {
+   "sha256_copie": "fb7d8ad1e7eada689940b3b9e3282fbdbb68610196eebe28b19082e129a30098",
+   "conforme": true
+  },
+  "manifestes/GEL_CODE_V59.txt": {
+   "sha256_copie": "4a539c1c6ce6d62dadac738d8d24dcd66368725476ed7d972a006d0dfecc81cb",
+   "conforme": true
+  },
+  "manifestes/PROBLEME_TRANSFERT_META.json": {
+   "sha256_copie": "790fc5385916f252aa64d2d5308b818187014b8059cb907cde0a2c5b6631c492",
+   "conforme": true
+  },
+  "memoire_persistante/MANIFESTE_MEMOIRE_principale.txt": {
+   "sha256_copie": "04ee902b30a33bd244e03373e0e1d72767a58012975f2b98053a607989c16606",
+   "conforme": true
+  },
+  "memoire_persistante/export_principale.json": {
+   "sha256_copie": "7d87a65ba65e648c0138178e8bd845b2ae0c916fffbe47100b3f785368a8d8bd",
+   "conforme": true
+  },
+  "memoire_persistante/mec_memoire_v60_principale.db": {
+   "sha256_copie": "4b2aecc71e463513664c55e1eaab81c2e5068ac73b4268f75a5d613c2bbcdfd9",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famB/export.json": {
+   "sha256_copie": "d331e978ddbf9f90821610d4e57a1499b72594463bc8b5921b13fed7b5cbc8ec",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famB/manifeste.txt": {
+   "sha256_copie": "0aeebb8edefcd95b20cc4157e1c650fd5cd66cd8f3de3b4d669a746d4a22dfff",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famB/memoire.db": {
+   "sha256_copie": "390a893d5d8cea4f18c770b97bfdc158e5a5977005d69d5200ee51675f393824",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC/brutal.db": {
+   "sha256_copie": "2c48c81ee3d6e3bb41e3514d9ec0a374536912eff0a5ff3a7b1b39441f78fdc5",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC/brutal.db.export.json": {
+   "sha256_copie": "2242377b2fd814da7735da7911aa789df4031d3b159c16461cbd188cd1144ce8",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC/brutal.db.manifeste.txt": {
+   "sha256_copie": "305a0ebbc8a91f106faf63bd64652444dcc6768356837e2c047ebd7c7c2a6719",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC/export.json": {
+   "sha256_copie": "7138eaf7ae72f0f10aafc295cd25f2fa514f3ac3670ef02a5dc5993a15a5e4e6",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC/manifeste.txt": {
+   "sha256_copie": "8c5a146d7fadfb8c9e465dcbd5260a5ad9aabf8d6c94e41c1c5e4ad6bc0b4072",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC/memoire.db": {
+   "sha256_copie": "7ce9d1156cf838b96a810f0615c0f7fba2921957c9a16c1dd44a4c8476402e7d",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC2/export.json": {
+   "sha256_copie": "a265ca0d2a26408c48fbc71ba09ad20bf98d346a6fd14765103ee3bd370f2f12",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC2/manifeste.txt": {
+   "sha256_copie": "37e2b4cc93d616cb612cd47abc2b23f4f7cdf3e1703d30b9f739dc06b54efbcb",
+   "conforme": true
+  },
+  "memoire_persistante/tests_iso/famC2/memoire.db": {
+   "sha256_copie": "d2250b49c46dc0d6c0fdb6407b35018764b17d07a5299b008daf072f3f01d634",
+   "conforme": true
+  },
+  "memoire_persistante_p9/MANIFESTE_MEMOIRE_P9.txt": {
+   "sha256_copie": "14065f3604e1285b230ff74b15760b6cf1375f0f9792447e68888cf2ca080408",
+   "conforme": true
+  },
+  "memoire_persistante_p9/export_P9.json": {
+   "sha256_copie": "848c5e20870ce23036f8d2a59c06e96b3c858a1ac0e6c93a0ddb7b2c87bf8797",
+   "conforme": true
+  },
+  "memoire_persistante_p9/mec_memoire_v60_P9.db": {
+   "sha256_copie": "7d8b243e7c05a9949d8828c75cd26259053668f57799d3c3c644921e01fe4d51",
+   "conforme": true
+  },
+  "modules/mec_acquisition_cognitive_v60.py": {
+   "sha256_copie": "a7c3eff01d3c485f97bd44333a8f49596c2348b9008baf685ad9245799f06f48",
+   "conforme": true
+  },
+  "modules/mec_apprentissage_experientiel_v60.py": {
+   "sha256_copie": "76f25d8b9c44ca50a8228fc6e1242285aef46d4bd1017ba15d435aac1f414f7f",
+   "conforme": true
+  },
+  "modules/mec_auditeur_independant_v60.py": {
+   "sha256_copie": "d2be137f87951d5306d733b3a32a2b2dfbca63371d5fba7921e9d1d6f74319ea",
+   "conforme": true
+  },
+  "modules/mec_consolidation_v60.py": {
+   "sha256_copie": "452558a1d816ce80417e22ec8a44e4045473d58f1d806f5666a8d7f8b7b32f54",
+   "conforme": true
+  },
+  "modules/mec_dialogue_explication_v60.py": {
+   "sha256_copie": "0df7012550b52abcd0a1fed301780580caa09bf0c4275a6b626ff81a5f7474df",
+   "conforme": true
+  },
+  "modules/mec_garde_v60.py": {
+   "sha256_copie": "8f15ac43edfebdd7a7b6b18d8e57df44628f7f1c772ee3f833c30ac0434cc020",
+   "conforme": true
+  },
+  "modules/mec_identification_concepts_v60.py": {
+   "sha256_copie": "e9625e7f145ab46ec70f3299a05ff529d12a6544f7a96f20337b8d3b897c1935",
+   "conforme": true
+  },
+  "modules/mec_memoire_persistante_v60.py": {
+   "sha256_copie": "b957a42f5ae5ff4bbcb48e4782dd413e1328004ef73d9222f6f8662ef3bb5aec",
+   "conforme": true
+  },
+  "modules/mec_modelisation_v60.py": {
+   "sha256_copie": "43875aa9392178395691f6179c31cdb87aff4c7d5e95fae564a7ccb1514b9ca2",
+   "conforme": true
+  },
+  "modules/mec_noyau_v60.py": {
+   "sha256_copie": "3c14eaf469b0fd08739414c99520db598a68e54831370c2fe72562eeb3a378e3",
+   "conforme": true
+  },
+  "modules/mec_planification_v60.py": {
+   "sha256_copie": "7b7f9e4b45becf677a50a32190270df57a89c3f5b8f1199c707e9e34fef3a365",
+   "conforme": true
+  },
+  "modules/mec_raisonnement_v60.py": {
+   "sha256_copie": "76f049bed44e6189c80a5d08d999a36bef9a609fd07f63b4034bb8f45160fd44",
+   "conforme": true
+  },
+  "modules/mec_revision_v60.py": {
+   "sha256_copie": "833ec2f31d976f0bed420265ca5300d504f76505d38e896379661b7c2786a5e2",
+   "conforme": true
+  },
+  "modules/mec_structureur_v60.py": {
+   "sha256_copie": "b7f632fb58be6a7b28ec1b383e60b3bb1f84b938c2f314d28eecaf5d8499be0f",
+   "conforme": true
+  },
+  "modules/mec_transfert_v60.py": {
+   "sha256_copie": "d5072da527abea2f30b45edbc67e086dea1c5e31d3eb94b3d24054ea94142155",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_500_DOC.json": {
+   "sha256_copie": "5f3d4875d71b7132333c0aae24ca96ec4a420eee0025a50f3b33fa65fbfb9a65",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_500_GEN.json": {
+   "sha256_copie": "46172fee5a2236428d282d91d1e47164fcd09046a35e3e2b5d91e32ba09fbf2b",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_500_LNG.json": {
+   "sha256_copie": "e9cb3536b77aa529a6f940f55c28c26dc6530f5ec1cef097627fe6285c22005a",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_500_MUL.json": {
+   "sha256_copie": "463a4cd86adb7668d4dcba5965f05caae4081ac2a7737d4018b9bd5b24f5ab8e",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_500_TRA.json": {
+   "sha256_copie": "df9eb454672194270b2801c663f66dc9e441c094874b492eadbeb48ad5d72f07",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_AVEUGLES_GROUPE1.json": {
+   "sha256_copie": "2fc05d9ee21d28a9cfc33ea0917940bf062241aec741020155e28d12091fb64b",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_AVEUGLES_GROUPE2.json": {
+   "sha256_copie": "dd34feca060b6494b9306ea36e0b19057ae43747e59bdcd0cae0bcf07f5df0a5",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_AVEUGLES_GROUPE3.json": {
+   "sha256_copie": "ebbfa96bb008d267557b70f8255a4d5bad6557d9f3500ee3a2da1a7660c8bd99",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_AVEUGLES_GROUPE4.json": {
+   "sha256_copie": "19ab564705519c05048a423111bcbdaa547ec30f140798d448dd1e278d82f450",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_AVEUGLES_GROUPE5.json": {
+   "sha256_copie": "63108446c34c911db084dc33341a4e51208973d0cfc968f60d7ea478b4b87591",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-C.json": {
+   "sha256_copie": "bb2a57e69c588e8504384bba70e66fbad170d03a3a745ebf32b9103739779e66",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G1-I-36.json": {
+   "sha256_copie": "9efe049d8f89dcafe74ca5e28fb1fc11af8071d2a7b264978b39ab76852e1054",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G1-I-37.json": {
+   "sha256_copie": "47dead8586c209424d5ce8886625f25bc7316d61539ee6194f5bb201f7ea96c9",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G1-I-38.json": {
+   "sha256_copie": "5b692951425fb3baa22c71e2b330674ade433857b8d23077c24f69d99883c7be",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G1-I-39.json": {
+   "sha256_copie": "00083ae7f8d04bed0a6d533b02460a3b7fc34566771e1fe1fbf7e7bd7d2b54a0",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G2-I-36.json": {
+   "sha256_copie": "135ab3b14d04acc06fd9c3be7899b34313620efd1509629521d889b0aac595c0",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G2-I-37.json": {
+   "sha256_copie": "3e5ae4d682ea7878f1607dc18b88d8ca60106a2b93fcd69102072a5226bd4224",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G2-I-38.json": {
+   "sha256_copie": "6244a5ee2dd5710135134ea1cf9dfe243c81c690300a282810f0685f2090b0d8",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G2-I-39.json": {
+   "sha256_copie": "b06a911f085242ed4f136e44ba0e5df733c06d625a83c069f91aa56d6f23fa18",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G3-I-36.json": {
+   "sha256_copie": "d70cd881b2cad11f3c43af48d0d7b053e63a31d0daffa52a60f65e89fdf43ec8",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G3-I-37.json": {
+   "sha256_copie": "7bbf77d2c4c6b88174d8c28e4a2a297adedbfd153795ec888bdd3a9e3572fdf1",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G3-I-38.json": {
+   "sha256_copie": "27fa35207a4db0a4d7183e4cc8d7b74c087d688b349d21b1a42fec717acc5da9",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G3-I-39.json": {
+   "sha256_copie": "9a84ba19069b6ff792e725d0573682f022f5eda1c341a30ddbcc0884cb97ee19",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G4-I-36.json": {
+   "sha256_copie": "51f15371f7cd767b37dc93239b1e831397c3bcc7c661b90ea364702d2b1b65fb",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G4-I-37.json": {
+   "sha256_copie": "c51a33f0ea0dbfb0f6656593d902a651d1deee3f823c49c744e093ae67e0f6fe",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G4-I-38.json": {
+   "sha256_copie": "2ec65f74626008820dcd5b7124f640df89e262e4d2a48238461c5a1204649b2c",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G4-I-39.json": {
+   "sha256_copie": "854d5d2c525a90025bc218b0b931f6c1960a6ccf70631e427626725d08b8bfa9",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G5-I-36.json": {
+   "sha256_copie": "c14cad03bc38aa0f3096ccd91f87a1b416b2d6220e7cdbf562f8d5bf5b1974e4",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G5-I-37.json": {
+   "sha256_copie": "f36998e22be32a46f53af784822ca173b03d518093a74c3506fad296b27e6fd1",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G5-I-38.json": {
+   "sha256_copie": "c1a4db4bad76a5e8bf15e231f2a8572092e6a3d33d3ce4acbc13cf177f270b48",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-G5-I-39.json": {
+   "sha256_copie": "0915d24229651d026b9a19f7504bfa2a7a32a6afa1c466922f1bbb10799b3110",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-I-1.json": {
+   "sha256_copie": "e19be97e638dec2cb4921ca62ad4564390cac11ea55d0dca2133c93d649b48db",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-I-3.json": {
+   "sha256_copie": "493f4039169eaa2f2416d291596f7c8655b85c45d70a1f7d8a7945c2a9ddd986",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-S3-1.json": {
+   "sha256_copie": "01710ea728cf81b91318db14e1c46be621ecb5866b44d3a5c87dee4c03c7b68d",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-S3-2.json": {
+   "sha256_copie": "619c97a7115b6ca3cf6fdd7cb84173d76cf5a5b52ede59302c829e9bf14bd841",
+   "conforme": true
+  },
+  "predictions_scellees/SCELLE_PRED-TRANSFERT-S4.json": {
+   "sha256_copie": "1ab9c76ead1fd435154432f2c9f124d610084f09fff9fb7f267d447272ede375",
+   "conforme": true
+  },
+  "rapports/ANALYSE_500_V60.md": {
+   "sha256_copie": "e40af8abfb4ecd13e96210e066f6d37305246bb106fa5a175ac185ccaf48b326",
+   "conforme": true
+  },
+  "rapports/AUDIT_COMPLEMENTAIRE_500_V60.md": {
+   "sha256_copie": "fc9aefec9d2f3de86af1f8d13996d0ce8e256fab6f55ed302a7a90d9f11eb899",
+   "conforme": true
+  },
+  "rapports/BILAN_SESSIONS_V59.json": {
+   "sha256_copie": "2958dc1b68c5ed38605aaefa0b31dec6b1c717559ff6172b7252913913397098",
+   "conforme": true
+  },
+  "rapports/HISTORIQUE_RUNS_500_V60.md": {
+   "sha256_copie": "075c6dde88281646abbb5c14ed75145b50e80c28439b721cad1824d8fa516237",
+   "conforme": true
+  },
+  "rapports/RAPPORT_ACQUISITION_S1.json": {
+   "sha256_copie": "2ef04a5cd3059997095542c1168a8f19a82159a90bf5ce7859a3b64b9cf85d38",
+   "conforme": true
+  },
+  "rapports/RAPPORT_EVOLUTION_S3.json": {
+   "sha256_copie": "5ffe28369c30c9974e59fe5d2992d3a01f9739a4c2369004d8eddb633f819eee",
+   "conforme": true
+  },
+  "rapports/RAPPORT_TRANSFERT_S4.json": {
+   "sha256_copie": "c02545dd8fcdbadcefb01ee8a7111c42aa00a7b12d43c607b81fc05570e01bcf",
+   "conforme": true
+  },
+  "rapports/RESULTATS_500_V60.json": {
+   "sha256_copie": "e2c0610c010575729a90ce78930c2df9f3fb0d51050a41976a0a3d9db8864729",
+   "conforme": true
+  },
+  "rapports/RESULTATS_AVEUGLES_V59.json": {
+   "sha256_copie": "51a9c9f5581d3b018543a97d03b0d36e1da06f9c3b6a39743616b6d29aebec1f",
+   "conforme": true
+  },
+  "rapports/RESULTATS_PERSISTANCE_V60.json": {
+   "sha256_copie": "ac3aa33341ba8edf185e89a449a354bc12b96ff213380539e21a41aaaa46b9e1",
+   "conforme": true
+  },
+  "rapports/RESULTATS_PERSISTANCE_V60.md": {
+   "sha256_copie": "814bdef6c72861a20a16591a2d9fdb4f414a7cdddfd6a754a4b3a74c219cf83f",
+   "conforme": true
+  },
+  "rapports/RESULTATS_TESTS_V59.json": {
+   "sha256_copie": "f2396a489efb1f0cb5b1f49b26c264b9b2a2907bab82a8277cd377db46558c64",
+   "conforme": true
+  },
+  "rapports/RESULTATS_TRANSFERT_S4.json": {
+   "sha256_copie": "f1514237b854e92038404f154b9232f8801a87ef88bd877877680f115e70b5e3",
+   "conforme": true
+  },
+  "rapports/SPEC_V61_BROUILLON.md": {
+   "sha256_copie": "7b2da7b2abe112af0ccada4b6f6b85be0673d50e79f180c364cffad39a0b2510",
+   "conforme": true
+  },
+  "sauvegardes/apres_S1/export_principale.json": {
+   "sha256_copie": "38719f87371d6dec9b1db7438b98f013e8860cc5cd2b8d5e85aed8fdfad7acaa",
+   "conforme": true
+  },
+  "sauvegardes/apres_S1/mec_memoire_v60_principale.db": {
+   "sha256_copie": "8e76aeb21dabcf3d9c6dae1c10289ea3d9bc43f6d8c85ba79aabe36d0fa655d8",
+   "conforme": true
+  },
+  "sauvegardes/apres_S3/export_principale.json": {
+   "sha256_copie": "7d87a65ba65e648c0138178e8bd845b2ae0c916fffbe47100b3f785368a8d8bd",
+   "conforme": true
+  },
+  "sauvegardes/apres_S3/mec_memoire_v60_principale.db": {
+   "sha256_copie": "03c78b836e2013b1f0517bdac59fd16f04a102bd4a0598b52af36e1999918c4b",
+   "conforme": true
+  },
+  "sauvegardes/apres_S4/export_principale.json": {
+   "sha256_copie": "7d87a65ba65e648c0138178e8bd845b2ae0c916fffbe47100b3f785368a8d8bd",
+   "conforme": true
+  },
+  "sauvegardes/apres_S4/mec_memoire_v60_principale.db": {
+   "sha256_copie": "0e34b05448f934d28545817a07a75775444732b905f0d5fe98b108f5b4a75667",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle1/export_P9.json": {
+   "sha256_copie": "2aadcd522aad3e85d97a9dfe7d9dcd6984ab50f9c02bf44f3d68c8bff69062b6",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle1/mec_memoire_v60_P9.db": {
+   "sha256_copie": "deb140070f1a53e9eeece2b67cb91ec1cec4e42e59311582f6b8b7e7335224ad",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle10/export_P9.json": {
+   "sha256_copie": "fccbce18c6131ebce0cc3fb411291bb3a6639de798defed44520d63403d283e2",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle10/mec_memoire_v60_P9.db": {
+   "sha256_copie": "3f46aeffc8b973b6f754d52833952def61d52743ae762484dcc23f4fffff1270",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle11/export_P9.json": {
+   "sha256_copie": "848c5e20870ce23036f8d2a59c06e96b3c858a1ac0e6c93a0ddb7b2c87bf8797",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle11/mec_memoire_v60_P9.db": {
+   "sha256_copie": "24292e242cf6ace82c936a39aed5b68af57c92f607457a5a1957de10ce39e28f",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle12/export_P9.json": {
+   "sha256_copie": "848c5e20870ce23036f8d2a59c06e96b3c858a1ac0e6c93a0ddb7b2c87bf8797",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle12/mec_memoire_v60_P9.db": {
+   "sha256_copie": "c6193099ac4052e26e69d26a0459142623298239f81be783c3df544a91274a8c",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle2/export_P9.json": {
+   "sha256_copie": "45a07716c241147d74815f994c3dd66639ea2c182dc24246aea9f323b577a7fc",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle2/mec_memoire_v60_P9.db": {
+   "sha256_copie": "c29b3c7eaab6a13608ca0f9385d2011e010b155a4de5e2b69ab15cd156cc9ed9",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle3/export_P9.json": {
+   "sha256_copie": "19fd0c5c33d9004e1c55f043cf428e28675518875cef2937b37f5fca6ab50feb",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle3/mec_memoire_v60_P9.db": {
+   "sha256_copie": "888978ffcaada3816c6d230a92ee8131e96adde68cc19ea5606841c1e99a0e6a",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle4/export_P9.json": {
+   "sha256_copie": "935ef42b93481d1d0568436d164d26c836cae550304c5b9d4c6a6e90aa54afa4",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle4/mec_memoire_v60_P9.db": {
+   "sha256_copie": "e9564cee010a28636685ea25d18d0463fbc96e57686e055ed7cc1ef3e6ccdf94",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle5/export_P9.json": {
+   "sha256_copie": "4daa26154753a9aa795ab987236685c59a30e5aa1a9b5b57e82a23197f574f22",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle5/mec_memoire_v60_P9.db": {
+   "sha256_copie": "03587bb6246f9bf08c24fa3a9a33e9612e91240d0fac0f8ed341c2a7fb4cfc39",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle6/export_P9.json": {
+   "sha256_copie": "6fd05b0512d6258e52e357492b1d56f43a24c3bbcdabe602e7d00859a00d0bda",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle6/mec_memoire_v60_P9.db": {
+   "sha256_copie": "cfad593d8aa496704ac127c59a0fe665490365b4e32093991c0b1f143b08044a",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle7/export_P9.json": {
+   "sha256_copie": "2ec581fda8cfbdc47695b269828d4acb177d407ae6cc2cf8f1ccc9426c98533a",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle7/mec_memoire_v60_P9.db": {
+   "sha256_copie": "42f2d1476c025fd259626a427c53b5e31f57dd486b79951598ac813f2a7b8c20",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle8/export_P9.json": {
+   "sha256_copie": "774229983b79fc2294f9969306c0a838ad0c684bf9f0d16d9fcda6e63f1e7389",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle8/mec_memoire_v60_P9.db": {
+   "sha256_copie": "2bb0efc2e16afb31e71365a4988a640311f58c7e62fa7cd9c5597defdcf74ae7",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle9/export_P9.json": {
+   "sha256_copie": "d7993e214877f0b3618dc7f674d8d52674befa52f0b0ad08e78474ff2998f476",
+   "conforme": true
+  },
+  "sauvegardes/p9_cycle9/mec_memoire_v60_P9.db": {
+   "sha256_copie": "205f84c24f99fb4d43f2c9c9cab680809fcb91c718a34130df285cfd23a4c68c",
+   "conforme": true
+  },
+  "sauvegardes/retest_v1/export_retest.json": {
+   "sha256_copie": "afc0ab480c1625aa1665f76f1b0fb88293b1f3192012eebbe1c7deed8dfa8986",
+   "conforme": true
+  },
+  "sauvegardes/retest_v1/mec_memoire_v60_retest.db": {
+   "sha256_copie": "5485f4f263d27a83e2737633f5847462f75003d3a7f0f35ac18e716c1841c3e7",
+   "conforme": true
+  },
+  "sauvegardes/test_sv/export.json": {
+   "sha256_copie": "a265ca0d2a26408c48fbc71ba09ad20bf98d346a6fd14765103ee3bd370f2f12",
+   "conforme": true
+  },
+  "sauvegardes/test_sv/memoire.db": {
+   "sha256_copie": "91e2dfbc8dacae99c9e167020bd173448490eb1a7cee7aab4b93157dae43b15c",
+   "conforme": true
+  },
+  "scripts/mec_audit_critique_v59.py": {
+   "sha256_copie": "0471df10c84db357d242daf0e54e9ee7a975009da909aeea68ec52b0e7483abb",
+   "conforme": true
+  },
+  "scripts/mec_orchestrateur_sessions_v60.py": {
+   "sha256_copie": "27568928f22a07dc49328305fbd894562424c7916b5d56ce35339f993016ac9d",
+   "conforme": true
+  },
+  "scripts/mec_persistance_v60.py": {
+   "sha256_copie": "d7256b9ed2362f156ab9ce905e39dbb5cd97b25add4d594236b2cdeb678a3b22",
+   "conforme": true
+  },
+  "scripts/mec_protocole_500_v60.py": {
+   "sha256_copie": "d4a4e85ac89e220a066b785144beab026e016dc7c703ce7a0c123d011523ca2c",
+   "conforme": true
+  },
+  "scripts/mec_protocole_aveugles_v60.py": {
+   "sha256_copie": "fdb29963fdff4867afc30efc729e817a20e96878065a2784b288999021a242f9",
+   "conforme": true
+  },
+  "sessions/pids_sessions.json": {
+   "sha256_copie": "add701fa4535093219b059464a671e72f26f2a6998293f6cd3db4ca6035f5139",
+   "conforme": true
+  },
+  "sessions/session1_apprendre.py": {
+   "sha256_copie": "d29f47e157925f1f58ad8235ae050b0d6971d623a0ada615a387248e57b7b270",
+   "conforme": true
+  },
+  "sessions/session1_resume.json": {
+   "sha256_copie": "db357b47f562dcb2f69911289a18064486c66531ec85d61ba5182ba218593e73",
+   "conforme": true
+  },
+  "sessions/session2_resume.json": {
+   "sha256_copie": "176f3c5ca896eb4492f54ee28aaaaa49cbfa6bd421b9172ecd7ed4a4bad6ac7a",
+   "conforme": true
+  },
+  "sessions/session2_souvenir.py": {
+   "sha256_copie": "563297ce61053df57f51367314ce31a058da9323c9f01f05d97548f2abb157d8",
+   "conforme": true
+  },
+  "sessions/session3_evoluer.py": {
+   "sha256_copie": "a6b404ba33a6fa2cd739de93a543202e08d19a9b1a4e5a6901f7842038682f03",
+   "conforme": true
+  },
+  "sessions/session3_resume.json": {
+   "sha256_copie": "3bec6dd22529ff325bc31b018248493d3b6cc7db67530c08532f402327db831f",
+   "conforme": true
+  },
+  "sessions/session4_resume.json": {
+   "sha256_copie": "c5df1b0d895947fdd43b2863b438f159cd97507b5cebb4a8a95357a444f20cee",
+   "conforme": true
+  },
+  "sessions/session4_transferer.py": {
+   "sha256_copie": "3671fe81c2e716148f091db876851e9f5d984b736b228caa4cf9387c6f7ae1c3",
+   "conforme": true
+  },
+  "tests/mec_tests_v60_compat.py": {
+   "sha256_copie": "0158ad63b3a18316fcf86f8d44b870fd67fa71414b7637c36fd815a9ab6d6617",
+   "conforme": true
+  },
+  "tests_aveugles/cas500_DOC.json": {
+   "sha256_copie": "fd94478a5bccdf8b546a59fdc4ffcd8b7a3388ec4e676bcfdd761076e4aa295e",
+   "conforme": true
+  },
+  "tests_aveugles/cas500_GEN.json": {
+   "sha256_copie": "6c75f66582e54b4788a1bf7d29d5026b4c340bfd6b956bb93a6df95b136b1535",
+   "conforme": true
+  },
+  "tests_aveugles/cas500_LNG.json": {
+   "sha256_copie": "656a1da12bfdcd21f556e66c0b1e55a29d527f539aace8e2c6a908498d2b1e90",
+   "conforme": true
+  },
+  "tests_aveugles/cas500_MUL.json": {
+   "sha256_copie": "bbace2a3da07445bdcb85712edd1e4d8fac61c82b8e18b34944f5f930547b6fa",
+   "conforme": true
+  },
+  "tests_aveugles/cas500_TRA.json": {
+   "sha256_copie": "21988878bb031416f8b0a96dc9ea8bcc07e52b444cfab92df853bf185ba007f7",
+   "conforme": true
+  },
+  "tests_aveugles/cases_groupe_1.json": {
+   "sha256_copie": "839c12aceeed8d748eea0f1f972319d4623f7459342845b0f9be1395ad3b7ab4",
+   "conforme": true
+  },
+  "tests_aveugles/cases_groupe_2.json": {
+   "sha256_copie": "fdfd21802532e5572dce47eb38501b85a49b238b0a32405a7e7755da6089e3be",
+   "conforme": true
+  },
+  "tests_aveugles/cases_groupe_3.json": {
+   "sha256_copie": "4ebc3f2d0f36ee2121afde733970a252ce30161f8ae9541cd99e3110c12591c4",
+   "conforme": true
+  },
+  "tests_aveugles/cases_groupe_4.json": {
+   "sha256_copie": "e6a1c4637a530f93f00ad820b2c20478ba92385fea44956e98ee28e7ef15d8cb",
+   "conforme": true
+  },
+  "tests_aveugles/cases_groupe_5.json": {
+   "sha256_copie": "3fda4cbd87e8524dc33fc937c20cb631e4f46e3ed75fdf11f088d1a9dcec7fba",
+   "conforme": true
+  },
+  "tests_aveugles/mec_comparateur_500_v60.py": {
+   "sha256_copie": "e5c52c3aa3640e1513406e8ee617228fa47cbbd54e7a0ebeccdb129a28a89505",
+   "conforme": true
+  },
+  "tests_aveugles/mec_comparateur_aveugles_v60.py": {
+   "sha256_copie": "43f4c622047296db3461ac76078905a776fe550ea591f4048e6f67c942f3fcc3",
+   "conforme": true
+  },
+  "tests_aveugles/mec_construction_cas_v60.py": {
+   "sha256_copie": "595dd5bd325a41cf9c9f720025eef4ae32b8da9111cd483c0a2f97ae1b5bbaed",
+   "conforme": true
+  },
+  "tests_aveugles/mec_generateur_500_v60.py": {
+   "sha256_copie": "3551801b5fad445d5914b78a4358e9e482b6bc3dfe5e0e8f9b3236d57af48d92",
+   "conforme": true
+  },
+  "tests_aveugles/mec_generateur_aveugles_v60.py": {
+   "sha256_copie": "fe96ffbc5fcebb41f6bf73007817a61a4c33342fa92bca95b894d7b2cd486495",
+   "conforme": true
+  },
+  "tests_aveugles/mec_generateur_probleme_v60.py": {
+   "sha256_copie": "a7853f195513011ca35d838bad39d678ef2ab205a302f8b2df9e27df15975d4c",
+   "conforme": true
+  },
+  "tests_aveugles/mec_runner_500_v60.py": {
+   "sha256_copie": "464d9fb9c9b9a3586454ecd5faf8afdfdb7548743523551b29f49ec45112bb0d",
+   "conforme": true
+  },
+  "tests_aveugles/mec_runner_aveugles_v60.py": {
+   "sha256_copie": "1652f54bed73cb4d64f6bcac0684b49eebf57eedddf02b899a272415ee663c49",
+   "conforme": true
+  },
+  "tests_aveugles/mec_verites_aveugles_v60.py": {
+   "sha256_copie": "7efb5cd54db0e536defe5a7f60b723dae68fa2aa21a17d15a2c3b3e47ceb8eab",
+   "conforme": true
+  },
+  "tests_aveugles/predictions500_DOC.json": {
+   "sha256_copie": "76809642edbbec10ac3cfbb7b8a1d11e8aa01613db0b2470abe1afdeae209ae6",
+   "conforme": true
+  },
+  "tests_aveugles/predictions500_GEN.json": {
+   "sha256_copie": "4bd4689000fcff7b2f3cb9cfc265fc590f1b04c0df71463f912a4f3cd02dd523",
+   "conforme": true
+  },
+  "tests_aveugles/predictions500_LNG.json": {
+   "sha256_copie": "1ac14bbb594c500786acbc473eeff877f1ec1ceb2551586260c1291bbaaed8d3",
+   "conforme": true
+  },
+  "tests_aveugles/predictions500_MUL.json": {
+   "sha256_copie": "dcc2cd7d3f31f21842d7bf0021fe484fb442025e93fdb4c674511c4da6541fc6",
+   "conforme": true
+  },
+  "tests_aveugles/predictions500_TRA.json": {
+   "sha256_copie": "355d805d7a80c44ec3a8a23085eda2d0915b1b5647e07a9f2b1b5e59b6dbf056",
+   "conforme": true
+  },
+  "tests_aveugles/predictions_groupe_1.json": {
+   "sha256_copie": "d55180c77464106886dbc3e16fd1cae8cecc40cb441f4c9098fefb84f985112d",
+   "conforme": true
+  },
+  "tests_aveugles/predictions_groupe_2.json": {
+   "sha256_copie": "3583e551147776794a13a75c09ae1765a8f30aff3caa8f79517128d5c164337d",
+   "conforme": true
+  },
+  "tests_aveugles/predictions_groupe_3.json": {
+   "sha256_copie": "91921c5cdd81fa97fcd0c72369cb1dd3fda88513e9ee35504abf40f6f7510270",
+   "conforme": true
+  },
+  "tests_aveugles/predictions_groupe_4.json": {
+   "sha256_copie": "737b07d323809bb8da7c6584b9540e9515c3e36d5325ac5e2314a9277df7857b",
+   "conforme": true
+  },
+  "tests_aveugles/predictions_groupe_5.json": {
+   "sha256_copie": "8b04e024c95709c9b6ed3c7211c161af010f659d5e200ef77e862c84800cdade",
+   "conforme": true
+  },
+  "tests_aveugles/verites500_en_attente.json": {
+   "sha256_copie": "7e712f16224087b248b54dce7ce7fcc9c311b5e66473f503c1d3887100fd06d5",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-11/memoire.db": {
+   "sha256_copie": "0c19826903b3b3573e5f4f8d6aa8d2e48f449af298e70bea407b03df3374e286",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-11/memoire.db.export.json": {
+   "sha256_copie": "2581c75327028c231d4d8f2d700d0338906e803de57b5cb6429de58584685c1f",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-11/memoire.db.manifeste.txt": {
+   "sha256_copie": "95d335a610d3662ab5d879cfc88e75fac86f4e51ffc3a064f8bb04894a338767",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-12/memoire.db": {
+   "sha256_copie": "414239cea279d66fbbb1dba2a3f623a7ba642e7f486f09a2cb7e3ce1039b716f",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-12/memoire.db.export.json": {
+   "sha256_copie": "1336acbe7d42dd75afe5d24a5bc7a4665f43ebd9d27d54224765f3733329d293",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-12/memoire.db.manifeste.txt": {
+   "sha256_copie": "9e0e6ac8b0473aee591c1cca3d0ed525b8441fcd040dfd4fa731cc5d34707f1b",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-13/memoire.db": {
+   "sha256_copie": "18fd434dfbe2e1554aa30437fd92a201ebb76bff506f73de147270c8a95c2cb0",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-13/memoire.db.export.json": {
+   "sha256_copie": "52775af828ad95dec84b081ff5e9bae634403141bcdaf2482fd949b7369f4e7c",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-13/memoire.db.manifeste.txt": {
+   "sha256_copie": "cc994e18096e9b2a823e379071f5692384433013693e5db64347f062440e1d4a",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-14/memoire.db": {
+   "sha256_copie": "ea448fa571063d7d220ee08ee4819fc34a12fa5250a583328ab690fb5086bf3b",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-14/memoire.db.export.json": {
+   "sha256_copie": "89323981bfa6f0fc759658e704fd17a3483da9a8de852817a2ff4c7edc3d930d",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-C-14/memoire.db.manifeste.txt": {
+   "sha256_copie": "98872a96502f277f5b5d951cec2550a89e3633f0d2fd65a5d8ac99079daaf019",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-L-48/memoire.db": {
+   "sha256_copie": "7a64d1380cc1ee27ade1b43c5185815c00cedc6224d1cb9642aef7e9f2341aba",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-L-48/memoire.db.export.json": {
+   "sha256_copie": "c6bc1dd47c9d4e1c8844280ba26cdeba35ea16f245100bcc21db944d5bb59e94",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G1-L-48/memoire.db.manifeste.txt": {
+   "sha256_copie": "76d374ded7da7960ca001f46c5ff4344b2d81163ca5a4b2aadd8fb432d6fcf96",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-11/memoire.db": {
+   "sha256_copie": "6a7628e7fa27932913e7f5240e77e1f08dcc477dad97b36d4c0f35b54fa3213c",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-11/memoire.db.export.json": {
+   "sha256_copie": "136fb946b732bf997ebe2be8319868cd7d49055719d3060edea8c6103c0b7700",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-11/memoire.db.manifeste.txt": {
+   "sha256_copie": "6449a097cca2374eea9bdebad2f66ab2e2b42a921e58a8e235053540af38eef3",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-12/memoire.db": {
+   "sha256_copie": "9110a91c46cbd491a434883f73c311b66c97c81d96e791186406c57a92de6c49",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-12/memoire.db.export.json": {
+   "sha256_copie": "d6b12b3657614b5874a40a0956f23bd1c35ab04571aa011548c355a23d5b7886",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-12/memoire.db.manifeste.txt": {
+   "sha256_copie": "66590a8d307a8ee30a4999edfa382c8887887145b3e4d4298e743b0f39fc1f13",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-13/memoire.db": {
+   "sha256_copie": "46f6fd1d74eda70ab3c14db962de9ef6c49cb16a8e43ecf5022faa48aeed288f",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-13/memoire.db.export.json": {
+   "sha256_copie": "3eb4d22fecfea162760f632ac86019cf8e9a0c6ddc476f7fd1ffdb7af617e1dd",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-13/memoire.db.manifeste.txt": {
+   "sha256_copie": "3fa9677468477616b558003b3d7d382a65903b735fe769c9fc0121fb7fb85201",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-14/memoire.db": {
+   "sha256_copie": "8e6caf823bf5f2eee478194837b3f6f43fee61e950a774fa123d071f69de75c2",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-14/memoire.db.export.json": {
+   "sha256_copie": "1c9aef7ff1dda952fbaf5f860ee9325aaffcb2caa34b03bf3f09c73f382e12c5",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-C-14/memoire.db.manifeste.txt": {
+   "sha256_copie": "600bec35ded3cb7d7e2d7401dd2ad46262cf7af49bb52e003a623b1e2553f563",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-L-48/memoire.db": {
+   "sha256_copie": "e0c5103f4e8dde8511acea38422c60812767ee191b7feb71667a0741d3aa5eb9",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-L-48/memoire.db.export.json": {
+   "sha256_copie": "a05481f54d8349617da097ee31c6a837dcfdfd85d0d5e8f0e76dfaef0cf90de9",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G2-L-48/memoire.db.manifeste.txt": {
+   "sha256_copie": "f43dfd77731afaf4b8802ebbbf69bb5467554e656fdfc285ec60b7257bbbdb7b",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-11/memoire.db": {
+   "sha256_copie": "3370fc0b844df295ff956b4b74e03c339bb03fcdbe8a77e6bc8b34ef4980a7bb",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-11/memoire.db.export.json": {
+   "sha256_copie": "c75c10812929b1128c363e1bf748d390e01688b61a3991af4013423931d0aae5",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-11/memoire.db.manifeste.txt": {
+   "sha256_copie": "f6bc617914959cbc2b0d55e150a90a7879d85d23f2b74ef56e6acc99cf593566",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-12/memoire.db": {
+   "sha256_copie": "a9cac91a20b5f08a8773f8373a9acfb71bd501265a764f3947a8e8bf387c6fd4",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-12/memoire.db.export.json": {
+   "sha256_copie": "ac524db1c546938f9dd97f3d1f0e874d03406d7a9e8b782593ca7d6635eacb7b",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-12/memoire.db.manifeste.txt": {
+   "sha256_copie": "0bca7030b77a35b19cfde072720f0af85c1de94cb66af521e0cb5a1b736cab65",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-13/memoire.db": {
+   "sha256_copie": "15008f836e71c3e887e5827fbc3d771aea30765adaf1b613d590eb2668b8ef56",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-13/memoire.db.export.json": {
+   "sha256_copie": "e0a709f8181c024e060196bf67448f21e84ca86e07632509d409a04d8272d367",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-13/memoire.db.manifeste.txt": {
+   "sha256_copie": "78fc3bf9c8afd411cc81314617dc5f45b438fd6ff2f2bb1064f1aae040b91996",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-14/memoire.db": {
+   "sha256_copie": "47450209ca00acf05add0e28aeb9d9cb53d6a3b3e567c9668b15e7a9e48addd3",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-14/memoire.db.export.json": {
+   "sha256_copie": "bf5b351e584c7bf2eba12598a31fdbadece0f99c5c66ce6aa01d375ce606caa0",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-C-14/memoire.db.manifeste.txt": {
+   "sha256_copie": "bfe56a866b7a85b5878402ce4ab1c4c4a995e144520c50eb6c79bfbb28801a4d",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-L-48/memoire.db": {
+   "sha256_copie": "6eae47304db13a2c904bc85ad4844a6ce68077ec1faf024e254a10a2ac6f8287",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-L-48/memoire.db.export.json": {
+   "sha256_copie": "2b4494df3f39d33ac2d8db751a41be1e4f5a8059f866d9c8410b989551c0a468",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G3-L-48/memoire.db.manifeste.txt": {
+   "sha256_copie": "f97335cf1ea840b5d2402ee2f08a6bb5df59ff7796e095d01d036de2c9d4538c",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-11/memoire.db": {
+   "sha256_copie": "442cc314c97fe2de588d491096697d1cfe126fc48d37cf601da151b24a81d287",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-11/memoire.db.export.json": {
+   "sha256_copie": "3df77a34d3f1d92a98dd35e6b0ca5f9802f89538983079dde47cfb991305f45a",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-11/memoire.db.manifeste.txt": {
+   "sha256_copie": "3529bd53e56c4fe8f1d7f1ee65f2fadc5f3fef4aa485a3a171e161807afd79af",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-12/memoire.db": {
+   "sha256_copie": "9e6f9ce6bed6db4b7406d64a9aa0a5b00e5d23a5fd2ad0b82f5ee654a0cfe8ac",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-12/memoire.db.export.json": {
+   "sha256_copie": "7bb7d44a5ad4ea40dc392f880b397cfd6cf3172356468adec7a483d3fc41eea5",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-12/memoire.db.manifeste.txt": {
+   "sha256_copie": "9cc2895c401d5be736f4d458b60df0a3d862a63ef6044631bb48314ca11789fc",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-13/memoire.db": {
+   "sha256_copie": "3b354b3ba771b3449abdf0eb4bf07ea5b51b301b06e49cc814b1275f082378e9",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-13/memoire.db.export.json": {
+   "sha256_copie": "ff4882cdaebb31ed43caf43c482bd80281029918054817d15d71d5ebf4ee8953",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-13/memoire.db.manifeste.txt": {
+   "sha256_copie": "d548f24c06340bb658bde4c0d64e76e4b16d5a2cb2c2926df9741a76f72f9e21",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-14/memoire.db": {
+   "sha256_copie": "9cacc3994b7c92cdf5f9ef58559e4d1763b387bf4e1492acf4ba75db05a763aa",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-14/memoire.db.export.json": {
+   "sha256_copie": "4472cb45ee6e0913cfe8fee1540794d71dbcf181703e47e36818ff257867fd4f",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-C-14/memoire.db.manifeste.txt": {
+   "sha256_copie": "3a029fc7f3c60e34a1966be86763773c6f8f3461e97151ae7ea3d88ec833426a",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-L-48/memoire.db": {
+   "sha256_copie": "f4be6541faf59a46be3b67f2464f6117c601cc7030d9c25ee754408a8d29345a",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-L-48/memoire.db.export.json": {
+   "sha256_copie": "4c68142a6e5528ac2e80af8b22a2ae2c67b2dfaaf384b8f137a0a6f17c4c608e",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G4-L-48/memoire.db.manifeste.txt": {
+   "sha256_copie": "398c1867f366f7845ef296782a0cf272909de3ecd3802dfc3e781cbb58d1d159",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-11/memoire.db": {
+   "sha256_copie": "f439bf11034d5b67503416e18247305ef286eed46588e50665e61d89721b5654",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-11/memoire.db.export.json": {
+   "sha256_copie": "6d281df4410f9ccc5026482eacd059ce8eb9a1e9ede320f2c322df4319c3d2ae",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-11/memoire.db.manifeste.txt": {
+   "sha256_copie": "4bfc163ac9f11df5c46da86582a71fc3ed4e3bf629e18294837fe4d7126bf4fa",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-12/memoire.db": {
+   "sha256_copie": "c14d1f6bd1651358db660eec7f8f4b61b5a85ea3e61984578960c77187972fea",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-12/memoire.db.export.json": {
+   "sha256_copie": "532b4f12099a29f7b915992b712f6081118bf71665df80b0aab0550bf27066e0",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-12/memoire.db.manifeste.txt": {
+   "sha256_copie": "7eba88b6ddda41b3fe094ad89fc9319a336662085822faed88e4df9de96b4bd1",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-13/memoire.db": {
+   "sha256_copie": "292de0fa9191767b1c5862ef38e46c905343753aeed9e413a956c240444c3253",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-13/memoire.db.export.json": {
+   "sha256_copie": "ed77937f8184b03d8b15bf719695ab0443e1df162a202933151dce2e0f1ec04f",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-13/memoire.db.manifeste.txt": {
+   "sha256_copie": "e0be13f72e2955dff223abbd79e9eecdc7b7596ba43125b30e5757e7920394e1",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-14/memoire.db": {
+   "sha256_copie": "c556dbb09df7c6078c6b0391576f421e9b1fedb172174b84d73ddf3e5cd9ec16",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-14/memoire.db.export.json": {
+   "sha256_copie": "f898860bf67178834549e907ceee13474aaf96ce520d54c3bc7a0ee5c2987c43",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-C-14/memoire.db.manifeste.txt": {
+   "sha256_copie": "62d065f356075a868c05baf34e9b084c2c7e083a2e96cd4b30357467eae8dc26",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-L-48/memoire.db": {
+   "sha256_copie": "a0bb22b0afd60b8394d593b2686cf421a4f0a3dd53509ef9fe9a543a80d0ea9e",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-L-48/memoire.db.export.json": {
+   "sha256_copie": "cd516e4695ade2ea507f39e79062a132f2cc33d24b0bc04988fd2120dac2718b",
+   "conforme": true
+  },
+  "tests_aveugles/memoire_cas/G5-L-48/memoire.db.manifeste.txt": {
+   "sha256_copie": "5ea2e99474301611a9eb38f0212445d95da4d000461c76cc039ec99c55b27626",
+   "conforme": true
+  },
+  "verites_reference/verites500_DOC.json": {
+   "sha256_copie": "f63e6cec31ae3b0d80e51362625e1b59e5b144ecef9d407df3257d4d5d923d6c",
+   "conforme": true
+  },
+  "verites_reference/verites500_GEN.json": {
+   "sha256_copie": "fff95333a5e11cabc583010d5b310cb5143ee9b7c733d8d049d0e7f8954d2cc6",
+   "conforme": true
+  },
+  "verites_reference/verites500_LNG.json": {
+   "sha256_copie": "b8aaa78d8a2381af62e668c946217ba7209a1c1f8063eb0be2e1df93db0fc993",
+   "conforme": true
+  },
+  "verites_reference/verites500_MUL.json": {
+   "sha256_copie": "d837edbfc122f85063bfc83fccc1c00545cc725349fdbadba9c101b38d32f310",
+   "conforme": true
+  },
+  "verites_reference/verites500_TRA.json": {
+   "sha256_copie": "f72d83ccad3a61796f86a7ae18d269bd92088600b4ba7bb67fdac68e67991501",
+   "conforme": true
+  },
+  "verites_reference/verites_groupe_1.json": {
+   "sha256_copie": "3ac27618311353b4825cfb4aa10b533193cdd1deffa63914a93d6d1f37b20fd2",
+   "conforme": true
+  },
+  "verites_reference/verites_groupe_2.json": {
+   "sha256_copie": "18561300bc44d7f7920f3ac0be4b20e3c99f8b8bc001690f903cfcb6a6e24bb2",
+   "conforme": true
+  },
+  "verites_reference/verites_groupe_3.json": {
+   "sha256_copie": "067519f610da68c773b151ff2c792436a2b509977341713fb5b0ef5438ea84ba",
+   "conforme": true
+  },
+  "verites_reference/verites_groupe_4.json": {
+   "sha256_copie": "738b726d53decd6e944217e47ec11abff4729df230cf86f54630e7cd27cf0f94",
+   "conforme": true
+  },
+  "verites_reference/verites_groupe_5.json": {
+   "sha256_copie": "28933178acd3d2e411712666254d8324d9a3c9e96c09e419670beca8219f9f61",
+   "conforme": true
+  },
+  "verites_reference/verites_transfert.json": {
+   "sha256_copie": "3d2a71795f2d8233a3d2c8b09822b0e52aa260d29e2738af3c9b53cc76ef1b1d",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/MANIFESTE_SHA256.txt": {
+   "sha256_copie": "a39becdb8bda3accabd2b09972cd0125c9348f2c62a187361bddf403a83ac17a",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_acquisition_cognitive_v60.py": {
+   "sha256_copie": "a7c3eff01d3c485f97bd44333a8f49596c2348b9008baf685ad9245799f06f48",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_apprentissage_experientiel_v60.py": {
+   "sha256_copie": "76f25d8b9c44ca50a8228fc6e1242285aef46d4bd1017ba15d435aac1f414f7f",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_auditeur_independant_v60.py": {
+   "sha256_copie": "d2be137f87951d5306d733b3a32a2b2dfbca63371d5fba7921e9d1d6f74319ea",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_consolidation_v60.py": {
+   "sha256_copie": "452558a1d816ce80417e22ec8a44e4045473d58f1d806f5666a8d7f8b7b32f54",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_dialogue_explication_v60.py": {
+   "sha256_copie": "0df7012550b52abcd0a1fed301780580caa09bf0c4275a6b626ff81a5f7474df",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_garde_v60.py": {
+   "sha256_copie": "8f15ac43edfebdd7a7b6b18d8e57df44628f7f1c772ee3f833c30ac0434cc020",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_identification_concepts_v60.py": {
+   "sha256_copie": "e9625e7f145ab46ec70f3299a05ff529d12a6544f7a96f20337b8d3b897c1935",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_memoire_persistante_v60.py": {
+   "sha256_copie": "b957a42f5ae5ff4bbcb48e4782dd413e1328004ef73d9222f6f8662ef3bb5aec",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_modelisation_v60.py": {
+   "sha256_copie": "43875aa9392178395691f6179c31cdb87aff4c7d5e95fae564a7ccb1514b9ca2",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_noyau_v60.py": {
+   "sha256_copie": "3c14eaf469b0fd08739414c99520db598a68e54831370c2fe72562eeb3a378e3",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_planification_v60.py": {
+   "sha256_copie": "7b7f9e4b45becf677a50a32190270df57a89c3f5b8f1199c707e9e34fef3a365",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_raisonnement_v60.py": {
+   "sha256_copie": "76f049bed44e6189c80a5d08d999a36bef9a609fd07f63b4034bb8f45160fd44",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_revision_v60.py": {
+   "sha256_copie": "833ec2f31d976f0bed420265ca5300d504f76505d38e896379661b7c2786a5e2",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_structureur_v60.py": {
+   "sha256_copie": "b7f632fb58be6a7b28ec1b383e60b3bb1f84b938c2f314d28eecaf5d8499be0f",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/modules/mec_transfert_v60.py": {
+   "sha256_copie": "d5072da527abea2f30b45edbc67e086dea1c5e31d3eb94b3d24054ea94142155",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/scripts/mec_protocole_500_v60.py": {
+   "sha256_copie": "5fd5fb101c7ce278fd41a5d169a63340a5b5dcc45935c801445fa5a9b7cb88f8",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/tests_aveugles/mec_comparateur_500_v60.py": {
+   "sha256_copie": "e5c52c3aa3640e1513406e8ee617228fa47cbbd54e7a0ebeccdb129a28a89505",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/tests_aveugles/mec_generateur_500_v60.py": {
+   "sha256_copie": "3551801b5fad445d5914b78a4358e9e482b6bc3dfe5e0e8f9b3236d57af48d92",
+   "conforme": true
+  },
+  "versions_code/RUN500_FINAL_20261229T0208Z/tests_aveugles/mec_runner_500_v60.py": {
+   "sha256_copie": "464d9fb9c9b9a3586454ecd5faf8afdfdb7548743523551b29f49ec45112bb0d",
+   "conforme": true
+  }
+ },
+ "exclus": {
+  "BASE_V59/EMPREINTES_BASE_V58.txt": "13f11af9ac3d",
+  "BASE_V59/BASE_V58/EMPREINTES_BASE_V57.txt": "d89bf9431538",
+  "BASE_V59/BASE_V58/EMPREINTES_SHA256_V58.txt": "8adc32f9a503",
+  "BASE_V59/BASE_V58/LIMITES_V58.md": "7ba6d0243f70",
+  "BASE_V59/BASE_V58/RAPPORT_FINAL_MEC_LLM_V58.md": "b93ff4d1c6bf",
+  "BASE_V59/BASE_V58/RESULTATS_ABLATIONS_V58.json": "16a5ce80f961",
+  "BASE_V59/BASE_V58/RESULTATS_AVEUGLES_V58.json": "f86ebefdaa01",
+  "BASE_V59/BASE_V58/RESULTATS_V58.json": "6e96f84a33cd",
+  "BASE_V59/BASE_V58/mec_ablations_v58.py": "89fab6f3e120",
+  "BASE_V59/BASE_V58/mec_apprentissage_actif_v58.py": "8732f0c6db9b",
+  "BASE_V59/BASE_V58/mec_auditeur_scientifique_v58.py": "33e169c8239a",
+  "BASE_V59/BASE_V58/mec_conception_experiences_v58.py": "e7574bc4518e",
+  "BASE_V59/BASE_V58/mec_consolidation_principes_v58.py": "e573cc6aa29e",
+  "BASE_V59/BASE_V58/mec_decouverte_regles_v58.py": "f572fff47ca3",
+  "BASE_V59/BASE_V58/mec_generalisation_structurelle_v58.py": "7cf35c65e57d",
+  "BASE_V59/BASE_V58/mec_hypotheses_v58.py": "f6e2882130ce",
+  "BASE_V59/BASE_V58/mec_limites_regles_v58.py": "70265e18e188",
+  "BASE_V59/BASE_V58/mec_observation_reguliere_v58.py": "74205d029f08",
+  "BASE_V59/BASE_V58/mec_predictions_v58.py": "7ee146e29dbc",
+  "BASE_V59/BASE_V58/mec_refutation_v58.py": "da52c35a53aa",
+  "BASE_V59/BASE_V58/mec_reutilisation_principes_v58.py": "092e9e7d9dd6",
+  "BASE_V59/BASE_V58/mec_tests_aveugles_v58.py": "393e98c88dc1",
+  "BASE_V59/BASE_V58/mec_tests_v58.py": "6f5149e3c964",
+  "BASE_V59/ablations/RESULTATS_ABLATIONS_V59.json": "e09add33e7fd",
+  "BASE_V59/ablations/cases_ablation.json": "42cea36a6a9c",
+  "BASE_V59/audits/AUDIT_M12_VERDICT_V59.json": "e23b0a12851d",
+  "BASE_V59/audits/RAPPORT_AUDIT_M12_V59.md": "d10f271edaa6",
+  "BASE_V59/documentation/ARCHITECTURE_V59.md": "a6999fa54170",
+  "BASE_V59/donnees_experimentales/complements_session3.txt": "bae75ec613e9",
+  "BASE_V59/donnees_experimentales/corpus_session1.txt": "2f96c790ae4c",
+  "BASE_V59/donnees_experimentales/probleme_transfert.json": "ff4805404dff",
+  "BASE_V59/donnees_experimentales/questions_session2.json": "dedd50738aa1",
+  "BASE_V59/donnees_experimentales/resultats_experiences_s3.txt": "05242d0f615e",
+  "BASE_V59/journaux/mec_v59_aveugle.log": "a1cf2dd07571",
+  "BASE_V59/journaux/mec_v59_brut.log": "85f93289e1e7",
+  "BASE_V59/journaux/mec_v59_cas.log": "5a4ac6e1b91e",
+  "BASE_V59/journaux/mec_v59_dbg.log": "32d5dfa07fa5",
+  "BASE_V59/journaux/mec_v59_e.log": "14b39f16712e",
+  "BASE_V59/journaux/mec_v59_f.log": "f175b1245192",
+  "BASE_V59/journaux/mec_v59_f14.log": "b182044a9013",
+  "BASE_V59/journaux/mec_v59_famB.log": "2497e1f19840",
+  "BASE_V59/journaux/mec_v59_famC2.log": "8b8b2a543d00",
+  "BASE_V59/journaux/mec_v59_p1.log": "d1ded45abd10",
+  "BASE_V59/journaux/mec_v59_principale.log": "5d554343eccf",
+  "BASE_V59/journaux/mec_v59_probe.log": "6d21de7927d3",
+  "BASE_V59/journaux/mec_v59_probleme.log": "5b0ef45aea2a",
+  "BASE_V59/journaux/mec_v59_ram.log": "8180b591a653",
+  "BASE_V59/journaux/mec_v59_t.log": "4422383a9e44",
+  "BASE_V59/journaux/mec_v59_test.log": "a7c5e6c9c19d",
+  "BASE_V59/journaux/orchestrateur.log": "46978d7800f8",
+  "BASE_V59/journaux/protocole_aveugles.log": "3942e186e9ba",
+  "BASE_V59/journaux/session1_apprendre.log": "deb690b1c09f",
+  "BASE_V59/journaux/session2_souvenir.log": "cad0a21d1281",
+  "BASE_V59/journaux/session3_evoluer.log": "34c15171869e",
+  "BASE_V59/journaux/session4_transferer.log": "980dbf41d309",
+  "BASE_V59/manifestes/BASELINE_HISTORIQUE_V59.json": "89b712f5e67e",
+  "BASE_V59/manifestes/EMPREINTES_FINALES_V59.txt": "2e9047dd8cdc",
+  "BASE_V59/manifestes/GEL_CODE_V59.txt": "b7c8763f0588",
+  "BASE_V59/manifestes/MANIFESTE_FINAL_V59.json": "ad542c50620b",
+  "BASE_V59/manifestes/PROBLEME_TRANSFERT_META.json": "fa09e58ce6d7",
+  "BASE_V59/memoire_persistante/MANIFESTE_MEMOIRE_principale.txt": "90a8ca39ba26",
+  "BASE_V59/memoire_persistante/MANIFESTE_MEMOIRE_smoke.txt": "f62f91924e46",
+  "BASE_V59/memoire_persistante/export.json": "8813f4a08d9b",
+  "BASE_V59/memoire_persistante/export_principale.json": "d0149f5089e8",
+  "BASE_V59/memoire_persistante/export_smoke.json": "77bb3d21e787",
+  "BASE_V59/memoire_persistante/mec_memoire_v59_principale.db": "27499ef99db9",
+  "BASE_V59/memoire_persistante/mec_memoire_v59_smoke.db": "e01fb5f174a0",
+  "BASE_V59/memoire_persistante/memoire.db": "0ec5fbde1d8d",
+  "BASE_V59/memoire_persistante/memoire.db.export.json": "3d0dc7f6739c",
+  "BASE_V59/modules/mec_acquisition_cognitive_v59.py": "7fedbd1503f8",
+  "BASE_V59/modules/mec_apprentissage_experientiel_v59.py": "6dae8b13caaa",
+  "BASE_V59/modules/mec_auditeur_independant_v59.py": "2c734b02617c",
+  "BASE_V59/modules/mec_consolidation_v59.py": "857131b0e753",
+  "BASE_V59/modules/mec_dialogue_explication_v59.py": "211306cb5da0",
+  "BASE_V59/modules/mec_garde_v59.py": "b0a7cb3cdb3a",
+  "BASE_V59/modules/mec_identification_concepts_v59.py": "a775762cdf97",
+  "BASE_V59/modules/mec_memoire_persistante_v59.py": "f997dfa1bee6",
+  "BASE_V59/modules/mec_modelisation_v59.py": "13be1cb8d4a1",
+  "BASE_V59/modules/mec_noyau_v59.py": "3f4bcae5b492",
+  "BASE_V59/modules/mec_planification_v59.py": "78eec5578b09",
+  "BASE_V59/modules/mec_raisonnement_v59.py": "27a83e6a742d",
+  "BASE_V59/modules/mec_revision_v59.py": "10f57ac463d6",
+  "BASE_V59/modules/mec_structureur_v59.py": "6eca6b652570",
+  "BASE_V59/modules/mec_transfert_v59.py": "2b29b6ef3f8f",
+  "BASE_V59/non_regression/copies_34_versions.tar.gz": "13ff9bcac63c",
+  "BASE_V59/predictions_scellees/SCELLE_AVEUGLES_GROUPE1.json": "d26fd2dfeb65",
+  "BASE_V59/predictions_scellees/SCELLE_AVEUGLES_GROUPE2.json": "09fd6e5f79e7",
+  "BASE_V59/predictions_scellees/SCELLE_AVEUGLES_GROUPE3.json": "f0bd92cd8ec4",
+  "BASE_V59/predictions_scellees/SCELLE_AVEUGLES_GROUPE4.json": "558912836b7c",
+  "BASE_V59/predictions_scellees/SCELLE_AVEUGLES_GROUPE5.json": "939e5e5d2367",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-C.json": "00fae4b858b1",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G1-I-36.json": "5aa7b2dc09e9",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G1-I-37.json": "3c35519a6a49",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G1-I-38.json": "58e577082b7d",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G1-I-39.json": "984949b0d781",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G2-I-36.json": "72c57991dabf",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G2-I-37.json": "ac1bb6c0e3b7",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G2-I-38.json": "692893083633",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G2-I-39.json": "2d2f2c3dd004",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G3-I-36.json": "c94cc5976dfb",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G3-I-37.json": "e615e6e575cc",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G3-I-38.json": "a58dfc22a774",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G3-I-39.json": "97527653835d",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G4-I-36.json": "0bd4ac43b9ed",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G4-I-37.json": "a3b51a4e33eb",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G4-I-38.json": "00cbde9bf5c5",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G4-I-39.json": "e740745e431f",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G5-I-36.json": "66c49644eb45",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G5-I-37.json": "6ee243fee840",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G5-I-38.json": "40a1896ad1d2",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-G5-I-39.json": "a95b2d8b797b",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-I-1.json": "cfd7e1542a35",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-I-3.json": "69b830801ee0",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-S3-1.json": "2da6b69c7954",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-S3-2.json": "df408854affe",
+  "BASE_V59/predictions_scellees/SCELLE_PRED-TRANSFERT-S4.json": "e0a98a750b9c",
+  "BASE_V59/rapports/BILAN_SESSIONS_V59.json": "1df03fbd9ca9",
+  "BASE_V59/rapports/RAPPORT_ACQUISITION_S1.json": "ab3c881e79a7",
+  "BASE_V59/rapports/RAPPORT_EVOLUTION_S3.json": "929f2037c802",
+  "BASE_V59/rapports/RAPPORT_FINAL_MEC_LLM_V59.md": "52e81d0f0fc6",
+  "BASE_V59/rapports/RAPPORT_TRANSFERT_S4.json": "f800c930e601",
+  "BASE_V59/rapports/RESULTATS_AVEUGLES_V59.json": "51a9c9f5581d",
+  "BASE_V59/rapports/RESULTATS_NON_REGRESSION_V59.json": "9586d2e8b998",
+  "BASE_V59/rapports/RESULTATS_TESTS_V59.json": "9504e6bea104",
+  "BASE_V59/rapports/RESULTATS_TRANSFERT_S4.json": "f1514237b854",
+  "BASE_V59/sauvegardes/apres_S1/export_principale.json": "98a2cd004793",
+  "BASE_V59/sauvegardes/apres_S1/mec_memoire_v59_principale.db": "82317c86221a",
+  "BASE_V59/sauvegardes/apres_S3/export_principale.json": "d0149f5089e8",
+  "BASE_V59/sauvegardes/apres_S3/mec_memoire_v59_principale.db": "ef6598548a3d",
+  "BASE_V59/sauvegardes/apres_S4/export_principale.json": "d0149f5089e8",
+  "BASE_V59/sauvegardes/apres_S4/mec_memoire_v59_principale.db": "0eabbdbda8f7",
+  "BASE_V59/sauvegardes/test_sv/export.json": "26e615f78fe1",
+  "BASE_V59/sauvegardes/test_sv/memoire.db": "751709e892b7",
+  "BASE_V59/scripts/mec_ablations_v59.py": "52e7fc52d37b",
+  "BASE_V59/scripts/mec_non_regression_v59.py": "8b94de504b56",
+  "BASE_V59/scripts/mec_orchestrateur_sessions_v59.py": "2a123ac6bc1d",
+  "BASE_V59/scripts/mec_protocole_aveugles_v59.py": "19f24226e2af",
+  "BASE_V59/sessions/pids_sessions.json": "fea403e94505",
+  "BASE_V59/sessions/session1_apprendre.py": "3fe8791090cc",
+  "BASE_V59/sessions/session1_resume.json": "34a4d7c04a9b",
+  "BASE_V59/sessions/session2_resume.json": "0090539a9182",
+  "BASE_V59/sessions/session2_souvenir.py": "f6091f0ad155",
+  "BASE_V59/sessions/session3_evoluer.py": "e1e6b0b2c123",
+  "BASE_V59/sessions/session3_resume.json": "317c141467eb",
+  "BASE_V59/sessions/session4_resume.json": "c35ecebd38bf",
+  "BASE_V59/sessions/session4_transferer.py": "74ecba40f19d",
+  "BASE_V59/tests/mec_tests_v59.py": "5297b8d8260b",
+  "BASE_V59/tests_aveugles/cases_groupe_1.json": "c1130ad657e1",
+  "BASE_V59/tests_aveugles/cases_groupe_2.json": "8ac31da870d8",
+  "BASE_V59/tests_aveugles/cases_groupe_3.json": "827e26d2d23c",
+  "BASE_V59/tests_aveugles/cases_groupe_4.json": "f28f33161eb6",
+  "BASE_V59/tests_aveugles/cases_groupe_5.json": "1a23223409ba",
+  "BASE_V59/tests_aveugles/mec_comparateur_aveugles_v59.py": "43f4c6220472",
+  "BASE_V59/tests_aveugles/mec_construction_cas_v59.py": "595dd5bd325a",
+  "BASE_V59/tests_aveugles/mec_generateur_aveugles_v59.py": "146a8571b508",
+  "BASE_V59/tests_aveugles/mec_generateur_probleme_v59.py": "a7853f195513",
+  "BASE_V59/tests_aveugles/mec_runner_aveugles_v59.py": "188921108a83",
+  "BASE_V59/tests_aveugles/mec_verites_aveugles_v59.py": "5c967f2d05ee",
+  "BASE_V59/tests_aveugles/predictions_groupe_1.json": "d55180c77464",
+  "BASE_V59/tests_aveugles/predictions_groupe_2.json": "3583e5511477",
+  "BASE_V59/tests_aveugles/predictions_groupe_3.json": "91921c5cdd81",
+  "BASE_V59/tests_aveugles/predictions_groupe_4.json": "737b07d32380",
+  "BASE_V59/tests_aveugles/predictions_groupe_5.json": "8b04e024c957",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-11/memoire.db": "f8aca1683276",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-11/memoire.db.export.json": "54ba85ba8768",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-11/memoire.db.manifeste.txt": "d6b9e65d564d",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-12/memoire.db": "7145e04ec53d",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-12/memoire.db.export.json": "1e4528c10860",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-12/memoire.db.manifeste.txt": "0c3758941e8c",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-13/memoire.db": "5569874888d7",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-13/memoire.db.export.json": "14a01b447e70",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-13/memoire.db.manifeste.txt": "5726c2cb47c1",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-14/memoire.db": "d07f0edef8ec",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-14/memoire.db.export.json": "fa3b7b6c0ee6",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-C-14/memoire.db.manifeste.txt": "54fc7d8eb249",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-L-48/memoire.db": "4de15e81adff",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-L-48/memoire.db.export.json": "81b1c308eae5",
+  "BASE_V59/tests_aveugles/memoire_cas/G1-L-48/memoire.db.manifeste.txt": "7c6d35044442",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-11/memoire.db": "fb3afdb5a3f2",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-11/memoire.db.export.json": "6e10cf21922b",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-11/memoire.db.manifeste.txt": "bc4affa3682f",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-12/memoire.db": "fedebd24cdc9",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-12/memoire.db.export.json": "8466934d5caf",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-12/memoire.db.manifeste.txt": "d026dacac4ae",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-13/memoire.db": "f5b5d9cd5db4",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-13/memoire.db.export.json": "d2a6e06934b6",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-13/memoire.db.manifeste.txt": "c25e958d6433",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-14/memoire.db": "40283deb8623",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-14/memoire.db.export.json": "eabead719e63",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-C-14/memoire.db.manifeste.txt": "6db2f37af331",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-L-48/memoire.db": "c48ef61160eb",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-L-48/memoire.db.export.json": "04a916737d23",
+  "BASE_V59/tests_aveugles/memoire_cas/G2-L-48/memoire.db.manifeste.txt": "7302864509d5",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-11/memoire.db": "be2a84828adf",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-11/memoire.db.export.json": "16610e807258",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-11/memoire.db.manifeste.txt": "f1c43395d534",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-12/memoire.db": "a106e785705b",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-12/memoire.db.export.json": "d442e828499b",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-12/memoire.db.manifeste.txt": "ff4574402b38",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-13/memoire.db": "5097f9b356a8",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-13/memoire.db.export.json": "5e323b7450f1",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-13/memoire.db.manifeste.txt": "8a21b93c1842",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-14/memoire.db": "2bb84a2d287e",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-14/memoire.db.export.json": "21c8c431ca44",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-C-14/memoire.db.manifeste.txt": "6de17fc0de2c",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-L-48/memoire.db": "445c455f90b1",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-L-48/memoire.db.export.json": "aa2b9ad36d23",
+  "BASE_V59/tests_aveugles/memoire_cas/G3-L-48/memoire.db.manifeste.txt": "d04737e975bd",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-11/memoire.db": "90dc9730239c",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-11/memoire.db.export.json": "f59cb66faad5",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-11/memoire.db.manifeste.txt": "4ff63ce42079",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-12/memoire.db": "9dd1be6e0737",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-12/memoire.db.export.json": "692bac5d79f2",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-12/memoire.db.manifeste.txt": "5be248af52d9",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-13/memoire.db": "64d094b80555",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-13/memoire.db.export.json": "11ea7c9a952e",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-13/memoire.db.manifeste.txt": "19344536fa47",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-14/memoire.db": "f9b0022cf20d",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-14/memoire.db.export.json": "88293041136a",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-C-14/memoire.db.manifeste.txt": "9a2a5fd63962",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-L-48/memoire.db": "27e6d921aa96",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-L-48/memoire.db.export.json": "f1bd259e4ef0",
+  "BASE_V59/tests_aveugles/memoire_cas/G4-L-48/memoire.db.manifeste.txt": "4a29d5a11a64",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-11/memoire.db": "01d7fec85ed7",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-11/memoire.db.export.json": "93f32451ee38",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-11/memoire.db.manifeste.txt": "61625f0e9dac",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-12/memoire.db": "5d1ee2cd5d2d",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-12/memoire.db.export.json": "5b4eb86da4b0",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-12/memoire.db.manifeste.txt": "76f97911e92a",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-13/memoire.db": "5e473378c3d1",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-13/memoire.db.export.json": "650915a150aa",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-13/memoire.db.manifeste.txt": "4c3b421b625a",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-14/memoire.db": "bcb2a5614bb1",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-14/memoire.db.export.json": "b23f8a9d672b",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-C-14/memoire.db.manifeste.txt": "b10cf2471207",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-L-48/memoire.db": "f3dee6ec04d2",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-L-48/memoire.db.export.json": "ef3a976bcdd2",
+  "BASE_V59/tests_aveugles/memoire_cas/G5-L-48/memoire.db.manifeste.txt": "b136da2713a6",
+  "BASE_V59/verites_reference/verites_groupe_1.json": "a43948077cf2",
+  "BASE_V59/verites_reference/verites_groupe_2.json": "e280b71995ec",
+  "BASE_V59/verites_reference/verites_groupe_3.json": "ee190924cc29",
+  "BASE_V59/verites_reference/verites_groupe_4.json": "588557103fe2",
+  "BASE_V59/verites_reference/verites_groupe_5.json": "afc01471b8e3",
+  "BASE_V59/verites_reference/verites_transfert.json": "3d2a71795f2d",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/RESULTATS_PERSISTANCE_V60.json": "ac3aa33341ba",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/RESULTATS_PERSISTANCE_V60.md": "814bdef6c728",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/mec_persistance_v60.py": "d7256b9ed236",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/memoire_persistante_p9/MANIFESTE_MEMOIRE_P9.txt": "14065f3604e1",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/memoire_persistante_p9/export_P9.json": "848c5e20870c",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/memoire_persistante_p9/mec_memoire_v60_P9.db": "1bdec76035d9",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle1/export_P9.json": "2aadcd522aad",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle1/mec_memoire_v60_P9.db": "a59c67bc1278",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle10/export_P9.json": "fccbce18c613",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle10/mec_memoire_v60_P9.db": "4f35f5b2e9ce",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle11/export_P9.json": "848c5e20870c",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle11/mec_memoire_v60_P9.db": "ed6d682887c1",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle12/export_P9.json": "848c5e20870c",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle12/mec_memoire_v60_P9.db": "5c876da290d4",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle2/export_P9.json": "45a07716c241",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle2/mec_memoire_v60_P9.db": "32b9f888b829",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle3/export_P9.json": "19fd0c5c33d9",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle3/mec_memoire_v60_P9.db": "fc4e5d4d6305",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle4/export_P9.json": "935ef42b9348",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle4/mec_memoire_v60_P9.db": "45056e6dd853",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle5/export_P9.json": "4daa26154753",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle5/mec_memoire_v60_P9.db": "e9d424fcc742",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle6/export_P9.json": "6fd05b0512d6",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle6/mec_memoire_v60_P9.db": "c04c9cd2f263",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle7/export_P9.json": "2ec581fda8cf",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle7/mec_memoire_v60_P9.db": "7285bda3e168",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle8/export_P9.json": "774229983b79",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle8/mec_memoire_v60_P9.db": "ac0b395f0c37",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle9/export_P9.json": "d7993e214877",
+  "V60_AUDIT_ETAPE9_EXPERIMENTAL/copies/sauvegardes/p9_cycle9/mec_memoire_v60_P9.db": "c7f7aeaa46d2"
+ },
+ "ok": true,
+ "verifies": 363
+}

@@ -1,0 +1,2 @@
+2026-12-29T02:59:38.892Z | session=AUDIT7 | pid=7013 | OUVERTURE_MEMOIRE | mode=complet etiquette=sources2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sources2.db
+2026-12-29T03:00:40.616Z | session=AUDIT7 | pid=7033 | OUVERTURE_MEMOIRE | mode=complet etiquette=sources2 db=/home/user/MEC-LLM/V60_EXPERIMENTAL/V60_AUDIT_ETAPE9_EXPERIMENTAL/c7_banc/mec_memoire_v60_sources2.db

@@ -1,0 +1,9 @@
+{
+ "groupe": 2,
+ "fichier_predictions": "/home/user/MEC-LLM/V60_EXPERIMENTAL/tests_aveugles/predictions_groupe_2.json",
+ "sceau": "3583e551147776794a13a75c09ae1765a8f30aff3caa8f79517128d5c164337d",
+ "horodatage_scellement": "2026-12-29T01:46:32.754Z",
+ "horodatage_scellement_posterieur": "2026-12-29T01:46:32.754Z",
+ "pid": 5527,
+ "garde": "les vérités ne sont écrites qu'après contrôle de ce sceau"
+}

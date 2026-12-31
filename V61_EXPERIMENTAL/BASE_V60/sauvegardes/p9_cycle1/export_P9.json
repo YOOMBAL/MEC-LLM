@@ -1,0 +1,189 @@
+{
+ "connaissances": [
+  {
+   "id": "F-GIBULE-T1",
+   "type": "FAIT",
+   "sujet": "Gibule",
+   "predicat": "contient",
+   "objet": "toxine T1",
+   "negatif": false,
+   "contenu": "Gibule contient toxine T1",
+   "quantites": {
+    "dose": {
+     "valeur": 12.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-1"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.510Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-T1-SEUIL",
+   "type": "FAIT",
+   "sujet": "toxine T1",
+   "predicat": "a_pour_seuil",
+   "objet": null,
+   "negatif": false,
+   "contenu": "toxine T1 a_pour_seuil ",
+   "quantites": {
+    "seuil": {
+     "valeur": 10.0,
+     "unite": "mg/kg"
+    }
+   },
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-1"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.535Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "F-ZORGA-MANGE",
+   "type": "FAIT",
+   "sujet": "Zorga",
+   "predicat": "mange",
+   "objet": "Gibule",
+   "negatif": false,
+   "contenu": "Zorga mange Gibule",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-P9-1"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.486Z",
+   "session": "P9",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "R1-AV",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "règle R1-AV",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "mange",
+      "Y"
+     ],
+     [
+      "Y",
+      "contient",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "accumule",
+     "T"
+    ]
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P9-R"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.444Z",
+   "session": "P9",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "R2-AV",
+   "type": "REGLE",
+   "sujet": null,
+   "predicat": null,
+   "objet": null,
+   "negatif": false,
+   "contenu": "règle R2-AV",
+   "quantites": {},
+   "conditions": {
+    "si": [
+     [
+      "X",
+      "accumule",
+      "T"
+     ]
+    ],
+    "alors": [
+     "X",
+     "en_danger",
+     "T"
+    ],
+    "quantitatif": "dose_vs_seuil"
+   },
+   "exceptions": [],
+   "source": [
+    "SRC-P9-R"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:11.464Z",
+   "session": "P9",
+   "confiance": 0.8,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [],
+ "contradictions": [],
+ "metadonnees": {}
+}

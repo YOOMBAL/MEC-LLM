@@ -1,0 +1,141 @@
+{
+ "objet": "Évidence des attendus originaux des cas recadrés pendant la mise au point (protocole correctif post-NO-GO, étape 2)",
+ "horodatage": "2026-12-29T10:40:00Z",
+ "methode_recuperation": "Les attendus originaux ont été retrouvés EXCLUSIVEMENT à partir de versions antérieures réellement disponibles : les chaînes old exactes des scripts de patch de la session (appliqués avec succès, donc nécessairement présents dans le fichier avant application) et le bloc d'insertion F4b original retranscrit dans l'historique de session. Le fichier générateur d'origine (étape 24) avait été édité en place sans copie de secours : cette limite est signalée. AUCUN attendu n'a été inventé.",
+ "cas": {
+  "DEV-028": {
+   "phrase": "Awa prête sa calculette à Bineta. Elle la rend le lendemain.",
+   "attendu_original": {
+    "references": [
+     {
+      "expression": "elle",
+      "referent": "Awa"
+     },
+     {
+      "expression": "la",
+      "referent": "calculette"
+     }
+    ]
+   },
+   "source_preuve": "Dump de diagnostic « entrées D5 avec ambigu=True ou refs » (post-rebuild 100 cas, avant le patch qui touchait DEV-028) : {\"expression\": \"elle\", \"referent\": \"Awa\"}, {\"expression\": \"la\", \"referent\": \"calculette\"} ; confirmé par la chaîne old exacte du patch5, appliquée avec succès sur ce contenu.",
+   "attendu_recadre": {
+    "references": [
+     {
+      "expression": "elle",
+      "ambigu": true
+     },
+     {
+      "expression": "la",
+      "referent": "calculette"
+     }
+    ]
+   },
+   "justification_differences": "Le moteur ne résolvait pas « elle » (deux candidates féminines : Awa, Bineta) ; l'attendu a été recadré en ambigu au lieu de renforcer le moteur. Correctif : règle déclarée nouvelle — un pronom sujet dont la phrase comporte un clitique objet référencant un objet possédé (possessif antérieur tracé, possesseur = Awa pour « sa calculette ») est résolu vers le possesseur (le sujet agit sur le bien du possesseur), statut DEDUIT avec justification.",
+   "action": "restauration + renforcement moteur (règle du possesseur)"
+  },
+  "DEV-029": {
+   "phrase": "Le chien poursuit le chat. Il court vite.",
+   "attendu_original": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "source_preuve": "Chaîne old exacte du script « banc ajusté » (session) : [{{\"expression\": \"il\", \"ambigu\": True}}] pour cette phrase.",
+   "attendu_recadre": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "chien"
+     }
+    ]
+   },
+   "justification_differences": "Recadrage temporaire (ambigu -> chien) pendant la mise au point ; le patch6 a ensuite RÉTABLI l'original (ambigu conservé). État actuel du générateur vérifié identique à l'original.",
+   "action": "aucune (déjà conforme à l'original) — documenté pour traçabilité"
+  },
+  "DEV-090": {
+   "phrase": "Moussa montre son jardin à Omar. Il admire les fleurs.",
+   "attendu_original": {
+    "references": [
+     {
+      "expression": "il",
+      "ambigu": true
+     }
+    ]
+   },
+   "source_preuve": "Bloc F4b original retranscrit dans l'historique de session (insertion de l'étape 25) : [{\"expression\": \"il\", \"ambigu\": True}] ; confirmé par la chaîne old exacte du script « banc ajusté ».",
+   "attendu_recadre": {
+    "references": [
+     {
+      "expression": "il",
+      "referent": "Moussa"
+     }
+    ]
+   },
+   "justification_differences": "Recadrage temporaire (ambigu -> Moussa) ; le patch5 a ensuite RÉTABLI l'original (ambiguité conservée — deux personnes candidates sans critère discriminant déclaré). État actuel du générateur vérifié identique à l'original.",
+   "action": "aucune (déjà conforme à l'original) — documenté pour traçabilité"
+  },
+  "DEV-068": {
+   "phrase": "Il vit où, au juste, cet animal du marais ?",
+   "attendu_original": {
+    "incertitudes_origine": [
+     "formulation_inhabituelle"
+    ]
+   },
+   "source_preuve": "Chaîne old exacte du script « banc ajusté » (session), appliquée avec succès depuis cet original.",
+   "attendu_recadre": {
+    "incertitudes_origine": [
+     "formulation_inhabituelle",
+     "ambiguite_referentielle"
+    ]
+   },
+   "justification_differences": "L'attendu a été DURCI (origine ambiguïté ajoutée) au lieu d'ajuster l'attendu au contrat initial. Le moteur déclare de son côté les DEUX incertitudes (formulation inhabituelle + ambiguïté référentielle du « il » sans antécédent) — le comportement moteur est conservé tel quel, seule l'attente revient à l'original.",
+   "action": "restauration (moteur inchangé)"
+  },
+  "DEV-069": {
+   "phrase": "Le chef du village a annoncé que les enfants qui ont terminé leurs devoirs recevront des mangues de la récolte du village, mais les autres ne recevront rien cette semaine.",
+   "attendu_original": {
+    "incertitudes_origine": [
+     "information_absente"
+    ]
+   },
+   "source_preuve": "Chaîne old exacte du script « banc ajusté » (session), appliquée avec succès depuis cet original.",
+   "attendu_recadre": {
+    "incertitudes_presentes": true
+   },
+   "justification_differences": "L'attendu a été assoupli (n'importe quelle incertitude) parce que le moteur ne produisait pas d'incertitude d'origine information_absente. Correctif : règle déclarée nouvelle — un transfert dont la quantité est indéterminée (patient indéfini pluriel « des … » sans numéral, verbe de transfert : recevoir, donner, vendre, prêter, envoyer, apporter) déclare une incertitude d'origine information_absente (quantité non spécifiée — rien n'est inventé, R9).",
+   "action": "restauration + renforcement moteur (règle de quantité indéterminée)"
+  }
+ },
+ "autres_modifications_du_banc_pendant_la_mise_au_point": [
+  {
+   "modification": "F1 : « Il en vend/deux » -> « Elle en vend » pour Awa et Fatou + références il -> elle",
+   "categorie": "correction de bug de construction du banc (accord grammatical du pronom avec le sujet féminin)",
+   "justification": "erreur de génération du banc initial, indépendante du moteur"
+  },
+  {
+   "modification": "canonisation automatique des verbes d'attendus (posseder->avoir pour « a », contient->contenir, gagne->gagner, chante->chanter, boire/avoir->boire/avoir_soif)",
+   "categorie": "correction de bug de construction du banc",
+   "justification": "les attendus doivent employer la même forme canonique que la représentation (convention du schéma) ; appliquée systématiquement, pas pour un cas précis"
+  },
+  {
+   "modification": "« Il n'y a aucun rapport » : verbe d'attendu aucun_rapport -> avoir",
+   "categorie": "correction de bug de construction du banc",
+   "justification": "verbe hors lexique déclaré ; le verbe de la phrase (« n'y a » -> avoir) est canonique"
+  },
+  {
+   "modification": "référent « père » -> « père de Mamadou » (DEV-092)",
+   "categorie": "correction de bug de construction du banc",
+   "justification": "le nom d'entité du texte est « le père de Mamadou » (nettoyé : « père de Mamadou »), pas « père »"
+  },
+  {
+   "modification": "DEV-028 doublon DEV-033 (chien/chat) : le doublon reste avec ambiguïté conservée",
+   "categorie": "correction de bug de construction du banc",
+   "justification": "cas dupliqué dans F4 : la copie conserve l'ambiguïté (lecture alternative légitime)"
+  }
+ ],
+ "etat_final_attendu": "générateur = attendus originaux pour les 5 cas ; moteur renforcé (2 règles déclarées nouvelles) ; validateur durci (équivalences explicites, testées) ; 100/100 visé sans toucher aux attendus",
+ "limite_documentee": "Le générateur de l'étape 24 a été édité en place sans copie de secours : les attendus originaux n'ont pu être retrouvés que par les chaînes old des patchs appliqués et le bloc F4b retranscrit. Leçon appliquée : copie de secours horodatée avant toute édition d'un générateur/banc/module."
+}

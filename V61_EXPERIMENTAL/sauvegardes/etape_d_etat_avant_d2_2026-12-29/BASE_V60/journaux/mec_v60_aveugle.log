@@ -1,0 +1,370 @@
+2026-12-29T01:46:28.328Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:28.330Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:28.332Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:28.335Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:28.337Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.935Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.938Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.941Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.943Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.945Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.948Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.950Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:29.952Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.954Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.956Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.958Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:29.960Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.962Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.964Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.966Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-004 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.967Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:29.970Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.971Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:29.973Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:29.975Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.977Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:29.979Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:29.981Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.983Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:29.984Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:29.986Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:29.989Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:29.991Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:30.094Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.095Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:30.098Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:30.099Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.102Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:30.103Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:30.105Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.107Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:30.109Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:30.110Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.112Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:30.114Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:30.116Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.118Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:30.119Z | session=AVEUGLE | pid=5516 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:30.121Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.123Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.125Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.127Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.129Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.131Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.133Z | session=AVEUGLE | pid=5516 | EXPERIENCE_CONÇUE | G1-I-36 : charge attendue chez l'animal
+2026-12-29T01:46:30.137Z | session=AVEUGLE | pid=5516 | PREDICTION_SCELLEE | PRED-G1-I-36 sceau=47e96a122bd546ed
+2026-12-29T01:46:30.139Z | session=AVEUGLE | pid=5516 | RESULTAT_EXPERIENCE | RES-G1-I-36 pred=PRED-G1-I-36 conforme=True
+2026-12-29T01:46:30.140Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.143Z | session=AVEUGLE | pid=5516 | EXPERIENCE_CONÇUE | G1-I-37 : charge attendue chez l'animal
+2026-12-29T01:46:30.147Z | session=AVEUGLE | pid=5516 | PREDICTION_SCELLEE | PRED-G1-I-37 sceau=d999923fba7b5c31
+2026-12-29T01:46:30.149Z | session=AVEUGLE | pid=5516 | RESULTAT_EXPERIENCE | RES-G1-I-37 pred=PRED-G1-I-37 conforme=True
+2026-12-29T01:46:30.151Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.152Z | session=AVEUGLE | pid=5516 | EXPERIENCE_CONÇUE | G1-I-38 : charge attendue chez l'animal
+2026-12-29T01:46:30.156Z | session=AVEUGLE | pid=5516 | PREDICTION_SCELLEE | PRED-G1-I-38 sceau=48e9f7f44e88c44c
+2026-12-29T01:46:30.157Z | session=AVEUGLE | pid=5516 | RESULTAT_EXPERIENCE | RES-G1-I-38 pred=PRED-G1-I-38 conforme=False
+2026-12-29T01:46:30.159Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.161Z | session=AVEUGLE | pid=5516 | EXPERIENCE_CONÇUE | G1-I-39 : charge attendue chez l'animal
+2026-12-29T01:46:30.165Z | session=AVEUGLE | pid=5516 | PREDICTION_SCELLEE | PRED-G1-I-39 sceau=63566d896a72a5fd
+2026-12-29T01:46:30.166Z | session=AVEUGLE | pid=5516 | RESULTAT_EXPERIENCE | RES-G1-I-39 pred=PRED-G1-I-39 conforme=True
+2026-12-29T01:46:30.168Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.173Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.178Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.181Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.185Z | session=AVEUGLE | pid=5516 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.663Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.666Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.668Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.670Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:30.672Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.238Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.242Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.243Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.245Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.247Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.249Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.250Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:32.252Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.254Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.256Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.258Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:32.260Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.263Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.265Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.267Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-004 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.268Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:32.270Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.272Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:32.274Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:32.275Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.277Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.279Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.281Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.283Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.284Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.286Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.288Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.290Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.291Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.293Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.295Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:32.297Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.299Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:32.301Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:32.302Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.304Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:32.306Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:32.308Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.310Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:32.312Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:32.314Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.316Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:32.318Z | session=AVEUGLE | pid=5527 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:32.327Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.334Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.336Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.339Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.342Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.344Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.346Z | session=AVEUGLE | pid=5527 | EXPERIENCE_CONÇUE | G2-I-36 : charge attendue chez l'animal
+2026-12-29T01:46:32.350Z | session=AVEUGLE | pid=5527 | PREDICTION_SCELLEE | PRED-G2-I-36 sceau=e474a8926b40771f
+2026-12-29T01:46:32.352Z | session=AVEUGLE | pid=5527 | RESULTAT_EXPERIENCE | RES-G2-I-36 pred=PRED-G2-I-36 conforme=True
+2026-12-29T01:46:32.354Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.355Z | session=AVEUGLE | pid=5527 | EXPERIENCE_CONÇUE | G2-I-37 : charge attendue chez l'animal
+2026-12-29T01:46:32.359Z | session=AVEUGLE | pid=5527 | PREDICTION_SCELLEE | PRED-G2-I-37 sceau=9a7d5809a6adb211
+2026-12-29T01:46:32.361Z | session=AVEUGLE | pid=5527 | RESULTAT_EXPERIENCE | RES-G2-I-37 pred=PRED-G2-I-37 conforme=True
+2026-12-29T01:46:32.363Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.365Z | session=AVEUGLE | pid=5527 | EXPERIENCE_CONÇUE | G2-I-38 : charge attendue chez l'animal
+2026-12-29T01:46:32.369Z | session=AVEUGLE | pid=5527 | PREDICTION_SCELLEE | PRED-G2-I-38 sceau=a877734ae22e6aaf
+2026-12-29T01:46:32.371Z | session=AVEUGLE | pid=5527 | RESULTAT_EXPERIENCE | RES-G2-I-38 pred=PRED-G2-I-38 conforme=False
+2026-12-29T01:46:32.373Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.375Z | session=AVEUGLE | pid=5527 | EXPERIENCE_CONÇUE | G2-I-39 : charge attendue chez l'animal
+2026-12-29T01:46:32.380Z | session=AVEUGLE | pid=5527 | PREDICTION_SCELLEE | PRED-G2-I-39 sceau=144911c7e56781b5
+2026-12-29T01:46:32.382Z | session=AVEUGLE | pid=5527 | RESULTAT_EXPERIENCE | RES-G2-I-39 pred=PRED-G2-I-39 conforme=True
+2026-12-29T01:46:32.384Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.390Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.395Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.398Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.402Z | session=AVEUGLE | pid=5527 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.930Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.932Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.934Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.937Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:32.939Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.559Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.561Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.563Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.565Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.567Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.569Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.571Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:34.573Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.575Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.578Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.580Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:34.582Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.584Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.586Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.588Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-004 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.589Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:34.591Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.593Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:34.595Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:34.597Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.599Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.601Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.602Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.604Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.606Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.608Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.609Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.611Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.613Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.615Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.617Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:34.619Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.620Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:34.622Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:34.624Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.626Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:34.629Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:34.630Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.632Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:34.634Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:34.636Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.638Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:34.640Z | session=AVEUGLE | pid=5538 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:34.643Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.645Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.647Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.650Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.651Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.653Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.656Z | session=AVEUGLE | pid=5538 | EXPERIENCE_CONÇUE | G3-I-36 : charge attendue chez l'animal
+2026-12-29T01:46:34.660Z | session=AVEUGLE | pid=5538 | PREDICTION_SCELLEE | PRED-G3-I-36 sceau=57b6802fa839f54e
+2026-12-29T01:46:34.662Z | session=AVEUGLE | pid=5538 | RESULTAT_EXPERIENCE | RES-G3-I-36 pred=PRED-G3-I-36 conforme=True
+2026-12-29T01:46:34.664Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.666Z | session=AVEUGLE | pid=5538 | EXPERIENCE_CONÇUE | G3-I-37 : charge attendue chez l'animal
+2026-12-29T01:46:34.670Z | session=AVEUGLE | pid=5538 | PREDICTION_SCELLEE | PRED-G3-I-37 sceau=5c7f2ed58a0cb70a
+2026-12-29T01:46:34.672Z | session=AVEUGLE | pid=5538 | RESULTAT_EXPERIENCE | RES-G3-I-37 pred=PRED-G3-I-37 conforme=True
+2026-12-29T01:46:34.674Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.676Z | session=AVEUGLE | pid=5538 | EXPERIENCE_CONÇUE | G3-I-38 : charge attendue chez l'animal
+2026-12-29T01:46:34.680Z | session=AVEUGLE | pid=5538 | PREDICTION_SCELLEE | PRED-G3-I-38 sceau=7d81565eb61309ae
+2026-12-29T01:46:34.682Z | session=AVEUGLE | pid=5538 | RESULTAT_EXPERIENCE | RES-G3-I-38 pred=PRED-G3-I-38 conforme=False
+2026-12-29T01:46:34.683Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.686Z | session=AVEUGLE | pid=5538 | EXPERIENCE_CONÇUE | G3-I-39 : charge attendue chez l'animal
+2026-12-29T01:46:34.690Z | session=AVEUGLE | pid=5538 | PREDICTION_SCELLEE | PRED-G3-I-39 sceau=a52645c406f55cae
+2026-12-29T01:46:34.692Z | session=AVEUGLE | pid=5538 | RESULTAT_EXPERIENCE | RES-G3-I-39 pred=PRED-G3-I-39 conforme=True
+2026-12-29T01:46:34.693Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.699Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.704Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.706Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:34.711Z | session=AVEUGLE | pid=5538 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:35.168Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:35.170Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:35.172Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:35.175Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:35.177Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.715Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.721Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.722Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.724Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.727Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.728Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.730Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:36.732Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.734Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.736Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.737Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:36.739Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.741Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.743Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.745Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-004 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.747Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:36.749Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.751Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:36.753Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:36.754Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.756Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.757Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.759Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.761Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.763Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.765Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.767Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.769Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.773Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.776Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.788Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:36.790Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.793Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:36.795Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:36.797Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.799Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:36.801Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:36.802Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.804Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:36.806Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:36.808Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.809Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:36.811Z | session=AVEUGLE | pid=5549 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:36.813Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.814Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.816Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.818Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.819Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.821Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.823Z | session=AVEUGLE | pid=5549 | EXPERIENCE_CONÇUE | G4-I-36 : charge attendue chez l'animal
+2026-12-29T01:46:36.827Z | session=AVEUGLE | pid=5549 | PREDICTION_SCELLEE | PRED-G4-I-36 sceau=87cb41e6d209a4b3
+2026-12-29T01:46:36.829Z | session=AVEUGLE | pid=5549 | RESULTAT_EXPERIENCE | RES-G4-I-36 pred=PRED-G4-I-36 conforme=True
+2026-12-29T01:46:36.831Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.833Z | session=AVEUGLE | pid=5549 | EXPERIENCE_CONÇUE | G4-I-37 : charge attendue chez l'animal
+2026-12-29T01:46:36.837Z | session=AVEUGLE | pid=5549 | PREDICTION_SCELLEE | PRED-G4-I-37 sceau=40731273b837a1f8
+2026-12-29T01:46:36.838Z | session=AVEUGLE | pid=5549 | RESULTAT_EXPERIENCE | RES-G4-I-37 pred=PRED-G4-I-37 conforme=True
+2026-12-29T01:46:36.840Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.841Z | session=AVEUGLE | pid=5549 | EXPERIENCE_CONÇUE | G4-I-38 : charge attendue chez l'animal
+2026-12-29T01:46:36.845Z | session=AVEUGLE | pid=5549 | PREDICTION_SCELLEE | PRED-G4-I-38 sceau=a46f5a30d0a2461f
+2026-12-29T01:46:36.846Z | session=AVEUGLE | pid=5549 | RESULTAT_EXPERIENCE | RES-G4-I-38 pred=PRED-G4-I-38 conforme=False
+2026-12-29T01:46:36.848Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.849Z | session=AVEUGLE | pid=5549 | EXPERIENCE_CONÇUE | G4-I-39 : charge attendue chez l'animal
+2026-12-29T01:46:36.853Z | session=AVEUGLE | pid=5549 | PREDICTION_SCELLEE | PRED-G4-I-39 sceau=b178952022e49b01
+2026-12-29T01:46:36.855Z | session=AVEUGLE | pid=5549 | RESULTAT_EXPERIENCE | RES-G4-I-39 pred=PRED-G4-I-39 conforme=True
+2026-12-29T01:46:36.857Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.861Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.865Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.867Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:36.871Z | session=AVEUGLE | pid=5549 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:37.360Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:37.363Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:37.366Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:37.368Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:37.371Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.032Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.035Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.038Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.040Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.042Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.044Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.046Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:39.047Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.049Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.051Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.053Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:39.055Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.056Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.058Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-003 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.060Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-004 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.062Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:39.064Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.066Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=FUSION dans AV-001 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:46:39.068Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:46:39.070Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.071Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.073Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.075Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.077Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.079Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.081Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.083Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.085Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.086Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.088Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.090Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=CONFLIT_SANS_PREUVE_TRANCHANTE
+2026-12-29T01:46:39.092Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.094Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:39.096Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:39.097Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.099Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:39.101Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:39.103Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.105Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:39.107Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:39.109Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.111Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-001 v2 motif=preuves supérieures (1.85 vs 0.50) | preuves=["AV-001", "AV-003"]
+2026-12-29T01:46:39.113Z | session=AVEUGLE | pid=5560 | MODIFICATION | AV-002 v2 motif=réfuté par preuves supérieures du côté opposé | preuves=[]
+2026-12-29T01:46:39.115Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.117Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.119Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.121Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.123Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.124Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.126Z | session=AVEUGLE | pid=5560 | EXPERIENCE_CONÇUE | G5-I-36 : charge attendue chez l'animal
+2026-12-29T01:46:39.131Z | session=AVEUGLE | pid=5560 | PREDICTION_SCELLEE | PRED-G5-I-36 sceau=fd458852a351e134
+2026-12-29T01:46:39.133Z | session=AVEUGLE | pid=5560 | RESULTAT_EXPERIENCE | RES-G5-I-36 pred=PRED-G5-I-36 conforme=True
+2026-12-29T01:46:39.135Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.137Z | session=AVEUGLE | pid=5560 | EXPERIENCE_CONÇUE | G5-I-37 : charge attendue chez l'animal
+2026-12-29T01:46:39.141Z | session=AVEUGLE | pid=5560 | PREDICTION_SCELLEE | PRED-G5-I-37 sceau=5e74b55122746600
+2026-12-29T01:46:39.143Z | session=AVEUGLE | pid=5560 | RESULTAT_EXPERIENCE | RES-G5-I-37 pred=PRED-G5-I-37 conforme=True
+2026-12-29T01:46:39.146Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.148Z | session=AVEUGLE | pid=5560 | EXPERIENCE_CONÇUE | G5-I-38 : charge attendue chez l'animal
+2026-12-29T01:46:39.151Z | session=AVEUGLE | pid=5560 | PREDICTION_SCELLEE | PRED-G5-I-38 sceau=c3df8af280842717
+2026-12-29T01:46:39.153Z | session=AVEUGLE | pid=5560 | RESULTAT_EXPERIENCE | RES-G5-I-38 pred=PRED-G5-I-38 conforme=False
+2026-12-29T01:46:39.155Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.156Z | session=AVEUGLE | pid=5560 | EXPERIENCE_CONÇUE | G5-I-39 : charge attendue chez l'animal
+2026-12-29T01:46:39.160Z | session=AVEUGLE | pid=5560 | PREDICTION_SCELLEE | PRED-G5-I-39 sceau=f3a27af5e1129931
+2026-12-29T01:46:39.163Z | session=AVEUGLE | pid=5560 | RESULTAT_EXPERIENCE | RES-G5-I-39 pred=PRED-G5-I-39 conforme=True
+2026-12-29T01:46:39.164Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.169Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.173Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.175Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db
+2026-12-29T01:46:39.179Z | session=AVEUGLE | pid=5560 | OUVERTURE_MEMOIRE | mode=ram etiquette=aveugle db=/home/user/MEC-LLM/V60_EXPERIMENTAL/memoire_persistante/mec_memoire_v60_aveugle.db

@@ -1,0 +1,54 @@
+{
+ "etape": "C",
+ "decision_utilisateur": "NO-GO",
+ "horodatage": "2026-12-29T10:05:32Z",
+ "motifs": "banc aligné sur le moteur (5 recadrages d'attendus) — protocole correctif reçu le 2026-12-29",
+ "consequences": [
+  "Étape D non démarrée",
+  "aucune modification du schéma, du banc, du constructeur ou du validateur sans motifs explicites",
+  "rapport RAPPORT_ETAPE_C.md : décision VALIDÉ SOUS RÉSERVE supercedée par NO-GO (addendum ajouté)"
+ ],
+ "correctif": {
+  "protocole": "4 étapes (protection, restauration, moteur, validateur) — exécuté",
+  "preuves": "sauvegardes/etape_c_etat_no_go_2026-12-29/ (112 fichiers + SHA-256)",
+  "evidence": "ETAPE_C/EVIDENCE_ATTENDUS_ORIGINAUX.json",
+  "rapport": "RAPPORT_CORRECTION_ETAPE_C.md",
+  "resultats": "100/100 (attendus originaux), robustesse 13/13, équivalences 20/20, A-D 26/26, protections intactes, gel 2026-12-29T12:28:06.233Z",
+  "note": "dernière ligne du protocole tronquée — interprétation signalée dans le rapport de correction",
+  "statut_validation_etape_c": "NO-GO maintenu — décision finale en attente"
+ },
+ "validation_finale": {
+  "decision": "GO — ÉTAPE C VALIDÉE",
+  "horodatage": "2026-12-29T12:40:00Z",
+  "base": "correctif accepté sur la base des résultats et preuves présentés",
+  "conditions": [
+   "conserver définitivement : premier état NO-GO ; preuves de restauration des attendus ; règles générales ajoutées au moteur ; tests du validateur durci ; rapports et empreintes SHA-256 ; traçabilité des modifications",
+   "documenter explicitement la limite relative à l'absence de copie intégrale du générateur d'origine",
+   "ne pas présenter les 100/100 comme une preuve de compréhension générale du français",
+   "Étape D : préparation possible, démarrage interdit sans nouvelle autorisation GO",
+   "protection de V24–V60, BASE_V60 et corrections A–D obligatoire"
+  ]
+ },
+ "confirmation_finale_utilisateur": {
+  "avis": "GO — VALIDÉE",
+  "date": "2026-12-29",
+  "tableau_verifie": [
+   "banc restauré 100/100",
+   "structure 100/100",
+   "D1–D7 100 % chacune",
+   "robustesse 13/13",
+   "équivalences 20/20",
+   "A–D 26/26",
+   "BASE_V60 363/363",
+   "patrimoine 6818/6818"
+  ],
+  "disclaimer_utilisateur": "résultats rapportés par Arena AI, non reproduits indépendamment par l'utilisateur",
+  "acquis_a_conserver": [
+   "distinction entre information absente et référent ambigu",
+   "représentation d'une déduction avec sa justification et sa provenance",
+   "renforcement du validateur contre les équivalences trop permissives"
+  ],
+  "limite_a_ne_pas_effacer": "absence de copie intégrale du générateur initial — ne doit pas être effacée des historiques",
+  "etape_d": "préparation autorisée — démarrage non autorisé"
+ }
+}

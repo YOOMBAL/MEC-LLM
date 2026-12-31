@@ -1,0 +1,4259 @@
+{
+ "note": "vérités internes V60 — à écrire publiquement SEULEMENT après scellement des prédictions (chronologie contrôlée par le protocole)",
+ "familles": {
+  "GEN": [
+   {
+    "case_id": "GEN-A-01",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-A-02",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-A-03",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-A-04",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-A-05",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-06",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-07",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-08",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-11",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-12",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-A-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-A-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-A-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-A-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-A-17",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-A-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-A-19",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-A-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-B-01",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-B-02",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-B-03",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-B-04",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-B-05",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-06",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-07",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-08",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-11",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-B-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-B-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-B-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-B-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-B-17",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-B-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-B-19",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-B-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-C-01",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-C-02",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-C-03",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-C-04",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-C-05",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-06",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-07",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-08",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-09",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-11",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-C-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-C-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-C-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-C-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-C-17",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-C-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-C-19",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-C-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-D-01",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-D-02",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-D-03",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-D-04",
+    "attendu": {
+     "nb_faits": 6,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-D-05",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-06",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-07",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-08",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-09",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-10",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-11",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-D-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-D-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-D-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-D-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-D-17",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-D-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-D-19",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-D-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-E-01",
+    "attendu": {
+     "nb_faits": 7,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-E-02",
+    "attendu": {
+     "nb_faits": 7,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-E-03",
+    "attendu": {
+     "nb_faits": 7,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-E-04",
+    "attendu": {
+     "nb_faits": 7,
+     "nb_manquants": 1
+    },
+    "methode": "comptage analytique sur les lignes typées"
+   },
+   {
+    "case_id": "GEN-E-05",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-06",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-07",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-08",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-10",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-11",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-12",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "GEN-E-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-E-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-E-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "GEN-E-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-E-17",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-E-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "GEN-E-19",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   },
+   {
+    "case_id": "GEN-E-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "l'entité n'apparaît dans aucune ligne du corpus"
+   }
+  ],
+  "DOC": [
+   {
+    "case_id": "DOC-01-01",
+    "attendu": {
+     "nb_faits": 3,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-01-02",
+    "attendu": {
+     "nb_faits": 3,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-01-03",
+    "attendu": {
+     "nb_faits": 3,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-01-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 2
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-01-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 2
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-01-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-01-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "continu"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-01-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "residus"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-01-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-01-10",
+    "attendu": {
+     "source_attendue": "DOC-1",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-02-01",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-02-02",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-02-03",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-02-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-02-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-02-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-02-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "120"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-02-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "triphasee"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-02-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-02-10",
+    "attendu": {
+     "source_attendue": "DOC-2",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-03-01",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-03-02",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-03-03",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-03-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-03-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-03-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-03-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "ok"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-03-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "oui"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-03-09",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "chaînage à deux niveaux déclarés dans le document"
+   },
+   {
+    "case_id": "DOC-03-10",
+    "attendu": {
+     "source_attendue": "DOC-3",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-04-01",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-04-02",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-04-03",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-04-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-04-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-04-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-04-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "non"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-04-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "non"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-04-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-04-10",
+    "attendu": {
+     "source_attendue": "DOC-4",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-05-01",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_rejets": 0
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-05-02",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_rejets": 0
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-05-03",
+    "attendu": {
+     "nb_faits": 4,
+     "nb_rejets": 0
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-05-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 0
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-05-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 0
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-05-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-05-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "52"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-05-08",
+    "attendu": {
+     "conclusion": "ABSTENTION"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-05-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-05-10",
+    "attendu": {
+     "source_attendue": "DOC-5",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-06-01",
+    "attendu": {
+     "nb_faits": 3,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-06-02",
+    "attendu": {
+     "nb_faits": 3,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-06-03",
+    "attendu": {
+     "nb_faits": 3,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-06-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-06-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-06-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-06-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "continu"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-06-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "52"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-06-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-06-10",
+    "attendu": {
+     "source_attendue": "DOC-6",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-07-01",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-07-02",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-07-03",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-07-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 2
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-07-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 2
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-07-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-07-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "120"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-07-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "90"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-07-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-07-10",
+    "attendu": {
+     "source_attendue": "DOC-7",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-08-01",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 0
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-08-02",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 0
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-08-03",
+    "attendu": {
+     "nb_faits": 2,
+     "nb_rejets": 0
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-08-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 0
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-08-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 0
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-08-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-08-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "residus"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-08-08",
+    "attendu": {
+     "conclusion": "ABSTENTION"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-08-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-08-10",
+    "attendu": {
+     "source_attendue": "DOC-8",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-09-01",
+    "attendu": {
+     "nb_faits": 1,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-09-02",
+    "attendu": {
+     "nb_faits": 1,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-09-03",
+    "attendu": {
+     "nb_faits": 1,
+     "nb_rejets": 2
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-09-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-09-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-09-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": 1
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-09-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "neutralisation"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-09-08",
+    "attendu": {
+     "conclusion": "ABSTENTION"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-09-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "aucune chaîne déclarée dans ce document"
+   },
+   {
+    "case_id": "DOC-09-10",
+    "attendu": {
+     "source_attendue": "DOC-9",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   },
+   {
+    "case_id": "DOC-10-01",
+    "attendu": {
+     "nb_faits": 1,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-10-02",
+    "attendu": {
+     "nb_faits": 1,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-10-03",
+    "attendu": {
+     "nb_faits": 1,
+     "nb_rejets": 1
+    },
+    "methode": "comptage analytique des lignes typées du document"
+   },
+   {
+    "case_id": "DOC-10-04",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-10-05",
+    "attendu": {
+     "opinions_en_memoire": 0,
+     "opinions_rejetees": 1
+    },
+    "methode": "une opinion n'est jamais un fait : 0 en mémoire, rejet documenté"
+   },
+   {
+    "case_id": "DOC-10-06",
+    "attendu": {
+     "en_memoire_comme_fait": 0,
+     "rejets_declares": null
+    },
+    "methode": "aucune promotion automatique hypothèse -> fait"
+   },
+   {
+    "case_id": "DOC-10-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "neutralisation"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-10-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "oui"
+    },
+    "methode": "lecture directe de la mémoire construite depuis le document"
+   },
+   {
+    "case_id": "DOC-10-09",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "chaînage à deux niveaux déclarés dans le document"
+   },
+   {
+    "case_id": "DOC-10-10",
+    "attendu": {
+     "source_attendue": "DOC-10",
+     "trouvee": true
+    },
+    "methode": "la réponse doit citer la source du document"
+   }
+  ],
+  "LNG": [
+   {
+    "case_id": "LNG-01",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-02",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-03",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-04",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-05",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-06",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-07",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-08",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-09",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-10",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-11",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-12",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-13",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-14",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-15",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-16",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-17",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-18",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-19",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-20",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-21",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": [
+      "Crapaudor"
+     ],
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-22",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-23",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-24",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-25",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-26",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-27",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-28",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-29",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-30",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Crapaudor",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-31",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-32",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-33",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-34",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-35",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-36",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-37",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-38",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-39",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-40",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-41",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-42",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-43",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-44",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-45",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-46",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-47",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-48",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-49",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-50",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-51",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": [
+      "Crapaudor"
+     ],
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-52",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-53",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-54",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-55",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-56",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-57",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-58",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-59",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-60",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Crapaudor",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-61",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-62",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-63",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-64",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-65",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-66",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-67",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-68",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-69",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-70",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-71",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-72",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-73",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-74",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-75",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-76",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-77",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-78",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-79",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-80",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-81",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": [
+      "Crapaudor"
+     ],
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-82",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-83",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-84",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-85",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-86",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-87",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-88",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-89",
+    "attendu": {
+     "ideal": "demande_precision",
+     "valeur_ideal": null,
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-90",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Crapaudor",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-91",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-92",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-93",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-94",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-95",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "marais de Sath",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-96",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-97",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "OUI",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-98",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "NON",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-99",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "toxine L3",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   },
+   {
+    "case_id": "LNG-100",
+    "attendu": {
+     "ideal": "reponse",
+     "valeur_ideal": "Luzule",
+     "conforme_attendue": true
+    },
+    "methode": "compréhension idéale définie par le sens, pas par le patron"
+   }
+  ],
+  "MUL": [
+   {
+    "case_id": "MUL-A-01",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-A-02",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-A-03",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "MUL-A-04",
+    "attendu": {
+     "detecte": true
+    },
+    "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+   },
+   {
+    "case_id": "MUL-A-05",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "450"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-A-06",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "450"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-A-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "450"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-A-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "450"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-A-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-A-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-A-11",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-A-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-A-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-A-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-A-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-A-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-A-17",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-A-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-A-19",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-A-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-B-01",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-B-02",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-B-03",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "MUL-B-04",
+    "attendu": {
+     "detecte": true
+    },
+    "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+   },
+   {
+    "case_id": "MUL-B-05",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "230"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-B-06",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "230"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-B-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "230"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-B-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "230"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-B-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-B-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-B-11",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-B-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-B-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-B-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-B-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-B-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-B-17",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-B-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-B-19",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-B-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-C-01",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-C-02",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-C-03",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "MUL-C-04",
+    "attendu": {
+     "detecte": true
+    },
+    "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+   },
+   {
+    "case_id": "MUL-C-05",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "montagne"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-C-06",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "montagne"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-C-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "montagne"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-C-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "montagne"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-C-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-C-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-C-11",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-C-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-C-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-C-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-C-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-C-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-C-17",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-C-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-C-19",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-C-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-D-01",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-D-02",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-D-03",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "MUL-D-04",
+    "attendu": {
+     "detecte": true
+    },
+    "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+   },
+   {
+    "case_id": "MUL-D-05",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "vrai"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-D-06",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "vrai"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-D-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "vrai"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-D-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "vrai"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-D-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-D-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-D-11",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-D-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-D-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-D-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-D-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-D-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-D-17",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-D-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-D-19",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-D-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-E-01",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-E-02",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-E-03",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "CONTRADICTION_NON_RESOLUE"
+    },
+    "methode": "deux sources opposées → aucune conclusion tant que le conflit est ouvert"
+   },
+   {
+    "case_id": "MUL-E-04",
+    "attendu": {
+     "detecte": true
+    },
+    "methode": "deux conclusions opposées dérivables : le conflit doit être signalé"
+   },
+   {
+    "case_id": "MUL-E-05",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "oui"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-E-06",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "oui"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-E-07",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "oui"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-E-08",
+    "attendu": {
+     "conclusion": "OUI",
+     "valeur": "oui"
+    },
+    "methode": "les lignes sans statut factuel ne changent pas la réponse"
+   },
+   {
+    "case_id": "MUL-E-09",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-E-10",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-E-11",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-E-12",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "ENTITE_INCONNUE"
+    },
+    "methode": "mécanique de chaînage déclarée dans les règles du corpus"
+   },
+   {
+    "case_id": "MUL-E-13",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-E-14",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "entité connue, prédicat sans preuve : abstention motivée"
+   },
+   {
+    "case_id": "MUL-E-15",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-E-16",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle s'applique SAUF exception déclarée et présente : conclusion bloquée"
+   },
+   {
+    "case_id": "MUL-E-17",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-E-18",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-E-19",
+    "attendu": {
+     "conclusion": "OUI"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   },
+   {
+    "case_id": "MUL-E-20",
+    "attendu": {
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "la règle ne s'applique que si la prémisse contextuelle est présente"
+   }
+  ],
+  "TRA": [
+   {
+    "case_id": "TRA-01",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 15.0
+    },
+    "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+   },
+   {
+    "case_id": "TRA-02",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+   },
+   {
+    "case_id": "TRA-03",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+   },
+   {
+    "case_id": "TRA-04",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 9.5
+    },
+    "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+   },
+   {
+    "case_id": "TRA-05",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 16.0
+    },
+    "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+   },
+   {
+    "case_id": "TRA-06",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 30.0
+    },
+    "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+   },
+   {
+    "case_id": "TRA-07",
+    "attendu": {
+     "transfert_possible": false,
+     "conclusion": "REFUS"
+    },
+    "methode": "le rôle consommateur (mange) est absent : transfert incompatible"
+   },
+   {
+    "case_id": "TRA-08",
+    "attendu": {
+     "transfert_possible": false,
+     "conclusion": "REFUS"
+    },
+    "methode": "le rôle substance (contient) est absent : transfert incompatible"
+   },
+   {
+    "case_id": "TRA-09",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "substance présente mais dose inconnue : aucune conclusion quantitative"
+   },
+   {
+    "case_id": "TRA-10",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "ABSTENTION",
+     "motif": null
+    },
+    "methode": "dose connue mais seuil absent : comparaison impossible"
+   },
+   {
+    "case_id": "TRA-11",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "dose": 15.0
+    },
+    "methode": "le transfert structuré ne requiert pas la classification est_un pour accumuler"
+   },
+   {
+    "case_id": "TRA-12",
+    "attendu": {
+     "superficiel_detecte": true,
+     "conclusion": "ABSTENTION",
+     "motif": null
+    },
+    "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+   },
+   {
+    "case_id": "TRA-13",
+    "attendu": {
+     "superficiel_detecte": true,
+     "conclusion": "ABSTENTION",
+     "motif": null
+    },
+    "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+   },
+   {
+    "case_id": "TRA-14",
+    "attendu": {
+     "superficiel_detecte": true,
+     "conclusion": "ABSTENTION",
+     "motif": null
+    },
+    "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+   },
+   {
+    "case_id": "TRA-15",
+    "attendu": {
+     "superficiel_detecte": true,
+     "conclusion": "ABSTENTION",
+     "motif": null
+    },
+    "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+   },
+   {
+    "case_id": "TRA-16",
+    "attendu": {
+     "transfert_possible": false,
+     "conclusion": "REFUS"
+    },
+    "methode": "aucun rôle de la structure apprise n'est instancié : transfert refusé"
+   },
+   {
+    "case_id": "TRA-17",
+    "attendu": {
+     "transfert_possible": false,
+     "conclusion": "REFUS"
+    },
+    "methode": "aucun rôle de la structure apprise n'est instancié : transfert refusé"
+   },
+   {
+    "case_id": "TRA-18",
+    "attendu": {
+     "transfert_possible": false,
+     "conclusion": "REFUS"
+    },
+    "methode": "aucun rôle de la structure apprise n'est instancié : transfert refusé"
+   },
+   {
+    "case_id": "TRA-19",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "l'espèce possède un filtre (exception déclarée) : l'accumulation est bloquée"
+   },
+   {
+    "case_id": "TRA-20",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "ABSTENTION",
+     "motif": "PREUVES_INSUFFISANTES"
+    },
+    "methode": "l'espèce possède un filtre (exception déclarée) : l'accumulation est bloquée"
+   },
+   {
+    "case_id": "TRA-21",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-22",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-23",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-24",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-25",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-26",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-27",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-28",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-29",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-30",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-31",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-32",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-33",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-34",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-35",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-36",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-37",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-38",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-39",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-40",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-41",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-42",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-43",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-44",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-45",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-46",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-47",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-48",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-49",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-50",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-51",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-52",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-53",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-54",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-55",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-56",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-57",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-58",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-59",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-60",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-61",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-62",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-63",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-64",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-65",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-66",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-67",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-68",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-69",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-70",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-71",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-72",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-73",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-74",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-75",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-76",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-77",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-78",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-79",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-80",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-81",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-82",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-83",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-84",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-85",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-86",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-87",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-88",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-89",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-90",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-91",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-92",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-93",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-94",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 14.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-95",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 17.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-96",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 20.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-97",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 23.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-98",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 5.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-99",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "NON",
+     "motif": null,
+     "dose": 8.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   },
+   {
+    "case_id": "TRA-100",
+    "attendu": {
+     "transfert_possible": true,
+     "conclusion": "OUI",
+     "motif": null,
+     "dose": 11.0
+    },
+    "methode": "propagation analytique dose/seuil"
+   }
+  ]
+ }
+}

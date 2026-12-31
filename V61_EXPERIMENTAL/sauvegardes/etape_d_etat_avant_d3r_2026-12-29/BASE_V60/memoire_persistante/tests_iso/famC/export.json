@@ -1,0 +1,171 @@
+{
+ "connaissances": [
+  {
+   "id": "PC-000",
+   "type": "FAIT",
+   "sujet": "Esp0",
+   "predicat": "vit_dans",
+   "objet": "Milieu0",
+   "negatif": false,
+   "contenu": "Esp0 vit_dans Milieu0",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:16.652Z",
+   "session": "C-ECR",
+   "confiance": 0.9,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 2,
+   "actif": true
+  },
+  {
+   "id": "PC-001",
+   "type": "FAIT",
+   "sujet": "Esp1",
+   "predicat": "vit_dans",
+   "objet": "Milieu1",
+   "negatif": false,
+   "contenu": "Esp1 vit_dans Milieu1",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:16.677Z",
+   "session": "C-ECR",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "PC-002",
+   "type": "FAIT",
+   "sujet": "Esp2",
+   "predicat": "vit_dans",
+   "objet": "Milieu2",
+   "negatif": false,
+   "contenu": "Esp2 vit_dans Milieu2",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:16.699Z",
+   "session": "C-ECR",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "PC-003",
+   "type": "FAIT",
+   "sujet": "Esp3",
+   "predicat": "vit_dans",
+   "objet": "Milieu3",
+   "negatif": false,
+   "contenu": "Esp3 vit_dans Milieu3",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:16.719Z",
+   "session": "C-ECR",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  },
+  {
+   "id": "PC-004",
+   "type": "FAIT",
+   "sujet": "Esp4",
+   "predicat": "vit_dans",
+   "objet": "Milieu4",
+   "negatif": false,
+   "contenu": "Esp4 vit_dans Milieu4",
+   "quantites": {},
+   "conditions": [],
+   "exceptions": [],
+   "source": [
+    "SRC-A"
+   ],
+   "date": null,
+   "date_acquisition": "2026-12-29T02:42:16.744Z",
+   "session": "C-ECR",
+   "confiance": 0.5,
+   "statut": "ACQUIS",
+   "preuves": [],
+   "limites": [],
+   "domaine_validite": [],
+   "categorie": null,
+   "definition": null,
+   "proprietes": [],
+   "version": 1,
+   "actif": true
+  }
+ ],
+ "historique": [
+  {
+   "id": 1,
+   "con_id": "PC-000",
+   "version": 2,
+   "avant": "{\"id\": \"PC-000\", \"type\": \"FAIT\", \"sujet\": \"Esp0\", \"predicat\": \"vit_dans\", \"objet\": \"Milieu0\", \"negatif\": false, \"contenu\": \"Esp0 vit_dans Milieu0\", \"quantites\": {}, \"conditions\": [], \"exceptions\": [], \"source\": [\"SRC-A\"], \"date\": null, \"date_acquisition\": \"2026-12-29T02:42:16.652Z\", \"session\": \"C-ECR\", \"confiance\": 0.5, \"statut\": \"ACQUIS\", \"preuves\": [], \"limites\": [], \"domaine_validite\": [], \"categorie\": null, \"definition\": null, \"proprietes\": [], \"version\": 1, \"actif\": true}",
+   "apres": "{\"id\": \"PC-000\", \"type\": \"FAIT\", \"sujet\": \"Esp0\", \"predicat\": \"vit_dans\", \"objet\": \"Milieu0\", \"negatif\": false, \"contenu\": \"Esp0 vit_dans Milieu0\", \"quantites\": {}, \"conditions\": [], \"exceptions\": [], \"source\": [\"SRC-A\"], \"date\": null, \"date_acquisition\": \"2026-12-29T02:42:16.652Z\", \"session\": \"C-ECR\", \"confiance\": 0.9, \"statut\": \"ACQUIS\", \"preuves\": [], \"limites\": [], \"domaine_validite\": [], \"categorie\": null, \"definition\": null, \"proprietes\": [], \"version\": 2, \"actif\": true}",
+   "motif": "test historique",
+   "preuves": "[]",
+   "session": "C-ECR",
+   "horodatage": "2026-12-29T02:42:16.807Z",
+   "pid": 6730
+  }
+ ],
+ "contradictions": [
+  {
+   "id": "X-C",
+   "con_a": "PC-000",
+   "con_b": "PC-001",
+   "description": "test",
+   "statut": "OUVERTE",
+   "resolution": null,
+   "session": "C-ECR",
+   "horodatage": "2026-12-29T02:42:16.858Z"
+  }
+ ],
+ "metadonnees": {}
+}

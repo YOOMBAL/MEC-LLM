@@ -1,0 +1,63 @@
+2026-12-29T01:20:32.803Z | session=S1 | pid=4905 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:32.813Z | session=S1 | pid=4905 | SESSION_DEBUT | S1 APPRENDRE
+2026-12-29T01:20:33.548Z | session=S1 | pid=4905 | MODIFICATION | OBS-014 v2 motif=CONFLIT_DETECTED_SANS_PREUVE_TRANCHANTE : les deux versions restent en mémoire (aucun effacement)
+2026-12-29T01:20:33.574Z | session=S1 | pid=4905 | MODIFICATION | OBS-017 v2 motif=CONFLIT_DETECTED_SANS_PREUVE_TRANCHANTE : les deux versions restent en mémoire (aucun effacement)
+2026-12-29T01:20:33.596Z | session=S1 | pid=4905 | CONTRADICTION | X-CON-01 (OBS-014 / OBS-017) statut=OUVERTE
+2026-12-29T01:20:33.860Z | session=S1 | pid=4905 | SAUVEGARDE | principale -> /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S1
+2026-12-29T01:20:33.897Z | session=S1 | pid=4905 | SESSION_FIN | S1 APPRENDRE — 36 connaissances
+2026-12-29T01:20:33.913Z | session=S1 | pid=4905 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:34.033Z | session=S2 | pid=4906 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:34.047Z | session=S2 | pid=4906 | SESSION_DEBUT | S2 SE SOUVENIR
+2026-12-29T01:20:34.217Z | session=S2 | pid=4906 | SESSION_FIN | S2 SE SOUVENIR — 10 questions, 3 refus motivés
+2026-12-29T01:20:34.230Z | session=S2 | pid=4906 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:34.368Z | session=S3 | pid=4907 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:34.382Z | session=S3 | pid=4907 | SESSION_DEBUT | S3 ÉVOLUER
+2026-12-29T01:20:34.543Z | session=S3 | pid=4907 | EXPERIMENTES_PROTOCOLES_ENREGISTRES | ['EXP-S3-1', 'EXP-S3-2'] (résultats NON lus à ce stade)
+2026-12-29T01:20:34.596Z | session=S3 | pid=4907 | MODIFICATION | OBS-014 v3 motif=évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée | preuves=["CMP-001", "OBS-014"]
+2026-12-29T01:20:34.634Z | session=S3 | pid=4907 | MODIFICATION | OBS-017 v3 motif=Réfuté par résolution de conflit : évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée | preuves=["CMP-001", "OBS-014"]
+2026-12-29T01:20:34.657Z | session=S3 | pid=4907 | CONTRADICTION_RESOLUE | X-CON-10 resolution=gagnant=OBS-014 ; perdant=OBS-017 (conservé) ; motif=évaluation des preuves : côté positif score 1.85 (sources SRC-F, SRC-A) contre côté négatif score 0.50 (sources SRC-E) ; preuve directe avec méthodologie déclarée
+2026-12-29T01:20:34.684Z | session=S3 | pid=4907 | CONTRADICTION | X-CON-11 (OBS-010 / CMP-002) statut=OUVERTE
+2026-12-29T01:20:34.710Z | session=S3 | pid=4907 | MODIFICATION | OBS-010 v2 motif=conditionnalisé : la version conditionnée CMP-002 (condition : saison humide) complète cette connaissance ; hors condition, elle reste valable | preuves=["CMP-002"]
+2026-12-29T01:20:34.748Z | session=S3 | pid=4907 | CONTRADICTION | X-CON-12 (CMP-004 / OBS-008) statut=OUVERTE
+2026-12-29T01:20:34.780Z | session=S3 | pid=4907 | MODIFICATION | OBS-013 v2 motif=complété par CMP-003 (SRC-G) : le champ manquant 'milieu de vie' est désormais documenté | preuves=["CMP-003"]
+2026-12-29T01:20:34.818Z | session=S3 | pid=4907 | MODIFICATION | OBS-026 v2 motif=corroborée par dissection n=12 (SRC-F, fiabilité 0.95) | preuves=["CMP-005", "OBS-012"]
+2026-12-29T01:20:34.858Z | session=S3 | pid=4907 | PREDICTION_SCELLEE | PRED-S3-1 sceau=6aecc0c1ee4e5943
+2026-12-29T01:20:34.883Z | session=S3 | pid=4907 | PREDICTION_SCELLEE | PRED-S3-2 sceau=64256e18ad23adcf
+2026-12-29T01:20:34.899Z | session=S3 | pid=4907 | LECTURE_RESULTATS_APRES_SCELLEMENT | sceaux posés à 2026-12-29T01:20:34.886Z ; lecture de /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/resultats_experiences_s3.txt
+2026-12-29T01:20:34.927Z | session=S3 | pid=4907 | RESULTAT_EXPERIENCE | RES-S3-1 pred=PRED-S3-1 conforme=True
+2026-12-29T01:20:34.974Z | session=S3 | pid=4907 | RESULTAT_EXPERIENCE | RES-S3-2 pred=PRED-S3-2 conforme=True
+2026-12-29T01:20:35.054Z | session=S3 | pid=4907 | MODIFICATION | OBS-019 v2 motif=validation expérimentale : prédiction scellée S3-1 conforme (RES-S3-1) + principe de source (SRC-P1) | preuves=["RES-S3-1", "ENS-S3-1"]
+2026-12-29T01:20:35.087Z | session=S3 | pid=4907 | MODIFICATION | PRIN-01 v2 motif=statut aligné sur la règle OBS-019 désormais validée expérimentalement | preuves=["RES-S3-1"]
+2026-12-29T01:20:35.121Z | session=S3 | pid=4907 | MODIFICATION | CMP-001 v2 motif=FUSION dans OBS-014 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:20:35.145Z | session=S3 | pid=4907 | MODIFICATION | OBS-014 v4 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:20:35.177Z | session=S3 | pid=4907 | MODIFICATION | OBS-013 v3 motif=FUSION dans CMP-003 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:20:35.199Z | session=S3 | pid=4907 | MODIFICATION | CMP-003 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:20:35.223Z | session=S3 | pid=4907 | MODIFICATION | OBS-008 v2 motif=FUSION dans CMP-004 (statut gardien=ACQUIS ; sources réunies ; historique conservé)
+2026-12-29T01:20:35.243Z | session=S3 | pid=4907 | MODIFICATION | CMP-004 v2 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:20:35.264Z | session=S3 | pid=4907 | MODIFICATION | CMP-005 v2 motif=FUSION dans OBS-026 (statut gardien=VALIDE ; sources réunies ; historique conservé)
+2026-12-29T01:20:35.285Z | session=S3 | pid=4907 | MODIFICATION | OBS-026 v3 motif=CONSOLIDATION : sources réunies et corroborations conservées
+2026-12-29T01:20:35.536Z | session=S3 | pid=4907 | SAUVEGARDE | principale -> /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S3
+2026-12-29T01:20:35.562Z | session=S3 | pid=4907 | SESSION_FIN | S3 ÉVOLUER — 43 connaissances, 17 entrées d'historique
+2026-12-29T01:20:35.574Z | session=S3 | pid=4907 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:35.796Z | session=S4 | pid=4909 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:35.808Z | session=S4 | pid=4909 | SESSION_DEBUT | S4 TRANSFÉRER
+2026-12-29T01:20:35.886Z | session=S4 | pid=4909 | PREDICTION_SCELLEE | PRED-TRANSFERT-S4 sceau=2e32b83f81dc4875
+2026-12-29T01:20:35.964Z | session=S4 | pid=4909 | SAUVEGARDE | principale -> /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S4
+2026-12-29T01:20:35.991Z | session=S4 | pid=4909 | SESSION_FIN | S4 TRANSFÉRER — 7 réponses, 2 abstentions
+2026-12-29T01:20:36.003Z | session=S4 | pid=4909 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:50.954Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:51.023Z | session=TEST | pid=4971 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:51.192Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:51.245Z | session=TEST | pid=4971 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:51.352Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:51.383Z | session=TEST | pid=4971 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:51.457Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:51.523Z | session=TEST | pid=4971 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:20:51.597Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:51.676Z | session=TEST | pid=4971 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:20:51.722Z | session=TEST | pid=4971 | RESTAURATION | depuis /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S4
+2026-12-29T01:20:51.898Z | session=TEST | pid=4971 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:21:57.725Z | session=AUD | pid=5009 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:21:57.750Z | session=AUD | pid=5009 | FERMETURE_MEMOIRE | etiquette=principale
+2026-12-29T01:39:25.736Z | session=VERIF | pid=5202 | OUVERTURE_MEMOIRE | mode=complet etiquette=principale db=/home/user/MEC-LLM/V59_EXPERIMENTAL/memoire_persistante/mec_memoire_v59_principale.db
+2026-12-29T01:39:25.777Z | session=VERIF | pid=5202 | FERMETURE_MEMOIRE | etiquette=principale

@@ -1,0 +1,54 @@
+{
+ "format": "MEC-LLM-decisions-E/2.0",
+ "compteur": 7,
+ "decisions": {
+  "D-0001": {
+   "id": "D-0001",
+   "id_entree": "E-0001",
+   "statut": "appliquee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0002": {
+   "id": "D-0002",
+   "id_entree": "E-0002",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0003": {
+   "id": "D-0003",
+   "id_entree": "E-0003",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0004": {
+   "id": "D-0004",
+   "id_entree": "E-0004",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0005": {
+   "id": "D-0005",
+   "id_entree": "E-0005",
+   "statut": "proposee",
+   "date": "2026-12-30T20:16:23+00:00Z"
+  },
+  "D-0006": {
+   "id": "D-0006",
+   "id_entree": "E-0006",
+   "statut": "appliquee",
+   "version": 1,
+   "date": "2026-12-30T20:41:34+00:00Z"
+  }
+ },
+ "cycles_exec": {
+  "C10": [
+   {
+    "resume": "e6 v2 (décisions complètes, 7 statuts, versioning, remplacement non destructif, liens+cycles, journal d'exécution) ; contrôleur de reprise (diagnostic 10 étapes, corruption≠décalage) ; campagnes §4/§5/§6 ; 246/246",
+    "empreinte": "1b755fe9b516b0080278279065f980162d66d55fe0fb8bcc3f45a71a72fec8d9",
+    "date": "2026-12-30T20:41:34+00:00Z"
+   }
+  ]
+ },
+ "horodatage": "2026-12-30T20:41:34+00:00Z",
+ "empreinte_contenu": "a13c28428a304945402e88c8f5655df2ec5f1b531150066d49ef94eb56b06fb7"
+}

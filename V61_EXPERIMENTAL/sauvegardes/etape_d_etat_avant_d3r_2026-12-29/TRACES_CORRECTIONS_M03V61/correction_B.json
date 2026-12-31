@@ -1,0 +1,75 @@
+{
+ "chaine_valide_apres_ecritures": {
+  "ok": true,
+  "details": {
+   "ok": true,
+   "anomalies": [],
+   "entrees": 8
+  }
+ },
+ "journal_survit_SIGKILL": {
+  "ok": true,
+  "details": {
+   "verif": {
+    "ok": true,
+    "anomalies": [],
+    "entrees": 13
+   },
+   "evenements": [
+    "AJOUT_CONNAISSANCE",
+    "OUVERTURE_MEMOIRE"
+   ]
+  }
+ },
+ "journal_survit_restauration_physique": {
+  "ok": true,
+  "details": {
+   "avant": 13,
+   "apres": 17,
+   "rap": {
+    "integrite_apres": true
+   }
+  }
+ },
+ "alteration_detectee_troncature": {
+  "ok": true,
+  "details": [
+   {
+    "ligne": 3,
+    "anomalie": "JOURNAL_ALTERE_ANTERIEUREMENT",
+    "detail": {
+     "journal_n": 2,
+     "temoin_n": 3,
+     "type": "JOURNAL_LONGUEUR_MODIFIEE"
+    }
+   }
+  ]
+ },
+ "alteration_detectee_modification": {
+  "ok": true,
+  "details": [
+   {
+    "ligne": 4,
+    "anomalie": "JOURNAL_ALTERE_ANTERIEUREMENT",
+    "detail": {
+     "temoin_sha": "728f6fdfd4ac92e33e83d3f8b547fd50a5d2357c2e9b5361a2a25aac5bfcfd46",
+     "type": "JOURNAL_DERNIERE_LIGNE_MODIFIEE"
+    }
+   }
+  ]
+ },
+ "alteration_detectee_suppression": {
+  "ok": true,
+  "details": [
+   {
+    "ligne": 3,
+    "anomalie": "JOURNAL_ALTERE_ANTERIEUREMENT",
+    "detail": {
+     "journal_n": 2,
+     "temoin_n": 3,
+     "type": "JOURNAL_LONGUEUR_MODIFIEE"
+    }
+   }
+  ]
+ }
+}

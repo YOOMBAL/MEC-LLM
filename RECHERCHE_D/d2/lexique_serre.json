@@ -1,0 +1,187 @@
+{
+ "predicats": {
+  "arroser": {
+   "surface": [
+    "arrose",
+    "arrosé",
+    "arrosée",
+    "arrosés",
+    "arrosées",
+    "arrosage",
+    "arrosement",
+    "arrosait",
+    "arrosa"
+   ],
+   "args": 1
+  },
+  "semer": {
+   "surface": [
+    "seme",
+    "semé",
+    "semée",
+    "semés",
+    "semées",
+    "semis",
+    "semailles",
+    "sema"
+   ],
+   "args": 1
+  },
+  "traiter": {
+   "surface": [
+    "traite",
+    "traité",
+    "traitée",
+    "traités",
+    "traitées",
+    "traitement",
+    "traitait"
+   ],
+   "args": 1
+  },
+  "recolter": {
+   "surface": [
+    "récolte",
+    "récolté",
+    "récoltée",
+    "récoltés",
+    "récoltées",
+    "cueillette"
+   ],
+   "args": 1
+  },
+  "ouvrir": {
+   "surface": [
+    "ouvre",
+    "ouvert",
+    "ouverte",
+    "ouverts",
+    "ouvertes",
+    "ouverture"
+   ],
+   "args": 1
+  },
+  "mesurer": {
+   "surface": [
+    "mesure",
+    "mesuré",
+    "mesurée",
+    "mesurer"
+   ],
+   "args": 2
+  },
+  "malade": {
+   "surface": [
+    "malade",
+    "malades"
+   ],
+   "args": 1
+  },
+  "humide": {
+   "surface": [
+    "humide",
+    "humides",
+    "humidité"
+   ],
+   "args": 1
+  },
+  "seche": {
+   "surface": [
+    "sec",
+    "sèche",
+    "secs",
+    "sèches",
+    "séchée"
+   ],
+   "args": 1
+  },
+  "pousser": {
+   "surface": [
+    "pousse",
+    "poussé",
+    "poussée",
+    "poussent"
+   ],
+   "args": 1
+  },
+  "porter_fruits": {
+   "surface": [
+    "porte des fruits",
+    "porté des fruits"
+   ],
+   "args": 1
+  },
+  "maladie": {
+   "surface": [
+    "maladie",
+    "maladies"
+   ],
+   "args": 1
+  }
+ },
+ "homonymes": {
+  "pousse": [
+   "pousse(nom)",
+   "pousser(verbe)"
+  ],
+  "porte": [
+   "porte(nom)",
+   "porter(verbe)"
+  ]
+ },
+ "objets": [
+  "serre_A",
+  "serre_B",
+  "serre_C",
+  "basilic",
+  "tomate",
+  "plants",
+  "planton",
+  "capteur_humidite",
+  "porte_serre_B",
+  "feuille",
+  "graine"
+ ],
+ "temporalite": [
+  "hier",
+  "ce matin",
+  "demain",
+  "la semaine dernière",
+  "avant-hier",
+  "ce soir",
+  "cette nuit",
+  "lundi dernier",
+  "la semaine prochaine",
+  "chaque matin"
+ ],
+ "negations": [
+  "pas",
+  "jamais",
+  "plus",
+  "aucun",
+  "aucune",
+  "ne"
+ ],
+ "sequentiel": [
+  "puis",
+  "ensuite",
+  "d'abord",
+  "après quoi",
+  "enfin"
+ ],
+ "cause": [
+  "parce que",
+  "car",
+  "puisque"
+ ],
+ "condition": [
+  "si"
+ ],
+ "question_mots": [
+  "combien",
+  "quand",
+  "est-ce que",
+  "quelle",
+  "quel"
+ ]
+}

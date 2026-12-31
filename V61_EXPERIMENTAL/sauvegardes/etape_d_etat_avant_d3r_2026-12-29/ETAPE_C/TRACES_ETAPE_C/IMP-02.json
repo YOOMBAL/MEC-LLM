@@ -1,0 +1,114 @@
+{
+ "phrase": "Awa ne possède pas de voiture.",
+ "attendu": {
+  "negations": [
+   {
+    "verbe": "posseder",
+    "polarite": "niee"
+   }
+  ]
+ },
+ "obtenu": {
+  "metadonnees": {
+   "identifiant": "REP-IMP-02",
+   "version_schema": "1.0.0",
+   "phrase_originale": "Awa ne possède pas de voiture.",
+   "reprise_textuelle": "Awa ne possède pas de voiture.",
+   "langue": "fr",
+   "date_analyse": "etape_c",
+   "module_producteur": "constructeur_de_reference_etape_c",
+   "statut_validation": "non_valide",
+   "corrections": [],
+   "notes": []
+  },
+  "entites": [
+   {
+    "nom": "awa",
+    "forme_originale": "Awa",
+    "categorie": "personne",
+    "proprietes": {},
+    "genre": "f",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "Awa"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E1"
+   },
+   {
+    "nom": "voiture",
+    "forme_originale": "pas de voiture",
+    "categorie": "objet",
+    "proprietes": {},
+    "genre": "m",
+    "nombre": "sing",
+    "role_phrase": "inconnu",
+    "provenance": [
+     "pas de voiture"
+    ],
+    "certitude": "EXPLICITE",
+    "identifiant": "E2"
+   }
+  ],
+  "evenements": [
+   {
+    "verbe": "posseder",
+    "forme_textuelle": "possède",
+    "temps": "present",
+    "etat": "en_cours",
+    "polarite": "niee",
+    "negation": true,
+    "portee_negation": "Awa ne possède pas de voiture.",
+    "agent": "E1",
+    "patient": null,
+    "destinataire": null,
+    "lieu": null,
+    "ordre_chronologique": 1,
+    "quantites_refs": [],
+    "impersonnel": false,
+    "statut": "EXPLICITE",
+    "identifiant": "EV1"
+   }
+  ],
+  "relations": [
+   {
+    "type": "possession",
+    "sujet": "E1",
+    "predicat": "possede",
+    "objet": "E2",
+    "negatif": true,
+    "quantite_ref": null,
+    "causalite_explicite": null,
+    "statut": "EXPLICITE",
+    "identifiant": "R1"
+   }
+  ],
+  "conditions": [],
+  "quantites": [],
+  "interrogations": [],
+  "references": [],
+  "comparaisons": [],
+  "incertitudes": [],
+  "statut_global": "interprete"
+ },
+ "structure": {
+  "ok": true,
+  "erreurs": []
+ },
+ "dimensions": {
+  "D2": {
+   "ok": true,
+   "divergences": [],
+   "details": {
+    "negations": [
+     {
+      "verbe": "posseder",
+      "polarite": "niee"
+     }
+    ]
+   }
+  }
+ },
+ "verdict": "OK"
+}

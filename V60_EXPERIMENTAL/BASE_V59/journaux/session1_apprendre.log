@@ -1,0 +1,11 @@
+2026-12-29T01:20:32.728Z | S1 | pid=4905 | SESSION_DEBUT S1 (processus python indépendant)
+2026-12-29T01:20:32.816Z | S1 | pid=4905 | INTEGRITE_OUVERTURE: {"ok": false, "anomalies": ["MANIFESTE_ABSENT"], "etiquette": "principale", "mode": "complet"}
+2026-12-29T01:20:32.818Z | S1 | pid=4905 | CORPUS_CHARGE: /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/corpus_session1.txt (2773 octets)
+2026-12-29T01:20:32.821Z | S1 | pid=4905 | ANALYSE: 27 enregistrements ; 11 implicites ; 2 manquants ; 1 ambiguïtés
+2026-12-29T01:20:32.999Z | S1 | pid=4905 | CONCEPTS: 7 identifiés
+2026-12-29T01:20:33.504Z | S1 | pid=4905 | STRUCTURATION: 22 ajoutées, 0 doublons, 0 canonisations
+2026-12-29T01:20:33.597Z | S1 | pid=4905 | CONFLITS_S1: 1 opposition(s) marquée(s) CONTREDIT
+2026-12-29T01:20:33.799Z | S1 | pid=4905 | CONSOLIDATION: 0 doublons fusionnés, 5 principes, promotions_auto=[]
+2026-12-29T01:20:33.809Z | S1 | pid=4905 | MODELES: ['MOD-A', 'MOD-B']
+2026-12-29T01:20:33.870Z | S1 | pid=4905 | SAUVEGARDE: /home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegardes/apres_S1 ; empreinte_contenu=db11082f3f8dc425
+2026-12-29T01:20:33.944Z | S1 | pid=4905 | SESSION_FIN S1 — processus sur le point de se terminer complètement

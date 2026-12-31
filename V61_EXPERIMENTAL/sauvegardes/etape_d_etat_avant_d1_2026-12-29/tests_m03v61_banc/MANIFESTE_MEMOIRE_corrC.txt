@@ -1,0 +1,10 @@
+# MANIFESTE MEMOIRE PERSISTANTE — MEC-LLM V59 (corrC)
+horodatage=2026-12-29T12:26:24.495Z
+contenu_connaissances_sha256=7136b72f12ec9792828e14dace700959afb43152d2e1b9542882e5744390d0fb
+export=/home/user/MEC-LLM/V61_EXPERIMENTAL/tests_m03v61_banc/export_corrC.json 18a76aa5803d6cd785d5053f4953877d4354e599d32b7daece2f29c074a470ee
+db_octets=65536
+connaissances=2
+historique=0
+contradictions=0
+predictions_scellees=0
+resultats=0

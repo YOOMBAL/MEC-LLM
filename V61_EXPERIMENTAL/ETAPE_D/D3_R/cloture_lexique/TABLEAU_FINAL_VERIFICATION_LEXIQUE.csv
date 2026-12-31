@@ -1,0 +1,981 @@
+numero;forme_exacte;groupe;statut_usage;niveau_verification;decision_v1_0_3;remarques
+1;abattre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+2;absoudre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+3;abstraire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+4;accourir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+5;accroître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+6;accueillir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+7;acquérir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+8;adjoindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+9;admettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+10;aller;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+11;apercevoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+12;apparaître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+13;appartenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+14;apprendre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+15;asseoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+16;astreindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+17;atteindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+18;avoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+19;battre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+20;boire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+21;ceindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+22;clore;irreguliers;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+23;combattre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+24;commettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+25;comprendre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+26;concevoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+27;conclure;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+28;conduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+29;connaître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+30;conquérir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+31;consentir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+32;construire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+33;contenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+34;contraindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+35;contredire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+36;convaincre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+37;convenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+38;corrompre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+39;coudre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+40;courir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+41;couvrir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+42;craindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+43;croire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+44;croître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+45;cueillir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+46;cuire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+47;devenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+48;devoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+49;dire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+50;disparaître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+51;dissoudre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+52;distraire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+53;dormir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+54;débattre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+55;décevoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+56;découvrir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+57;décrire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+58;décroître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+59;déduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+60;défaire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+61;démentir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+62;déplaire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+63;détruire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+64;enclore;irreguliers;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+65;endormir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+66;entreprendre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+67;entretenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+68;entrevoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+69;envoyer;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+70;extraire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+71;faire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+72;falloir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+73;feindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+74;fuir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+75;geindre;irreguliers;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+76;inclure;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+77;induire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+78;inscrire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+79;interdire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+80;interrompre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+81;intervenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+82;introduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+83;joindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+84;lire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+85;maintenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+86;maudire;irreguliers;verbe_atteste_courant;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., conjuguer/A9M1401 — 3ᵉ groupe, maudissant ; BDL-OQLF vitrinelinguistique.oqlf.gouv.qc.ca (groupes de verbes)"
+87;mentir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+88;mettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+89;moudre;irreguliers;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+90;mourir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+91;mouvoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+92;naître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+93;obtenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+94;offrir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+95;oindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+96;omettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+97;ouvrir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+98;paraître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+99;parcourir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+100;partir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+101;parvenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+102;paître;irreguliers;verbe_atteste_rare/ancien;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+103;peindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+104;percevoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+105;permettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+106;plaindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+107;plaire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+108;pleuvoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+109;poindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+110;poursuivre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+111;pouvoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+112;prendre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+113;prescrire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+114;produire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+115;promettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+116;promouvoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+117;proscrire;irreguliers;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+118;prédire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+119;prévenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+120;prévoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+121;rasseoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+122;recevoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+123;reconduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+124;reconnaître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+125;recoudre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+126;recueillir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+127;recuire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+128;redire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+129;refaire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+130;rejoindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+131;relire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+132;remettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+133;renaître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+134;renvoyer;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+135;repartir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+136;repeindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+137;reprendre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+138;reproduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+139;ressentir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+140;ressortir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+141;restreindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+142;retenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+143;revenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+144;revoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+145;rire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+146;rompre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+147;rouvrir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+148;réapparaître;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+149;réduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+150;résoudre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+151;réélire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+152;satisfaire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+153;savoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+154;secourir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+155;sentir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+156;servir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+157;sortir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+158;souffrir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+159;soumettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+160;sourire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+161;souscrire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+162;soustraire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+163;subvenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+164;suffire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+165;suivre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+166;surprendre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+167;survenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+168;survivre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+169;séduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+170;taire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+171;tenir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+172;traduire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+173;traire;irreguliers;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+174;transmettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+175;vaincre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+176;valoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+177;venir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+178;vivre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+179;voir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+180;vouloir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+181;écrire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+182;élire;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+183;émettre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+184;émouvoir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+185;équivaloir;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+186;éteindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+187;étreindre;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+188;être;irreguliers;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe — paradigme particulier
+189;abolir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+190;accomplir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+191;adoucir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+192;affaiblir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+193;agir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+194;agrandir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+195;alourdir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+196;amincir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+197;applaudir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+198;approfondir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+199;arrondir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+200;assainir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+201;assombrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+202;assortir;deuxieme_groupe;verbe_atteste_rare;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+203;atterrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+204;avertir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+205;blanchir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+206;bondir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+207;brandir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+208;brunir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+209;bâtir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+210;bénir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+211;choisir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+212;convertir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+213;divertir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+214;durcir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+215;démolir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+216;désobéir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+217;embellir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+218;endurcir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+219;enrichir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+220;envahir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+221;faiblir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+222;finir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+223;fleurir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+224;fléchir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+225;fournir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+226;franchir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+227;frémir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+228;garantir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+229;garnir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+230;grandir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+231;grossir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+232;guérir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+233;gémir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+234;haïr;deuxieme_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., conjuguer/A9H0071 — 2ᵉ groupe en -ïr ; ConjugArt"
+235;investir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+236;jaillir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+237;jaunir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+238;jouir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+239;maigrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+240;moisir;deuxieme_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., A9M2513 ; Littré"
+241;mûrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+242;noircir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+243;nourrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+244;obscurcir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+245;obéir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+246;polir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+247;pourrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+248;punir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+249;pâlir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+250;pétrir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+251;raccourcir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+252;raffermir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+253;rafraîchir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+254;raidir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+255;rajeunir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+256;ralentir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+257;ramollir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+258;rebâtir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+259;refroidir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+260;remplir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+261;rougir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+262;réagir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+263;réfléchir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+264;rétablir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+265;rétrécir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+266;réunir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+267;réussir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+268;rôtir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+269;saisir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+270;salir;deuxieme_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., conjuguer/A9S0257 ; Wiktionnaire"
+271;subir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+272;sévir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+273;ternir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+274;unir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+275;vieillir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+276;vomir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+277;éblouir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+278;éclaircir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+279;élargir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+280;épaissir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+281;épanouir;deuxieme_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., A9E2106 — tr. et pron., 2ᵉ groupe ; Larousse"
+282;étourdir;deuxieme_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;paradigme finir (-ir + -issant) vérifié (R4)
+283;assaillir;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+284;attendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+285;bouillir;troisieme_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., conjuguer/A9B1738 — 3ᵉ groupe, bouillant ; Wiktionnaire"
+286;confondre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+287;correspondre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+288;descendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+289;défendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+290;dépeindre;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+291;dépendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+292;enjoindre;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+293;entendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+294;faillir;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+295;fendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+296;fondre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+297;forfaire;troisieme_groupe;verbe_atteste_rare;a_confirmer;conserver;verbe ancien (3ᵉ, famille faire) — vérification externe recommandée
+298;mordre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+299;ouïr;troisieme_groupe;verbe_atteste_rare;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., conjuguer/A9O0956 — 3ᵉ, participe présent oyant, défectif ; ConjugArt"
+300;pendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+301;perdre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+302;pondre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+303;prétendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+304;rendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+305;retordre;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+306;répandre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+307;répondre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+308;seoir;troisieme_groupe;verbe_atteste_rare;a_confirmer;conserver;verbe ancien (3ᵉ) — vérification externe recommandée avant usage en validation
+309;suspendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+310;tendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+311;tordre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+312;tressaillir;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+313;vendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+314;émoudre;troisieme_groupe;verbe_atteste_rare;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., conjuguer/A9E1099 ; TLFi ; Wiktionnaire"
+315;épandre;troisieme_groupe;verbe_atteste_rare;expertise_interne;conserver;3ᵉ groupe
+316;étendre;troisieme_groupe;verbe_atteste_courant;expertise_interne;conserver;3ᵉ groupe
+317;abandonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+318;abîmer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+319;accepter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+320;accompagner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+321;accorder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+322;accoster;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+323;accuser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+324;acheter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+325;achever;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+326;afficher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+327;agacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+328;agiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+329;aimer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+330;ajouter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+331;allumer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+332;amarrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+333;amasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+334;amener;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+335;amuser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+336;améliorer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+337;analyser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+338;ancrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+339;animer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+340;annoncer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+341;annuler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+342;appeler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+343;apporter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+344;approuver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+345;appuyer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+346;arracher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+347;arranger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+348;arriver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+349;arroser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+350;arrêter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+351;assumer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+352;assurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+353;attacher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+354;attaquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+355;augmenter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+356;avancer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+357;avouer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+358;badigeonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+359;baigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+360;baisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+361;balancer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+362;balayer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+363;bavarder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+364;blesser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+365;bloquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+366;blâmer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+367;border;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+368;bouger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+369;brancher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+370;briller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+371;briser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+372;broder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+373;brosser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+374;broyer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+375;brûler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+376;bêcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+377;cacher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+378;caresser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+379;casser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+380;causer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+381;cesser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+382;changer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+383;chanter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+384;charger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+385;chasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+386;chauffer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+387;chercher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+388;chiffrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+389;chuchoter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+390;châtier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+391;circuler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+392;citer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+393;claquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+394;classer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+395;clouer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+396;clôturer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+397;collectionner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+398;coller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+399;colorer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+400;combiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+401;combler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+402;commander;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+403;commencer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+404;commenter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+405;comparer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+406;compliquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+407;compléter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+408;compter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+409;concerner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+410;confier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+411;conseiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+412;consulter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+413;conter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+414;continuer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+415;contracter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+416;contrôler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+417;convoquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+418;copier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+419;coucher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+420;couler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+421;couper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+422;coûter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+423;creuser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+424;crier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+425;critiquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+426;cuisiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+427;cultiver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+428;célébrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+429;danser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+430;demander;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+431;demeurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+432;dessiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+433;dicter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+434;diminuer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+435;diriger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+436;discuter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+437;disputer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+438;distribuer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+439;donner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+440;douter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+441;dresser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+442;durer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+443;débarquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+444;débarrasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+445;débiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+446;déborder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+447;débuter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+448;décaler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+449;décharger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+450;déchirer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+451;décider;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+452;déclarer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+453;décoller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+454;déconseiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+455;décorer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+456;découper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+457;décrocher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+458;déjeuner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+459;déléguer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+460;démarrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+461;déménager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+462;dépasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+463;dépenser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+464;déplacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+465;déposer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+466;dépêcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+467;déranger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+468;dérouler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+469;désigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+470;désirer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+471;détacher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+472;détester;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+473;détourner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+474;dévorer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+475;dîner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+476;effacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+477;effondrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+478;effrayer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+479;emballer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+480;embarquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+481;embarrasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+482;embaucher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+483;embrasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+484;emmener;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+485;employer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+486;emprunter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+487;empêcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+488;encadrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+489;enchaîner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+490;encourager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+491;endommager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+492;endurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+493;engager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+494;enlever;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+495;ennuyer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+496;enquêter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+497;enregistrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+498;enseigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+499;entamer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+500;entourer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+501;entraver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+502;entrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+503;envelopper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+504;escalader;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+505;espacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+506;esquisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+507;essayer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+508;essuyer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+509;estimer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+510;exagérer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+511;examiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+512;exiger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+513;exister;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+514;expliquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+515;exposer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+516;exprimer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+517;exécuter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+518;faciliter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+519;fatiguer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+520;façonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+521;fermer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+522;feuilleter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+523;filtrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+524;financer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+525;flirter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+526;flotter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+527;flâner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+528;foncer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+529;fonctionner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+530;forger;premier_groupe;verbe_atteste_rare;paradigme_grammatical_verifie;conserver;règle -er (R4)
+531;former;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+532;fortifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+533;fouiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+534;frapper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+535;freiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+536;froncer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+537;frotter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+538;fumer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+539;fâcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+540;féconder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+541;fêter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+542;gagner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+543;gambader;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+544;garder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+545;garer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+546;gaspiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+547;gaver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+548;geler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+549;gigoter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+550;glacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+551;glisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+552;goûter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+553;graisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+554;gratter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+555;griffer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+556;grimacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+557;grimper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+558;grincer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+559;grogner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+560;grouper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+561;guider;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+562;gâcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+563;gérer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+564;gêner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+565;habiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+566;habiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+567;harceler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+568;heurter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+569;hisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+570;hiérarchiser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+571;honorer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+572;huiler;premier_groupe;verbe_atteste_rare;paradigme_grammatical_verifie;conserver;règle -er (R4)
+573;humilier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+574;hurler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+575;hésiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+576;identifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+577;ignorer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+578;illuminer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+579;illustrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+580;imaginer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+581;imiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+582;implanter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+583;importer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+584;imposer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+585;impressionner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+586;imprimer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+587;improviser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+588;inaugurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+589;inciter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+590;incliner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+591;indiquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+592;influencer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+593;informer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+594;initier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+595;injecter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+596;inonder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+597;inquiéter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+598;inspecter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+599;inspirer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+600;installer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+601;insulter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+602;intensifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+603;interpréter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+604;interroger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+605;inventer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+606;inverser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+607;inviter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+608;irriguer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+609;irriter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+610;isoler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+611;jauger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+612;jeter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+613;jouer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+614;jurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+615;justifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+616;klaxonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+617;labourer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+618;lacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+619;laisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+620;lamenter;premier_groupe;verbe_atteste_rare;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., A9L0188 — v. intr. rare et pronom. ; TLFi/CNRTL cnrtl.fr/definition/lamenter (transitif littéraire : « lamenter la mort de qqn »)"
+621;lancer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+622;laver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+623;lessiver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+624;lever;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+625;limer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+626;limiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+627;livrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+628;localiser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+629;loger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+630;louer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+631;lâcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+632;lécher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+633;malaxer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+634;manger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+635;manquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+636;maquiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+637;marcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+638;marier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+639;marquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+640;marteler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+641;masser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+642;menacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+643;mendier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+644;mesurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+645;meubler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+646;mijoter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+647;modeler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+648;moissonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+649;monter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+650;montrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+651;morceler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+652;motiver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+653;mouiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+654;multiplier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+655;mâcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+656;mélanger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+657;mépriser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+658;mêler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+659;nager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+660;naviguer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+661;nettoyer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+662;nommer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+663;noter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+664;nuancer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+665;négliger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+666;négocier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+667;obliger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+668;observer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+669;occasionner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+670;occuper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+671;opérer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+672;orner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+673;osciller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+674;oser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+675;oublier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+676;ourler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+677;pagayer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+678;paniquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+679;pardonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+680;parfumer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+681;parier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+682;parler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+683;partager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+684;participer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+685;passer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+686;payer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+687;pencher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+688;penser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+689;perfectionner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+690;perforer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+691;persister;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+692;persécuter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+693;perturber;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+694;peser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+695;peupler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+696;photographier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+697;piloter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+698;pincer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+699;piquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+700;placer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+701;plancher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+702;planifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+703;planter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+704;pleurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+705;plier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+706;plonger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+707;poivrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+708;pomper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+709;poncer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+710;porter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+711;poser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+712;posséder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+713;pousser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+714;pratiquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+715;presser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+716;prier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+717;privilégier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+718;procurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+719;procéder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+720;projeter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+721;prolonger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+722;promener;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+723;prononcer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+724;proposer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+725;protéger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+726;prouver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+727;provoquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+728;précipiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+729;préférer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+730;préparer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+731;présenter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+732;prêter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+733;publier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+734;puer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+735;purger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+736;pénétrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+737;pêcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+738;qualifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+739;quitter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+740;raboter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+741;raccommoder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+742;raccorder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+743;racheter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+744;raconter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+745;raisonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+746;rallumer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+747;ramer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+748;ramper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+749;ranger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+750;ranimer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+751;rapiécer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+752;rapprocher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+753;raser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+754;rassurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+755;rater;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+756;ravitailler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+757;recoller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+758;recommander;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+759;recommencer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+760;recopier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+761;recruter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+762;reculer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+763;recycler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+764;redouter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+765;regarder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+766;regretter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+767;rejeter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+768;rejouer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+769;relever;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+770;relier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+771;relâcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+772;remarquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+773;rembourser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+774;remercier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+775;remonter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+776;remplacer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+777;remuer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+778;rencontrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+779;renoncer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+780;renouveler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+781;renseigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+782;rentrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+783;renverser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+784;repasser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+785;repenser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+786;replier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+787;reporter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+788;reposer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+789;représenter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+790;ressembler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+791;ressusciter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+792;restaurer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+793;rester;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+794;retirer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+795;retomber;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+796;retourner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+797;retrouver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+798;rincer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+799;risquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+800;rouler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+801;ruiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+802;réchauffer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+803;réciter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+804;réclamer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+805;récolter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+806;récupérer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+807;rédiger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+808;régler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+809;régner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+810;rénover;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+811;réparer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+812;répliquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+813;répéter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+814;réserver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+815;résumer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+816;réveiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+817;réviser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+818;rêver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+819;saboter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+820;sacrifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+821;saler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+822;saluer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+823;sauter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+824;sauver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+825;sceller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+826;scier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+827;sculpter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+828;secouer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+829;semer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+830;serrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+831;signaler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+832;signer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+833;simplifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+834;soigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+835;solliciter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+836;songer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+837;sonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+838;soucier;premier_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;"TLFi/CNRTL cnrtl.fr/definition/soucier ; Littré"
+839;souder;premier_groupe;verbe_atteste_courant;source_lexicographique_consultee;conserver;Larousse souder/73602 (« pratiquer le soudage »)
+840;souffler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+841;souhaiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+842;souligner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+843;soupçonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+844;stationner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+845;submerger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+846;succéder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+847;sucer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+848;suggérer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+849;supplier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+850;supporter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+851;supposer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+852;supprimer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+853;surveiller;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+854;susciter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+855;sécher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+856;séparer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+857;tacher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+858;tailler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+859;taper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+860;taquiner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+861;tenter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+862;terminer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+863;tirer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+864;tisser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+865;tolérer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+866;tomber;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+867;toucher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+868;tourner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+869;tracer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+870;traiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+871;trancher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+872;transporter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+873;travailler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+874;traverser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+875;traîner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+876;trembler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+877;tremper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+878;tresser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+879;tricoter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+880;tromper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+881;trouver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+882;tuer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+883;tutoyer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+884;tâter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+885;télécharger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+886;téléphoner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+887;témoigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+888;user;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+889;utiliser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+890;vacciner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+891;vagabonder;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+892;venger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+893;ventiler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+894;verser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+895;violer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+896;visiter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+897;visser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+898;voler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+899;voter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+900;voyager;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+901;vérifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+902;zoner;premier_groupe;verbe_atteste_rare;paradigme_grammatical_verifie;conserver;règle -er (R4)
+903;échanger;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+904;échouer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+905;éclabousser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+906;éclairer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+907;économiser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+908;écorcher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+909;écouter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+910;écraser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+911;éduquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+912;égaler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+913;électrifier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+914;éloigner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+915;émigrer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+916;énerver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+917;épargner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+918;épeler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+919;éplucher;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+920;épouser;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+921;épouvanter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+922;éprouver;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+923;équiper;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+924;étaler;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+925;étiqueter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+926;étonner;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+927;étouffer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+928;étudier;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+929;évaluer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+930;éviter;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+931;évoquer;premier_groupe;verbe_atteste_courant;paradigme_grammatical_verifie;conserver;règle -er (R4)
+932;s'amuser;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « amuser » présente (premier_groupe)
+933;s'appeler;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « appeler » présente (premier_groupe)
+934;s'arrêter;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « arrêter » présente (premier_groupe)
+935;s'asseoir;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « asseoir » présente (irreguliers)
+936;s'effondrer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « effondrer » présente (premier_groupe)
+937;s'endormir;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « endormir » présente (irreguliers)
+938;s'enfuir;pronominaux;forme_pronominale;expertise_interne;conserver;R2
+939;s'ennuyer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « ennuyer » présente (premier_groupe)
+940;s'enquérir;pronominaux;forme_pronominale;expertise_interne;conserver;R2
+941;s'habiller;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « habiller » présente (premier_groupe)
+942;s'inquiéter;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « inquiéter » présente (premier_groupe)
+943;s'installer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « installer » présente (premier_groupe)
+944;s'occuper;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « occuper » présente (premier_groupe)
+945;s'éloigner;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « éloigner » présente (premier_groupe)
+946;s'épanouir;pronominaux;forme_pronominale;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., A9E2106 — tr. et pron., 2ᵉ groupe ; Larousse"
+947;s'étonner;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « étonner » présente (premier_groupe)
+948;s'évanouir;pronominaux;forme_pronominale;a_confirmer;conserver;R2 — base à confirmer (usage transitif littéraire probable, source non capturée)
+949;se baigner;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « baigner » présente (premier_groupe)
+950;se blottir;pronominaux;forme_pronominale;source_lexicographique_consultee;conserver;Académie 9ᵉ éd., A9B1408 — pronominal uniquement
+951;se brosser;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « brosser » présente (premier_groupe)
+952;se cacher;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « cacher » présente (premier_groupe)
+953;se coucher;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « coucher » présente (premier_groupe)
+954;se diriger;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « diriger » présente (premier_groupe)
+955;se disputer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « disputer » présente (premier_groupe)
+956;se dépêcher;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « dépêcher » présente (premier_groupe)
+957;se fâcher;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « fâcher » présente (premier_groupe)
+958;se lamenter;pronominaux;forme_pronominale;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., A9L0188 — v. intr. rare et pronom. ; TLFi/CNRTL cnrtl.fr/definition/lamenter (transitif littéraire : « lamenter la mort de qqn »)"
+959;se laver;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « laver » présente (premier_groupe)
+960;se lever;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « lever » présente (premier_groupe)
+961;se marier;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « marier » présente (premier_groupe)
+962;se moisir;pronominaux;forme_pronominale;source_lexicographique_consultee;conserver;"Académie 9ᵉ éd., A9M2513 ; Littré"
+963;se moquer;pronominaux;forme_pronominale;expertise_interne;conserver;R2 : uniquement réfléchi en usage moderne
+964;se plaindre;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « plaindre » présente (irreguliers)
+965;se poursuivre;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « poursuivre » présente (irreguliers)
+966;se promener;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « promener » présente (premier_groupe)
+967;se précipiter;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « précipiter » présente (premier_groupe)
+968;se préparer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « préparer » présente (premier_groupe)
+969;se raser;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « raser » présente (premier_groupe)
+970;se rencontrer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « rencontrer » présente (premier_groupe)
+971;se repentir;pronominaux;forme_pronominale;expertise_interne;conserver;R2
+972;se reposer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « reposer » présente (premier_groupe)
+973;se retirer;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « retirer » présente (premier_groupe)
+974;se réveiller;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « réveiller » présente (premier_groupe)
+975;se soucier;pronominaux;forme_pronominale;source_lexicographique_consultee;conserver;"TLFi/CNRTL cnrtl.fr/definition/soucier ; Littré"
+976;se soumettre;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « soumettre » présente (irreguliers)
+977;se souvenir;pronominaux;forme_pronominale;expertise_interne;conserver;R2
+978;se taire;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « taire » présente (irreguliers)
+979;se tromper;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « tromper » présente (premier_groupe)
+980;se venger;pronominaux;forme_pronominale;paradigme_grammatical_verifie;conserver;base « venger » présente (premier_groupe)

@@ -1,0 +1,418 @@
+{
+ "definition_124": "somme des dénominateurs de rappel sur les 11 cycles possédant la clé 'rappel' (le cycle 6 n'a que 'rappel_apres_rest') : 124",
+ "definition_136": "124 + cycle 6 (rappel_apres_rest = 12) = 136 contrôles cumulatifs au total",
+ "definition_179": "somme des dénominateurs affichés dans le tableau du MD historique = transcription inexacte (le JSON fait foi) ; écart 179-136 = 43",
+ "connaissances_uniques_finales": 21,
+ "faits_uniques_finaux": 19,
+ "controles_repetes": "oui : chaque cycle re-vérifie TOUT l'acquis antérieur (photographie cumulative)",
+ "par_cycle": [
+  {
+   "cycle": 1,
+   "evenement": "standard",
+   "rappel_json": [
+    0,
+    0
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    0,
+    0
+   ]
+  },
+  {
+   "cycle": 2,
+   "evenement": "standard",
+   "rappel_json": [
+    3,
+    3
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    1,
+    1
+   ]
+  },
+  {
+   "cycle": 3,
+   "evenement": "standard",
+   "rappel_json": [
+    6,
+    6
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    2,
+    2
+   ]
+  },
+  {
+   "cycle": 4,
+   "evenement": "SIGKILL",
+   "rappel_json": [
+    10,
+    10
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    3,
+    3
+   ]
+  },
+  {
+   "cycle": 5,
+   "evenement": "standard",
+   "rappel_json": [
+    10,
+    10
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    4,
+    4
+   ]
+  },
+  {
+   "cycle": 6,
+   "evenement": "CORRUPTION_EXPORT",
+   "rappel_json": null,
+   "rappel_apres_rest_json": [
+    12,
+    12
+   ],
+   "reutilisation_json": [
+    5,
+    5
+   ]
+  },
+  {
+   "cycle": 7,
+   "evenement": "RESTAURATION_ANCIENNE_CYCLE3",
+   "rappel_json": [
+    14,
+    14
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    6,
+    6
+   ]
+  },
+  {
+   "cycle": 8,
+   "evenement": "standard",
+   "rappel_json": [
+    14,
+    14
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    7,
+    7
+   ]
+  },
+  {
+   "cycle": 9,
+   "evenement": "standard",
+   "rappel_json": [
+    15,
+    15
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    8,
+    8
+   ]
+  },
+  {
+   "cycle": 10,
+   "evenement": "CORRUPTION_BASE",
+   "rappel_json": [
+    16,
+    16
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    9,
+    9
+   ]
+  },
+  {
+   "cycle": 11,
+   "evenement": "standard",
+   "rappel_json": [
+    17,
+    17
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    10,
+    10
+   ]
+  },
+  {
+   "cycle": 12,
+   "evenement": "standard",
+   "rappel_json": [
+    19,
+    19
+   ],
+   "rappel_apres_rest_json": null,
+   "reutilisation_json": [
+    11,
+    11
+   ]
+  }
+ ],
+ "reconstruction_sauvegardes": [
+  {
+   "cycle": 1,
+   "faits_fin_cycleN": 3,
+   "faits_fin_cycleN-1": 0,
+   "rappel_json_attendus": 0,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 2,
+   "faits_fin_cycleN": 6,
+   "faits_fin_cycleN-1": 3,
+   "rappel_json_attendus": 3,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 3,
+   "faits_fin_cycleN": 8,
+   "faits_fin_cycleN-1": 6,
+   "rappel_json_attendus": 6,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 4,
+   "faits_fin_cycleN": 10,
+   "faits_fin_cycleN-1": 8,
+   "rappel_json_attendus": 10,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 5,
+   "faits_fin_cycleN": 12,
+   "faits_fin_cycleN-1": 10,
+   "rappel_json_attendus": 10,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 6,
+   "faits_fin_cycleN": 13,
+   "faits_fin_cycleN-1": 12,
+   "rappel_json_attendus": null,
+   "rappel_ar_json_attendus": 12
+  },
+  {
+   "cycle": 7,
+   "faits_fin_cycleN": 14,
+   "faits_fin_cycleN-1": 13,
+   "rappel_json_attendus": 14,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 8,
+   "faits_fin_cycleN": 15,
+   "faits_fin_cycleN-1": 14,
+   "rappel_json_attendus": 14,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 9,
+   "faits_fin_cycleN": 16,
+   "faits_fin_cycleN-1": 15,
+   "rappel_json_attendus": 15,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 10,
+   "faits_fin_cycleN": 17,
+   "faits_fin_cycleN-1": 16,
+   "rappel_json_attendus": 16,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 11,
+   "faits_fin_cycleN": 19,
+   "faits_fin_cycleN-1": 17,
+   "rappel_json_attendus": 17,
+   "rappel_ar_json_attendus": null
+  },
+  {
+   "cycle": 12,
+   "faits_fin_cycleN": 19,
+   "faits_fin_cycleN-1": 19,
+   "rappel_json_attendus": 19,
+   "rappel_ar_json_attendus": null
+  }
+ ],
+ "reutilisation": {
+  "total_61": 61,
+  "c6_post_restauration": [
+   5,
+   5
+  ],
+  "total_instances": 66,
+  "sans_double_comptage": true,
+  "note": "61 exclut explicitement le cycle 6 (filtre du protocole) ; les 5 questions du cycle 6 sont les 5 créatures re-testées après restauration (instances distinctes, mêmes sujets)"
+ },
+ "doublons": {
+  "detail": [
+   {
+    "cycle": 3,
+    "contenu_signales": 6,
+    "sur_lances": 6,
+    "meme_id_rejete": true,
+    "volumetrie_stable": true
+   },
+   {
+    "cycle": 8,
+    "contenu_signales": 14,
+    "sur_lances": 14,
+    "volumetrie_stable": true
+   },
+   {
+    "cycle": 11,
+    "contenu_signales": 17,
+    "sur_lances": 17,
+    "volumetrie_stable": true
+   }
+  ],
+  "total_signalés": 37,
+  "total_lances": 37
+ },
+ "cycle12_oui": [
+  "Colim",
+  "Elik",
+  "Loto",
+  "Mira",
+  "Orne",
+  "Tadi",
+  "Zorga"
+ ],
+ "cycle12_non": [
+  "Bruna",
+  "Dornor",
+  "Nova",
+  "Piko"
+ ],
+ "md_erreur_oui_non": {
+  "md_affiche": "6 OUI / 5 NON",
+  "json_reel": "7 OUI / 4 NON"
+ },
+ "md_transcription_errors": [
+  {
+   "cycle": 1,
+   "md_affiche": [
+    3,
+    3
+   ],
+   "json_reel": [
+    0,
+    0
+   ]
+  },
+  {
+   "cycle": 2,
+   "md_affiche": [
+    6,
+    6
+   ],
+   "json_reel": [
+    3,
+    3
+   ]
+  },
+  {
+   "cycle": 3,
+   "md_affiche": [
+    8,
+    8
+   ],
+   "json_reel": [
+    6,
+    6
+   ]
+  },
+  {
+   "cycle": 5,
+   "md_affiche": [
+    12,
+    12
+   ],
+   "json_reel": [
+    10,
+    10
+   ]
+  },
+  {
+   "cycle": 7,
+   "md_affiche": [
+    19,
+    19
+   ],
+   "json_reel": [
+    14,
+    14
+   ]
+  },
+  {
+   "cycle": 8,
+   "md_affiche": [
+    20,
+    20
+   ],
+   "json_reel": [
+    14,
+    14
+   ]
+  },
+  {
+   "cycle": 9,
+   "md_affiche": [
+    21,
+    21
+   ],
+   "json_reel": [
+    15,
+    15
+   ]
+  },
+  {
+   "cycle": 10,
+   "md_affiche": [
+    21,
+    21
+   ],
+   "json_reel": [
+    16,
+    16
+   ]
+  },
+  {
+   "cycle": 11,
+   "md_affiche": [
+    23,
+    23
+   ],
+   "json_reel": [
+    17,
+    17
+   ]
+  },
+  {
+   "cycle": 12,
+   "md_affiche": [
+    24,
+    24
+   ],
+   "json_reel": [
+    19,
+    19
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "objet": "VERIF_NON_CHEVAUCHEMENT_PHASE0_D3R — contrôle mécanique (prérequis 7)",
+ "horodatage": "2026-12-30T01:06:51+00:00Z",
+ "methode": "identité de phrase entière après normalisation (NFD, suppression accents, œ→oe, apostrophes uniformisées, espaces réduits)",
+ "tailles": {
+  "banc_130": 130,
+  "banc_d0": 20,
+  "B-DEV": 120,
+  "B-VAL": 60
+ },
+ "intersections": {
+  "BDEV_vs_banc130": [],
+  "BDEV_vs_d0": [],
+  "BVAL_vs_banc130": [],
+  "BVAL_vs_d0": [],
+  "BDEV_vs_BVAL": []
+ },
+ "statut": "TOUTES VIDES — NON-CHEVAUCHEMENT ÉTABLI",
+ "historique": "3 phrases B-DEV initiales retirées avant scellement (BDEV-N03/EVL-038, BDEV-N08/EVL-034, BDEV-Q09/EVL-049)"
+}

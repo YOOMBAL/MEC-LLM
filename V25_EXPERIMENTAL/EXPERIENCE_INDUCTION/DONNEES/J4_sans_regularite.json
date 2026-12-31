@@ -1,0 +1,27 @@
+{
+  "id": "J4",
+  "description": "Sans régularité réelle : observations dispersées, classe commune trop haute (animal).",
+  "hierarchie": [
+    ["dauphin", "est_un", "mammifère"],
+    ["chat", "est_un", "mammifère"],
+    ["canari", "est_un", "oiseau"],
+    ["poisson", "est_un", "animal"],
+    ["mammifère", "est_un", "animal"],
+    ["oiseau", "est_un", "animal"]
+  ],
+  "observations": [
+    {"sujet": "dauphin", "relation": "possede_propriete", "objet": "poil"},
+    {"sujet": "canari", "relation": "possede_propriete", "objet": "plumes"},
+    {"sujet": "poisson", "relation": "possede_propriete", "objet": "ecaille"},
+    {"sujet": "dauphin", "relation": "possede_propriete", "objet": "vivant"},
+    {"sujet": "canari", "relation": "possede_propriete", "objet": "vivant"},
+    {"sujet": "poisson", "relation": "possede_propriete", "objet": "vivant"}
+  ],
+  "observations_test": [],
+  "attendu": {
+    "aucune_hypothese_certaine": true,
+    "statuts_attendus": ["INSUFFISANT", "A_VERIFIER"],
+    "classe_trop_haute": "animal",
+    "note": "une classe a profondeur 0 ne doit pas produire une regle certaine"
+  }
+}

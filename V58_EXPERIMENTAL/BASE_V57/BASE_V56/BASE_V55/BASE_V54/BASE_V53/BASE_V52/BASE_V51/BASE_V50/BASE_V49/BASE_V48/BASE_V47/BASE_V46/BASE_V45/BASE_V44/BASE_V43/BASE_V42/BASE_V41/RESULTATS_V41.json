@@ -1,0 +1,507 @@
+{
+  "ok": 100,
+  "total": 100,
+  "duree_ms": 2.51,
+  "checks": [
+    {
+      "code": "DOC.01",
+      "resultat": "REUSSI",
+      "detail": "3 phrases / 3 paragraphes"
+    },
+    {
+      "code": "DOC.02",
+      "resultat": "REUSSI",
+      "detail": "loc P1S1"
+    },
+    {
+      "code": "DOC.03",
+      "resultat": "REUSSI",
+      "detail": "loc P3S1"
+    },
+    {
+      "code": "DOC.04",
+      "resultat": "REUSSI",
+      "detail": "localisation travaux"
+    },
+    {
+      "code": "DOC.05",
+      "resultat": "REUSSI",
+      "detail": "doc 5"
+    },
+    {
+      "code": "DOC.06",
+      "resultat": "REUSSI",
+      "detail": "doc 6"
+    },
+    {
+      "code": "DOC.07",
+      "resultat": "REUSSI",
+      "detail": "doc 7"
+    },
+    {
+      "code": "DOC.08",
+      "resultat": "REUSSI",
+      "detail": "doc 8"
+    },
+    {
+      "code": "DOC.09",
+      "resultat": "REUSSI",
+      "detail": "doc 9"
+    },
+    {
+      "code": "DOC.10",
+      "resultat": "REUSSI",
+      "detail": "doc 10"
+    },
+    {
+      "code": "DIS.01",
+      "resultat": "REUSSI",
+      "detail": "consequence explicite"
+    },
+    {
+      "code": "DIS.02",
+      "resultat": "REUSSI",
+      "detail": "pas de causalite inventee"
+    },
+    {
+      "code": "DIS.03",
+      "resultat": "REUSSI",
+      "detail": "opp 3"
+    },
+    {
+      "code": "DIS.04",
+      "resultat": "REUSSI",
+      "detail": "opp 4"
+    },
+    {
+      "code": "DIS.05",
+      "resultat": "REUSSI",
+      "detail": "opp 5"
+    },
+    {
+      "code": "DIS.06",
+      "resultat": "REUSSI",
+      "detail": "opp 6"
+    },
+    {
+      "code": "DIS.07",
+      "resultat": "REUSSI",
+      "detail": "opp 7"
+    },
+    {
+      "code": "DIS.08",
+      "resultat": "REUSSI",
+      "detail": "opp 8"
+    },
+    {
+      "code": "DIS.09",
+      "resultat": "REUSSI",
+      "detail": "opp 9"
+    },
+    {
+      "code": "DIS.10",
+      "resultat": "REUSSI",
+      "detail": "opp 10"
+    },
+    {
+      "code": "DIS.11",
+      "resultat": "REUSSI",
+      "detail": "opp 11"
+    },
+    {
+      "code": "DIS.12",
+      "resultat": "REUSSI",
+      "detail": "opp 12"
+    },
+    {
+      "code": "DIS.13",
+      "resultat": "REUSSI",
+      "detail": "opp 13"
+    },
+    {
+      "code": "DIS.14",
+      "resultat": "REUSSI",
+      "detail": "opp 14"
+    },
+    {
+      "code": "DIS.15",
+      "resultat": "REUSSI",
+      "detail": "opp 15"
+    },
+    {
+      "code": "COR.01",
+      "resultat": "REUSSI",
+      "detail": "cette derniere -> Awa"
+    },
+    {
+      "code": "COR.02",
+      "resultat": "REUSSI",
+      "detail": "premiere -> Fatou"
+    },
+    {
+      "code": "COR.03",
+      "resultat": "REUSSI",
+      "detail": "ambigu"
+    },
+    {
+      "code": "COR.04",
+      "resultat": "REUSSI",
+      "detail": "cor 4"
+    },
+    {
+      "code": "COR.05",
+      "resultat": "REUSSI",
+      "detail": "cor 5"
+    },
+    {
+      "code": "COR.06",
+      "resultat": "REUSSI",
+      "detail": "cor 6"
+    },
+    {
+      "code": "COR.07",
+      "resultat": "REUSSI",
+      "detail": "cor 7"
+    },
+    {
+      "code": "COR.08",
+      "resultat": "REUSSI",
+      "detail": "cor 8"
+    },
+    {
+      "code": "COR.09",
+      "resultat": "REUSSI",
+      "detail": "cor 9"
+    },
+    {
+      "code": "COR.10",
+      "resultat": "REUSSI",
+      "detail": "cor 10"
+    },
+    {
+      "code": "COR.11",
+      "resultat": "REUSSI",
+      "detail": "cor 11"
+    },
+    {
+      "code": "COR.12",
+      "resultat": "REUSSI",
+      "detail": "cor 12"
+    },
+    {
+      "code": "COR.13",
+      "resultat": "REUSSI",
+      "detail": "cor 13"
+    },
+    {
+      "code": "COR.14",
+      "resultat": "REUSSI",
+      "detail": "cor 14"
+    },
+    {
+      "code": "COR.15",
+      "resultat": "REUSSI",
+      "detail": "cor 15"
+    },
+    {
+      "code": "MEM.01",
+      "resultat": "REUSSI",
+      "detail": "multi 1"
+    },
+    {
+      "code": "MEM.02",
+      "resultat": "REUSSI",
+      "detail": "multi 2"
+    },
+    {
+      "code": "MEM.03",
+      "resultat": "REUSSI",
+      "detail": "multi 3"
+    },
+    {
+      "code": "MEM.04",
+      "resultat": "REUSSI",
+      "detail": "multi 4"
+    },
+    {
+      "code": "MEM.05",
+      "resultat": "REUSSI",
+      "detail": "multi 5"
+    },
+    {
+      "code": "MEM.06",
+      "resultat": "REUSSI",
+      "detail": "multi 6"
+    },
+    {
+      "code": "MEM.07",
+      "resultat": "REUSSI",
+      "detail": "multi 7"
+    },
+    {
+      "code": "MEM.08",
+      "resultat": "REUSSI",
+      "detail": "multi 8"
+    },
+    {
+      "code": "MEM.09",
+      "resultat": "REUSSI",
+      "detail": "multi 9"
+    },
+    {
+      "code": "MEM.10",
+      "resultat": "REUSSI",
+      "detail": "multi 10"
+    },
+    {
+      "code": "MEM.11",
+      "resultat": "REUSSI",
+      "detail": "multi 11"
+    },
+    {
+      "code": "MEM.12",
+      "resultat": "REUSSI",
+      "detail": "multi 12"
+    },
+    {
+      "code": "MEM.13",
+      "resultat": "REUSSI",
+      "detail": "multi 13"
+    },
+    {
+      "code": "MEM.14",
+      "resultat": "REUSSI",
+      "detail": "multi 14"
+    },
+    {
+      "code": "MEM.15",
+      "resultat": "REUSSI",
+      "detail": "multi 15"
+    },
+    {
+      "code": "ABS.01",
+      "resultat": "REUSSI",
+      "detail": "absent 1"
+    },
+    {
+      "code": "ABS.02",
+      "resultat": "REUSSI",
+      "detail": "absent 2"
+    },
+    {
+      "code": "ABS.03",
+      "resultat": "REUSSI",
+      "detail": "absent 3"
+    },
+    {
+      "code": "ABS.04",
+      "resultat": "REUSSI",
+      "detail": "absent 4"
+    },
+    {
+      "code": "ABS.05",
+      "resultat": "REUSSI",
+      "detail": "absent 5"
+    },
+    {
+      "code": "ABS.06",
+      "resultat": "REUSSI",
+      "detail": "absent 6"
+    },
+    {
+      "code": "ABS.07",
+      "resultat": "REUSSI",
+      "detail": "absent 7"
+    },
+    {
+      "code": "ABS.08",
+      "resultat": "REUSSI",
+      "detail": "absent 8"
+    },
+    {
+      "code": "ABS.09",
+      "resultat": "REUSSI",
+      "detail": "absent 9"
+    },
+    {
+      "code": "ABS.10",
+      "resultat": "REUSSI",
+      "detail": "absent 10"
+    },
+    {
+      "code": "ABS.11",
+      "resultat": "REUSSI",
+      "detail": "absent 11"
+    },
+    {
+      "code": "ABS.12",
+      "resultat": "REUSSI",
+      "detail": "absent 12"
+    },
+    {
+      "code": "ABS.13",
+      "resultat": "REUSSI",
+      "detail": "absent 13"
+    },
+    {
+      "code": "ABS.14",
+      "resultat": "REUSSI",
+      "detail": "absent 14"
+    },
+    {
+      "code": "ABS.15",
+      "resultat": "REUSSI",
+      "detail": "absent 15"
+    },
+    {
+      "code": "CTR.01",
+      "resultat": "REUSSI",
+      "detail": "ctr 1"
+    },
+    {
+      "code": "CTR.02",
+      "resultat": "REUSSI",
+      "detail": "ctr 2"
+    },
+    {
+      "code": "CTR.03",
+      "resultat": "REUSSI",
+      "detail": "ctr 3"
+    },
+    {
+      "code": "CTR.04",
+      "resultat": "REUSSI",
+      "detail": "ctr 4"
+    },
+    {
+      "code": "CTR.05",
+      "resultat": "REUSSI",
+      "detail": "ctr 5"
+    },
+    {
+      "code": "CTR.06",
+      "resultat": "REUSSI",
+      "detail": "ctr 6"
+    },
+    {
+      "code": "CTR.07",
+      "resultat": "REUSSI",
+      "detail": "ctr 7"
+    },
+    {
+      "code": "CTR.08",
+      "resultat": "REUSSI",
+      "detail": "ctr 8"
+    },
+    {
+      "code": "CTR.09",
+      "resultat": "REUSSI",
+      "detail": "ctr 9"
+    },
+    {
+      "code": "CTR.10",
+      "resultat": "REUSSI",
+      "detail": "ctr 10"
+    },
+    {
+      "code": "CTR.11",
+      "resultat": "REUSSI",
+      "detail": "ctr 11"
+    },
+    {
+      "code": "CTR.12",
+      "resultat": "REUSSI",
+      "detail": "ctr 12"
+    },
+    {
+      "code": "CTR.13",
+      "resultat": "REUSSI",
+      "detail": "ctr 13"
+    },
+    {
+      "code": "CTR.14",
+      "resultat": "REUSSI",
+      "detail": "ctr 14"
+    },
+    {
+      "code": "CTR.15",
+      "resultat": "REUSSI",
+      "detail": "ctr 15"
+    },
+    {
+      "code": "CTR.16",
+      "resultat": "REUSSI",
+      "detail": "coh 16"
+    },
+    {
+      "code": "CTR.17",
+      "resultat": "REUSSI",
+      "detail": "coh 17"
+    },
+    {
+      "code": "CTR.18",
+      "resultat": "REUSSI",
+      "detail": "coh 18"
+    },
+    {
+      "code": "CTR.19",
+      "resultat": "REUSSI",
+      "detail": "coh 19"
+    },
+    {
+      "code": "CTR.20",
+      "resultat": "REUSSI",
+      "detail": "coh 20"
+    },
+    {
+      "code": "CTR.21",
+      "resultat": "REUSSI",
+      "detail": "coh 21"
+    },
+    {
+      "code": "CTR.22",
+      "resultat": "REUSSI",
+      "detail": "coh 22"
+    },
+    {
+      "code": "CTR.23",
+      "resultat": "REUSSI",
+      "detail": "coh 23"
+    },
+    {
+      "code": "CTR.24",
+      "resultat": "REUSSI",
+      "detail": "coh 24"
+    },
+    {
+      "code": "CTR.25",
+      "resultat": "REUSSI",
+      "detail": "coh 25"
+    },
+    {
+      "code": "CTR.26",
+      "resultat": "REUSSI",
+      "detail": "coh 26"
+    },
+    {
+      "code": "CTR.27",
+      "resultat": "REUSSI",
+      "detail": "coh 27"
+    },
+    {
+      "code": "CTR.28",
+      "resultat": "REUSSI",
+      "detail": "coh 28"
+    },
+    {
+      "code": "CTR.29",
+      "resultat": "REUSSI",
+      "detail": "coh 29"
+    },
+    {
+      "code": "CTR.30",
+      "resultat": "REUSSI",
+      "detail": "coh 30"
+    }
+  ]
+}

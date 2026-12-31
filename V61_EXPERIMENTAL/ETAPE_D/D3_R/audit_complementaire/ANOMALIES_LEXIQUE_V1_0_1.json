@@ -1,0 +1,131 @@
+{
+ "objet": "ANOMALIES_LEXIQUE_V1_0_1 — audit complémentaire D3-R (contrôle prioritaire + audit intégral)",
+ "horodatage": "2026-12-30T17:21:04+00:00Z",
+ "candidate_auditee": {
+  "fichier": "ETAPE_D/D3_R/lexique_infinitifs_v1_0_1.json",
+  "sha256": "3a4cf52d82b3a60a…",
+  "total": 970
+ },
+ "anomalies": [
+  {
+   "id": "A-01",
+   "severite": "MAJEURE",
+   "categorie": "classement_groupe",
+   "forme": "bouillir",
+   "presence_candidate": true,
+   "groupe_actuel": "deuxieme_groupe",
+   "groupe_correct": "troisieme_groupe",
+   "source": "Académie 9ᵉ éd., conjuguer/A9B1738 — « verbe du 3ᵉ groupe », participe présent bouillant ; Wiktionnaire (3ᵉ groupe)",
+   "decision": "reclasser en 3ᵉ groupe (candidate v1.0.2)",
+   "certitude": "certaine"
+  },
+  {
+   "id": "A-02",
+   "severite": "MAJEURE",
+   "categorie": "perte_d_entree",
+   "forme": "se lamenter",
+   "presence_candidate": false,
+   "constat": "présente en v1.0.0 (1ᵉʳ groupe) ; retirée par l'opération R1 de la v1.0.1 SANS restauration en pronominaux — perte involontaire révélée par la réconciliation comptable",
+   "source": "verbe pronominal attesté (registre littéraire courant)",
+   "decision": "restaurer dans « pronominaux » (candidate v1.0.2)",
+   "certitude": "certaine"
+  },
+  {
+   "id": "A-03",
+   "severite": "MAJEURE",
+   "categorie": "entree_non_confirmee",
+   "forme": "soudager",
+   "presence_candidate": true,
+   "groupe_actuel": "premier_groupe",
+   "source": "Larousse : entrées souder (73602, « pratiquer le soudage ») et soudage (nom) — AUCUNE entrée verbale « soudager »",
+   "decision": "retirer de la candidate ; AJOUTER « souder » (lemme standard attesté Larousse)",
+   "certitude": "bonne (limites : Wiktionnaire non consulté spécifiquement)"
+  },
+  {
+   "id": "A-04",
+   "severite": "MAJEURE",
+   "categorie": "coherence_pronominale",
+   "forme": "12 bases absentes",
+   "presence_candidate": true,
+   "detail": {
+    "bases_a_ajouter": {
+     "effondrer": "1er",
+     "baigner": "1er",
+     "disputer": "1er",
+     "fâcher": "1er",
+     "marier": "1er",
+     "précipiter": "1er",
+     "soucier": "1er",
+     "épanouir": "2e"
+    },
+    "bases_non_ajoutees_R2_ou_a_confirmer": [
+     "blottir",
+     "évanouir",
+     "enfuir",
+     "enquérir",
+     "moquer",
+     "repentir",
+     "souvenir"
+    ]
+   },
+   "source": "TLFi/CNRTL (cnrtl.fr/definition/soucier) — transitif, vieilli ou fam. ; Littré ; Wiktionnaire (1ᵉʳ groupe) ; Académie 9ᵉ éd., article/conjuguer A9E2106 — transitif ET pronominal, 2ᵉ groupe ; Larousse (littéraire) ; Académie 9ᵉ éd., article A9B1408 — « blottir (se), v. pron. » uniquement ; usage transitif : Larousse (familier) seulement",
+   "decision": "ajouter les 8 bases attestées ; documenter R2 pour les verbes uniquement réfléchis ; évanouir = à confirmer, base non ajoutée",
+   "certitude": "certaine pour les 8 ; partielle pour évanouir/blottir"
+  },
+  {
+   "id": "A-05",
+   "severite": "MOYENNE",
+   "categorie": "annotation",
+   "forme": "haïr",
+   "detail": "2ᵉ groupe CONFIRMÉ (Académie A9H0071) mais cas particulier : tréma perdu aux 3 personnes du singulier (il hait), participe présent haïssant",
+   "decision": "conserver en 2ᵉ groupe avec annotation ; prise en compte à prévoir dans la cascade R-GR2 de la phase 1",
+   "certitude": "certaine"
+  },
+  {
+   "id": "A-06",
+   "severite": "DOCUMENTEE",
+   "categorie": "entrees_rares",
+   "forme": "clore, enclore, paître, émoudre, forfaire, ouïr, seoir, faillir, assaillir, tressaillir, enjoindre, dépeindre, geindre, retordre, épandre, zoner, forger, assortir, huiler, proscrire, traire, moudre",
+   "detail": "22 entrées rares/archaïques/spécialisées — conservées avec label d'usage (aucune suppression sur suspicion) ; ouïr/seoir/forfaire/paître = anciens (vérification externe recommandée avant usage en validation)",
+   "decision": "conserver avec statut_usage annoté (CSV)",
+   "certitude": "adequate"
+  },
+  {
+   "id": "A-07",
+   "severite": "MOYENNE",
+   "categorie": "lacune_frequence",
+   "forme": "souscrire (bénir : vérifié déjà présent — aucune action)",
+   "detail": "souscrire (famille écrire, fréquence générale) absent du lexique ; bénir soupçonné absent MAIS vérifié présent en v1.0.1 (leçon : soupçon ≠ constat, R5 appliqué dans les deux sens)",
+   "decision": "ajouter souscrire en candidate v1.0.2 ; bénir : aucune action",
+   "certitude": "certaine"
+  },
+  {
+   "id": "A-08",
+   "severite": "RESOLUE",
+   "categorie": "comptabilite",
+   "forme": "—",
+   "detail": "v1.0.0 = 947 entrées mais 928 clés uniques + 19 doublons inter-groupes (défaut révélé par le diff indépendant) ; v1.0.1 = 970, réconciliée EXACTEMENT (928 + 43 − 1)",
+   "decision": "documentée ; candidate v1.0.2 sans doublon",
+   "certitude": "certaine"
+  },
+  {
+   "id": "A-09",
+   "severite": "RESOLUE",
+   "categorie": "fautives",
+   "forme": "brompre, « doutre », dé molir",
+   "detail": "entrées fautives inexistantes retirées AVANT la v1.0.0 ; doutre/brompre inexistants lexicographiquement (aucune source ne les atteste) ; absentes de la candidate ✓",
+   "decision": "absence maintenue",
+   "certitude": "certaine"
+  },
+  {
+   "id": "A-10",
+   "severite": "RESOLUE",
+   "categorie": "verification_externes",
+   "forme": "émoudre, moisir, salir, jaillir, châtier, frémir",
+   "detail": "émoudre attesté → conservé ; moisir attesté → reclassé 2ᵉ ; salir/jaillir → 2ᵉ ; châtier → 1ᵉʳ (règle -er) ; frémir dédoublonné → 2ᵉ seul",
+   "decision": "décisions v1.0.1 confirmées par l'audit",
+   "certitude": "certaine"
+  }
+ ],
+ "verdict": "C — CORRECTION DOCUMENTAIRE SUPPLÉMENTAIRE NÉCESSAIRE (candidate v1.0.2 produite, v1.0.1 NON approvable en l'état : bouillir mal classé, se lamenter perdu, soudager non confirmé, 12 bases pronominales manquantes)"
+}

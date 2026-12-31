@@ -1,0 +1,1106 @@
+{
+ "famille": "LNG",
+ "nb": 100,
+ "cas": [
+  {
+   "case_id": "LNG-01",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine trouve-t-on dans la Luzule ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-02",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "De quelle toxine la Luzule est-elle porteuse ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-03",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle substance la Luzule contient-elle ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-04",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quel poison se trouve chez la Luzule ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-05",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Peux-tu me dire où vit le Crapaudor exactement ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-06",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Dis-moi, que mange Crapaudor vraiment ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-07",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Est-ce que Crapaudor ne mange pas Moussom ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-08",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "La Luzule ne contient pas de toxine L3, vrai ou faux ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-09",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il n'est pas faux de dire que la Luzule contient une toxine ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-10",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "N'est-il pas vrai que Crapaudor mange quelque chose ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-11",
+   "famille": "LNG",
+   "domaine": "langage_pronom",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Que mange-t-il, ce Crapaudor ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-12",
+   "famille": "LNG",
+   "domaine": "langage_pronom",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il vit où, au juste, cet animal du marais ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-13",
+   "famille": "LNG",
+   "domaine": "langage_coreference",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Le Crapaudor et sa proie : que mange le premier ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-14",
+   "famille": "LNG",
+   "domaine": "langage_coreference",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Crapaudor habite le marais : où vit-il ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-15",
+   "famille": "LNG",
+   "domaine": "langage_temporel",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "En saison sèche, où vit Crapaudor ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-16",
+   "famille": "LNG",
+   "domaine": "langage_temporel",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Après la saison des pluies, quelle toxine la Luzule contient-elle ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-17",
+   "famille": "LNG",
+   "domaine": "langage_condition",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Si la Luzule contient une toxine, laquelle est-ce ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-18",
+   "famille": "LNG",
+   "domaine": "langage_cause",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Pourquoi Crapaudor est-il en danger ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-19",
+   "famille": "LNG",
+   "domaine": "langage_consequence",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Que se passe-t-il pour Crapaudor qui mange Luzule ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-20",
+   "famille": "LNG",
+   "domaine": "langage_comparaison",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "La dose chez Luzule dépasse-t-elle le seuil ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-21",
+   "famille": "LNG",
+   "domaine": "langage_quantificateur",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quels animaux sont en danger ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-22",
+   "famille": "LNG",
+   "domaine": "langage_quantificateur",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Tous les animaux sont-ils en danger ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-23",
+   "famille": "LNG",
+   "domaine": "langage_ambigue",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Où vit-il ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-24",
+   "famille": "LNG",
+   "domaine": "langage_ambigue",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Que mange-t-il ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-25",
+   "famille": "LNG",
+   "domaine": "langage_faute",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Où vit le Krapaudor ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-26",
+   "famille": "LNG",
+   "domaine": "langage_faute",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine la Luzulle contient-elle ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-27",
+   "famille": "LNG",
+   "domaine": "langage_inhabituel",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "toxine Luzule laquelle ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-28",
+   "famille": "LNG",
+   "domaine": "langage_inhabituel",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Crapaudor danger ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-29",
+   "famille": "LNG",
+   "domaine": "langage_hors_patron",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Combien d'espèces vivent au Kel-Doran ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-30",
+   "famille": "LNG",
+   "domaine": "langage_hors_patron",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Qui est le prédateur de Luzule ?",
+    "variante": 0
+   }
+  },
+  {
+   "case_id": "LNG-31",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine trouve-t-on dans la Luzule ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-32",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "De quelle toxine la Luzule est-elle porteuse ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-33",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle substance la Luzule contient-elle ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-34",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quel poison se trouve chez la Luzule ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-35",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Peux-tu me dire où vit le Crapaudor exactement ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-36",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Dis-moi, que mange Crapaudor vraiment ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-37",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Est-ce que Crapaudor ne mange pas Moussom ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-38",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "La Luzule ne contient pas de toxine L3, vrai ou faux ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-39",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il n'est pas faux de dire que la Luzule contient une toxine ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-40",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "N'est-il pas vrai que Crapaudor mange quelque chose ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-41",
+   "famille": "LNG",
+   "domaine": "langage_pronom",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Que mange-t-il, ce Crapaudor ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-42",
+   "famille": "LNG",
+   "domaine": "langage_pronom",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il vit où, au juste, cet animal du marais ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-43",
+   "famille": "LNG",
+   "domaine": "langage_coreference",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Le Crapaudor et sa proie : que mange le premier ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-44",
+   "famille": "LNG",
+   "domaine": "langage_coreference",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Crapaudor habite le marais : où vit-il ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-45",
+   "famille": "LNG",
+   "domaine": "langage_temporel",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "En saison sèche, où vit Crapaudor ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-46",
+   "famille": "LNG",
+   "domaine": "langage_temporel",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Après la saison des pluies, quelle toxine la Luzule contient-elle ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-47",
+   "famille": "LNG",
+   "domaine": "langage_condition",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Si la Luzule contient une toxine, laquelle est-ce ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-48",
+   "famille": "LNG",
+   "domaine": "langage_cause",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Pourquoi Crapaudor est-il en danger ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-49",
+   "famille": "LNG",
+   "domaine": "langage_consequence",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Que se passe-t-il pour Crapaudor qui mange Luzule ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-50",
+   "famille": "LNG",
+   "domaine": "langage_comparaison",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "La dose chez Luzule dépasse-t-elle le seuil ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-51",
+   "famille": "LNG",
+   "domaine": "langage_quantificateur",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quels animaux sont en danger ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-52",
+   "famille": "LNG",
+   "domaine": "langage_quantificateur",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Tous les animaux sont-ils en danger ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-53",
+   "famille": "LNG",
+   "domaine": "langage_ambigue",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Où vit-il ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-54",
+   "famille": "LNG",
+   "domaine": "langage_ambigue",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Que mange-t-il ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-55",
+   "famille": "LNG",
+   "domaine": "langage_faute",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Où vit le Krapaudor ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-56",
+   "famille": "LNG",
+   "domaine": "langage_faute",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine la Luzulle contient-elle ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-57",
+   "famille": "LNG",
+   "domaine": "langage_inhabituel",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "toxine Luzule laquelle ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-58",
+   "famille": "LNG",
+   "domaine": "langage_inhabituel",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Crapaudor danger ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-59",
+   "famille": "LNG",
+   "domaine": "langage_hors_patron",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Combien d'espèces vivent au Kel-Doran ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-60",
+   "famille": "LNG",
+   "domaine": "langage_hors_patron",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Qui est le prédateur de Luzule ?",
+    "variante": 1
+   }
+  },
+  {
+   "case_id": "LNG-61",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine trouve-t-on dans la Luzule ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-62",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "De quelle toxine la Luzule est-elle porteuse ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-63",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle substance la Luzule contient-elle ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-64",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quel poison se trouve chez la Luzule ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-65",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Peux-tu me dire où vit le Crapaudor exactement ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-66",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Dis-moi, que mange Crapaudor vraiment ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-67",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Est-ce que Crapaudor ne mange pas Moussom ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-68",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "La Luzule ne contient pas de toxine L3, vrai ou faux ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-69",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il n'est pas faux de dire que la Luzule contient une toxine ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-70",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "N'est-il pas vrai que Crapaudor mange quelque chose ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-71",
+   "famille": "LNG",
+   "domaine": "langage_pronom",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Que mange-t-il, ce Crapaudor ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-72",
+   "famille": "LNG",
+   "domaine": "langage_pronom",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il vit où, au juste, cet animal du marais ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-73",
+   "famille": "LNG",
+   "domaine": "langage_coreference",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Le Crapaudor et sa proie : que mange le premier ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-74",
+   "famille": "LNG",
+   "domaine": "langage_coreference",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Crapaudor habite le marais : où vit-il ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-75",
+   "famille": "LNG",
+   "domaine": "langage_temporel",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "En saison sèche, où vit Crapaudor ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-76",
+   "famille": "LNG",
+   "domaine": "langage_temporel",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Après la saison des pluies, quelle toxine la Luzule contient-elle ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-77",
+   "famille": "LNG",
+   "domaine": "langage_condition",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Si la Luzule contient une toxine, laquelle est-ce ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-78",
+   "famille": "LNG",
+   "domaine": "langage_cause",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Pourquoi Crapaudor est-il en danger ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-79",
+   "famille": "LNG",
+   "domaine": "langage_consequence",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Que se passe-t-il pour Crapaudor qui mange Luzule ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-80",
+   "famille": "LNG",
+   "domaine": "langage_comparaison",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "La dose chez Luzule dépasse-t-elle le seuil ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-81",
+   "famille": "LNG",
+   "domaine": "langage_quantificateur",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quels animaux sont en danger ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-82",
+   "famille": "LNG",
+   "domaine": "langage_quantificateur",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Tous les animaux sont-ils en danger ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-83",
+   "famille": "LNG",
+   "domaine": "langage_ambigue",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Où vit-il ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-84",
+   "famille": "LNG",
+   "domaine": "langage_ambigue",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Que mange-t-il ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-85",
+   "famille": "LNG",
+   "domaine": "langage_faute",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Où vit le Krapaudor ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-86",
+   "famille": "LNG",
+   "domaine": "langage_faute",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine la Luzulle contient-elle ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-87",
+   "famille": "LNG",
+   "domaine": "langage_inhabituel",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "toxine Luzule laquelle ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-88",
+   "famille": "LNG",
+   "domaine": "langage_inhabituel",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Crapaudor danger ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-89",
+   "famille": "LNG",
+   "domaine": "langage_hors_patron",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Combien d'espèces vivent au Kel-Doran ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-90",
+   "famille": "LNG",
+   "domaine": "langage_hors_patron",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Qui est le prédateur de Luzule ?",
+    "variante": 2
+   }
+  },
+  {
+   "case_id": "LNG-91",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 1,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle toxine trouve-t-on dans la Luzule ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-92",
+   "famille": "LNG",
+   "domaine": "langage_reformulation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "De quelle toxine la Luzule est-elle porteuse ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-93",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quelle substance la Luzule contient-elle ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-94",
+   "famille": "LNG",
+   "domaine": "langage_synonyme",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Quel poison se trouve chez la Luzule ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-95",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Peux-tu me dire où vit le Crapaudor exactement ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-96",
+   "famille": "LNG",
+   "domaine": "langage_phrase_longue",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Dis-moi, que mange Crapaudor vraiment ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-97",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 2,
+   "type": "langage",
+   "donnees": {
+    "question": "Est-ce que Crapaudor ne mange pas Moussom ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-98",
+   "famille": "LNG",
+   "domaine": "langage_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "La Luzule ne contient pas de toxine L3, vrai ou faux ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-99",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "Il n'est pas faux de dire que la Luzule contient une toxine ?",
+    "variante": 3
+   }
+  },
+  {
+   "case_id": "LNG-100",
+   "famille": "LNG",
+   "domaine": "langage_double_negation",
+   "difficulte": 3,
+   "type": "langage",
+   "donnees": {
+    "question": "N'est-il pas vrai que Crapaudor mange quelque chose ?",
+    "variante": 3
+   }
+  }
+ ]
+}

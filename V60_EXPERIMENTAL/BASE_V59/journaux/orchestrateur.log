@@ -1,0 +1,325 @@
+2026-12-29T00:43:35.039Z | ORCH | pid=2937 | REINITIALISATION_CONTROLEE: 16 éléments purgés avant protocole
+2026-12-29T00:43:35.041Z | ORCH | pid=2937 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T00:43:36.509Z | ORCH | pid=2937 | S1 terminé : exit=0 durée=1.468s
+2026-12-29T00:43:36.512Z | ORCH | pid=2937 | S1 stdout: {"session": "S1", "pid": 2940, "debut": 1798505016.4318585, "fin": "2026-12-29T00:43:36.446Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "75fd00ad0d23fe971c6a4d6397e0ffc7ad5c16a49c8d4da3bd4ea924525bde1c", "empreinte_export": "2fc2914fbec7888f32bd5b9bc33
+2026-12-29T00:43:36.514Z | ORCH | pid=2937 | S1 réellement arrêté : True
+2026-12-29T00:43:36.516Z | ORCH | pid=2937 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T00:43:36.805Z | ORCH | pid=2937 | S2 terminé : exit=0 durée=0.289s
+2026-12-29T00:43:36.806Z | ORCH | pid=2937 | S2 stdout: {"session": "S2", "pid": 2941, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T00:43:36.809Z | ORCH | pid=2937 | S2 réellement arrêté : True
+2026-12-29T00:43:36.810Z | ORCH | pid=2937 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T00:43:38.057Z | ORCH | pid=2937 | S3 terminé : exit=0 durée=1.247s
+2026-12-29T00:43:38.059Z | ORCH | pid=2937 | S3 stdout: {"session": "S3", "pid": 2942, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "50452c8f9bbd56ef2f70661df5a9bd5cfffe69aa884ea5b581d8e7c39650bce2", "empreinte_export": "64e0ae0b47564e401db45b5028fea512cd2f35e8ef99b4ee669da186816e71fd", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T00:43:38.061Z | ORCH | pid=2937 | S3 réellement arrêté : True
+2026-12-29T00:43:38.073Z | ORCH | pid=2937 | CODE GELE : 15 modules ; horodatage=2026-12-29T00:43:38.064Z
+2026-12-29T00:43:38.112Z | ORCH | pid=2937 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:43:38.113Z | ORCH | pid=2937 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:43:38.426Z | ORCH | pid=2937 | S4 terminé : exit=0 durée=0.313s
+2026-12-29T00:43:38.428Z | ORCH | pid=2937 | S4 stdout: {"session": "S4", "pid": 2944, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "a80fa056c1eedd89df08d290354e2cb5d3c48705f964051663583b84dbc33935", "empreinte_db": "5079e4b8fb9298fef846522c1b58b6d14152f9e4a359f1d7cf792bf5700301fd", "fin": "2
+2026-12-29T00:43:38.434Z | ORCH | pid=2937 | S4 réellement arrêté : True
+2026-12-29T00:43:38.475Z | ORCH | pid=2937 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:43:38.513Z | ORCH | pid=2937 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 6/7 conformes (86%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:43:38.519Z | ORCH | pid=2937 | BILAN: pids=[2940, 2941, 2942, 2944] distincts=True arretés=True
+2026-12-29T00:44:33.489Z | ORCH | pid=2972 | REINITIALISATION_CONTROLEE: 23 éléments purgés avant protocole
+2026-12-29T00:44:33.490Z | ORCH | pid=2972 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T00:44:34.654Z | ORCH | pid=2972 | S1 terminé : exit=0 durée=1.164s
+2026-12-29T00:44:34.655Z | ORCH | pid=2972 | S1 stdout: {"session": "S1", "pid": 2974, "debut": 1798505074.587724, "fin": "2026-12-29T00:44:34.601Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "3af386415b61a6dad39d89042dd45848ca89a93442cf7f20b1f0c331c2f94c79", "empreinte_export": "3d7ee1ca9a2ed0ab0c4c5b0c17d1
+2026-12-29T00:44:34.657Z | ORCH | pid=2972 | S1 réellement arrêté : True
+2026-12-29T00:44:34.659Z | ORCH | pid=2972 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T00:44:34.914Z | ORCH | pid=2972 | S2 terminé : exit=0 durée=0.255s
+2026-12-29T00:44:34.916Z | ORCH | pid=2972 | S2 stdout: {"session": "S2", "pid": 2975, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T00:44:34.918Z | ORCH | pid=2972 | S2 réellement arrêté : True
+2026-12-29T00:44:34.919Z | ORCH | pid=2972 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T00:44:36.047Z | ORCH | pid=2972 | S3 terminé : exit=0 durée=1.128s
+2026-12-29T00:44:36.048Z | ORCH | pid=2972 | S3 stdout: {"session": "S3", "pid": 2976, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "a73310eaef9074b2630fd0cea1e82ba0b99fc2899865d73ed542edbcde2b7e07", "empreinte_export": "c87d285197b9e35c9c2a683cfa059bf8fd06498aa539c5c53800cc434c37a5bb", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T00:44:36.050Z | ORCH | pid=2972 | S3 réellement arrêté : True
+2026-12-29T00:44:36.071Z | ORCH | pid=2972 | CODE GELE : 26 modules ; horodatage=2026-12-29T00:44:36.070Z
+2026-12-29T00:44:36.109Z | ORCH | pid=2972 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:44:36.117Z | ORCH | pid=2972 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:44:36.447Z | ORCH | pid=2972 | S4 terminé : exit=0 durée=0.330s
+2026-12-29T00:44:36.448Z | ORCH | pid=2972 | S4 stdout: {"session": "S4", "pid": 2978, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "7597f7f5c08c0608c545b47fe5aee6f1e9e88f83f291194ff72e4290e1114126", "fin": "2
+2026-12-29T00:44:36.450Z | ORCH | pid=2972 | S4 réellement arrêté : True
+2026-12-29T00:44:36.484Z | ORCH | pid=2972 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:44:36.520Z | ORCH | pid=2972 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:44:36.525Z | ORCH | pid=2972 | BILAN: pids=[2974, 2975, 2976, 2978] distincts=True arretés=True
+2026-12-29T00:45:02.692Z | ORCH | pid=2995 | CODE GELE : 27 modules ; horodatage=2026-12-29T00:45:02.690Z
+2026-12-29T00:45:02.727Z | ORCH | pid=2995 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:45:02.728Z | ORCH | pid=2995 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:45:03.122Z | ORCH | pid=2995 | S4 terminé : exit=0 durée=0.394s
+2026-12-29T00:45:03.125Z | ORCH | pid=2995 | S4 stdout: {"session": "S4", "pid": 2998, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "427664ccc71ea1d2b4e259e6c6eb692a6f14d49de7f9078fb5a75ea3bd645c80", "fin": "2
+2026-12-29T00:45:03.127Z | ORCH | pid=2995 | S4 réellement arrêté : True
+2026-12-29T00:45:03.162Z | ORCH | pid=2995 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:45:03.214Z | ORCH | pid=2995 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:45:03.218Z | ORCH | pid=2995 | BILAN: pids=[2998] distincts=False arretés=True
+2026-12-29T00:46:52.648Z | ORCH | pid=3116 | CODE GELE : 27 modules ; horodatage=2026-12-29T00:46:52.646Z
+2026-12-29T00:46:52.686Z | ORCH | pid=3116 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:46:52.688Z | ORCH | pid=3116 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:46:52.997Z | ORCH | pid=3116 | S4 terminé : exit=0 durée=0.309s
+2026-12-29T00:46:53.002Z | ORCH | pid=3116 | S4 stdout: {"session": "S4", "pid": 3119, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "85677d47c412640071e63ee32282c09224d669fde03ae504a6c3ad683b825abe", "fin": "2
+2026-12-29T00:46:53.005Z | ORCH | pid=3116 | S4 réellement arrêté : True
+2026-12-29T00:46:53.042Z | ORCH | pid=3116 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:46:53.090Z | ORCH | pid=3116 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:46:53.095Z | ORCH | pid=3116 | BILAN: pids=[3119] distincts=False arretés=True
+2026-12-29T00:47:39.163Z | ORCH | pid=3200 | REINITIALISATION_CONTROLEE: 48 éléments purgés avant protocole
+2026-12-29T00:47:39.165Z | ORCH | pid=3200 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T00:47:40.541Z | ORCH | pid=3200 | S1 terminé : exit=0 durée=1.376s
+2026-12-29T00:47:40.543Z | ORCH | pid=3200 | S1 stdout: {"session": "S1", "pid": 3202, "debut": 1798505260.4551675, "fin": "2026-12-29T00:47:40.470Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "6b0ae3f786cbafa76de9a2a323433af95ad0872f51912ae219157c72e6fb4178", "empreinte_export": "9d0b5cd243f53761111a3ac46e2
+2026-12-29T00:47:40.546Z | ORCH | pid=3200 | S1 réellement arrêté : True
+2026-12-29T00:47:40.548Z | ORCH | pid=3200 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T00:47:40.889Z | ORCH | pid=3200 | S2 terminé : exit=0 durée=0.341s
+2026-12-29T00:47:40.894Z | ORCH | pid=3200 | S2 stdout: {"session": "S2", "pid": 3203, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T00:47:40.897Z | ORCH | pid=3200 | S2 réellement arrêté : True
+2026-12-29T00:47:40.898Z | ORCH | pid=3200 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T00:47:42.249Z | ORCH | pid=3200 | S3 terminé : exit=0 durée=1.350s
+2026-12-29T00:47:42.251Z | ORCH | pid=3200 | S3 stdout: {"session": "S3", "pid": 3204, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "a3e3a758c706c6d138d8572065309e1864c8337af3deed6f84a039891b5e37f5", "empreinte_export": "298e2f2aff9aa19cffe7ce0348bb16ca194ae911f70abbbc48fd3066f077acf3", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T00:47:42.254Z | ORCH | pid=3200 | S3 réellement arrêté : True
+2026-12-29T00:47:42.300Z | ORCH | pid=3200 | CODE GELE : 27 modules ; horodatage=2026-12-29T00:47:42.297Z
+2026-12-29T00:47:42.345Z | ORCH | pid=3200 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:47:42.347Z | ORCH | pid=3200 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:47:42.664Z | ORCH | pid=3200 | S4 terminé : exit=0 durée=0.317s
+2026-12-29T00:47:42.769Z | ORCH | pid=3200 | S4 stdout: {"session": "S4", "pid": 3206, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "9ccb3ec6b814357d28b0996ba13318bb9af097997e69cca1b783ffbf9308d8bf", "fin": "2
+2026-12-29T00:47:42.772Z | ORCH | pid=3200 | S4 réellement arrêté : True
+2026-12-29T00:47:42.818Z | ORCH | pid=3200 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:47:42.869Z | ORCH | pid=3200 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:47:42.875Z | ORCH | pid=3200 | BILAN: pids=[3202, 3203, 3204, 3206] distincts=True arretés=True
+2026-12-29T00:48:33.812Z | ORCH | pid=3285 | CODE GELE : 27 modules ; horodatage=2026-12-29T00:48:33.810Z
+2026-12-29T00:48:33.851Z | ORCH | pid=3285 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:48:33.852Z | ORCH | pid=3285 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:48:34.187Z | ORCH | pid=3285 | S4 terminé : exit=0 durée=0.335s
+2026-12-29T00:48:34.190Z | ORCH | pid=3285 | S4 stdout: {"session": "S4", "pid": 3288, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "509401555c379d5023efd81b313c9d0e4a45372af847ac63e643e97a87240cae", "fin": "2
+2026-12-29T00:48:34.193Z | ORCH | pid=3285 | S4 réellement arrêté : True
+2026-12-29T00:48:34.241Z | ORCH | pid=3285 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:48:34.289Z | ORCH | pid=3285 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:48:34.294Z | ORCH | pid=3285 | BILAN: pids=[3288] distincts=False arretés=True
+2026-12-29T00:49:07.542Z | ORCH | pid=3362 | CODE GELE : 27 modules ; horodatage=2026-12-29T00:49:07.539Z
+2026-12-29T00:49:07.590Z | ORCH | pid=3362 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:49:07.593Z | ORCH | pid=3362 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:49:07.976Z | ORCH | pid=3362 | S4 terminé : exit=0 durée=0.383s
+2026-12-29T00:49:07.978Z | ORCH | pid=3362 | S4 stdout: {"session": "S4", "pid": 3365, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "57b86fc62a281061dda4caf8d591bd2986664d1860ce5b541ae8924e43bcd69b", "fin": "2
+2026-12-29T00:49:07.980Z | ORCH | pid=3362 | S4 réellement arrêté : True
+2026-12-29T00:49:08.022Z | ORCH | pid=3362 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:49:08.061Z | ORCH | pid=3362 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:49:08.066Z | ORCH | pid=3362 | BILAN: pids=[3365] distincts=False arretés=True
+2026-12-29T00:49:31.198Z | ORCH | pid=3438 | CODE GELE : 27 modules ; horodatage=2026-12-29T00:49:31.196Z
+2026-12-29T00:49:31.238Z | ORCH | pid=3438 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T00:49:31.241Z | ORCH | pid=3438 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T00:49:31.555Z | ORCH | pid=3438 | S4 terminé : exit=0 durée=0.314s
+2026-12-29T00:49:31.559Z | ORCH | pid=3438 | S4 stdout: {"session": "S4", "pid": 3441, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "d38cb201b181f2309f0b113b409a03a3c5ca8bd00a5d7dddbfdcabc9d34c9ea7", "fin": "2
+2026-12-29T00:49:31.561Z | ORCH | pid=3438 | S4 réellement arrêté : True
+2026-12-29T00:49:31.614Z | ORCH | pid=3438 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T00:49:31.649Z | ORCH | pid=3438 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T00:49:31.654Z | ORCH | pid=3438 | BILAN: pids=[3441] distincts=False arretés=True
+2026-12-29T01:02:59.169Z | ORCH | pid=3833 | REINITIALISATION_CONTROLEE: 51 éléments purgés avant protocole
+2026-12-29T01:02:59.170Z | ORCH | pid=3833 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:03:00.648Z | ORCH | pid=3833 | S1 terminé : exit=1 durée=1.478s
+2026-12-29T01:03:00.664Z | ORCH | pid=3833 | S1 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py", line 172, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py", line 99, in main
+    modeles = mod.Modeleur().construire_modeles(memoire)
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/modules/mec_modelisation_v59.py", line 18, in construire_modeles
+    return self._construire(memoire, cible)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/modules/mec_modelisation_v59.py", line 67, in _construire
+    milieux = sorted({c["objet"] for c in actifs if c.get("predicat") == "vit_dans"})
+TypeError: '<' not supported between instances of 'str' and 'NoneType'
+2026-12-29T01:03:00.665Z | ORCH | pid=3833 | S1 réellement arrêté : False
+2026-12-29T01:03:00.667Z | ORCH | pid=3833 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:03:00.755Z | ORCH | pid=3833 | S2 terminé : exit=2 durée=0.088s
+2026-12-29T01:03:00.756Z | ORCH | pid=3833 | S2 stdout: {"session": "S2", "pid": 3836, "incident": {"ok": false, "anomalies": ["MANIFESTE_ABSENT"], "etiquette": "principale", "mode": "complet"}}
+2026-12-29T01:03:00.758Z | ORCH | pid=3833 | S2 réellement arrêté : False
+2026-12-29T01:03:00.759Z | ORCH | pid=3833 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:03:00.863Z | ORCH | pid=3833 | S3 terminé : exit=1 durée=0.104s
+2026-12-29T01:03:00.874Z | ORCH | pid=3833 | S3 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py", line 339, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py", line 49, in main
+    with open(os.path.join(RACINE, "sessions", s), "r", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_resume.json'
+2026-12-29T01:03:00.876Z | ORCH | pid=3833 | S3 réellement arrêté : False
+2026-12-29T01:03:00.918Z | ORCH | pid=3833 | CODE GELE : 28 modules ; horodatage=2026-12-29T01:03:00.916Z
+2026-12-29T01:03:00.958Z | ORCH | pid=3833 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T01:03:00.960Z | ORCH | pid=3833 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T01:03:01.063Z | ORCH | pid=3833 | S4 terminé : exit=1 durée=0.103s
+2026-12-29T01:03:01.065Z | ORCH | pid=3833 | S4 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py", line 206, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py", line 46, in main
+    with open(os.path.join(RACINE, "sessions", s), "r", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_resume.json'
+2026-12-29T01:03:01.066Z | ORCH | pid=3833 | S4 réellement arrêté : False
+2026-12-29T01:03:01.100Z | ORCH | pid=3833 | REVELATION VERITES: exit=1 ; REFUS : aucune prédiction scellée trouvée (/home/user/MEC-LLM/V59_EXPERIMENTAL/predictions_scellees/SCELLE_PRED-TRANSFERT-S4.json). La vérité n'est pas écrite.
+2026-12-29T01:03:01.132Z | ORCH | pid=3833 | COMPARAISON TRANSFERT: exit=1 ; Comparaison impossible : sceau ou vérité manquants.
+2026-12-29T01:03:01.136Z | ORCH | pid=3833 | BILAN: pids=[] distincts=False arretés=False
+2026-12-29T01:03:17.332Z | ORCH | pid=3851 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:03:17.444Z | ORCH | pid=3851 | S1 terminé : exit=1 durée=0.111s
+2026-12-29T01:03:17.445Z | ORCH | pid=3851 | S1 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py", line 172, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py", line 60, in main
+    rap_concepts = ident.identifier_concepts(items, memoire, SID)
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/modules/mec_identification_concepts_v59.py", line 64, in identifier_concepts
+    memoire.ajouter(con)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/modules/mec_memoire_persistante_v59.py", line 165, in ajouter
+    raise DoublonIdentifiant(
+        "DOUBLON_IDENTIFIANT: %s existe déjà (contenu=%s)" % (con["id"], existe[0][:80]))
+mec_memoire_persistante_v59.DoublonIdentifiant: DOUBLON_IDENTIFIANT: C-001 existe déjà (contenu=Feporn est un animal consommateur du biotop de Kel-Doran)
+2026-12-29T01:03:17.446Z | ORCH | pid=3851 | S1 réellement arrêté : False
+2026-12-29T01:03:17.448Z | ORCH | pid=3851 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:03:17.544Z | ORCH | pid=3851 | S2 terminé : exit=2 durée=0.096s
+2026-12-29T01:03:17.545Z | ORCH | pid=3851 | S2 stdout: {"session": "S2", "pid": 3854, "incident": {"ok": false, "anomalies": ["MANIFESTE_ABSENT"], "etiquette": "principale", "mode": "complet"}}
+2026-12-29T01:03:17.546Z | ORCH | pid=3851 | S2 réellement arrêté : False
+2026-12-29T01:03:17.548Z | ORCH | pid=3851 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:03:17.667Z | ORCH | pid=3851 | S3 terminé : exit=1 durée=0.119s
+2026-12-29T01:03:17.669Z | ORCH | pid=3851 | S3 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py", line 339, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py", line 49, in main
+    with open(os.path.join(RACINE, "sessions", s), "r", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_resume.json'
+2026-12-29T01:03:17.671Z | ORCH | pid=3851 | S3 réellement arrêté : False
+2026-12-29T01:03:17.676Z | ORCH | pid=3851 | BILAN: pids=[] distincts=False arretés=False
+2026-12-29T01:03:58.588Z | ORCH | pid=3868 | REINITIALISATION_CONTROLEE: 7 éléments purgés avant protocole
+2026-12-29T01:03:58.590Z | ORCH | pid=3868 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:03:59.656Z | ORCH | pid=3868 | S1 terminé : exit=1 durée=1.066s
+2026-12-29T01:03:59.658Z | ORCH | pid=3868 | S1 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py", line 172, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py", line 99, in main
+    modeles = mod.Modeleur().construire_modeles(memoire)
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/modules/mec_modelisation_v59.py", line 18, in construire_modeles
+    return self._construire(memoire, cible)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/modules/mec_modelisation_v59.py", line 67, in _construire
+    milieux = sorted({c["objet"] for c in actifs if c.get("predicat") == "vit_dans"})
+TypeError: '<' not supported between instances of 'str' and 'NoneType'
+2026-12-29T01:03:59.659Z | ORCH | pid=3868 | S1 réellement arrêté : False
+2026-12-29T01:03:59.660Z | ORCH | pid=3868 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:03:59.852Z | ORCH | pid=3868 | S2 terminé : exit=2 durée=0.192s
+2026-12-29T01:03:59.853Z | ORCH | pid=3868 | S2 stdout: {"session": "S2", "pid": 3872, "incident": {"ok": false, "anomalies": ["MANIFESTE_ABSENT"], "etiquette": "principale", "mode": "complet"}}
+2026-12-29T01:03:59.855Z | ORCH | pid=3868 | S2 réellement arrêté : False
+2026-12-29T01:03:59.856Z | ORCH | pid=3868 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:03:59.952Z | ORCH | pid=3868 | S3 terminé : exit=1 durée=0.096s
+2026-12-29T01:03:59.953Z | ORCH | pid=3868 | S3 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py", line 339, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py", line 49, in main
+    with open(os.path.join(RACINE, "sessions", s), "r", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_resume.json'
+2026-12-29T01:03:59.955Z | ORCH | pid=3868 | S3 réellement arrêté : False
+2026-12-29T01:03:59.992Z | ORCH | pid=3868 | CODE GELE : 28 modules ; horodatage=2026-12-29T01:03:59.990Z
+2026-12-29T01:04:00.028Z | ORCH | pid=3868 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T01:04:00.029Z | ORCH | pid=3868 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T01:04:00.128Z | ORCH | pid=3868 | S4 terminé : exit=1 durée=0.099s
+2026-12-29T01:04:00.135Z | ORCH | pid=3868 | S4 STDERR: Traceback (most recent call last):
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py", line 206, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py", line 46, in main
+    with open(os.path.join(RACINE, "sessions", s), "r", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_resume.json'
+2026-12-29T01:04:00.136Z | ORCH | pid=3868 | S4 réellement arrêté : False
+2026-12-29T01:04:00.166Z | ORCH | pid=3868 | REVELATION VERITES: exit=1 ; REFUS : aucune prédiction scellée trouvée (/home/user/MEC-LLM/V59_EXPERIMENTAL/predictions_scellees/SCELLE_PRED-TRANSFERT-S4.json). La vérité n'est pas écrite.
+2026-12-29T01:04:00.208Z | ORCH | pid=3868 | COMPARAISON TRANSFERT: exit=1 ; Comparaison impossible : sceau ou vérité manquants.
+2026-12-29T01:04:00.214Z | ORCH | pid=3868 | BILAN: pids=[] distincts=False arretés=False
+2026-12-29T01:04:21.838Z | ORCH | pid=3899 | REINITIALISATION_CONTROLEE: 12 éléments purgés avant protocole
+2026-12-29T01:04:21.840Z | ORCH | pid=3899 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:04:23.018Z | ORCH | pid=3899 | S1 terminé : exit=0 durée=1.178s
+2026-12-29T01:04:23.024Z | ORCH | pid=3899 | S1 stdout: {"session": "S1", "pid": 3902, "debut": 1798506262.941249, "fin": "2026-12-29T01:04:22.955Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "df639e1640ad83d6a5e8e157345cc1eafc6af35b2d808e05a870af46ffbf2265", "empreinte_export": "acb46218c1008eefee04faddbb7b
+2026-12-29T01:04:23.026Z | ORCH | pid=3899 | S1 réellement arrêté : True
+2026-12-29T01:04:23.027Z | ORCH | pid=3899 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:04:23.347Z | ORCH | pid=3899 | S2 terminé : exit=0 durée=0.320s
+2026-12-29T01:04:23.352Z | ORCH | pid=3899 | S2 stdout: {"session": "S2", "pid": 3903, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T01:04:23.356Z | ORCH | pid=3899 | S2 réellement arrêté : True
+2026-12-29T01:04:23.357Z | ORCH | pid=3899 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:04:24.590Z | ORCH | pid=3899 | S3 terminé : exit=0 durée=1.233s
+2026-12-29T01:04:24.592Z | ORCH | pid=3899 | S3 stdout: {"session": "S3", "pid": 3904, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "70d039e008a2d7d358644a878823fee452327122752354b417cbf9e9b4140f1a", "empreinte_export": "bf64b9abc6541eda610ea15ff90c468548017197f7b8303f5adce3dd56001ac8", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T01:04:24.594Z | ORCH | pid=3899 | S3 réellement arrêté : True
+2026-12-29T01:04:24.635Z | ORCH | pid=3899 | CODE GELE : 28 modules ; horodatage=2026-12-29T01:04:24.633Z
+2026-12-29T01:04:24.681Z | ORCH | pid=3899 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T01:04:24.683Z | ORCH | pid=3899 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T01:04:24.990Z | ORCH | pid=3899 | S4 terminé : exit=0 durée=0.307s
+2026-12-29T01:04:24.993Z | ORCH | pid=3899 | S4 stdout: {"session": "S4", "pid": 3906, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "e2c0d4f2772993a1555e9b685e9ae35be5f2a563f4d51b94861684b953905cc3", "fin": "2
+2026-12-29T01:04:24.995Z | ORCH | pid=3899 | S4 réellement arrêté : True
+2026-12-29T01:04:25.030Z | ORCH | pid=3899 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T01:04:25.065Z | ORCH | pid=3899 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T01:04:25.070Z | ORCH | pid=3899 | BILAN: pids=[3902, 3903, 3904, 3906] distincts=True arretés=True
+2026-12-29T01:05:28.064Z | ORCH | pid=4001 | REINITIALISATION_CONTROLEE: 48 éléments purgés avant protocole
+2026-12-29T01:05:28.066Z | ORCH | pid=4001 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:05:29.526Z | ORCH | pid=4001 | S1 terminé : exit=0 durée=1.460s
+2026-12-29T01:05:29.531Z | ORCH | pid=4001 | S1 stdout: {"session": "S1", "pid": 4003, "debut": 1798506329.4499965, "fin": "2026-12-29T01:05:29.464Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "c2ff6460989c69dcf6350340acbe690fb09d64a0cad3e106ca21b3fba5bc48e0", "empreinte_export": "57572df214f0812ea693c0c9465
+2026-12-29T01:05:29.534Z | ORCH | pid=4001 | S1 réellement arrêté : True
+2026-12-29T01:05:29.535Z | ORCH | pid=4001 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:05:29.875Z | ORCH | pid=4001 | S2 terminé : exit=0 durée=0.340s
+2026-12-29T01:05:29.877Z | ORCH | pid=4001 | S2 stdout: {"session": "S2", "pid": 4004, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T01:05:29.880Z | ORCH | pid=4001 | S2 réellement arrêté : True
+2026-12-29T01:05:29.882Z | ORCH | pid=4001 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:05:31.196Z | ORCH | pid=4001 | S3 terminé : exit=0 durée=1.314s
+2026-12-29T01:05:31.200Z | ORCH | pid=4001 | S3 stdout: {"session": "S3", "pid": 4005, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "f7697785a0b1c372efdf021d34e47529df956fcd7596069b86f844b881976afc", "empreinte_export": "af57ba8030961085c51516d597dc40fac61089d305d1cab3eabe3b95d031c0bc", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T01:05:31.203Z | ORCH | pid=4001 | S3 réellement arrêté : True
+2026-12-29T01:05:31.250Z | ORCH | pid=4001 | CODE GELE : 28 modules ; horodatage=2026-12-29T01:05:31.248Z
+2026-12-29T01:05:31.290Z | ORCH | pid=4001 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T01:05:31.292Z | ORCH | pid=4001 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T01:05:31.619Z | ORCH | pid=4001 | S4 terminé : exit=0 durée=0.328s
+2026-12-29T01:05:31.624Z | ORCH | pid=4001 | S4 stdout: {"session": "S4", "pid": 4007, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "3ea15af6e298c5c673e1016bbf269dbd24a76eddae18f212c9f4294730309c37", "fin": "2
+2026-12-29T01:05:31.627Z | ORCH | pid=4001 | S4 réellement arrêté : True
+2026-12-29T01:05:31.664Z | ORCH | pid=4001 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T01:05:31.700Z | ORCH | pid=4001 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T01:05:31.706Z | ORCH | pid=4001 | BILAN: pids=[4003, 4004, 4005, 4007] distincts=True arretés=True
+2026-12-29T01:12:00.494Z | ORCH | pid=4239 | REINITIALISATION_CONTROLEE: 51 éléments purgés avant protocole
+2026-12-29T01:12:00.496Z | ORCH | pid=4239 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:12:01.771Z | ORCH | pid=4239 | S1 terminé : exit=0 durée=1.274s
+2026-12-29T01:12:01.773Z | ORCH | pid=4239 | S1 stdout: {"session": "S1", "pid": 4241, "debut": 1798506721.6914542, "fin": "2026-12-29T01:12:01.708Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "87f8562311d57ebde071dd79a6e55607c3798ad2f5bffc6fd2aa2fb39187729a", "empreinte_export": "35cd9324933b3d6c86578031070
+2026-12-29T01:12:01.783Z | ORCH | pid=4239 | S1 réellement arrêté : True
+2026-12-29T01:12:01.785Z | ORCH | pid=4239 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:12:02.106Z | ORCH | pid=4239 | S2 terminé : exit=0 durée=0.321s
+2026-12-29T01:12:02.108Z | ORCH | pid=4239 | S2 stdout: {"session": "S2", "pid": 4242, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T01:12:02.110Z | ORCH | pid=4239 | S2 réellement arrêté : True
+2026-12-29T01:12:02.112Z | ORCH | pid=4239 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:12:03.512Z | ORCH | pid=4239 | S3 terminé : exit=0 durée=1.400s
+2026-12-29T01:12:03.514Z | ORCH | pid=4239 | S3 stdout: {"session": "S3", "pid": 4243, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "ab3e0556a1f4cab6c930e831cfd708105634690a7e139aa9464dfc66b07e80dd", "empreinte_export": "33b8d87dc5bbb39a6c35edaddac42f94043337775daa813fe3ad60f1f656829a", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T01:12:03.516Z | ORCH | pid=4239 | S3 réellement arrêté : True
+2026-12-29T01:12:03.583Z | ORCH | pid=4239 | CODE GELE : 29 modules ; horodatage=2026-12-29T01:12:03.581Z
+2026-12-29T01:12:03.629Z | ORCH | pid=4239 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T01:12:03.632Z | ORCH | pid=4239 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T01:12:03.983Z | ORCH | pid=4239 | S4 terminé : exit=0 durée=0.352s
+2026-12-29T01:12:03.986Z | ORCH | pid=4239 | S4 stdout: {"session": "S4", "pid": 4245, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "514699362643fac0fd3bd38865778ada3189dc55a23fb0c9b25e00f7c72acb5a", "fin": "2
+2026-12-29T01:12:03.989Z | ORCH | pid=4239 | S4 réellement arrêté : True
+2026-12-29T01:12:04.035Z | ORCH | pid=4239 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T01:12:04.074Z | ORCH | pid=4239 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T01:12:04.079Z | ORCH | pid=4239 | BILAN: pids=[4241, 4242, 4243, 4245] distincts=True arretés=True
+2026-12-29T01:20:32.685Z | ORCH | pid=4903 | REINITIALISATION_CONTROLEE: 51 éléments purgés avant protocole
+2026-12-29T01:20:32.687Z | ORCH | pid=4903 | LANCEMENT S1 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session1_apprendre.py (nouveau sous-processus python)
+2026-12-29T01:20:33.951Z | ORCH | pid=4903 | S1 terminé : exit=0 durée=1.264s
+2026-12-29T01:20:33.952Z | ORCH | pid=4903 | S1 stdout: {"session": "S1", "pid": 4905, "debut": 1798507233.8705668, "fin": "2026-12-29T01:20:33.884Z", "connaissances": 36, "par_type": {"CONCEPT": 7, "HYPOTHESE": 3, "FAIT": 14, "RELATION": 2, "REGLE": 5, "PRINCIPE": 5}, "historique": 2, "contradictions": 1, "principes": 5, "empreinte_db": "887a7cd1ebf849e76e3c5eccb34e8c5a45bc38a3f135de82d8b70fcf35c1a481", "empreinte_export": "98a2cd0047936079093ad00173b
+2026-12-29T01:20:33.955Z | ORCH | pid=4903 | S1 réellement arrêté : True
+2026-12-29T01:20:33.956Z | ORCH | pid=4903 | LANCEMENT S2 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session2_souvenir.py (nouveau sous-processus python)
+2026-12-29T01:20:34.273Z | ORCH | pid=4903 | S2 terminé : exit=0 durée=0.316s
+2026-12-29T01:20:34.274Z | ORCH | pid=4903 | S2 stdout: {"session": "S2", "pid": 4906, "connaissances_restaurées": 36, "refus": 3}
+2026-12-29T01:20:34.277Z | ORCH | pid=4903 | S2 réellement arrêté : True
+2026-12-29T01:20:34.278Z | ORCH | pid=4903 | LANCEMENT S3 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session3_evoluer.py (nouveau sous-processus python)
+2026-12-29T01:20:35.612Z | ORCH | pid=4903 | S3 terminé : exit=0 durée=1.334s
+2026-12-29T01:20:35.618Z | ORCH | pid=4903 | S3 stdout: {"session": "S3", "pid": 4907, "connaissances_avant": 36, "connaissances_apres": 43, "historique": 17, "contradictions": 3, "predictions_scellees": 2, "resultats": 2, "empreinte_db": "600266e8782587acbd9705e3e7299fac7e5b0a7ad92b65432291258b8a7ad391", "empreinte_export": "d0149f5089e87d172d353f6da9cd0aa235d5ca12d5a9c1376785de284eaea8bd", "sauvegarde": "/home/user/MEC-LLM/V59_EXPERIMENTAL/sauvegarde
+2026-12-29T01:20:35.621Z | ORCH | pid=4903 | S3 réellement arrêté : True
+2026-12-29T01:20:35.670Z | ORCH | pid=4903 | CODE GELE : 30 modules ; horodatage=2026-12-29T01:20:35.668Z
+2026-12-29T01:20:35.714Z | ORCH | pid=4903 | GENERATEUR PROBLEME: exit=0 ; PROBLEME écrit : /home/user/MEC-LLM/V59_EXPERIMENTAL/donnees_experimentales/probleme_transfert.json (empreinte ff4805404dff2ec6) — SANS vérité
+2026-12-29T01:20:35.716Z | ORCH | pid=4903 | LANCEMENT S4 : /home/user/MEC-LLM/V59_EXPERIMENTAL/sessions/session4_transferer.py (nouveau sous-processus python)
+2026-12-29T01:20:36.043Z | ORCH | pid=4903 | S4 terminé : exit=0 durée=0.328s
+2026-12-29T01:20:36.045Z | ORCH | pid=4903 | S4 stdout: {"session": "S4", "pid": 4909, "principes_utilises": ["OBS-019", "OBS-020", "OBS-021", "OBS-022", "OBS-027", "PRIN-01", "PRIN-02", "PRIN-03", "PRIN-04", "PRIN-05"], "nb_reponses": 7, "abstentions": 2, "provenance_verifiee": true, "sceau": "2e32b83f81dc4875b9205eb15d5f327a65da0380b679e8f26f9efaddd745b12c", "empreinte_db": "aea638f2b847f74fe10e65b7d0660893d8be4297ed3d636d72d5f7bf915943bc", "fin": "2
+2026-12-29T01:20:36.047Z | ORCH | pid=4903 | S4 réellement arrêté : True
+2026-12-29T01:20:36.083Z | ORCH | pid=4903 | REVELATION VERITES: exit=0 ; VERITES écrites après contrôle du sceau : /home/user/MEC-LLM/V59_EXPERIMENTAL/verites_reference/verites_transfert.json
+2026-12-29T01:20:36.120Z | ORCH | pid=4903 | COMPARAISON TRANSFERT: exit=0 ; TRANSFERT : 7/7 conformes (100%) -> /home/user/MEC-LLM/V59_EXPERIMENTAL/rapports/RESULTATS_TRANSFERT_S4.json
+2026-12-29T01:20:36.126Z | ORCH | pid=4903 | BILAN: pids=[4905, 4906, 4907, 4909] distincts=True arretés=True

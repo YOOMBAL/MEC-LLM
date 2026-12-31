@@ -1,0 +1,547 @@
+{
+ "format": "MEC-LLM-reproductibilite-E/1.0",
+ "e1": {
+  "format": "MEC-LLM-memoire-E/1.0",
+  "nb_entrees": 4,
+  "entrees": {
+   "E-0001": {
+    "id": "E-0001",
+    "type": "fait",
+    "contenu": {
+     "objet": "serveur_3",
+     "etat": "fichiers_absents_lundi"
+    },
+    "source": "constat exploitation",
+    "confiance": 0.85,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"etat\": \"fichiers_absents_lundi\", \"objet\": \"serveur_3\"}, \"t\": \"fait\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "serveur_3",
+       "etat": "fichiers_absents_lundi"
+      },
+      "statut": "hypothese",
+      "confiance": 0.85,
+      "source": "constat exploitation",
+      "motif": null
+     }
+    ]
+   },
+   "E-0002": {
+    "id": "E-0002",
+    "type": "experience",
+    "contenu": {
+     "objet": "registre_copie",
+     "mesure": "aucune_erreur"
+    },
+    "source": "lecture registre",
+    "confiance": 0.6,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"aucune_erreur\", \"objet\": \"registre_copie\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "registre_copie",
+       "mesure": "aucune_erreur"
+      },
+      "statut": "hypothese",
+      "confiance": 0.6,
+      "source": "lecture registre",
+      "motif": null
+     }
+    ]
+   },
+   "E-0003": {
+    "id": "E-0003",
+    "type": "experience",
+    "contenu": {
+     "objet": "horodatages",
+     "mesure": "dates_weekend"
+    },
+    "source": "examen horodatages",
+    "confiance": 0.75,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"mesure\": \"dates_weekend\", \"objet\": \"horodatages\"}, \"t\": \"experience\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "objet": "horodatages",
+       "mesure": "dates_weekend"
+      },
+      "statut": "hypothese",
+      "confiance": 0.75,
+      "source": "examen horodatages",
+      "motif": null
+     }
+    ]
+   },
+   "E-0004": {
+    "id": "E-0004",
+    "type": "decision",
+    "contenu": {
+     "cycle": "C-0001",
+     "issue": "refus",
+     "raisons": [
+      "hypothèses concurrentes encore vivantes : H1, H2"
+     ]
+    },
+    "source": "boucle e5 (cycle C-0001)",
+    "confiance": 0.9,
+    "statut": "hypothese",
+    "_cle": "{\"c\": {\"cycle\": \"C-0001\", \"issue\": \"refus\", \"raisons\": [\"hypothèses concurrentes encore vivantes : H1, H2\"]}, \"t\": \"decision\"}",
+    "historique": [
+     {
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "creation",
+      "contenu": {
+       "cycle": "C-0001",
+       "issue": "refus",
+       "raisons": [
+        "hypothèses concurrentes encore vivantes : H1, H2"
+       ]
+      },
+      "statut": "hypothese",
+      "confiance": 0.9,
+      "source": "boucle e5 (cycle C-0001)",
+      "motif": null
+     }
+    ]
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "182aae4ab0a79d30a8355127a31751b02f01511b1475f90b3e0442be2d137304"
+ },
+ "e2": {
+  "format": "MEC-LLM-relations-E/1.0",
+  "nb_relations": 0,
+  "compteur": 1,
+  "types": {
+   "ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "co-occurrence / co-variance observée entre les deux entrées",
+    "n_affirme_pas": "ni direction d'influence, ni mécanisme, ni causalité",
+    "entraine": [],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "DEPENDANCE": {
+    "symetrique": false,
+    "affirme": "l'entrée source requiert l'entrée cible (dépendance structurelle ou fonctionnelle)",
+    "n_affirme_pas": "que la cible PRODUIT un effet sur la source (pas une causalité en soi)",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source produit ou augmente l'entrée cible via un mécanisme explicite",
+    "n_affirme_pas": "rien au-delà du mécanisme déclaré",
+    "entraine": [
+     "ASSOCIATION"
+    ],
+    "negation_de": null,
+    "exigences": {
+     "nb_preuves_min": 2,
+     "sources_distinctes_min": 2,
+     "mecanisme_requis": true
+    }
+   },
+   "NEGATION_ASSOCIATION": {
+    "symetrique": true,
+    "affirme": "aucune association observée entre les deux entrées",
+    "n_affirme_pas": "l'absence de causalité ne se déduit PAS de l'absence d'association observée (implication à sens unique : sans association, pas de causalité établie)",
+    "entraine": [
+     "NEGATION_CAUSALITE"
+    ],
+    "negation_de": "ASSOCIATION",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   },
+   "NEGATION_CAUSALITE": {
+    "symetrique": false,
+    "affirme": "l'entrée source n'entraîne pas l'entrée cible (dans ce sens)",
+    "n_affirme_pas": "l'absence d'association — une négation de causalité reste compatible avec une association",
+    "entraine": [],
+    "negation_de": "CAUSALITE",
+    "exigences": {
+     "nb_preuves_min": 1,
+     "sources_distinctes_min": 1,
+     "mecanisme_requis": false
+    }
+   }
+  },
+  "relations": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "f8a8d04d8e0f39f9846ef54a331610d2146e371e2845e8645675db9769257051"
+ },
+ "e3": {
+  "format": "MEC-LLM-questions-E/1.0",
+  "compteurs": {
+   "Q": 2,
+   "U": 1,
+   "D": 2,
+   "DD": 1
+  },
+  "questions": {
+   "Q-0001": {
+    "id": "Q-0001",
+    "type": "verification",
+    "texte": "Quelles preuves confirmeraient ou infirmeraient « {\"etat\": \"fichiers_absents_lundi\", \"objet\": \"serveur_3\"} » ?",
+    "ancrages": [
+     "E-0001"
+    ],
+    "informations_manquantes": [
+     "preuve confirmante sourcée",
+     "preuve infirmante sourcée"
+    ],
+    "priorite": 0.15,
+    "date": "2026-12-30T20:13:53+00:00Z"
+   }
+  },
+  "inconnues": {},
+  "dossiers": {
+   "D-0001": {
+    "id": "D-0001",
+    "observation_ids": [
+     "E-0001"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "la copie de surete nocturne a echoue",
+      "preuves_pour": [
+       {
+        "description": "XP-0002 : prédiction « la disparition des fichiers est anterieure au week-end » — résultat « observee »",
+        "source": "examen horodatages",
+        "confiance": 0.75,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [
+       {
+        "description": "XP-0001 : prédiction « le registre de copie montre une erreur nocturne » — résultat « absente »",
+        "source": "lecture registre",
+        "confiance": 0.6,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "predictions": [
+       "le registre de copie montre une erreur nocturne",
+       "la disparition des fichiers est anterieure au week-end"
+      ],
+      "statut": "vivante"
+     },
+     {
+      "id": "H2",
+      "enonce": "une suppression manuelle a eu lieu",
+      "preuves_pour": [
+       {
+        "description": "XP-0002 : prédiction « la disparition des fichiers est anterieure au week-end » — résultat « observee »",
+        "source": "examen horodatages",
+        "confiance": 0.75,
+        "date": "2026-12-30T20:13:53+00:00Z"
+       }
+      ],
+      "preuves_contre": [],
+      "predictions": [
+       "le registre d'audit montre une suppression manuelle",
+       "la disparition des fichiers est anterieure au week-end"
+      ],
+      "statut": "vivante"
+     }
+    ],
+    "statut": "ouvert",
+    "conclusion": null,
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ouverture",
+      "observations": [
+       "E-0001"
+      ],
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "hash": "dfba6bc79951e92169e23f89736026d2a326f81c7df591b993a73354b462161a"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "contre",
+      "preuve": {
+       "description": "XP-0001 : prédiction « le registre de copie montre une erreur nocturne » — résultat « absente »",
+       "source": "lecture registre",
+       "confiance": 0.6
+      },
+      "hash": "af38049f0cb0ded3d676684c2d37362f7c6e06c40d5fbc8af7c0aebc67c72cc5"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H1",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0002 : prédiction « la disparition des fichiers est anterieure au week-end » — résultat « observee »",
+       "source": "examen horodatages",
+       "confiance": 0.75
+      },
+      "hash": "c427e82177e078981f219cf7e2ef6589ac10dc8db4fb05c893712062846443e1"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "ajout_preuve",
+      "hypothese": "H2",
+      "orientation": "pour",
+      "preuve": {
+       "description": "XP-0002 : prédiction « la disparition des fichiers est anterieure au week-end » — résultat « observee »",
+       "source": "examen horodatages",
+       "confiance": 0.75
+      },
+      "hash": "25c2f5f40b008a0b09f374a24226d33ffbea33dca3a48d0ddd2791bd76984e2e"
+     }
+    ]
+   }
+  },
+  "deductions": {},
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "d703b1c2f1c1a4a50ec8d183b001635e053a99371ab719e84f52ab62e915acc5"
+ },
+ "e5": {
+  "format": "MEC-LLM-boucle-E/1.0",
+  "compteurs": {
+   "C": 2,
+   "XP": 3
+  },
+  "cycles": {
+   "C-0001": {
+    "id": "C-0001",
+    "nom": "VAL-2",
+    "dossier_id": "D-0001",
+    "observation_ids": [
+     "E-0001"
+    ],
+    "hypotheses": [
+     {
+      "id": "H1",
+      "enonce": "la copie de surete nocturne a echoue",
+      "predictions": [
+       "le registre de copie montre une erreur nocturne",
+       "la disparition des fichiers est anterieure au week-end"
+      ]
+     },
+     {
+      "id": "H2",
+      "enonce": "une suppression manuelle a eu lieu",
+      "predictions": [
+       "le registre d'audit montre une suppression manuelle",
+       "la disparition des fichiers est anterieure au week-end"
+      ]
+     }
+    ],
+    "discriminants_plan": {
+     "H1": [
+      "le registre de copie montre une erreur nocturne"
+     ],
+     "H2": [
+      "le registre d'audit montre une suppression manuelle"
+     ]
+    },
+    "experiences_planifiees": [
+     {
+      "id": "XP-0001",
+      "prediction": "le registre de copie montre une erreur nocturne",
+      "porteurs": [
+       "H1"
+      ],
+      "discriminante": true,
+      "resultat": {
+       "observation_id": "E-0002",
+       "resultat": "absente",
+       "confiance": 0.6,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     },
+     {
+      "id": "XP-0002",
+      "prediction": "la disparition des fichiers est anterieure au week-end",
+      "porteurs": [
+       "H1",
+       "H2"
+      ],
+      "discriminante": false,
+      "resultat": {
+       "observation_id": "E-0003",
+       "resultat": "observee",
+       "confiance": 0.75,
+       "date": "2026-12-30T20:13:53+00:00Z"
+      },
+      "date_plan": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "experiences": [
+     {
+      "experience": "XP-0001",
+      "observation_id": "E-0002",
+      "resultat": "absente",
+      "orientation": "contre",
+      "porteurs_vivants": [
+       "H1"
+      ],
+      "porteurs_ignores": []
+     },
+     {
+      "experience": "XP-0002",
+      "observation_id": "E-0003",
+      "resultat": "observee",
+      "orientation": "pour",
+      "porteurs_vivants": [
+       "H1",
+       "H2"
+      ],
+      "porteurs_ignores": []
+     }
+    ],
+    "conflits": [],
+    "decisions": [
+     {
+      "index": 1,
+      "verdict": "refus",
+      "raisons": [
+       "hypothèses concurrentes encore vivantes : H1, H2"
+      ],
+      "eliminations": [],
+      "conclusion": null,
+      "date": "2026-12-30T20:13:53+00:00Z"
+     }
+    ],
+    "regles": {
+     "seuil_refutation": 0.7
+    },
+    "verdict": "refus",
+    "conclusion": null,
+    "dossier_empreinte_decision": "151f5e9e1d0f20ccc6849bebfeba6a18d96781b4646b034c64a0c3b5bed01eaa",
+    "memoire": {
+     "entree_decision": "E-0004",
+     "e4_prevision": "PR-0008",
+     "e4_conforme": 1
+    },
+    "statut": "clos",
+    "limites": [
+     "conclusion toujours provisoire : « hypothese_mieux_soutenue », jamais un fait",
+     "résultats d'expérience ENREGISTRÉS (déclarés), pas produits par des instruments réels",
+     "domaine synthétique : aucune généralisation au monde réel n'est démontrée",
+     "aucune compréhension générale, intelligence générale ou autonomie générale n'est démontrée"
+    ],
+    "qualification": "NON INDEPENDANTE — ÉVALUATION INTERNE",
+    "date": "2026-12-30T20:13:53+00:00Z",
+    "historique": [
+     {
+      "index": 1,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification",
+      "hypotheses": [
+       "H1",
+       "H2"
+      ],
+      "observations": 1,
+      "regles": {
+       "seuil_refutation": 0.7
+      },
+      "hash": "f61374847af7655aaacbd6e32d27e691f79e32f2a69f4a0965050a65826898f8"
+     },
+     {
+      "index": 2,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0001",
+      "prediction": "le registre de copie montre une erreur nocturne",
+      "discriminante": true,
+      "hash": "ca1de443f368d7795fe5ad44d37844513c286dcfdad0ad3e7d3d4d7d1e3ef513"
+     },
+     {
+      "index": 3,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "planification_experience",
+      "experience": "XP-0002",
+      "prediction": "la disparition des fichiers est anterieure au week-end",
+      "discriminante": false,
+      "hash": "1f31de1ebe515b088a392bde77129e20de29bb1657b841bfda74e8bee6fde9fb"
+     },
+     {
+      "index": 4,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0001",
+      "resultat": "absente",
+      "observation": "E-0002",
+      "orientation": "contre",
+      "hash": "66bc4a9b77c0f4848a3823a3bf748df0a559d3f70eafc78fac86887c6e647582"
+     },
+     {
+      "index": 5,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "resultat_experience",
+      "experience": "XP-0002",
+      "resultat": "observee",
+      "observation": "E-0003",
+      "orientation": "pour",
+      "hash": "7146ef57134c06a82b856699520f6d1592e3bc7b54576f3f8a33eacae2f16f5a"
+     },
+     {
+      "index": 6,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "decision",
+      "verdict": "refus",
+      "eliminations": [],
+      "raisons": [
+       "hypothèses concurrentes encore vivantes : H1, H2"
+      ],
+      "hash": "bbe56101ab54061b964747f78c87bc77f3959773134c12e504993331f2cfac20"
+     },
+     {
+      "index": 7,
+      "horodatage": "2026-12-30T20:13:53+00:00Z",
+      "operation": "cloture",
+      "entree_decision": "E-0004",
+      "verdict": "refus",
+      "hash": "b244a2a4ddd2c64028de841e79f5cc5219226b5d627ae162b1203223fe3897b2"
+     }
+    ],
+    "incertitudes": {
+     "seuil_refutation": 0.7,
+     "conflits_non_resolus": []
+    }
+   }
+  },
+  "horodatage": "2026-12-30T20:13:53+00:00Z",
+  "empreinte_contenu": "acc9949a4d66a2349a6d4731d05e6223b157278425382c2399c16617f7e95153"
+ },
+ "empreinte_globale": "3d5e807f2c378d7b580b5f8e6b3a43d6dafeac54cef2e2b21db44836cee4110a"
+}

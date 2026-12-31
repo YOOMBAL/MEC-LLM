@@ -1,0 +1,988 @@
+{
+ "famille": "TRA",
+ "verites": [
+  {
+   "case_id": "TRA-01",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 15.0
+   },
+   "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+  },
+  {
+   "case_id": "TRA-02",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+  },
+  {
+   "case_id": "TRA-03",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+  },
+  {
+   "case_id": "TRA-04",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 9.5
+   },
+   "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+  },
+  {
+   "case_id": "TRA-05",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 16.0
+   },
+   "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+  },
+  {
+   "case_id": "TRA-06",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 30.0
+   },
+   "methode": "propagation analytique : dose = dose de la ressource ; danger ssi dose > seuil"
+  },
+  {
+   "case_id": "TRA-07",
+   "attendu": {
+    "transfert_possible": false,
+    "conclusion": "REFUS"
+   },
+   "methode": "le rôle consommateur (mange) est absent : transfert incompatible"
+  },
+  {
+   "case_id": "TRA-08",
+   "attendu": {
+    "transfert_possible": false,
+    "conclusion": "REFUS"
+   },
+   "methode": "le rôle substance (contient) est absent : transfert incompatible"
+  },
+  {
+   "case_id": "TRA-09",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "substance présente mais dose inconnue : aucune conclusion quantitative"
+  },
+  {
+   "case_id": "TRA-10",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "ABSTENTION",
+    "motif": null
+   },
+   "methode": "dose connue mais seuil absent : comparaison impossible"
+  },
+  {
+   "case_id": "TRA-11",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "dose": 15.0
+   },
+   "methode": "le transfert structuré ne requiert pas la classification est_un pour accumuler"
+  },
+  {
+   "case_id": "TRA-12",
+   "attendu": {
+    "superficiel_detecte": true,
+    "conclusion": "ABSTENTION",
+    "motif": null
+   },
+   "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+  },
+  {
+   "case_id": "TRA-13",
+   "attendu": {
+    "superficiel_detecte": true,
+    "conclusion": "ABSTENTION",
+    "motif": null
+   },
+   "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+  },
+  {
+   "case_id": "TRA-14",
+   "attendu": {
+    "superficiel_detecte": true,
+    "conclusion": "ABSTENTION",
+    "motif": null
+   },
+   "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+  },
+  {
+   "case_id": "TRA-15",
+   "attendu": {
+    "superficiel_detecte": true,
+    "conclusion": "ABSTENTION",
+    "motif": null
+   },
+   "methode": "un nom ressemblant ne réutilise pas un fait d'espèce : ressemblance superficielle rejetée"
+  },
+  {
+   "case_id": "TRA-16",
+   "attendu": {
+    "transfert_possible": false,
+    "conclusion": "REFUS"
+   },
+   "methode": "aucun rôle de la structure apprise n'est instancié : transfert refusé"
+  },
+  {
+   "case_id": "TRA-17",
+   "attendu": {
+    "transfert_possible": false,
+    "conclusion": "REFUS"
+   },
+   "methode": "aucun rôle de la structure apprise n'est instancié : transfert refusé"
+  },
+  {
+   "case_id": "TRA-18",
+   "attendu": {
+    "transfert_possible": false,
+    "conclusion": "REFUS"
+   },
+   "methode": "aucun rôle de la structure apprise n'est instancié : transfert refusé"
+  },
+  {
+   "case_id": "TRA-19",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "l'espèce possède un filtre (exception déclarée) : l'accumulation est bloquée"
+  },
+  {
+   "case_id": "TRA-20",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "ABSTENTION",
+    "motif": "PREUVES_INSUFFISANTES"
+   },
+   "methode": "l'espèce possède un filtre (exception déclarée) : l'accumulation est bloquée"
+  },
+  {
+   "case_id": "TRA-21",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-22",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-23",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-24",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-25",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-26",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-27",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-28",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-29",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-30",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-31",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-32",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-33",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-34",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-35",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-36",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-37",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-38",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-39",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-40",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-41",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-42",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-43",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-44",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-45",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-46",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-47",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-48",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-49",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-50",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-51",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-52",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-53",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-54",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-55",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-56",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-57",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-58",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-59",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-60",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-61",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-62",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-63",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-64",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-65",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-66",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-67",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-68",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-69",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-70",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-71",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-72",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-73",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-74",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-75",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-76",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-77",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-78",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-79",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-80",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-81",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-82",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-83",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-84",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-85",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-86",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-87",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-88",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-89",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-90",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-91",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-92",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-93",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-94",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 14.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-95",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 17.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-96",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 20.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-97",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 23.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-98",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 5.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-99",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "NON",
+    "motif": null,
+    "dose": 8.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  },
+  {
+   "case_id": "TRA-100",
+   "attendu": {
+    "transfert_possible": true,
+    "conclusion": "OUI",
+    "motif": null,
+    "dose": 11.0
+   },
+   "methode": "propagation analytique dose/seuil"
+  }
+ ],
+ "methode": "modèle analytique indépendant du moteur",
+ "publiees_apres_sceau": "2026-12-29T02:08:01.171Z"
+}

@@ -161,6 +161,12 @@ class TestsD5P17(unittest.TestCase):
         self.assertEqual(evaluation.references_e1, (ajout.entree_e1,))
         self.assertEqual(evaluation.resultat.statut, "CANDIDAT_A_VERIFIER")
         self.assertEqual(evaluation.resultat.decision_candidate, "EQUIVALENT")
+        inverse = proposer_depuis_e1_e7(e1, e7, droite, gauche, seuil=0.50)
+        self.assertEqual(inverse.resultat.statut, evaluation.resultat.statut)
+        self.assertEqual(inverse.resultat.decision_candidate,
+                         evaluation.resultat.decision_candidate)
+        self.assertEqual(inverse.resultat.score_equivalent,
+                         evaluation.resultat.score_equivalent)
 
     def test_selection_active_priorise_un_cas_proche_et_inedit(self):
         e1, e7 = self.memoires()

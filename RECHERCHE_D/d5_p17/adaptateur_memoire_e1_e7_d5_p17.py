@@ -239,7 +239,7 @@ def enregistrer_jugement_humain(e1, e7, jugement, statut_e1="validee") -> Enregi
     snapshot = charger_depuis_e1_e7(e1, e7)
     return EnregistrementP17(
         j.identifiant, eid, statut_e1, visible,
-        snapshot.nombre_jugements_utilisables, snapshot.empreinte_memoire,
+        len(snapshot.references), snapshot.empreinte_memoire,
     )
 
 

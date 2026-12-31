@@ -104,6 +104,37 @@ class TestsD5P02(unittest.TestCase):
         self.assertEqual(r.statut, "CANDIDAT_A_VERIFIER")
         self.assertEqual(r.correspondance["x"], "cuve-2")
 
+    def test_counterexample_with_invalid_status_still_blocks(self):
+        r = proposer_transfert(
+            regle(),
+            [fait(statut="validee"),
+             fait(pred="OBSTRUE", statut="refusee")],
+            "irrigation", ["vanne_ouverte"]
+        )
+        self.assertEqual(r.statut, "REFUS")
+        self.assertIn("contre_exemple_actif:OBSTRUE", r.raisons)
+
+    def test_counterexample_without_source_still_blocks(self):
+        r = proposer_transfert(
+            regle(),
+            [fait(statut="validee"),
+             fait(pred="OBSTRUE", source="")],
+            "irrigation", ["vanne_ouverte"]
+        )
+        self.assertEqual(r.statut, "REFUS")
+        self.assertIn("contre_exemple_actif:OBSTRUE", r.raisons)
+
+    def test_unbound_conclusion_variable_rejected(self):
+        with self.assertRaisesRegex(ErreurContrat, "conclusion_variable_non_liee"):
+            regle(
+                variables=(
+                    Variable("x", "installation"),
+                    Variable("y", "fluide"),
+                    Variable("z", "pompe"),
+                ),
+                conclusion=Atome("ACTIVE", ("z",)),
+            )
+
     def test_missing_source_rejected(self):
         r = proposer_transfert(regle(), [fait(source="")],
                                "irrigation", ["vanne_ouverte"])

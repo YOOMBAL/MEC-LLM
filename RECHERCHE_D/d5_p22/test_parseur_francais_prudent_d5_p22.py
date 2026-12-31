@@ -98,11 +98,9 @@ class TestsD5P22(unittest.TestCase):
         self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
         self.assertEqual(r.proposition.predicat, "DETECTER")
 
-    def test_types_ne_sont_pas_inventes(self):
-        e, v = lexiques()
-        e["pression"] = EntreeEntiteP22("pression-01", "")
+    def test_type_entite_vide_refuse_des_la_construction(self):
         with self.assertRaises(ValueError):
-            analyser_phrase_francaise("Le capteur mesure la pression.", e, v)
+            EntreeEntiteP22("pression-01", "")
 
     def test_identite_meme_agent_patient_refusee(self):
         e, v = lexiques()

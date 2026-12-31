@@ -69,7 +69,9 @@ def contract(**kw):
     d = dict(predicat_source="CONTIENT", predicat_cible="ALIMENTE",
              permutation_arguments=(0, 1), justification="même relation fonctionnelle",
              extrait_source="Le fluide est contenu dans la pompe.",
-             localisateur_source="manuel:p.12",\n             extrait_cible="L eau est alimentée par la pompe.",\n             localisateur_cible="guide-cible:p.4")
+             localisateur_source="manuel:p.12",
+             extrait_cible="L eau est alimentée par la pompe.",
+             localisateur_cible="guide-cible:p.4")
     d.update(kw)
     return CorrespondancePredicat(**d)
 

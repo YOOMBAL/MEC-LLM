@@ -1,6 +1,14 @@
 # -*- coding: utf-8 -*-
 import hashlib
 import unittest
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+for dossier in ("d5_p15", "d5_p22", "d5_p23"):
+    chemin = str(ROOT / dossier)
+    if chemin not in sys.path:
+        sys.path.insert(0, chemin)
 
 from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
 from pont_p22_observation_p17_d5_p23 import (

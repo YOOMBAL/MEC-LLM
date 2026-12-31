@@ -54,7 +54,6 @@ def _verifier_observation_et_preuve(observation: ObservationRelation, preuves: l
         p for p in preuves
         if p.get("description") == observation.extrait_preuve
         and p.get("source") == observation.localisateur
-        and p.get("empreinte") == observation.sha256_extrait
     ]
     if len(matches) != 1:
         raise ErreurRetourE6P20(
@@ -154,6 +153,17 @@ def importer_arbitrage_humain_e6_vers_p17(
     marqueur = "D5-P19-ANCRAGE=" + fingerprint
     if marqueur not in (decision.get("contexte") or ""):
         raise ErreurRetourE6P20("la décision E6 ne reprend pas le même ancrage P19")
+
+    contexte_decision = decision.get("contexte") or ""
+    for observation in (relation_gauche, relation_droite):
+        marqueur_hash = (
+            "D5-P20-PROOF-HASH=" + observation.identifiant + ":"
+            + observation.sha256_extrait
+        )
+        if marqueur_hash not in contexte_decision:
+            raise ErreurRetourE6P20(
+                f"hash de preuve d'observation absent du contexte E6 : {observation.identifiant}"
+            )
 
     option = decision.get("option_retenue")
     if option not in ("EQUIVALENT", "DISTINCT", "ABSTENTION"):

@@ -120,3 +120,29 @@ class TestsD5P10(unittest.TestCase):
         ))
         self.assertEqual(self.call(cas_cible=t).statut, "INDETERMINE")
 
+    def test_permutation_invalide_refuse(self):
+        self.assertEqual(self.call(contrats_relations=(
+            contract(permutation_arguments=(0, 0)),
+        )).statut, "REFUS")
+
+    def test_preuve_cible_incomplete_indetermine(self):
+        self.assertEqual(self.call(contrats_relations=(
+            contract(extrait_cible="", localisateur_cible=""),
+        )).statut, "INDETERMINE")
+
+    def test_preuve_source_incomplete_indetermine(self):
+        self.assertEqual(self.call(contrats_relations=(
+            contract(extrait_source="", localisateur_source=""),
+        )).statut, "INDETERMINE")
+
+    def test_contrat_predicat_duplique_refuse(self):
+        self.assertEqual(self.call(contrats_relations=(contract(), contract())).statut,
+                         "REFUS")
+
+    def test_relation_non_observee_ne_passe_pas(self):
+        t = target(faits=target().faits[1:])
+        self.assertEqual(self.call(cas_cible=t).statut, "INDETERMINE")
+
+    def test_pas_de_candidat_si_alignement_p09_indetermine(self):
+        t = target(faits=target().faits[:1])
+        self.assertEqual(self.call(cas_cible=t).statut, "INDETERMINE")

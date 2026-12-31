@@ -64,12 +64,16 @@ class TestsD5P08(unittest.TestCase):
         self.assertIn("noms_de_predicats_ignores_dans_le_score", r.raisons)
 
     def test_ambiguite_deux_cibles_de_meme_profil(self):
+        facts = (
+            Fait(Atome("ALIMENTE", ("pompe-cible", "eau-cible")),
+                 {"pompe-cible": "pompe", "eau-cible": "eau"},
+                 "doc-cible-1", "irrigation", "validee"),
+            Fait(Atome("DISTRIBUE", ("pompe-autre", "eau-autre")),
+                 {"pompe-autre": "pompe", "eau-autre": "eau"},
+                 "doc-cible-2", "irrigation", "validee"),
+        )
         t = target(
-            faits=target().faits + (
-                Fait(Atome("DISTRIBUE", ("pompe-autre", "eau-autre")),
-                     {"pompe-autre": "pompe", "eau-autre": "eau"},
-                     "doc-autre", "irrigation", "validee"),
-            ),
+            faits=facts,
             types_entites={"pompe-cible": "pompe", "eau-cible": "eau",
                            "pompe-autre": "pompe", "eau-autre": "eau"},
         )

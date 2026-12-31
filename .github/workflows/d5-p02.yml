@@ -19,7 +19,7 @@ on:
       - "RECHERCHE_D/d5_p14/**"
       - ".github/workflows/d5-p02.yml"
   pull_request:
-    branches: [main, dev/d5-p02-clean]
+    branches: [main, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - "RECHERCHE_D/d5_p03/**"
@@ -31,6 +31,9 @@ on:
       - "RECHERCHE_D/d5_p09/**"
       - "RECHERCHE_D/d5_p10/**"
       - "RECHERCHE_D/d5_p11/**"
+      - "RECHERCHE_D/d5_p12/**"
+      - "RECHERCHE_D/d5_p13/**"
+      - "RECHERCHE_D/d5_p14/**"
       - ".github/workflows/d5-p02.yml"
 
 jobs:

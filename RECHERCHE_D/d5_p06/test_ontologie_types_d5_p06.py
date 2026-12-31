@@ -85,8 +85,8 @@ class TestsOntologieTypesD5P06(unittest.TestCase):
             "mixte_a": ("gauche", "droite"), "mixte_b": ("gauche", "droite"),
         })
         statut, communs = o.plus_proche_ancetre_commun("mixte_a", "mixte_b")
-        self.assertEqual(statut, "UNIQUE")
-        self.assertEqual(communs, ("mixte_a",) if False else ("racine",))
+        self.assertEqual(statut, "AMBIGU")
+        self.assertEqual(communs, ("droite", "gauche"))
 
     def test_ancetres_sont_deterministes_et_ordonnes(self):
         self.assertEqual(

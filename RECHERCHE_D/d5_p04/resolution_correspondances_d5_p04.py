@@ -7,7 +7,13 @@ l'absence d'information et les collisions d'alignement avant tout transfert.
 from __future__ import annotations
 
 from collections import defaultdict
+from pathlib import Path
+import sys
 from typing import Sequence
+
+_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_ROOT / "d5_p02"))
+sys.path.insert(0, str(_ROOT / "d5_p03"))
 
 from abstraction_d5_p02 import (
     Fait, Regle, Resultat, _resoudre_premisses, _types_variables, empreinte,

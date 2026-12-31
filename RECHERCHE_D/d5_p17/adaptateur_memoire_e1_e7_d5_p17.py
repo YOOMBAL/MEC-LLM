@@ -16,7 +16,8 @@ from apprentissage_contrastif_d5_p15 import (
     ResultatApprentissage,
 )
 from memoire_persistante_d5_p16 import (
-    PaireCandidate, QuestionApprentissage, classer_paire_symetrique,\n    selectionner_questions_humaines,
+    PaireCandidate, QuestionApprentissage, classer_paire_symetrique,
+    selectionner_questions_humaines,
 )
 
 SCHEMA = "MEC-LLM/D5-P17/JUGEMENT_CONTRASTIF/1"

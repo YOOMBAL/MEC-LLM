@@ -1,0 +1,26 @@
+name: D5-P02 tests
+
+on:
+  push:
+    branches: [dev/d5-p02]
+    paths:
+      - "RECHERCHE_D/d5_p02/**"
+      - ".github/workflows/d5-p02.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "RECHERCHE_D/d5_p02/**"
+      - ".github/workflows/d5-p02.yml"
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compiler les modules D5-P02
+        run: python -m compileall -q RECHERCHE_D/d5_p02
+      - name: Executer les tests unitaires D5-P02
+        run: python -m unittest discover -s RECHERCHE_D/d5_p02 -p "test_*.py" -v

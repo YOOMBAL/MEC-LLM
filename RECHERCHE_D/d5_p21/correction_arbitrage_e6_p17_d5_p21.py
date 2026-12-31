@@ -168,6 +168,12 @@ def corriger_arbitrage_e6_dans_p17(
     if ancienne_entree is None or ancien_jugement is None:
         raise ErreurCorrectionE6P21("ancien label P17 introuvable dans E1")
     if ancienne_entree.get("statut") != "validee":
+        if nouvelle_option == "ABSTENTION" and ancienne_entree.get("statut") == "refutee":
+            return ResultatCorrectionP21(
+                "DEJA_REFUTEE", nouvelle_decision_e6_id, decision_e6_precedente_id,
+                proposition_e6_id, ancien_id_p17, None, ancienne_entree.get("id"),
+                fingerprint, ("abstention_P17_idempotente",),
+            )
         raise ErreurCorrectionE6P21("ancien label P17 non actif ou déjà révoqué")
     if ancien_jugement.get("decision") != ancienne_option:
         raise ErreurCorrectionE6P21("label P17 antérieur différent de la décision E6")

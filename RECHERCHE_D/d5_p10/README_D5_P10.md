@@ -1,6 +1,6 @@
 # D5-P10 — ancrage explicite des relations
 
-P10 complète P09. Un alignement d'entités par voisinages typés ne suffit plus : chaque prédicat des prémisses source doit disposer d'un contrat déclarant le prédicat cible correspondant, la permutation des arguments et une justification avec extrait et localisateur.
+P10 complète P09. Un alignement d'entités par voisinages typés ne suffit plus : chaque prédicat des prémisses source doit disposer d'un contrat déclarant le prédicat cible correspondant, la permutation des arguments et une justification, un extrait et un localisateur pour chacun des deux domaines.
 
 ## Contrat
 - Un contrat unique par prédicat source.

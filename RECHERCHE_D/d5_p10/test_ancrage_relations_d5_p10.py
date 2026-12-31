@@ -10,7 +10,8 @@ from abstraction_d5_p02 import Atome, Fait, Regle, Variable
 from transfert_interdomaines_d5_p03 import CasCible
 from ontologie_types_d5_p06 import OntologieTypes
 from ancrage_relations_d5_p10 import (
-    CorrespondancePredicat, proposer_transfert_avec_ancrage_relations,\n    _verifier_contrat_relations,
+    CorrespondancePredicat, proposer_transfert_avec_ancrage_relations,
+    _verifier_contrat_relations,
 )
 
 

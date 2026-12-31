@@ -136,11 +136,15 @@ def proposer_transfert_interdomaines(
     # Un contre-exemple cible correspondant bloque même si sa métadonnée
     # (statut/source) est incomplète : ne pas neutraliser un signal négatif.
     for motif in regle.contre_exemples:
-        arguments_cibles = tuple(liaison_cible[x] for x in motif.arguments)
+        arguments_cibles = tuple(liaison_cible.get(x) for x in motif.arguments)
         for fait_cible in cas_cible.faits:
             if (
                 fait_cible.atome.predicat == motif.predicat
-                and fait_cible.atome.arguments == arguments_cibles
+                and len(fait_cible.atome.arguments) == len(arguments_cibles)
+                and all(
+                    attendu is None or attendu == obtenu
+                    for attendu, obtenu in zip(arguments_cibles, fait_cible.atome.arguments)
+                )
             ):
                 return Resultat(
                     "REFUS", regle=regle.identifiant,

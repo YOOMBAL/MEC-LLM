@@ -61,6 +61,36 @@ class TestsD5P15(unittest.TestCase):
         r = apprendre_et_proposer(self.memoire, x, y)
         self.assertEqual(r.statut, "INDETERMINE")
 
+    def test_generalise_a_un_lexique_nouveau_par_contexte_et_types(self):
+        # Le vocabulaire et les prédicats sont différents des exemples appris.
+        x = obs("x-nouveau", "thermique", "INDIQUER", "thermometre indique temperature",
+                contexte=("instrument de mesure", "grandeur physique"))
+        y = obs("y-nouveau", "climat", "RELEVER", "appareil releve chaleur",
+                contexte=("instrument de mesure", "grandeur physique"),
+                types=(("agent", "detecteur"), ("patient", "grandeur")))
+        m = MemoireContrastive(self.memoire.jugements, seuil=0.50)
+        r = apprendre_et_proposer(m, x, y)
+        self.assertEqual(r.statut, "CANDIDAT_A_VERIFIER")
+        self.assertEqual(r.decision_candidate, "EQUIVALENT")
+        self.assertIn("generalisation_par_exemples_supervises", r.raisons)
+
+    def test_exemples_positif_et_negatif_equivalents_en_score_declenchent_ambiguite(self):
+        c = obs("c-clone", "autre-domaine", "PREDICAT-C",
+                self.a.definition_fr, contexte=self.a.contexte)
+        d = obs("d-clone", "autre-domaine", "PREDICAT-D",
+                self.b.definition_fr, contexte=self.b.contexte, types=self.b.types_par_role)
+        m = MemoireContrastive((
+            jugement("J1", self.a, self.b, "EQUIVALENT"),
+            jugement("J2", c, d, "DISTINCT"),
+        ))
+        x = obs("x-clone", "inconnu", "PREDICAT-X",
+                self.a.definition_fr, contexte=self.a.contexte)
+        y = obs("y-clone", "inconnu", "PREDICAT-Y",
+                self.b.definition_fr, contexte=self.b.contexte, types=self.b.types_par_role)
+        r = apprendre_et_proposer(m, x, y)
+        self.assertEqual(r.statut, "AMBIGUE")
+        self.assertIn("exemples_positifs_et_negatifs_concurrents", r.raisons)
+
     def test_roles_incompatibles_refuses(self):
         mauvais = obs("bad", "mesure", "MESURER", "le capteur mesure la pression",
                       roles=("instrument", "patient"),

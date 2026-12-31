@@ -61,8 +61,25 @@ def proposer_transfert_avec_preuves(
     if not domaine_source or domaine_source == cas_cible.domaine:
         return _refus(regle, ["domaines_source_cible_invalides_ou_identiques"])
 
+    types_variables = _types_variables(regle)
+    # Une prémisse structurellement compatible mais privée de source ne doit
+    # pas être confondue avec une prémisse fausse : le statut est INDETERMINE.
+    for fait in faits_source:
+        if fait.domaine != domaine_source or fait.source.strip():
+            continue
+        for atome in regle.premisses:
+            if (atome.predicat == fait.atome.predicat
+                    and len(atome.arguments) == len(fait.atome.arguments)
+                    and all(fait.types_arguments.get(entite) == types_variables[var]
+                            for var, entite in zip(atome.arguments, fait.atome.arguments))):
+                return Resultat(
+                    "INDETERMINE", regle=regle.identifiant,
+                    raisons=["source_fait_utilise_absente"],
+                    empreinte_regle=empreinte(regle),
+                )
+
     solution = _resoudre_premisses(
-        regle.premisses, faits_source, _types_variables(regle), domaine_source
+        regle.premisses, faits_source, types_variables, domaine_source
     )
     if solution is None:
         return _refus(regle, ["premisses_non_etablies_dans_exemple_source"])

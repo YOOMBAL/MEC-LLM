@@ -8,7 +8,11 @@ la vérité des correspondances fournies par un opérateur ou un autre système.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
+import sys
 from typing import Mapping, Sequence
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "d5_p02"))
 
 from abstraction_d5_p02 import (
     Atome, Fait, Regle, Resultat, _resoudre_premisses, _types_variables,

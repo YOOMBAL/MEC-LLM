@@ -6,15 +6,16 @@ Pull request : https://github.com/YOOMBAL/MEC-LLM/pull/1 (ouverte en brouillon, 
 
 ## Ce qui est effectivement présent sur GitHub
 
-Le dépôt contient le socle documentaire (README et inventaire) ainsi que les fichiers d'audit et le prototype D5-P01 :
 - `README.md`
 - `INVENTAIRE_IMPORT_2026-12-31.md`
 - `AUDIT_REPRISE_2026-12-31.md`
+- `ETAT_DEPOT_GITHUB_2026-12-31.md`
 - `RECHERCHE_D/d5/PLAN_D5_P01.md`
 - `RECHERCHE_D/d5/abstraction_d5.py`
 - `RECHERCHE_D/d5/test_abstraction_d5.py`
 - `RECHERCHE_D/d5/README_D5_P01.md`
 - `RECHERCHE_D/d5/RAPPORT_D5_P01.md`
+- `outils/importer_archive_2026-12-31.ps1` — script d'import local contrôlé.
 
 ## Vérifications réellement exécutées dans cette session
 
@@ -33,9 +34,17 @@ Avertissements observés : des `ResourceWarning` signalent des fichiers JSON ouv
 
 ## Ce qui n'est PAS encore fait
 
-L'archive complète de 10 294 fichiers n'est pas encore importée dans le dépôt. Seuls l'inventaire et le sous-ensemble énuméré ci-dessus y sont actuellement suivis. Les versions V24–V61, les dossiers complets ESPACE_EXP_E et C12, les recherches D1–D4, les journaux, bases et sauvegardes ne doivent pas être considérés comme transférés.
+L'archive complète de 10 294 fichiers n'est pas encore importée dans le dépôt. Les versions V24–V61, les dossiers complets ESPACE_EXP_E et C12, les recherches D1–D4, les journaux, bases et sauvegardes ne doivent pas être considérés comme transférés.
 
-Le blocage est technique : l'accès GitHub disponible ici permet les écritures de fichiers texte et la création de blobs/arborescences, mais ne fournit pas de transfert direct du fichier ZIP local vers GitHub. L'archive de 29,3 Mo ne peut donc pas être déclarée déposée. Il faudra effectuer un import Git contrôlé depuis une machine qui possède l'archive et l'accès Git au dépôt, ou disposer d'un mécanisme de transfert binaire adapté.
+L'accès GitHub disponible dans cette session ne fournit pas de transfert direct du fichier ZIP local vers GitHub. Pour terminer l'import, un script PowerShell contrôlé a été ajouté à `outils/importer_archive_2026-12-31.ps1`. Il vérifie le SHA-256 et le nombre de fichiers, refuse les collisions de contenu, exige un arbre Git propre, met à jour la branche par fast-forward, puis commit et pousse les fichiers extraits. Il doit être lancé depuis un clone local authentifié du dépôt, avec l'archive source disponible.
+
+Commande, depuis la racine du clone :
+
+```powershell
+.\outils\importer_archive_2026-12-31.ps1 -ArchivePath "C:\chemin\MEC-LLM_win_2026-12-31.zip"
+```
+
+Le script pousse sur `dev/d5-abstraction`, ce qui actualisera la PR #1. Il ne fusionne pas la PR.
 
 ## Règles de sécurité de reprise
 

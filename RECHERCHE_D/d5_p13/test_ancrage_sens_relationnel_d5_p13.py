@@ -106,7 +106,11 @@ class TestsD5P13(unittest.TestCase):
         ast = (AncrageSensRelation("ALIMENTE", "irrigation", "SENS:CHARGE_FINANCIERE",
              ("source", "destination"), "positive", "Autre sens", "cible:p9"),)
         ds, dt = descriptions()
-        dt = (DescriptionRelation("ALIMENTE", "irrigation",\n             "achemine le liquide jusqu au reservoir", ("source", "destination"),\n             "positive", "Même texte, autre sens.", "cible:p2"),)\n        r = self.call(ancrages_source=ass, ancrages_cible=ast, descriptions_cible=dt)\n        self.assertEqual(r.statut, "REFUS")
+        dt = (DescriptionRelation("ALIMENTE", "irrigation",
+             "achemine le liquide jusqu au reservoir", ("source", "destination"),
+             "positive", "Même texte, autre sens.", "cible:p2"),)
+        r = self.call(ancrages_source=ass, ancrages_cible=ast, descriptions_cible=dt)
+        self.assertEqual(r.statut, "REFUS")
 
     def test_ancrage_source_absent_indetermine(self):
         self.assertEqual(self.call(ancrages_source=()).statut, "INDETERMINE")

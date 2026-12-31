@@ -3,7 +3,7 @@
 Date : 2026-12-31
 Branche : `dev/d5-p02-clean`
 Commit de reference : `b2c0028ca41b6fc65d44ad00f4d738c4cb2a0aac`
-Statut : prototype experimental ; validation CI de la derniere revision en attente au moment de la redaction.
+Statut : prototype experimental ; compilation et tests CI reussis sur la revision documentee.
 
 ## Objet
 
@@ -30,9 +30,9 @@ Le module contient 23 methodes de test unitaires, dont :
 
 ## Resultats automatises
 
-La revision precedente `a0367abd062be11a51a418648d5e6810bdbb5723` a passe la compilation et les tests dans GitHub Actions (Python 3.11). La revision actuelle `b2c0028ca41b6fc65d44ad00f4d738c4cb2a0aac` ajoute le balayage de 120 cas ; sa CI doit etre terminee avant que cette extension soit declaree validee.
+La revision `b2c0028ca41b6fc65d44ad00f4d738c4cb2a0aac` a passe la compilation et les tests dans GitHub Actions (Python 3.11), y compris le balayage de 120 combinaisons domaine/type/statut. La revision documentaire courante `12b41cbc3b042a12cb44a23f01f18cc36dcf01da` a egalement passe la CI.
 
-Aucune execution locale sous Windows n'a ete effectuee dans cette session.
+Execution automatisee reussie ; aucune execution locale sous Windows n'a ete effectuee dans cette session.
 
 ## Limites connues
 
@@ -45,6 +45,6 @@ Aucune execution locale sous Windows n'a ete effectuee dans cette session.
 
 ## Decision provisoire
 
-**P02-ITERATION-1 : validation technique partielle sous controle CI ; aucune validation cognitive ou linguistique.**
+**P02-ITERATION-1 : tests unitaires et balayage structurel de 120 cas reussis sous CI ; aucune validation cognitive ou linguistique.**
 
 Poursuivre seulement apres CI verte de la revision courante. Ensuite, construire un banc DEV plus riche, puis un banc VAL separe, scelle avant toute evaluation. Ne pas fusionner dans `main` avant revue des diffs et verification locale.

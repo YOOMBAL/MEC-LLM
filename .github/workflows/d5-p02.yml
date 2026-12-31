@@ -2,7 +2,7 @@ name: D5-P02 tests
 
 on:
   push:
-    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations]
+    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - "RECHERCHE_D/d5_p03/**"
@@ -13,6 +13,7 @@ on:
       - "RECHERCHE_D/d5_p08/**"
       - "RECHERCHE_D/d5_p09/**"
       - "RECHERCHE_D/d5_p10/**"
+      - "RECHERCHE_D/d5_p11/**"
       - ".github/workflows/d5-p02.yml"
   pull_request:
     branches: [main, dev/d5-p02-clean]
@@ -69,5 +70,9 @@ jobs:
         run: python -m compileall -q RECHERCHE_D/d5_p10
       - name: Executer les tests unitaires D5-P10
         run: python -m unittest discover -s RECHERCHE_D/d5_p10 -p "test_*.py" -v
+      - name: Compiler le module D5-P11
+        run: python -m compileall -q RECHERCHE_D/d5_p11
+      - name: Executer les tests unitaires D5-P11
+        run: python -m unittest discover -s RECHERCHE_D/d5_p11 -p "test_*.py" -v
       - name: Executer le banc DEV de 120 cas
         run: python RECHERCHE_D/d5_p02/banc_dev_d5_p02.py

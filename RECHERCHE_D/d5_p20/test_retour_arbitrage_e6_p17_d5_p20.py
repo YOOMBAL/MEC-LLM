@@ -25,6 +25,7 @@ from decisions_e6 import RegistreDecisions
 from memoire_longue_e7 import MemoireLongue
 from integration_cognitive_c12 import MoteurCognitif, ComprehensionSituation
 from apprentissage_contrastif_d5_p15 import ObservationRelation
+from adaptateur_memoire_e1_e7_d5_p17 import proposer_depuis_e1_e7
 from ancrage_c12_relations_d5_p19 import orchestrer_avec_ancrage_C12
 from retour_arbitrage_e6_p17_d5_p20 import (
     ErreurRetourE6P20, importer_arbitrage_humain_e6_vers_p17,
@@ -153,6 +154,10 @@ class TestsD5P20(unittest.TestCase):
         snapshot = charger_depuis_e1_e7(e1, e7)
         self.assertEqual(snapshot.nombre_jugements_utilisables, 1)
         self.assertEqual(snapshot.memoire.jugements[0].decision, "EQUIVALENT")
+        proposition = proposer_depuis_e1_e7(e1, e7, a, b)
+        self.assertEqual(proposition.resultat.statut, "CANDIDAT_A_VERIFIER")
+        self.assertEqual(proposition.resultat.decision_candidate, "EQUIVALENT")
+        self.assertEqual(proposition.references_e1, (result.entree_e1_p17,))
 
     def test_decision_e6_pas_appliquee_refusee(self):
         e1, e2, e6, e7, c12, s, a, b, anchor, p19 = environnement()

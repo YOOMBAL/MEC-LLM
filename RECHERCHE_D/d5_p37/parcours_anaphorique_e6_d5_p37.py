@@ -1,0 +1,276 @@
+# -*- coding: utf-8 -*-
+"""D5-P37 — parcours intégré de deux pronoms résolus vers un arbitrage E6.
+
+Chaîne : antécédents explicites P35 -> observations P17 via P36 -> faits
+structurés C12 -> ancrage P19 -> évaluation P17 et proposition humaine E6 P18.
+Aucun label humain n'est créé automatiquement.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from pathlib import Path
+import sys
+
+_ROOT = Path(__file__).resolve().parents[1]
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37"):
+    _chemin = str(_ROOT / _dossier)
+    if _chemin not in sys.path:
+        sys.path.insert(0, _chemin)
+_C12 = Path(__file__).resolve().parents[2] / "C12_EXPERIMENTAL"
+_ESPACE = Path(__file__).resolve().parents[2] / "ESPACE_EXP_E"
+for _chemin in (_C12, _ESPACE):
+    if str(_chemin) not in sys.path:
+        sys.path.insert(0, str(_chemin))
+
+from integration_cognitive_c12 import ComprehensionSituation
+from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
+from resolution_pronom_objet_p35 import (
+    ContexteAnaphoriqueP35, ResultatResolutionP35, resoudre_pronom_objet_p35,
+)
+from pont_pronom_observation_p17_d5_p36 import (
+    RequeteObservationP36, ResultatObservationP36,
+    convertir_resolution_p35_en_observation_p17,
+)
+from ancrage_c12_relations_d5_p19 import (
+    ResultatAncrageP19, orchestrer_avec_ancrage_C12,
+)
+
+
+class ErreurParcoursAnaphoriqueP37(ValueError):
+    """Contrat du parcours pronominal C12/P17/E6 violé."""
+
+
+@dataclass(frozen=True)
+class RequeteParcoursP37:
+    situation_id: str
+    phrase_source: str
+    phrase_cible: str
+    contexte_source: ContexteAnaphoriqueP35
+    contexte_cible: ContexteAnaphoriqueP35
+    domaine_source: str
+    domaine_cible: str
+    observation_source_id: str
+    observation_cible_id: str
+    preuve_source_id: str
+    preuve_cible_id: str
+    localisateur_source: str
+    localisateur_cible: str
+    justification_ancrage: str
+    contexte_observation_source: tuple[str, ...] = ()
+    contexte_observation_cible: tuple[str, ...] = ()
+
+    def __post_init__(self):
+        requis = (
+            self.situation_id, self.phrase_source, self.phrase_cible,
+            self.domaine_source, self.domaine_cible,
+            self.observation_source_id, self.observation_cible_id,
+            self.preuve_source_id, self.preuve_cible_id,
+            self.localisateur_source, self.localisateur_cible,
+            self.justification_ancrage,
+        )
+        if any(not isinstance(x, str) or not x.strip() for x in requis):
+            raise ErreurParcoursAnaphoriqueP37("champs_obligatoires_absents")
+        if self.domaine_source == self.domaine_cible:
+            raise ErreurParcoursAnaphoriqueP37(
+                "un_transfert_interdomaines_exige_deux_domaines_distincts"
+            )
+        if self.observation_source_id == self.observation_cible_id:
+            raise ErreurParcoursAnaphoriqueP37(
+                "identifiants_observation_source_cible_doivent_etre_distincts"
+            )
+        if not isinstance(self.contexte_source, ContexteAnaphoriqueP35):
+            raise ErreurParcoursAnaphoriqueP37("contexte_source_P35_requis")
+        if not isinstance(self.contexte_cible, ContexteAnaphoriqueP35):
+            raise ErreurParcoursAnaphoriqueP37("contexte_cible_P35_requis")
+
+
+@dataclass(frozen=True)
+class ResultatParcoursP37:
+    statut: str
+    resolution_source: ResultatResolutionP35
+    resolution_cible: ResultatResolutionP35
+    observation_source: ResultatObservationP36 | None
+    observation_cible: ResultatObservationP36 | None
+    situation_c12: ComprehensionSituation | None
+    ancrage_p19: ResultatAncrageP19 | None
+    proposition_e6_id: str | None
+    raisons: tuple[str, ...]
+
+
+def _fragment_fait(observation) -> str:
+    roles = {role: ident for role, ident in (
+        ("agent", None), ("patient", None)
+    )}
+    if tuple(observation.roles) != ("agent", "patient"):
+        raise ErreurParcoursAnaphoriqueP37("roles_P17_non_canoniques")
+    arguments = dict(observation.types_par_role)
+    # Les identités proviennent des observations P35/P36 et sont conservées
+    # dans le résultat de résolution; aucune identité n'est reconstruite ici.
+    return ""
+
+
+def _fait_depuis_observation(observation) -> str:
+    return (
+        f"FAIT: {observation.predicat}("
+        f"{observation.identifiant_agent},{observation.identifiant_patient})"
+    )
+
+
+def lancer_parcours_anaphorique_vers_e6(
+    e1,
+    e6,
+    e7,
+    moteur_c12,
+    requete: RequeteParcoursP37,
+    lexique_entites: dict[str, EntreeEntiteP22],
+    lexique_verbes: tuple[EntreeVerbeP22, ...],
+    *,
+    seuil: float = 0.62,
+    marge_minimale: float = 0.12,
+) -> ResultatParcoursP37:
+    """Traite deux phrases à clitiques objets puis soumet un arbitrage humain.
+
+    Toute ambiguïté, absence d'antécédent ou incompatibilité lexicale bloque la
+    chaîne avant E6. Les deux observations doivent être candidates P17 sourcées.
+    """
+    if getattr(e7, "memoire", None) is not e1:
+        raise ErreurParcoursAnaphoriqueP37("E7_et_E1_non_partages")
+    if getattr(e6, "_memoire", None) is not e1:
+        raise ErreurParcoursAnaphoriqueP37("E6_et_E1_non_partages")
+    if getattr(moteur_c12, "_memoire", None) is not e1:
+        raise ErreurParcoursAnaphoriqueP37("C12_et_E1_non_partages")
+    if getattr(moteur_c12, "_e6", None) is not e6:
+        raise ErreurParcoursAnaphoriqueP37("C12_et_E6_non_partages")
+    if getattr(moteur_c12, "_e7", None) is not e7:
+        raise ErreurParcoursAnaphoriqueP37("C12_et_E7_non_partages")
+    if not isinstance(requete, RequeteParcoursP37):
+        raise ErreurParcoursAnaphoriqueP37("RequeteParcoursP37_requise")
+
+    resolution_source = resoudre_pronom_objet_p35(
+        requete.phrase_source, requete.contexte_source,
+        lexique_entites, lexique_verbes,
+    )
+    if resolution_source.statut != "CANDIDAT_A_VALIDER":
+        resolution_cible = resoudre_pronom_objet_p35(
+            requete.phrase_cible, requete.contexte_cible,
+            lexique_entites, lexique_verbes,
+        )
+        return ResultatParcoursP37(
+            resolution_source.statut, resolution_source, resolution_cible,
+            None, None, None, None, None,
+            ("phrase_source_non_resolue", "aucune_proposition_E6_creee"),
+        )
+
+    resolution_cible = resoudre_pronom_objet_p35(
+        requete.phrase_cible, requete.contexte_cible,
+        lexique_entites, lexique_verbes,
+    )
+    if resolution_cible.statut != "CANDIDAT_A_VALIDER":
+        return ResultatParcoursP37(
+            resolution_cible.statut, resolution_source, resolution_cible,
+            None, None, None, None, None,
+            ("phrase_cible_non_resolue", "aucune_proposition_E6_creee"),
+        )
+
+    observation_source = convertir_resolution_p35_en_observation_p17(
+        resolution_source,
+        RequeteObservationP36(
+            requete.observation_source_id, requete.domaine_source,
+            requete.preuve_source_id, requete.localisateur_source,
+            requete.contexte_observation_source,
+        ),
+    )
+    observation_cible = convertir_resolution_p35_en_observation_p17(
+        resolution_cible,
+        RequeteObservationP36(
+            requete.observation_cible_id, requete.domaine_cible,
+            requete.preuve_cible_id, requete.localisateur_cible,
+            requete.contexte_observation_cible,
+        ),
+    )
+    if (
+        observation_source.statut != "CANDIDAT_A_VALIDER"
+        or observation_source.observation is None
+    ):
+        return ResultatParcoursP37(
+            observation_source.statut, resolution_source, resolution_cible,
+            observation_source, observation_cible, None, None, None,
+            ("observation_source_P17_non_resolue", "aucune_proposition_E6_creee"),
+        )
+    if (
+        observation_cible.statut != "CANDIDAT_A_VALIDER"
+        or observation_cible.observation is None
+    ):
+        return ResultatParcoursP37(
+            observation_cible.statut, resolution_source, resolution_cible,
+            observation_source, observation_cible, None, None, None,
+            ("observation_cible_P17_non_resolue", "aucune_proposition_E6_creee"),
+        )
+
+    source_prop = resolution_source.proposition
+    cible_prop = resolution_cible.proposition
+    fragment_source = (
+        f"FAIT: {source_prop.predicat}("
+        f"{source_prop.arguments[0].identifiant},"
+        f"{source_prop.arguments[1].identifiant})"
+    )
+    fragment_cible = (
+        f"FAIT: {cible_prop.predicat}("
+        f"{cible_prop.arguments[0].identifiant},"
+        f"{cible_prop.arguments[1].identifiant})"
+    )
+    texte_situation = "\n".join((
+        f"OBJET: transfert anaphorique {requete.domaine_source} vers {requete.domaine_cible}",
+        fragment_source,
+        fragment_cible,
+        "QUESTION: les deux relations peuvent-elles être rapprochées ?",
+    ))
+    situation = ComprehensionSituation(requete.situation_id, texte_situation)
+    ancrage = {
+        "fragment_source": fragment_source,
+        "fragment_cible": fragment_cible,
+        "justification": requete.justification_ancrage,
+    }
+    resultat_p19 = orchestrer_avec_ancrage_C12(
+        e1, e6, e7, moteur_c12, situation,
+        observation_source.observation,
+        observation_cible.observation,
+        ancrage,
+        seuil=seuil, marge_minimale=marge_minimale, cycle="D5-P37",
+    )
+    orchestration = resultat_p19.orchestration_p18
+    did = (
+        orchestration.proposition_e6_id
+        if orchestration is not None else None
+    )
+    if resultat_p19.statut_ancrage != "OK":
+        return ResultatParcoursP37(
+            resultat_p19.statut_ancrage,
+            resolution_source, resolution_cible,
+            observation_source, observation_cible,
+            situation, resultat_p19, None,
+            resultat_p19.raisons,
+        )
+    if orchestration is None or did is None:
+        return ResultatParcoursP37(
+            "REFUS_STRUCTUREL_P17",
+            resolution_source, resolution_cible,
+            observation_source, observation_cible,
+            situation, resultat_p19, None,
+            ("P17_a_refuse_la_comparaison_structurelle", "aucune_proposition_E6_creee"),
+        )
+    return ResultatParcoursP37(
+        "PROPOSITION_E6_CREEE",
+        resolution_source, resolution_cible,
+        observation_source, observation_cible,
+        situation, resultat_p19, did,
+        (
+            "deux_pronoms_resolus_par_antecedents_explicites",
+            "observations_P17_creees_sans_persistance_automatique",
+            "preuves_des_antécédents_conservees",
+            "faits_C12_construits_depuis_les_identites_resolues",
+            "ancrage_P19_verifie",
+            "arbitrage_humain_E6_requis",
+            "aucun_label_P17_ni_fait_valide_automatiquement",
+        ),
+    )

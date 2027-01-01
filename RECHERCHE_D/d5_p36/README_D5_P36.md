@@ -23,3 +23,8 @@ P36 ne rend pas la résolution plus autonome; il transporte une résolution expl
 
 ## Tests
 python -m unittest discover -s RECHERCHE_D/d5_p36 -p "test_*.py" -v
+
+
+## Extension P45 — rôles datifs
+
+P36 accepte désormais deux schémas explicites : `agent/patient` pour le COD et `agent/destinataire` pour les pronoms indirects P45. Le second rôle est vérifié contre l'identité exacte de l'antécédent, puis conservé tel quel dans `ObservationRelation.roles` et `types_par_role`. Aucun destinataire n'est assimilé à un patient.

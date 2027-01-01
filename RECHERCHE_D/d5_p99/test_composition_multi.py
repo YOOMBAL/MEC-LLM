@@ -38,7 +38,7 @@ class TestCompositionMulti(unittest.TestCase):
               "empreinte_train": self.hypotheses["empreinte_train"],
               "hypotheses": [h for h in self.hypotheses["hypotheses"]
                              if h["forme_depart"] == "chat"
-                             and h["forme_arrivee"] == "pluie"
+                             and h["forme_arrivee"] == "orage"
                              and h["longueur"] == 3]}
         resultat = evaluer_chemins(
             self.modele, hs, ["un chat tombe", "un orage tombe"])
@@ -50,7 +50,7 @@ class TestCompositionMulti(unittest.TestCase):
               "empreinte_train": self.hypotheses["empreinte_train"],
               "hypotheses": [h for h in self.hypotheses["hypotheses"]
                              if h["forme_depart"] == "chat"
-                             and h["forme_arrivee"] == "pluie"
+                             and h["forme_arrivee"] == "orage"
                              and h["longueur"] == 3]}
         resultat = evaluer_chemins(self.modele, hs, ["le soleil brille"])
         self.assertEqual(resultat["predictions_corroborees"], 0)
@@ -76,7 +76,7 @@ class TestCompositionMulti(unittest.TestCase):
         # Les chemins chat -> ... -> loup ne sont pas proposés comme nouveauté.
         for h in resultat["hypotheses"]:
             self.assertNotEqual({h["forme_depart"], h["forme_arrivee"]},
-                                {"chat", "orage"})
+                                {"chat", "loup"})
 
     def test_test_ne_modifie_pas_modele(self):
         avant = repr(self.modele)

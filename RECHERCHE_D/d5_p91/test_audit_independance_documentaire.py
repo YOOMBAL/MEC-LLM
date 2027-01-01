@@ -86,6 +86,23 @@ class TestAuditIndependanceDocumentaire(unittest.TestCase):
         self.assertFalse(r["independance_editoriale_certifiee"])
         self.assertIsNone(r["decision_automatique_exclusion"])
 
+    def test_aucun_ngramme_ne_traverse_une_frontiere_de_phrase(self):
+        d = [
+            {"document_id": "A", "phrases": [
+                "alpha beta gamma delta epsilon",
+                "zeta eta theta iota kappa",
+            ]},
+            {"document_id": "B", "phrases": [
+                "omega beta gamma delta epsilon",
+                "zeta eta theta iota lambda",
+            ]},
+        ]
+        r = auditer_independance_documentaire(
+            d, taille_ngramme=5, minimum_tokens=10,
+            seuil_chevauchement_modere=0.2,
+        )
+        self.assertEqual(r["comparaisons"][0]["nombre_ngrams_communs"], 0)
+
     def test_normalisation_accents_et_casse(self):
         d = [
             {"document_id": "A", "phrases": ["ÉTUDE sérieuse des données scientifiques très utiles aujourd'hui."]},

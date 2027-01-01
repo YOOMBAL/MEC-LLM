@@ -73,7 +73,10 @@ def comparer_strategies(train: Iterable[dict[str, Any]],
     train = _valider_exemples(train, "TRAIN")
     revision = _valider_exemples(revision, "REVISION")
     test = _valider_exemples(test, "TEST")
-    if set(map(id, train)) & set(map(id, revision)) or set(map(id, train)) & set(map(id, test)):
+    ids_train, ids_revision, ids_test = map(
+        lambda groupe: set(map(id, groupe)), (train, revision, test)
+    )
+    if ids_train & ids_revision or ids_train & ids_test or ids_revision & ids_test:
         raise ErreurComparaison("Une même instance ne peut appartenir à deux partitions.")
 
     regles_initiales = induire_regles(

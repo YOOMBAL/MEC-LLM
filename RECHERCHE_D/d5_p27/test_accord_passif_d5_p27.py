@@ -11,6 +11,7 @@ for dossier in ("d5_p15", "d5_p22", "d5_p23", "d5_p25", "d5_p27"):
 
 from parseur_francais_prudent_d5_p22 import (
     EntreeEntiteP22, EntreeVerbeP22, analyser_phrase_francaise,
+    normaliser_forme_verbale,
 )
 from pont_p22_observation_p17_d5_p23 import (
     RequeteObservationP23, convertir_phrase_en_observation_p17,
@@ -60,6 +61,25 @@ def verbes_accordes():
 
 
 class TestsD5P27(unittest.TestCase):
+    def test_mesure_et_mesure_participe_ne_sont_pas_confondus(self):
+        entites = entites_completes()
+        verbes = verbes_accordes()
+        actif = analyser_phrase_francaise(
+            "Le capteur mesure la pression.", entites, verbes
+        )
+        passif = analyser_phrase_francaise(
+            "Le niveau est mesuré par le capteur.", entites, verbes,
+            verifier_accord_passif=True,
+        )
+        self.assertNotEqual(
+            normaliser_forme_verbale("mesure"),
+            normaliser_forme_verbale("mesuré"),
+        )
+        self.assertEqual(actif.statut, "CANDIDAT_A_VALIDER")
+        self.assertEqual(passif.statut, "CANDIDAT_A_VALIDER")
+        self.assertEqual(actif.proposition.voix, "active")
+        self.assertEqual(passif.proposition.voix, "passive")
+
     def test_passif_feminin_singulier_accorde_en_mode_strict(self):
         r = analyser_phrase_francaise(
             "La pression est mesurée par le capteur.",

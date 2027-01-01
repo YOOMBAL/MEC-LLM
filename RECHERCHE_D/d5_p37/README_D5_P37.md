@@ -29,3 +29,14 @@ Le parcours P37 route maintenant les clitiques objets par P38 :
 - les deux familles rejoignent le même pont P36 et la même chaîne C12/P19/E6.
 
 Le banc P37 ajoute deux scénarios de bout en bout : deux élisions résolues vers une proposition E6 non appliquée, et deux antécédents singuliers possibles qui bloquent le parcours. Tests internes, non indépendants.
+
+
+## Extension P40 / raccord P41
+
+P37 accepte désormais, en plus des clitiques simples P35/P38, une forme contrôlée au passé composé avec auxiliaire avoir et COD antéposé. L'appelant fournit explicitement le lexique des participes passés P40. Les deux phrases continuent par le même pont P36 et la chaîne C12/P19/E6.
+
+Deux tests intégrés vérifient :
+- deux phrases au passé composé correctement accordées conduisent à une proposition E6 non appliquée ;
+- un participe incompatible avec les traits de l'antécédent bloque le parcours avant E1/E6.
+
+La forme composée ne prend pas en charge la négation, le passif, l'auxiliaire être ou les formes non lexicalisées. Tests internes, non indépendants.

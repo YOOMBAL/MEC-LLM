@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -18,6 +18,7 @@ from decisions_e6 import RegistreDecisions
 from memoire_longue_e7 import MemoireLongue
 from integration_cognitive_c12 import MoteurCognitif
 from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
+from resolution_pronom_compose_p40 import EntreeParticipePasseP40
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, MentionAntecedentP35
 from parcours_anaphorique_e6_d5_p37 import (
     ErreurParcoursAnaphoriqueP37, RequeteParcoursP37,
@@ -239,6 +240,95 @@ class TestsD5P37(unittest.TestCase):
         self.assertIsNone(r.proposition_e6_id)
         self.assertEqual(e6.nb(), 0)
         self.assertEqual(e1.nb(), 0)
+
+
+    def test_deux_phrases_passe_compose_atteignent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        participes = (
+            EntreeParticipePasseP40(
+                "mesurée", "mesurer", "MESURER", "mesure", "feminin", "singulier"
+            ),
+            EntreeParticipePasseP40(
+                "contrôlé", "contrôler", "CONTROLER", "contrôle", "masculin", "singulier"
+            ),
+        )
+        ctx_s = "La pression est stable."
+        ctx_t = "Le niveau reste normal."
+        req = request(
+            phrase_source="Le capteur l'a mesurée.",
+            phrase_cible="Le détecteur l'a contrôlé.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                                "feminin", "singulier", "DOC-PC-S", "doc:pc:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "niveau", "NIVEAU-01", "grandeur",
+                                "masculin", "singulier", "DOC-PC-T", "doc:pc:cible"),)
+            ),
+            domaine_source="mesure_composee",
+            domaine_cible="controle_compose",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_participes_passe_compose=participes,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
+        self.assertEqual(r.observation_source.observation.predicat, "MESURER")
+        self.assertEqual(r.observation_cible.observation.predicat, "CONTROLER")
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_cible.observation.contexte)
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve,
+            "Le capteur l'a mesurée.",
+        )
+        self.assertEqual(
+            r.observation_cible.observation.extrait_preuve,
+            "Le détecteur l'a contrôlé.",
+        )
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
+
+    def test_mauvais_accord_passe_compose_bloque_avant_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        participes = (
+            EntreeParticipePasseP40(
+                "mesuré", "mesurer", "MESURER", "mesure", "masculin", "singulier"
+            ),
+            EntreeParticipePasseP40(
+                "contrôlé", "contrôler", "CONTROLER", "contrôle", "masculin", "singulier"
+            ),
+        )
+        ctx_s = "La pression est stable."
+        ctx_t = "Le niveau reste normal."
+        req = request(
+            phrase_source="Le capteur l'a mesuré.",
+            phrase_cible="Le détecteur l'a contrôlé.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                                "feminin", "singulier", "DOC-PC-BAD", "doc:pc:bad"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "niveau", "NIVEAU-01", "grandeur",
+                                "masculin", "singulier", "DOC-PC-GOOD", "doc:pc:good"),)
+            ),
+            domaine_source="mesure_composee",
+            domaine_cible="controle_compose",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_participes_passe_compose=participes,
+        )
+        self.assertEqual(r.statut, "REFUS")
+        self.assertIsNone(r.proposition_e6_id)
+        self.assertEqual(e6.nb(), 0)
+        self.assertEqual(e1.nb(), 0)
+
 
 
 if __name__ == "__main__":

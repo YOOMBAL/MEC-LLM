@@ -394,3 +394,32 @@ def resoudre_pronom_objet_passe_compose_p40(
             "aucune_persistance_E1_ni_label_humain_cree",
         ),
     )
+
+
+def resoudre_pronom_objet_p40(
+    texte: str,
+    contexte: ContexteAnaphoriqueP35,
+    lexique_entites: Mapping[
+        str, EntreeEntiteP22 | Sequence[EntreeEntiteP22]
+    ],
+    lexique_verbes: Sequence[EntreeVerbeP22],
+    lexique_participes: Sequence[EntreeParticipePasseP40] = (),
+) -> ResultatResolutionP35:
+    """Route les clitiques simples vers P35/P38 et les composés vers P40."""
+    if isinstance(texte, str) and texte.strip():
+        try:
+            jetons = tokeniser(texte.strip())
+        except ValueError:
+            jetons = ()
+        if (
+            len(jetons) >= 5
+            and jetons[-3].normalise in {"le", "la", "les", "l"}
+            and jetons[-2].normalise in {"a", "ont"}
+        ):
+            return resoudre_pronom_objet_passe_compose_p40(
+                texte, contexte, lexique_entites, lexique_verbes,
+                lexique_participes,
+            )
+    return resoudre_pronom_objet_p38(
+        texte, contexte, lexique_entites, lexique_verbes
+    )

@@ -282,7 +282,7 @@ jobs:
       - name: Exécuter les tests unitaires D5-P52
         run: python -m unittest discover -s RECHERCHE_D/d5_p52 -p "test_*.py" -v
       - name: Compiler la négation COD pluriel D5-P53
-        run: python -m compileall -q RECHERCHE_D/d5_p53 RECHERCHE_D/d5_p51 RECHERCHE_D/d5_p52
+        run: python -m compileall -q RECHERCHE_D/d5_p53 RECHERCHE_D/d5_p36 RECHERCHE_D/d5_p51 RECHERCHE_D/d5_p52
       - name: Exécuter les tests unitaires D5-P53
         run: python -m unittest discover -s RECHERCHE_D/d5_p53 -p "test_*.py" -v
       - name: Compiler le parcours anaphorique D5-P37

@@ -26,7 +26,6 @@ from parseur_francais_prudent_d5_p22 import (
     EntreeVerbeP22,
     analyser_phrase_francaise,
 )
-from inducteur_regles import ErreurInduction
 
 
 class ErreurAdaptateurP58(ValueError):

@@ -114,7 +114,7 @@ class TestsD5P50(unittest.TestCase):
             patient_text="La lettre est prête.",patient_word="lettre",
             patient_id="LET-01",patient_gender="feminin",
         )
-        r=self.resoudre("Le technicien le lui a donné.",pc,dc)
+        r=self.resoudre("Le technicien la lui a donné.",pc,dc)
         self.assertEqual(r.statut,"REFUS")
 
     def test_mauvais_auxiliaire_a_ont_refuse(self):

@@ -14,7 +14,7 @@ def documents():
     ]
 class TestTemoinsPlacebo(unittest.TestCase):
     def run_report(self,seed=11):
-        return analyser_temoins_placebo(hypotheses(),documents(),nombre_temoins=19,repetitions_permutation_p87=5,graine=seed)
+        return analyser_temoins_placebo(hypotheses(),documents(),nombre_temoins=19,repetitions_permutation_p87=19,graine=seed)
     def test_19_temoins_et_verification(self):
         r=self.run_report(); self.assertEqual(len(r["temoins"]),19); self.assertTrue(verifier_temoins_placebo(r))
     def test_determinisme(self):

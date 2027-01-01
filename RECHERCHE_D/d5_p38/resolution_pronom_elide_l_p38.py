@@ -216,3 +216,25 @@ def resoudre_pronom_elide_l_p38(
             "aucune_resolution_par_proximite_ou_par_genre_seul",
         ),
     )
+
+
+def resoudre_pronom_objet_p38(
+    texte: str,
+    contexte: ContexteAnaphoriqueP35,
+    lexique_entites: Mapping[
+        str, EntreeEntiteP22 | Sequence[EntreeEntiteP22]
+    ],
+    lexique_verbes: Sequence[EntreeVerbeP22],
+) -> ResultatResolutionP35:
+    """Route « l' / l’ » vers P38 et le/la/les vers le résolveur P35.
+
+    Le résultat conserve le contrat P35, ce qui permet aux ponts P36/P37 de
+    consommer les deux familles de clitiques sans modifier leur provenance.
+    """
+    if isinstance(texte, str) and _ELISION.search(texte):
+        return resoudre_pronom_elide_l_p38(
+            texte, contexte, lexique_entites, lexique_verbes
+        )
+    return resoudre_pronom_objet_p35(
+        texte, contexte, lexique_entites, lexique_verbes
+    )

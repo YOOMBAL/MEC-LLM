@@ -19,3 +19,13 @@ Relier les résolutions anaphoriques P35 aux observations P17 puis à la chaîne
 
 ## Limites
 P37 ne résout que des pronoms objets simples pris en charge par P35. Le lexique, les antécédents et leurs sources sont fournis explicitement. Tests internes, non indépendants.
+
+
+## Extension P38 / raccord P39
+
+Le parcours P37 route maintenant les clitiques objets par P38 :
+- « le / la / les » restent traités par P35 ;
+- « l' / l’ » sont traités par P38, avec exigence d'une identité singulière unique ;
+- les deux familles rejoignent le même pont P36 et la même chaîne C12/P19/E6.
+
+Le banc P37 ajoute deux scénarios de bout en bout : deux élisions résolues vers une proposition E6 non appliquée, et deux antécédents singuliers possibles qui bloquent le parcours. Tests internes, non indépendants.

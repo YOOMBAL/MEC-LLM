@@ -118,6 +118,31 @@ class TestsD5P26(unittest.TestCase):
         with self.assertRaises(ErreurSignatureP26):
             signer_proposition(mauvaise)
 
+    def test_temps_present_et_passe_compose_changent_la_signature(self):
+        entites = {
+            "pression": EntreeEntiteP22(
+                "pression-01", "grandeur", genre="feminin", nombre="singulier"
+            ),
+            "capteur": EntreeEntiteP22(
+                "capteur-01", "instrument", genre="masculin", nombre="singulier"
+            ),
+        }
+        verbes = (
+            EntreeVerbeP22(("mesurée",), "mesurer", "MESURER",
+                "passif_patient_par_agent", "feminin", "singulier"),
+        )
+        present = analyser_phrase_francaise(
+            "La pression est mesurée par le capteur.",
+            entites, verbes, verifier_accord_passif=True,
+        )
+        passe = analyser_phrase_francaise(
+            "La pression a été mesurée par le capteur.",
+            entites, verbes, verifier_accord_passif=True,
+        )
+        comparaison = comparer_resultats_parse(present, passe)
+        self.assertFalse(comparaison.meme_signature)
+        self.assertEqual(comparaison.differences, ("temps_grammatical",))
+
     def test_meme_signature_ne_depend_pas_de_la_voix_ou_surface(self):
         resultat = parse("La pression est mesurée par le capteur.")
         proposition = resultat.proposition

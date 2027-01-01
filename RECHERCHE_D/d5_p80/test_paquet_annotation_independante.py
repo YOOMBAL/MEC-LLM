@@ -80,13 +80,17 @@ class TestPaquetAnnotationIndependante(unittest.TestCase):
 
     def test_refuse_contextes_insuffisants(self):
         phrases = ["Le chat mange ici.", "Le chien dort dehors."]
-        with self.assertRaises(ErreurAnnotationIndependante):
-            construire_paquet_annotation(
-                self.classes,
-                phrases,
-                empreinte_train="a" * 64,
-                contextes_minimaux_par_forme=3,
-            )
+        paquet = construire_paquet_annotation(
+            self.classes,
+            phrases,
+            empreinte_train="a" * 64,
+            contextes_minimaux_par_forme=3,
+        )
+        self.assertEqual(paquet["nombre_items_evaluables"], 0)
+        self.assertEqual(
+            paquet["non_evaluables"][0]["raison"],
+            "CONTEXTES_TEST_INSUFFISANTS",
+        )
 
     def test_graine_vide_refusee(self):
         with self.assertRaises(ErreurAnnotationIndependante):

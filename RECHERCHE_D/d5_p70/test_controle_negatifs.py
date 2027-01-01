@@ -12,7 +12,7 @@ class TestControlesNegatifs(unittest.TestCase):
             "Le chien mange dehors.",
             "Le chien dort ici.",
             "La femme marche rapidement.",
-            "L'homme travaille lentement.",
+            "Un homme travaille lentement.",
         ]
         self.test = [
             "Un chat mange dehors.",
@@ -20,7 +20,7 @@ class TestControlesNegatifs(unittest.TestCase):
             "Un chien mange ici.",
             "Un chien dort dehors.",
             "Une femme marche rapidement.",
-            "Un homme travaille lentement.",
+            "Cet homme travaille lentement.",
         ]
         self.references = [
             {"forme_a": "chat", "forme_b": "chien", "attendu": True},

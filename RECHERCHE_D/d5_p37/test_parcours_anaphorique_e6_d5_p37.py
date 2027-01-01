@@ -45,6 +45,7 @@ def lexiques():
         "température": EntreeEntiteP22("TEMPERATURE-01", "grandeur", "feminin", "singulier"),
         "débit": EntreeEntiteP22("DEBIT-01", "grandeur", "masculin", "singulier"),
         "technicien": EntreeEntiteP22("TECH-01", "personne", "masculin", "singulier"),
+        "techniciens": EntreeEntiteP22("TECHS-01", "personne", "masculin", "pluriel"),
         "client": EntreeEntiteP22("CLIENT-01", "personne", "masculin", "singulier"),
         "opérateurs": EntreeEntiteP22("OPERATEURS-01", "personne", "masculin", "pluriel"),
     }

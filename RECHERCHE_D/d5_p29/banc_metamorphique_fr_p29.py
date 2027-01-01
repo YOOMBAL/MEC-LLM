@@ -11,9 +11,16 @@ Ce fichier n'est pas une évaluation scientifique indépendante.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, asdict
+from dataclasses import dataclass
 import json
-from typing import Callable
+from pathlib import Path
+import sys
+
+_ROOT = Path(__file__).resolve().parents[1]
+for _dossier in ("d5_p22", "d5_p26"):
+    _chemin = str(_ROOT / _dossier)
+    if _chemin not in sys.path:
+        sys.path.insert(0, _chemin)
 
 from parseur_francais_prudent_d5_p22 import (
     EntreeEntiteP22, EntreeVerbeP22, analyser_phrase_francaise,

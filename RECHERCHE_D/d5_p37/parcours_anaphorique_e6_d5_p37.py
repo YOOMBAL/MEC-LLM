@@ -206,6 +206,8 @@ def lancer_parcours_anaphorique_vers_e6(
         f"OBJET: transfert anaphorique {requete.domaine_source} vers {requete.domaine_cible}",
         fragment_source,
         fragment_cible,
+        f"PROPRIETE: polarite_source={source_prop.polarite}",
+        f"PROPRIETE: polarite_cible={cible_prop.polarite}",
         "QUESTION: les deux relations peuvent-elles être rapprochées ?",
     ))
     situation = ComprehensionSituation(requete.situation_id, texte_situation)

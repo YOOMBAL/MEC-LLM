@@ -156,17 +156,18 @@ class TestsD5P48(unittest.TestCase):
         r=self.resoudre("Le technicien le lui donne.",pc,dc)
         self.assertEqual(r.statut,"AMBIGU")
 
-    def test_agents_differents_refuses(self):
+    def test_agent_ambigu_bloque_les_deux_analyses(self):
         e,v,d=lexiques()
-        e["autre_technicien"]=EntreeEntiteP22("TECH-02","personne","masculin","singulier")
+        e["technicien"] = (
+            EntreeEntiteP22("TECH-01","personne","masculin","singulier"),
+            EntreeEntiteP22("TECH-02","personne","masculin","singulier"),
+        )
         tp="Le document est prêt."
         td="La cliente attend."
         pc=ContexteAnaphoriqueP35(tp,(mention(tp,"document","DOC-01","masculin","singulier","objet"),))
         dc=ContexteAnaphoriqueP35(td,(mention(td,"cliente","CLI-01","feminin","singulier","personne"),))
-        # The agent is resolved from the same phrase and therefore cannot diverge
-        # unless a lexical collision is introduced; duplicate agent forms stay ambiguous.
         r=self.resoudre("Le technicien le lui donne.",pc,dc,entites=e)
-        self.assertEqual(r.statut,"CANDIDAT_A_VALIDER")
+        self.assertEqual(r.statut,"AMBIGU")
 
     def test_predicats_lexiques_incompatibles_refuses(self):
         e,v,d=lexiques()

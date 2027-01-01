@@ -72,8 +72,9 @@ class ResultatStabiliteClasses:
             "classes_test": list(self.classes_test),
             "statut": "MESURE_DE_STABILITE_DISTRIBUTIONNELLE_SANS_VERITE_GRAMMATICALE",
             "limite": (
-                "La réapparition de paires mesure une stabilité de contextes, "
-                "pas l'exactitude d'une catégorie grammaticale ou d'un sens."
+                "La réapparition de paires mesure une stabilité de contextes ; "
+                "elle ne prouve ni l'exactitude d'une catégorie grammaticale, "
+                "ni une signification commune."
             ),
         }
 

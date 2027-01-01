@@ -46,6 +46,11 @@ class TestTransfertClassesDistributionnelles(unittest.TestCase):
         self.assertLessEqual(self.resultat.taux_transfert, 1.0)
 
     def test_transfert_superieur_au_controle_permute(self):
+        # Sur cette fixture, les trois paires apprises sont reproduites
+        # dans TEST ; aucune ne passe les seuils après permutation.
+        self.assertEqual(self.resultat.nombre_paires_evaluables, 3)
+        self.assertEqual(self.resultat.taux_transfert, 1.0)
+        self.assertEqual(self.resultat.taux_transfert_controle, 0.0)
         self.assertGreater(
             self.resultat.taux_transfert,
             self.resultat.taux_transfert_controle,

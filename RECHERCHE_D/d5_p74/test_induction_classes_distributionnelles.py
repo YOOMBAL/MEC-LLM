@@ -107,8 +107,15 @@ class TestInductionClassesDistributionnelles(unittest.TestCase):
         resultat = induire_classes_distributionnelles(
             self.train, support_forme_minimal=3
         )
-        self.assertNotIn("femme", resultat.frequences_phrases)
-        self.assertNotIn("homme", resultat.frequences_phrases)
+        self.assertIn("femme", resultat.profils)
+        self.assertIn("homme", resultat.profils)
+        formes_proposees = {
+            forme
+            for classe in resultat.classes
+            for forme in classe["formes"]
+        }
+        self.assertNotIn("femme", formes_proposees)
+        self.assertNotIn("homme", formes_proposees)
 
     def test_seuil_invalide_refuse(self):
         with self.assertRaises(ErreurInductionClasses):

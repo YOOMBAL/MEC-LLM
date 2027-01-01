@@ -1,0 +1,30 @@
+name: D5-P56 external VAL verifier
+
+on:
+  push:
+    branches: [research/d5-p56-generalisation-protocol]
+    paths:
+      - "RECHERCHE_D/d5_p56/**"
+      - ".github/workflows/d5-p56.yml"
+  pull_request:
+    branches: [dev/d5-p55-contractions-au-aux]
+    paths:
+      - "RECHERCHE_D/d5_p56/**"
+      - ".github/workflows/d5-p56.yml"
+
+jobs:
+  integrity-verifier:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compiler le vérificateur et ses tests
+        run: python -m compileall -q RECHERCHE_D/d5_p56
+      - name: Exécuter les tests synthétiques d'intégrité
+        run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v

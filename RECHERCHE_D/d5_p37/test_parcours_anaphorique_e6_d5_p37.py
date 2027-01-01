@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -402,6 +402,54 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_pronoms_indirects_negatifs_lui_leur_atteignent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("parle",), "parler", "PARLER", "present", "singulier"),
+            EntreeVerbeDativeP45(("répond",), "répondre", "REPONDRE", "present", "singulier"),
+        )
+        ctx_s = "Le client arrive."
+        ctx_t = "Les opérateurs attendent."
+        req = request(
+            phrase_source="Le technicien ne lui parle jamais.",
+            phrase_cible="Le capteur ne leur répond plus.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "client", "CLIENT-01", "personne",
+                                "masculin", "singulier", "DOC-DAT-NEG-S", "doc:dative:negative:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "opérateurs", "OPERATEURS-01", "personne",
+                                "masculin", "pluriel", "DOC-DAT-NEG-T", "doc:dative:negative:cible"),)
+            ),
+            domaine_source="communication_negative",
+            domaine_cible="reponse_negative",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; "
+            f"cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(r.observation_source.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_source.observation.polarite, "negative")
+        self.assertEqual(r.observation_cible.observation.polarite, "negative")
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve,
+            "Le technicien ne lui parle jamais.",
+        )
+        self.assertEqual(
+            r.observation_cible.observation.extrait_preuve,
+            "Le capteur ne leur répond plus.",
+        )
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_pronoms_lui_leur_traversent_P17_C12_E6_sans_confondre_patient(self):
         e1, e2, e6, e7, c12 = environment()

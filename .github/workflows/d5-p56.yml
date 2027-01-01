@@ -20,6 +20,7 @@ on:
       - "RECHERCHE_D/d5_p68/**"
       - "RECHERCHE_D/d5_p69/**"
       - "RECHERCHE_D/d5_p70/**"
+      - "RECHERCHE_D/d5_p71/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -39,6 +40,7 @@ on:
       - "RECHERCHE_D/d5_p68/**"
       - "RECHERCHE_D/d5_p69/**"
       - "RECHERCHE_D/d5_p70/**"
+      - "RECHERCHE_D/d5_p71/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:
@@ -53,8 +55,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Compiler les modules expérimentaux P56 à P70
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70
+      - name: Compiler les modules expérimentaux P56 à P71
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
@@ -85,3 +87,5 @@ jobs:
         run: python -m unittest discover -s RECHERCHE_D/d5_p69 -p "test_*.py" -v
       - name: Exécuter les contrôles négatifs et la baseline P70
         run: python -m unittest discover -s RECHERCHE_D/d5_p70 -p "test_*.py" -v
+      - name: Exécuter l’ingestion et la séparation du corpus P71
+        run: python -m unittest discover -s RECHERCHE_D/d5_p71 -p "test_*.py" -v

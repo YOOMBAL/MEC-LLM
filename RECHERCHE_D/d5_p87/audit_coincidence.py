@@ -147,11 +147,17 @@ def auditer_coincidence(
                     null.append(sum(scores_rep) / len(scores_rep))
             null_moyenne = sum(null) / len(null) if null else None
             null_95 = sorted(null)[min(len(null)-1, int(0.95 * (len(null)-1)))] if null else None
+            similarite_train = scores_train[(a, b)]
+            ecart_train_evaluation = None if observe is None else abs(similarite_train - observe)
+            fidelite_train_evaluation = None if ecart_train_evaluation is None else max(0.0, 1.0 - ecart_train_evaluation)
             paires.append({
                 "forme_a": a, "forme_b": b,
                 "support_documents_independants": support_docs,
                 "scores_par_document": par_doc,
+                "similarite_train": similarite_train,
                 "similarite_observee_moyenne": observe,
+                "ecart_absolu_train_evaluation": ecart_train_evaluation,
+                "fidelite_train_evaluation": fidelite_train_evaluation,
                 "moyenne_controle_permutation": null_moyenne,
                 "quantile_95_controle_permutation": null_95,
                 "ecart_observe_moins_nul": None if observe is None or null_moyenne is None else observe-null_moyenne,

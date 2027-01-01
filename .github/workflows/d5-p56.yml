@@ -9,6 +9,7 @@ on:
       - "RECHERCHE_D/d5_p57/**"
       - "RECHERCHE_D/d5_p58/**"
       - "RECHERCHE_D/d5_p59/**"
+      - "RECHERCHE_D/d5_p60/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -31,8 +32,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Compiler les modules expérimentaux P56 à P59
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59
+      - name: Compiler les modules expérimentaux P56 à P60
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
@@ -41,3 +42,5 @@ jobs:
         run: python -m unittest discover -s RECHERCHE_D/d5_p58 -p "test_*.py" -v
       - name: Exécuter les contrôles expérimentaux P59
         run: python -m unittest discover -s RECHERCHE_D/d5_p59 -p "test_*.py" -v
+      - name: Exécuter la comparaison TRAIN/TEST P60
+        run: python -m unittest discover -s RECHERCHE_D/d5_p60 -p "test_*.py" -v

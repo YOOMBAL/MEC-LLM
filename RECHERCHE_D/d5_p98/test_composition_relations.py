@@ -24,7 +24,8 @@ class TestCompositionRelations(unittest.TestCase):
     def test_transfert_direct_dans_test_est_detecte(self):
         resultat = evaluer_hypotheses(
             self.modele, self._chat_loup(), ["le chat dort", "le loup dort"])
-        self.assertEqual(resultat["predictions_corroborees"], 1)
+        self.assertGreaterEqual(resultat["predictions_corroborees"], 1)
+        self.assertTrue(all(d["prediction_observee"] for d in resultat["details"]))
         self.assertTrue(resultat["test_non_integre_au_modele"])
 
     def test_non_transitivite_reste_un_contre_exemple(self):

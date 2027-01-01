@@ -5,7 +5,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
-for dossier in ("RECHERCHE_D/d5_p22", "RECHERCHE_D/d5_p35", "RECHERCHE_D/d5_p36", "RECHERCHE_D/d5_p38"):
+for dossier in ("RECHERCHE_D/d5_p15", "RECHERCHE_D/d5_p22", "RECHERCHE_D/d5_p35", "RECHERCHE_D/d5_p36", "RECHERCHE_D/d5_p38"):
     chemin = ROOT / dossier
     if str(chemin) not in sys.path:
         sys.path.insert(0, str(chemin))

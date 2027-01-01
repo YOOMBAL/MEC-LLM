@@ -42,6 +42,7 @@ on:
       - "RECHERCHE_D/d5_p91/**"
       - "RECHERCHE_D/d5_p92/**"
       - "RECHERCHE_D/d5_p93/**"
+      - "RECHERCHE_D/d5_p94/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -83,6 +84,7 @@ on:
       - "RECHERCHE_D/d5_p91/**"
       - "RECHERCHE_D/d5_p92/**"
       - "RECHERCHE_D/d5_p93/**"
+      - "RECHERCHE_D/d5_p94/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:
@@ -98,7 +100,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Compiler les modules expérimentaux P56 à P93
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71 RECHERCHE_D/d5_p73 RECHERCHE_D/d5_p74 RECHERCHE_D/d5_p75 RECHERCHE_D/d5_p76 RECHERCHE_D/d5_p77 RECHERCHE_D/d5_p78 RECHERCHE_D/d5_p79 RECHERCHE_D/d5_p80 RECHERCHE_D/d5_p81 RECHERCHE_D/d5_p82 RECHERCHE_D/d5_p83 RECHERCHE_D/d5_p84 RECHERCHE_D/d5_p85 RECHERCHE_D/d5_p86 RECHERCHE_D/d5_p87 RECHERCHE_D/d5_p88 RECHERCHE_D/d5_p89 RECHERCHE_D/d5_p90 RECHERCHE_D/d5_p91 RECHERCHE_D/d5_p92 RECHERCHE_D/d5_p93
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71 RECHERCHE_D/d5_p73 RECHERCHE_D/d5_p74 RECHERCHE_D/d5_p75 RECHERCHE_D/d5_p76 RECHERCHE_D/d5_p77 RECHERCHE_D/d5_p78 RECHERCHE_D/d5_p79 RECHERCHE_D/d5_p80 RECHERCHE_D/d5_p81 RECHERCHE_D/d5_p82 RECHERCHE_D/d5_p83 RECHERCHE_D/d5_p84 RECHERCHE_D/d5_p85 RECHERCHE_D/d5_p86 RECHERCHE_D/d5_p87 RECHERCHE_D/d5_p88 RECHERCHE_D/d5_p89 RECHERCHE_D/d5_p90 RECHERCHE_D/d5_p91 RECHERCHE_D/d5_p92 RECHERCHE_D/d5_p93 RECHERCHE_D/d5_p94
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
@@ -193,3 +195,6 @@ jobs:
 
       - name: Exécuter les tests P93
         run: python -m unittest discover -s RECHERCHE_D/d5_p93 -p "test_*.py" -v
+
+      - name: Exécuter les tests P94
+        run: python -m unittest discover -s RECHERCHE_D/d5_p94 -p "test_*.py" -v

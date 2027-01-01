@@ -34,6 +34,10 @@ class TestAuditCoincidence(unittest.TestCase):
         paire = a["concepts"][0]["paires"][0]
         self.assertEqual(paire["support_documents_independants"], 3)
         self.assertIsNotNone(paire["quantile_95_controle_permutation"])
+        self.assertEqual(paire["similarite_train"], 0.8)
+        self.assertIsNotNone(paire["fidelite_train_evaluation"])
+        self.assertGreaterEqual(paire["fidelite_train_evaluation"], 0.0)
+        self.assertLessEqual(paire["fidelite_train_evaluation"], 1.0)
 
     def test_refuse_un_seul_document(self):
         with self.assertRaises(ErreurConfrontation):

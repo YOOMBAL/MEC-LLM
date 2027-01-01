@@ -10,7 +10,16 @@ from __future__ import annotations
 from dataclasses import dataclass
 import hashlib
 import json
+from pathlib import Path
+import sys
 from typing import Iterable, Sequence
+
+# P64 dépend explicitement du module P63 voisin, quel que soit le répertoire
+# depuis lequel unittest ou le module est lancé.
+_D5_DIR = Path(__file__).resolve().parent.parent
+_P63_DIR = _D5_DIR / "d5_p63"
+if str(_P63_DIR) not in sys.path:
+    sys.path.insert(0, str(_P63_DIR))
 
 from induction_cadre_surface import induire_cadre_surface, verifier_phrase
 

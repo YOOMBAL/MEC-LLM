@@ -83,10 +83,12 @@ def convertir_resolution_p35_en_observation_p17(
         raise ErreurPontP36("fragment_source_non_original")
     if len(proposition.arguments) != 2:
         raise ErreurPontP36("deux_arguments_P17_requis")
-    if tuple(a.role for a in proposition.arguments) != ("agent", "patient"):
-        raise ErreurPontP36("roles_agent_patient_non_canoniques")
+    roles = tuple(a.role for a in proposition.arguments)
+    if roles not in (("agent", "patient"), ("agent", "destinataire")):
+        raise ErreurPontP36("roles_agent_patient_ou_agent_destinataire_requis")
+    role_cible = roles[1]
     if proposition.arguments[1].identifiant != antecedent.identifiant_entite:
-        raise ErreurPontP36("patient_P17_different_de_l_antecedent_resolu")
+        raise ErreurPontP36("argument_cible_P17_different_de_l_antecedent_resolu")
     if not antecedent.preuve_id.strip() or not antecedent.localisateur.strip():
         raise ErreurPontP36("provenance_antecedent_incomplete")
 
@@ -97,8 +99,9 @@ def convertir_resolution_p35_en_observation_p17(
         for argument in proposition.arguments
     )
     contexte = tuple(requete.contexte) + (
-        "resolution_pronominale:P35",
-        "pronom_objet:" + str(resultat_p35.pronom),
+        "resolution_pronominale:P45" if role_cible == "destinataire" else "resolution_pronominale:P35",
+        ("pronom_indirect:" if role_cible == "destinataire" else "pronom_objet:")
+        + str(resultat_p35.pronom),
         "antecedent_id:" + antecedent.identifiant_entite,
         "antecedent_type:" + antecedent.type_entite,
         "antecedent_surface:" + antecedent.surface,
@@ -115,7 +118,7 @@ def convertir_resolution_p35_en_observation_p17(
         domaine=requete.domaine,
         predicat=proposition.predicat,
         definition_fr=extrait,
-        roles=("agent", "patient"),
+        roles=roles,
         types_par_role=types,
         polarite=proposition.polarite,
         contexte=contexte,

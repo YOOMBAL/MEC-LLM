@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -19,6 +19,7 @@ from memoire_longue_e7 import MemoireLongue
 from integration_cognitive_c12 import MoteurCognitif
 from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
 from resolution_pronom_compose_p40 import EntreeParticipePasseP40
+from pronoms_indirects_lui_leur_p45 import EntreeVerbeDativeP45
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, MentionAntecedentP35
 from parcours_anaphorique_e6_d5_p37 import (
     ErreurParcoursAnaphoriqueP37, RequeteParcoursP37,
@@ -42,6 +43,9 @@ def lexiques():
         "niveau": EntreeEntiteP22("NIVEAU-01", "grandeur", "masculin", "singulier"),
         "température": EntreeEntiteP22("TEMPERATURE-01", "grandeur", "feminin", "singulier"),
         "débit": EntreeEntiteP22("DEBIT-01", "grandeur", "masculin", "singulier"),
+        "technicien": EntreeEntiteP22("TECH-01", "personne", "masculin", "singulier"),
+        "client": EntreeEntiteP22("CLIENT-01", "personne", "masculin", "singulier"),
+        "opérateurs": EntreeEntiteP22("OPERATEURS-01", "personne", "masculin", "pluriel"),
     }
     verbes = (
         EntreeVerbeP22(("mesure",), "mesurer", "MESURER"),
@@ -398,6 +402,54 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_pronoms_lui_leur_traversent_P17_C12_E6_sans_confondre_patient(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("parle",), "parler", "PARLER", "present", "singulier"),
+            EntreeVerbeDativeP45(("répond",), "répondre", "REPONDRE", "present", "singulier"),
+        )
+        ctx_s = "Le client arrive."
+        ctx_t = "Les opérateurs attendent."
+        req = request(
+            phrase_source="Le technicien lui parle.",
+            phrase_cible="Le capteur leur répond.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "client", "CLIENT-01", "personne",
+                                "masculin", "singulier", "DOC-DAT-S", "doc:dative:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "opérateurs", "OPERATEURS-01", "personne",
+                                "masculin", "pluriel", "DOC-DAT-T", "doc:dative:cible"),)
+            ),
+            domaine_source="communication",
+            domaine_cible="reponse",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; "
+            f"cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(
+            tuple(a.role for a in r.resolution_source.proposition.arguments),
+            ("agent", "destinataire"),
+        )
+        self.assertEqual(
+            tuple(a.role for a in r.resolution_cible.proposition.arguments),
+            ("agent", "destinataire"),
+        )
+        self.assertEqual(r.observation_source.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_source.observation.extrait_preuve, "Le technicien lui parle.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve, "Le capteur leur répond.")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_negations_jamais_plus_traversent_P17_C12_E6(self):
         e1, e2, e6, e7, c12 = environment()

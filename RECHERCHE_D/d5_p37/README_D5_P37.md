@@ -62,3 +62,10 @@ Un test intégré compare une phrase à l'imparfait et une phrase au futur, tout
 ## Extension P44 — variantes négatives « jamais » et « plus »
 
 P42 (passé composé) et P43 (temps simples) acceptent désormais les marqueurs finaux « jamais » et « plus », en plus de « pas » et « point ». Ils conservent la polarité négative et délèguent l'antécédent et les contrôles grammaticaux aux résolveurs existants. Un parcours intégré vérifie une phrase au passé composé avec « jamais » et une phrase au présent avec « plus ».
+
+
+## Extension P45 — destinataire indirect « lui / leur »
+
+Le parcours accepte désormais une construction dative explicite avec deux rôles `agent` et `destinataire`. P36 transporte ces rôles tels quels vers P17 ; le destinataire n'est jamais renommé en patient COD.
+
+Un test intégré fait traverser « lui » (singulier) et « leur » (pluriel) jusqu'à une proposition E6 non appliquée.

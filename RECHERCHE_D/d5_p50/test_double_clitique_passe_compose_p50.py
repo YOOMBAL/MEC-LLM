@@ -7,8 +7,9 @@ import unittest
 ROOT=Path(__file__).resolve().parents[2]
 for dossier in (
     "RECHERCHE_D/d5_p15","RECHERCHE_D/d5_p22","RECHERCHE_D/d5_p35",
-    "RECHERCHE_D/d5_p36","RECHERCHE_D/d5_p40","RECHERCHE_D/d5_p45",
-    "RECHERCHE_D/d5_p47","RECHERCHE_D/d5_p48","RECHERCHE_D/d5_p50",
+    "RECHERCHE_D/d5_p36","RECHERCHE_D/d5_p38","RECHERCHE_D/d5_p40",
+    "RECHERCHE_D/d5_p45","RECHERCHE_D/d5_p47","RECHERCHE_D/d5_p48",
+    "RECHERCHE_D/d5_p50",
 ):
     chemin=ROOT/dossier
     if str(chemin) not in sys.path:

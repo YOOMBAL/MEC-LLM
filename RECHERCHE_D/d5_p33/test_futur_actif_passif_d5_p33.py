@@ -39,8 +39,14 @@ def actifs():
     return (
         EntreeVerbeP22(("mesure",), "mesurer", "MESURER"),
         EntreeVerbeP22(
-            ("mesurera", "mesureront"), "mesurer", "MESURER",
+            ("mesurera",), "mesurer", "MESURER",
             temps_grammatical="futur_simple",
+            accord_sujet_nombre="singulier",
+        ),
+        EntreeVerbeP22(
+            ("mesureront",), "mesurer", "MESURER",
+            temps_grammatical="futur_simple",
+            accord_sujet_nombre="pluriel",
         ),
     )
 
@@ -144,6 +150,16 @@ class TestsD5P33(unittest.TestCase):
         self.assertEqual(r.statut, "REFUS")
         self.assertIn(
             "accord_nombre_patient_auxiliaire_incompatible", r.raisons
+        )
+
+    def test_forme_futur_singuliere_avec_sujet_pluriel_refuse(self):
+        r = analyser_phrase_francaise(
+            "Les capteurs mesurera les pressions.",
+            entites(), actifs(),
+        )
+        self.assertEqual(r.statut, "REFUS")
+        self.assertIn(
+            "accord_nombre_sujet_forme_verbale_incompatible", r.raisons
         )
 
     def test_p23_conserve_le_temps_futur(self):

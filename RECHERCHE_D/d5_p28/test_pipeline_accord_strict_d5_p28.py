@@ -9,7 +9,7 @@ for dossier in (
     "d5_p18", "d5_p19", "d5_p22", "d5_p23", "d5_p24", "d5_p25", "d5_p27",
     "d5_p28",
 ):
-    chemin = ROOT / ("RECHERCHE_D" / dossier if dossier.startswith("d5_") else dossier)
+    chemin = (ROOT / "RECHERCHE_D" / dossier) if dossier.startswith("d5_") else (ROOT / dossier)
     if str(chemin) not in sys.path:
         sys.path.insert(0, str(chemin))
 

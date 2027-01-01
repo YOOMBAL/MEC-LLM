@@ -245,6 +245,10 @@ jobs:
         run: python -m compileall -q RECHERCHE_D/d5_p38 RECHERCHE_D/d5_p35 RECHERCHE_D/d5_p22
       - name: Exécuter les tests unitaires D5-P38
         run: python -m unittest discover -s RECHERCHE_D/d5_p38 -p "test_*.py" -v
+      - name: Compiler la résolution des clitiques au passé composé D5-P40
+        run: python -m compileall -q RECHERCHE_D/d5_p40 RECHERCHE_D/d5_p35 RECHERCHE_D/d5_p38 RECHERCHE_D/d5_p22
+      - name: Exécuter les tests unitaires D5-P40
+        run: python -m unittest discover -s RECHERCHE_D/d5_p40 -p "test_*.py" -v
       - name: Exécuter le banc transversal des temps D5-P34
         run: python RECHERCHE_D/d5_p34/banc_temps_grammaticaux_p34.py
       - name: Executer le banc DEV de 120 cas

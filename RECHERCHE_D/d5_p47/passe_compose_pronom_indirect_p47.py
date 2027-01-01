@@ -17,8 +17,6 @@ from typing import Mapping, Sequence
 
 from parseur_francais_prudent_d5_p22 import (
     EntreeEntiteP22,
-    _construire_lexique_entites,
-    _resoudre_entite,
     normaliser_forme_verbale,
     tokeniser,
 )
@@ -146,33 +144,16 @@ def resoudre_pronom_indirect_passe_compose_p47(
     if auxiliaire.normalise not in {"a", "ont"}:
         return _retour("INDETERMINE", texte, ("auxiliaire_avoir_a_ou_ont_attendu",), pronom=clitique.surface)
 
-    # Résoudre d'abord le groupe sujet dans le lexique pour choisir la forme
-    # support P45 correspondant à son nombre. Le participe lui-même reste
-    # invariable vis-à-vis du destinataire COI.
-    index_clitique = len(jetons) - (4 if negatif else 3)
-    fin_groupe_sujet = index_clitique - 1 if negatif else index_clitique
-    lexique_noms = _construire_lexique_entites(lexique_entites)
-    statut_agent, agent_resolu, raisons_agent = _resoudre_entite(
-        jetons, 1, fin_groupe_sujet, lexique_noms
-    )
-    if statut_agent != "OK":
-        return _retour(
-            statut_agent, texte, raisons_agent + ("sujet_non_resolu_par_lexique_P47",),
-            pronom=clitique.surface,
-        )
-    entite_agent_syntaxique = agent_resolu[0]
-    if entite_agent_syntaxique.nombre not in ("singulier", "pluriel"):
-        return _retour(
-            "INDETERMINE", texte, ("nombre_du_sujet_inconnu_pour_forme_support_P45",),
-            pronom=clitique.surface,
-        )
-
+    # L'auxiliaire indique la classe d'accord à tester. P45 identifiera
+    # ensuite le sujet réel et vérifiera que sa forme verbale support concorde.
+    # Le participe reste invariable vis-à-vis du destinataire COI.
+    nombre_aux = "singulier" if auxiliaire.normalise == "a" else "pluriel"
     participes = tuple(
         e for e in lexique_participes_datifs
         if isinstance(e, EntreeParticipeDativeP47)
         and normaliser_forme_verbale(e.forme)
         == normaliser_forme_verbale(participe.surface)
-        and e.nombre_sujet == entite_agent_syntaxique.nombre
+        and e.nombre_sujet == nombre_aux
     )
     if not participes:
         return _retour("INDETERMINE", texte, ("participe_datif_absent_du_lexique_P47_pour_ce_nombre_sujet",), pronom=clitique.surface)
@@ -186,6 +167,7 @@ def resoudre_pronom_indirect_passe_compose_p47(
         and e.lemme == entree.lemme
         and e.predicat == entree.predicat
         and e.temps_grammatical == "present"
+        and e.accord_sujet_nombre == nombre_aux
         and any(
             normaliser_forme_verbale(f) == normaliser_forme_verbale(entree.forme_support_p45)
             for f in e.formes
@@ -244,7 +226,6 @@ def resoudre_pronom_indirect_passe_compose_p47(
             resultat_p22=resolution.resultat_p22, pronom=clitique.surface,
             antecedent=resolution.antecedent, compatibles=resolution.mentions_compatibles,
         )
-    nombre_aux = "singulier" if auxiliaire.normalise == "a" else "pluriel"
     if traits[1] != nombre_aux:
         return _retour(
             "REFUS", texte, ("accord_nombre_sujet_auxiliaire_avoir_incompatible",),

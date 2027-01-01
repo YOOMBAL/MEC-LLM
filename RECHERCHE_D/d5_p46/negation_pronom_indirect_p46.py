@@ -13,7 +13,7 @@ from dataclasses import replace
 import re
 from typing import Mapping, Sequence
 
-from parseur_francais_prudent_d5_p22 import EntreeEntiteP22
+from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, tokeniser
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, ResultatResolutionP35
 from pronoms_indirects_lui_leur_p45 import (
     EntreeVerbeDativeP45,

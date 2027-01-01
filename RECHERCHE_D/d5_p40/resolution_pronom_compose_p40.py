@@ -404,8 +404,9 @@ def resoudre_pronom_objet_p40(
     ],
     lexique_verbes: Sequence[EntreeVerbeP22],
     lexique_participes: Sequence[EntreeParticipePasseP40] = (),
+    lexique_verbes_datifs_p45: Sequence = (),
 ) -> ResultatResolutionP35:
-    """Route les clitiques simples vers P35/P38 et les composés vers P40."""
+    """Route les pronoms indirects P45 et les clitiques directs P35-P43."""
     if isinstance(texte, str) and texte.strip():
         try:
             jetons = tokeniser(texte.strip())
@@ -436,6 +437,13 @@ def resoudre_pronom_objet_p40(
             )
             return resoudre_pronom_objet_negatif_temps_simple_p43(
                 texte, contexte, lexique_entites, lexique_verbes,
+            )
+        if len(jetons) >= 4 and jetons[-2].normalise in {"lui", "leur"}:
+            from pronoms_indirects_lui_leur_p45 import (
+                resoudre_pronom_indirect_lui_leur_p45,
+            )
+            return resoudre_pronom_indirect_lui_leur_p45(
+                texte, contexte, lexique_entites, lexique_verbes_datifs_p45,
             )
         if (
             len(jetons) >= 5

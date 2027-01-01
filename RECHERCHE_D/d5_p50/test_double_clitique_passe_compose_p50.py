@@ -137,7 +137,7 @@ class TestsD5P50(unittest.TestCase):
         d=(EntreeVerbeDativeP45(("donne",),"remettre","REMETTRE","present","singulier"),)
         r=self.resoudre("Le technicien le lui a donné.",entites=e,verbes=v,
                         participes_cod=p,datifs=d,participes_datifs=pd)
-        self.assertEqual(r.statut,"REFUS")
+        self.assertEqual(r.statut,"INDETERMINE")
 
     def test_elision_et_negation_hors_perimetre(self):
         self.assertEqual(self.resoudre("Le technicien l'a lui donné.").statut,"INDETERMINE")

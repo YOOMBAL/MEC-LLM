@@ -127,7 +127,7 @@ def resoudre_pronom_objet_passe_compose_p40(
 
     phrases = [
         x.strip()
-        for x in re.split(r"(?<=[.!?])\\s+", texte.strip())
+        for x in re.split(r"(?<=[.!?])\s+", texte.strip())
         if x.strip()
     ]
     if len(phrases) != 1:

@@ -20,6 +20,7 @@ on:
       - "RECHERCHE_D/d5_p58/**"
       - "RECHERCHE_D/d5_p59/**"
       - "RECHERCHE_D/d5_p60/**"
+      - "RECHERCHE_D/d5_p61/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:

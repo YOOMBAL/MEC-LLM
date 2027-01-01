@@ -82,6 +82,18 @@ class TestsD5P42(unittest.TestCase):
         self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
         self.assertEqual(r.proposition.polarite, "negative")
 
+    def test_marqueur_jamais_negative(self):
+        ctx = contexte("La vanne est ouverte.", "vanne", "VANNE-01", "organe", "feminin", "singulier")
+        r = self.resoudre("Le capteur ne l'a jamais mesurée.", ctx)
+        self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
+        self.assertEqual(r.proposition.polarite, "negative")
+
+    def test_marqueur_plus_negative(self):
+        ctx = contexte("La vanne est ouverte.", "vanne", "VANNE-01", "organe", "feminin", "singulier")
+        r = self.resoudre("Le capteur ne l'a plus mesurée.", ctx)
+        self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
+        self.assertEqual(r.proposition.polarite, "negative")
+
     def test_mauvais_accord_refuse(self):
         ctx = contexte("La vanne est ouverte.", "vanne", "VANNE-01", "organe", "feminin", "singulier")
         r = self.resoudre("Le capteur ne l'a pas mesuré.", ctx)

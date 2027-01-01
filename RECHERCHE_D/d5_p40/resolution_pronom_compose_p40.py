@@ -416,7 +416,7 @@ def resoudre_pronom_objet_p40(
             and jetons[-5].normalise in {"ne", "n"}
             and jetons[-4].normalise in {"le", "la", "les", "l"}
             and jetons[-3].normalise in {"a", "ont"}
-            and jetons[-2].normalise in {"pas", "point"}
+            and jetons[-2].normalise in {"pas", "point", "jamais", "plus"}
         ):
             from negation_pronom_compose_p42 import (
                 resoudre_pronom_objet_passe_compose_negatif_p42,
@@ -429,7 +429,7 @@ def resoudre_pronom_objet_p40(
             len(jetons) >= 6
             and jetons[-4].normalise in {"ne", "n"}
             and jetons[-3].normalise in {"le", "la", "les", "l"}
-            and jetons[-1].normalise in {"pas", "point"}
+            and jetons[-1].normalise in {"pas", "point", "jamais", "plus"}
         ):
             from negation_pronom_temps_simple_p43 import (
                 resoudre_pronom_objet_negatif_temps_simple_p43,

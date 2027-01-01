@@ -55,7 +55,7 @@ def resoudre_pronom_objet_passe_compose_negatif_p42(
     lexique_verbes: Sequence[EntreeVerbeP22],
     lexique_participes: Sequence[EntreeParticipePasseP40],
 ) -> ResultatResolutionP35:
-    """Résout la négation « ne le/la/les/l'a pas/point + participe ».
+    """Résout la négation « ne le/la/les/l'a pas/point/jamais/plus + participe ».
 
     La négation est reconnue uniquement dans l'ordre grammatical déclaré.
     Aucune négation n'est déplacée ou inférée. La polarité négative est
@@ -91,7 +91,7 @@ def resoudre_pronom_objet_passe_compose_negatif_p42(
             "INDETERMINE", texte,
             ("marqueur_ne_ou_n_avant_clitique_requis",),
         )
-    if negation_apres.normalise not in {"pas", "point"}:
+    if negation_apres.normalise not in {"pas", "point", "jamais", "plus"}:
         return _resultat(
             "INDETERMINE", texte,
             ("marqueur_pas_ou_point_apres_auxiliaire_requis",),
@@ -148,7 +148,7 @@ def resoudre_pronom_objet_passe_compose_negatif_p42(
 
     # Toute négation supplémentaire ou tout marqueur déplacé hors du patron
     # est refusé plutôt que retiré par une normalisation permissive.
-    marqueurs = {"ne", "n", "pas", "point"}
+    marqueurs = {"ne", "n", "pas", "point", "jamais", "plus"}
     if any(t.normalise in marqueurs for t in jetons[:-5]):
         return _resultat(
             "INDETERMINE", texte,
@@ -176,7 +176,7 @@ def resoudre_pronom_objet_passe_compose_negatif_p42(
         )
 
     # P40 attend encore le patron composé « clitique + a/ont + participe ».
-    # On retire seulement « ne/n » et « pas/point », sans toucher aux formes
+    # On retire seulement « ne/n » et le marqueur négatif final, sans toucher aux formes
     # lexicales ni à l'auxiliaire. Le texte source négatif sera restauré après.
     prefixe = phrase[:negation_avant.debut]
     synthetique = (

@@ -57,3 +57,8 @@ La négation intégrée P42 est conservée à deux niveaux : la polarité struct
 Le routeur P40 délègue désormais les formes `ne/n + clitique + verbe + pas/point` au module P43 lorsque le verbe appartient au lexique P22 au présent, à l'imparfait ou au futur simple. P35/P38 réalisent la résolution du clitique sur une phrase affirmative technique ; P43 restaure la phrase négative, sa polarité et ses offsets.
 
 Un test intégré compare une phrase à l'imparfait et une phrase au futur, toutes deux négatives, jusqu'à une proposition E6 non appliquée.
+
+
+## Extension P44 — variantes négatives « jamais » et « plus »
+
+P42 (passé composé) et P43 (temps simples) acceptent désormais les marqueurs finaux « jamais » et « plus », en plus de « pas » et « point ». Ils conservent la polarité négative et délèguent l'antécédent et les contrôles grammaticaux aux résolveurs existants. Un parcours intégré vérifie une phrase au passé composé avec « jamais » et une phrase au présent avec « plus ».

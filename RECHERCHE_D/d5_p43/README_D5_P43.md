@@ -10,7 +10,7 @@ Reconnaître le patron négatif restreint « ne/n + clitique COD + verbe lexical
 - Les antécédents absents ou ambigus, les verbes inconnus et les négations incomplètes ou multiples provoquent l'abstention.
 
 ## Périmètre exclu
-Passé composé, auxiliaire être, passif, pronoms indirects, propositions multiples, « jamais / plus / aucun / rien » et négations mal placées. La micro-grammaire n'ajoute aucune conjugaison ni synonymie.
+Passé composé, auxiliaire être, passif, pronoms indirects, propositions multiples, « aucun / rien » et négations mal placées. La micro-grammaire n'ajoute aucune conjugaison ni synonymie.
 
 ## Tests
 `python -m unittest discover -s RECHERCHE_D/d5_p43 -p "test_*.py" -v`

@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -48,6 +48,10 @@ def lexiques():
         EntreeVerbeP22(("contrôle",), "contrôler", "CONTROLER"),
         EntreeVerbeP22(("analyse",), "analyser", "ANALYSER"),
         EntreeVerbeP22(("évalue",), "évaluer", "EVALUER"),
+        EntreeVerbeP22(("mesurait",), "mesurer", "MESURER", temps_grammatical="imparfait"),
+        EntreeVerbeP22(("contrôlait",), "contrôler", "CONTROLER", temps_grammatical="imparfait"),
+        EntreeVerbeP22(("mesurera",), "mesurer", "MESURER", temps_grammatical="futur_simple"),
+        EntreeVerbeP22(("contrôlera",), "contrôler", "CONTROLER", temps_grammatical="futur_simple"),
     )
     return entites, verbes
 
@@ -387,6 +391,56 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(
             r.observation_cible.observation.extrait_preuve,
             "Le détecteur ne l'a pas contrôlé.",
+        )
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
+
+
+
+    def test_deux_phrases_negatives_aux_temps_simples_atteignent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        ctx_s = "La pression est stable."
+        ctx_t = "Le niveau reste normal."
+        req = request(
+            phrase_source="Le capteur ne la mesurait pas.",
+            phrase_cible="Le détecteur ne le contrôlera pas.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                                "feminin", "singulier", "DOC-NEG-SIMPLE-S", "doc:neg:simple:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "niveau", "NIVEAU-01", "grandeur",
+                                "masculin", "singulier", "DOC-NEG-SIMPLE-T", "doc:neg:simple:cible"),)
+            ),
+            domaine_source="mesure_imparfait_negative",
+            domaine_cible="controle_futur_negatif",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; "
+            f"cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(r.observation_source.observation.polarite, "negative")
+        self.assertEqual(r.observation_cible.observation.polarite, "negative")
+        self.assertIn("temps_grammatical:imparfait",
+                      r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:futur_simple",
+                      r.observation_cible.observation.contexte)
+        proprietes = [x["contenu"] for x in r.situation_c12.proprietes]
+        self.assertIn("polarite_source=negative", proprietes)
+        self.assertIn("polarite_cible=negative", proprietes)
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve,
+            "Le capteur ne la mesurait pas.",
+        )
+        self.assertEqual(
+            r.observation_cible.observation.extrait_preuve,
+            "Le détecteur ne le contrôlera pas.",
         )
         decision = e6.consulter(r.proposition_e6_id)
         self.assertEqual(decision["statut"], "proposee")

@@ -73,6 +73,18 @@ class TestsInducteurRegles(unittest.TestCase):
         with self.assertRaises(ErreurInduction):
             induire_regles([])
 
+    def test_plafond_combinatoire_refuse_avant_enumeration(self):
+        exemples = [
+            {"features": {"a": "1", "b": "1", "c": "1"}, "label": "A"},
+            {"features": {"a": "2", "b": "2", "c": "2"}, "label": "B"},
+        ]
+        with self.assertRaisesRegex(ErreurInduction, "Espace de recherche trop grand"):
+            induire_regles(exemples, max_conditions=3, max_candidats=5)
+
+    def test_plafond_combinatoire_valide(self):
+        with self.assertRaises(ErreurInduction):
+            induire_regles(self.train, max_candidats=0)
+
     def test_valeurs_non_scalaires_refusees(self):
         donnees = [{"features": {"x": ["liste"]}, "label": "A"}]
         with self.assertRaisesRegex(ErreurInduction, "non scalaire"):

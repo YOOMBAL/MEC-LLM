@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -39,6 +39,10 @@ from double_clitique_cod_coi_p48 import (
 from negation_double_clitique_p49 import (
     est_double_clitique_negatif_p49,
     resoudre_double_clitique_negatif_p49,
+)
+from double_clitique_passe_compose_p50 import (
+    est_double_clitique_passe_compose_p50,
+    resoudre_double_clitique_passe_compose_p50,
 )
 from pont_pronom_observation_p17_d5_p36 import (
     RequeteObservationP36, ResultatObservationP36,
@@ -142,7 +146,20 @@ def _resoudre_phrase_p37(
     lexique_verbes_datifs_p45,
     lexique_participes_datifs_p47,
 ):
-    """Route les doubles clitiques négatifs vers P49, positifs vers P48."""
+    """Route P50 (composé positif), P49 (négatif), P48 (simple positif)."""
+    if est_double_clitique_passe_compose_p50(phrase):
+        if contexte_patient is None or contexte_destinataire is None:
+            return ResultatDoublePronomP48(
+                "INDETERMINE", None, None, None, None, None, None, None,
+                phrase,
+                ("deux_contextes_dedies_patient_et_destinataire_requis_pour_P50",),
+            )
+        return resoudre_double_clitique_passe_compose_p50(
+            phrase, contexte_patient, contexte_destinataire,
+            lexique_entites, lexique_verbes,
+            lexique_participes_passe_compose,
+            lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+        )
     if est_double_clitique_negatif_p49(phrase):
         if contexte_patient is None or contexte_destinataire is None:
             return ResultatDoublePronomP48(

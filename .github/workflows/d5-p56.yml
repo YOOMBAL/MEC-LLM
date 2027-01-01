@@ -31,10 +31,12 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Compiler les modules expérimentaux P56 à P58
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
         run: python -m unittest discover -s RECHERCHE_D/d5_p57 -p "test_*.py" -v
       - name: Exécuter les tests du pont linguistique P58
         run: python -m unittest discover -s RECHERCHE_D/d5_p58 -p "test_*.py" -v
+      - name: Exécuter les contrôles expérimentaux P59
+        run: python -m unittest discover -s RECHERCHE_D/d5_p59 -p "test_*.py" -v

@@ -49,7 +49,10 @@ class TestsD5P54(unittest.TestCase):
     def resoudre(self,phrase,entites=None,cod=None,datif=None):
         e,c,d=donnees()
         return resoudre_complement_datif_nominal_p54(
-            phrase,entites or e,cod or c,datif or d
+            phrase,
+            e if entites is None else entites,
+            c if cod is None else cod,
+            d if datif is None else datif,
         )
 
     def test_phrase_nominale_dative_trois_roles_et_p17(self):

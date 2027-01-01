@@ -116,10 +116,14 @@ def _detecter_structure(
         return "INDETERMINE", None, ("groupes_patient_ou_destinataire_absents",)
 
     marqueurs_hors_perimetre = {
-        "ne", "n", "pas", "point", "jamais", "plus",
-        "a", "ont", "est", "sont", "et", "ou", "qui",
+        "ne", "n", "pas", "point", "jamais", "plus", "et", "ou", "qui",
     }
-    if any(j.normalise in marqueurs_hors_perimetre for j in jetons):
+    auxiliaires_hors_perimetre = {"a", "ont", "est", "sont"}
+    if any(
+        j.normalise in marqueurs_hors_perimetre
+        or j.surface.casefold() in auxiliaires_hors_perimetre
+        for j in jetons
+    ):
         return "INDETERMINE", None, ("negation_coordination_ou_temps_compose_hors_perimetre",)
 
     if not _est_determinateur(jetons[0].normalise):

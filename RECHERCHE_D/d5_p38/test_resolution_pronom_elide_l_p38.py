@@ -19,7 +19,7 @@ from resolution_pronom_elide_l_p38 import ErreurResolutionP38, resoudre_pronom_e
 def mention(texte, surface, ident, genre, nombre="singulier"):
     debut = texte.index(surface)
     return MentionAntecedentP35(
-        ident, "objet", genre, nombre, surface, debut, debut + len(surface),
+        ident, {"VANNE-01": "organe", "MOTEUR-01": "machine", "DEBIT-01": "grandeur"}.get(ident, "objet"), genre, nombre, surface, debut, debut + len(surface),
         "DOC-" + ident, "doc:" + ident,
     )
 

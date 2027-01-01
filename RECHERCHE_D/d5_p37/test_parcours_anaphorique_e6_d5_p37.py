@@ -1,0 +1,189 @@
+# -*- coding: utf-8 -*-
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+for dossier in (
+    "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37",
+):
+    chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
+    if str(chemin) not in sys.path:
+        sys.path.insert(0, str(chemin))
+
+from memoire_connaissances_e1 import MemoireConnaissances
+from relations_typees_e2 import MemoireRelations
+from decisions_e6 import RegistreDecisions
+from memoire_longue_e7 import MemoireLongue
+from integration_cognitive_c12 import MoteurCognitif
+from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
+from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, MentionAntecedentP35
+from parcours_anaphorique_e6_d5_p37 import (
+    ErreurParcoursAnaphoriqueP37, RequeteParcoursP37,
+    lancer_parcours_anaphorique_vers_e6,
+)
+
+
+def mention(texte, surface, ident, type_, genre, nombre, preuve, localisateur):
+    debut = texte.index(surface)
+    return MentionAntecedentP35(
+        ident, type_, genre, nombre, surface, debut, debut + len(surface),
+        preuve, localisateur,
+    )
+
+
+def lexiques():
+    entites = {
+        "capteur": EntreeEntiteP22("CAPTEUR-01", "instrument", "masculin", "singulier"),
+        "détecteur": EntreeEntiteP22("DETECTEUR-01", "instrument", "masculin", "singulier"),
+        "pression": EntreeEntiteP22("PRESSION-01", "grandeur", "feminin", "singulier"),
+        "niveau": EntreeEntiteP22("NIVEAU-01", "grandeur", "masculin", "singulier"),
+        "température": EntreeEntiteP22("TEMPERATURE-01", "grandeur", "feminin", "singulier"),
+        "débit": EntreeEntiteP22("DEBIT-01", "grandeur", "masculin", "singulier"),
+    }
+    verbes = (
+        EntreeVerbeP22(("mesure",), "mesurer", "MESURER"),
+        EntreeVerbeP22(("contrôle",), "contrôler", "CONTROLER"),
+    )
+    return entites, verbes
+
+
+def request(**kwargs):
+    ctx_s = "La pression est stable."
+    ctx_t = "Le niveau reste normal."
+    d = dict(
+        situation_id="P37-S1",
+        phrase_source="Le capteur la mesure.",
+        phrase_cible="Le détecteur le contrôle.",
+        contexte_source=ContexteAnaphoriqueP35(
+            ctx_s, (mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                            "feminin", "singulier", "DOC-ANT-S", "doc:source:1"),)
+        ),
+        contexte_cible=ContexteAnaphoriqueP35(
+            ctx_t, (mention(ctx_t, "niveau", "NIVEAU-01", "grandeur",
+                            "masculin", "singulier", "DOC-ANT-T", "doc:cible:1"),)
+        ),
+        domaine_source="mesure",
+        domaine_cible="contrôle",
+        observation_source_id="P37-OBS-S",
+        observation_cible_id="P37-OBS-T",
+        preuve_source_id="DOC-P37-S",
+        preuve_cible_id="DOC-P37-T",
+        localisateur_source="doc:phrase:source",
+        localisateur_cible="doc:phrase:cible",
+        justification_ancrage="Les deux fragments sont construits à partir de relations pronominales résolues et d'antécédents sourcés.",
+        contexte_observation_source=("contexte mesure",),
+        contexte_observation_cible=("contexte contrôle",),
+    )
+    d.update(kwargs)
+    return RequeteParcoursP37(**d)
+
+
+def environment():
+    e1 = MemoireConnaissances()
+    e2 = MemoireRelations(e1)
+    e6 = RegistreDecisions(e1)
+    e7 = MemoireLongue(e1, relations=e2, decisions=e6)
+    c12 = MoteurCognitif(e1, e2, decisions=e6, memoire_longue=e7)
+    return e1, e2, e6, e7, c12
+
+
+class TestsD5P37(unittest.TestCase):
+    def test_deux_pronoms_creent_une_proposition_e6_humaine(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, request(), entities, verbs
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
+        self.assertEqual(r.observation_source.observation.predicat, "MESURER")
+        self.assertEqual(r.observation_cible.observation.predicat, "CONTROLER")
+        self.assertIn("antecedent_preuve_id:DOC-ANT-S",
+                      r.observation_source.observation.contexte)
+        self.assertIn("antecedent_preuve_id:DOC-ANT-T",
+                      r.observation_cible.observation.contexte)
+        self.assertEqual(r.ancrage_p19.statut_ancrage, "OK")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
+
+    def test_antecedent_source_absent_bloque_e6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        req = request(contexte_source=ContexteAnaphoriqueP35(
+            "La pression est stable.", ()
+        ))
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        self.assertEqual(r.statut, "INDETERMINE")
+        self.assertIsNone(r.proposition_e6_id)
+        self.assertEqual(e6.nb(), 0)
+        self.assertEqual(e1.nb(), 0)
+
+    def test_antecedent_cible_ambigu_bloque_e6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        ctx = "Le niveau est normal. Le débit reste stable."
+        m1 = mention(ctx, "niveau", "NIVEAU-01", "grandeur",
+                     "masculin", "singulier", "DOC-1", "doc:1")
+        m2 = mention(ctx, "débit", "DEBIT-01", "grandeur",
+                     "masculin", "singulier", "DOC-2", "doc:2")
+        req = request(contexte_cible=ContexteAnaphoriqueP35(ctx, (m1, m2)))
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        self.assertEqual(r.statut, "AMBIGU")
+        self.assertEqual(e6.nb(), 0)
+
+    def test_identites_de_domaines_identiques_refusees(self):
+        with self.assertRaises(ErreurParcoursAnaphoriqueP37):
+            request(domaine_cible="mesure")
+
+    def test_memoires_non_partagees_refusees(self):
+        e1, e2, e6, e7, c12 = environment()
+        autre1 = MemoireConnaissances()
+        autre2 = MemoireRelations(autre1)
+        autre6 = RegistreDecisions(autre1)
+        autre7 = MemoireLongue(autre1, relations=autre2, decisions=autre6)
+        autre_c12 = MoteurCognitif(
+            autre1, autre2, decisions=autre6, memoire_longue=autre7
+        )
+        entities, verbs = lexiques()
+        with self.assertRaises(ErreurParcoursAnaphoriqueP37):
+            lancer_parcours_anaphorique_vers_e6(
+                e1, e6, e7, autre_c12, request(), entities, verbs
+            )
+
+    def test_parcours_repeté_reutilise_la_proposition_e6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        req = request()
+        first = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        second = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        self.assertEqual(first.proposition_e6_id, second.proposition_e6_id)
+        self.assertTrue(second.ancrage_p19.orchestration_p18.deja_proposee)
+        self.assertEqual(e6.nb(), 1)
+
+    def test_phrase_originale_avec_espaces_est_preservee(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        req = request(phrase_source="  Le capteur la mesure. ")
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve,
+            "  Le capteur la mesure. ",
+        )
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

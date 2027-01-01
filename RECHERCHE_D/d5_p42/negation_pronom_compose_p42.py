@@ -175,14 +175,14 @@ def resoudre_pronom_objet_passe_compose_negatif_p42(
             pronom=clitique.surface,
         )
 
-    # P40 évalue l'anaphore et les deux accords sur un patron positif
-    # techniquement normalisé. Le texte source négatif n'est jamais remplacé.
+    # P40 attend encore le patron composé « clitique + a/ont + participe ».
+    # On retire seulement « ne/n » et « pas/point », sans toucher aux formes
+    # lexicales ni à l'auxiliaire. Le texte source négatif sera restauré après.
     prefixe = phrase[:negation_avant.debut]
     synthetique = (
         prefixe
-        + segment_clitique
-        + participes[0].forme_support_p35
-        + phrase[participe.fin:]
+        + phrase[clitique.debut:auxiliaire.fin]
+        + phrase[negation_apres.fin:]
     )
     resolution = resoudre_pronom_objet_passe_compose_p40(
         synthetique, contexte, lexique_entites, lexique_verbes,

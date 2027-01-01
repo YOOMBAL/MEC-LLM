@@ -9,6 +9,12 @@ from __future__ import annotations
 import hashlib
 import random
 from typing import Any, Mapping, Iterable
+from pathlib import Path
+import sys
+
+_P86_DIR = str(Path(__file__).resolve().parent.parent / "d5_p86")
+if _P86_DIR not in sys.path:
+    sys.path.insert(0, _P86_DIR)
 
 from confrontation_concepts import ErreurConfrontation, _profils
 

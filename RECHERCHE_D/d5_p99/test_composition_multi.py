@@ -1,6 +1,11 @@
 # -*- coding: utf-8 -*-
 """Tests synthétiques P99 : chemins longs, témoins disjoints et falsification."""
 import unittest
+from pathlib import Path
+import sys
+_P98 = Path(__file__).resolve().parent.parent / "d5_p98"
+if str(_P98) not in sys.path:
+    sys.path.insert(0, str(_P98))
 from composition_relations import apprendre_relations
 from composition_multi import composer_chemins, evaluer_chemins, ErreurP99
 

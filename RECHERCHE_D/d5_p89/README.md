@@ -6,6 +6,11 @@ P89 relie les étapes suivantes sans fusionner leurs responsabilités :
 2. P87 : confronte chaque hypothèse au même corpus documentaire et au même protocole de permutation.
 3. P88 : compare les rapports P87 sur les mêmes paires et le même corpus.
 
+P87 conserve la similarité de chaque hypothèse sur son TRAIN et mesure sa
+fidélité au score observé sur le corpus d'évaluation. Ainsi, deux hypothèses
+portant sur les mêmes paires peuvent être départagées si leurs preuves TRAIN
+diffèrent et si l'une transfère mieux que l'autre.
+
 ## API
 
 ```python

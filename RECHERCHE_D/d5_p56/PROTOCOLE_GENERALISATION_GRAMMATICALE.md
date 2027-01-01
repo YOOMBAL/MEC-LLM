@@ -108,8 +108,15 @@ Les tests écrits par les auteurs du moteur restent des tests internes, même s'
 
 ## 10. État actuel et prochaine action
 
-À ce stade, aucun jeu VAL indépendant n'est fourni ni scellé dans le dépôt. Le protocole ne prétend donc pas qu'une généralisation a été démontrée.
+Le dépôt contient maintenant :
+- un vérificateur strict d'intégrité SHA-256 du paquet VAL ;
+- un lanceur qui transmet les cas à un adaptateur sans transmettre les références, contrôle les sorties et les délais ;
+- un scorer exact séparé, exécuté après la production des prédictions ;
+- des tests synthétiques de bout en bout sur Python 3.11 et 3.14 ;
+- un prototype D5-P57 d'induction de conjonctions symboliques sur caractéristiques structurées.
 
-**Prochaine étape admissible :** implémenter un harnais d'évaluation qui accepte un jeu VAL externe après gel, vérifie son manifeste SHA-256, exécute les baselines et le moteur dans des conditions identiques, et produit un rapport reproductible sans exposer les items avant l'évaluation.
+Ces composants constituent une infrastructure et un prototype d'induction, pas une démonstration de généralisation linguistique. Le lanceur n'est pas un bac à sable : l'exécution d'une vraie VAL exige encore une isolation OS/conteneur sans réseau. Aucun jeu VAL indépendant n'est fourni ni scellé dans le dépôt. Les adaptateurs des baselines et de MEC-LLM ne sont pas encore homologués.
+
+**Prochaine étape admissible :** définir le contrat des caractéristiques linguistiques et construire les adaptateurs B0/B1/B2/M sur un même format. Tester d'abord TRAIN/DEV et les contre-exemples, puis geler les versions avant toute VAL externe indépendante.
 
 **Règle de conservation :** cette branche est additive. Ne pas fusionner, réécrire ou supprimer les branches/PR D5-P02 à D5-P55 dans le cadre de cette étape.

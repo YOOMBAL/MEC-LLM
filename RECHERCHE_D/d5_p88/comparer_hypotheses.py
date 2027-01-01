@@ -58,17 +58,21 @@ def _extraire_hypothese(entree: Mapping[str, Any]) -> dict:
         effet = paire.get("ecart_observe_moins_nul")
         depasse = paire.get("depasse_controle_95")
         replication = paire.get("replication_suffisante")
+        fidelite = paire.get("fidelite_train_evaluation")
         if type(support) is not int or support < 0:
             raise ErreurComparaisonHypotheses("support_invalide")
         if effet is not None and (isinstance(effet, bool) or not isinstance(effet, (int, float))):
             raise ErreurComparaisonHypotheses("effet_invalide")
         if type(depasse) is not bool or type(replication) is not bool:
             raise ErreurComparaisonHypotheses("indicateurs_paire_invalides")
+        if fidelite is not None and (isinstance(fidelite, bool) or not isinstance(fidelite, (int, float)) or not 0 <= fidelite <= 1):
+            raise ErreurComparaisonHypotheses("fidelite_train_evaluation_invalide")
         scores[cle] = {
             "support": support,
             "effet": None if effet is None else float(effet),
             "depasse_controle": depasse,
             "replication": replication,
+            "fidelite": None if fidelite is None else float(fidelite),
         }
     return {
         "hypothese_id": identifiant,
@@ -84,7 +88,9 @@ def _resume(hypothese: dict, support_minimal: int) -> dict:
     supports = [p["support"] for p in paires]
     effets = [p["effet"] for p in paires if p["effet"] is not None]
     taux_controle = sum(p["depasse_controle"] for p in paires) / len(paires)
-    suffisantes = all(p["replication"] and p["support"] >= support_minimal for p in paires)
+    fidelites = [p["fidelite"] for p in paires if p["fidelite"] is not None]
+    fidelite_moyenne = sum(fidelites) / len(fidelites) if len(fidelites) == len(paires) else None
+    suffisantes = all(p["replication"] and p["support"] >= support_minimal for p in paires) and fidelite_moyenne is not None
     return {
         "hypothese_id": hypothese["hypothese_id"],
         "concept_id": hypothese["concept_id"],
@@ -96,6 +102,7 @@ def _resume(hypothese: dict, support_minimal: int) -> dict:
             sum(effets) / len(effets) if len(effets) == len(paires) else None
         ),
         "proportion_paires_au_dessus_controle_95": taux_controle,
+        "fidelite_train_evaluation_moyenne": fidelite_moyenne,
         "replication_suffisante": suffisantes,
     }
 
@@ -106,11 +113,13 @@ def _domine(a: dict, b: dict) -> bool:
         a["support_documents_minimal_observe"],
         a["effet_moyen_observe_moins_controle"],
         a["proportion_paires_au_dessus_controle_95"],
+        a["fidelite_train_evaluation_moyenne"],
     )
     mb = (
         b["support_documents_minimal_observe"],
         b["effet_moyen_observe_moins_controle"],
         b["proportion_paires_au_dessus_controle_95"],
+        b["fidelite_train_evaluation_moyenne"],
     )
     if any(x is None for x in ma + mb):
         return False

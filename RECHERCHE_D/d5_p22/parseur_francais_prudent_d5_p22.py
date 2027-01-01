@@ -28,12 +28,18 @@ _TOKEN = re.compile(r"[^\W\d_]+", re.UNICODE)
 class EntreeEntiteP22:
     identifiant: str
     type_entite: str
+    genre: str | None = None
+    nombre: str | None = None
 
     def __post_init__(self):
         if not self.identifiant.strip():
             raise ErreurParseurP22("identifiant_entite_absent")
         if not self.type_entite.strip():
             raise ErreurParseurP22("type_entite_absent")
+        if self.genre not in (None, "masculin", "feminin"):
+            raise ErreurParseurP22("genre_entite_invalide")
+        if self.nombre not in (None, "singulier", "pluriel"):
+            raise ErreurParseurP22("nombre_entite_invalide")
 
 
 @dataclass(frozen=True)
@@ -42,6 +48,8 @@ class EntreeVerbeP22:
     lemme: str
     predicat: str
     valence: str = "transitif_agent_patient"
+    accord_genre: str | None = None
+    accord_nombre: str | None = None
 
     def __post_init__(self):
         if not self.formes or any(not x.strip() for x in self.formes):
@@ -50,6 +58,10 @@ class EntreeVerbeP22:
             raise ErreurParseurP22("lemme_ou_predicat_absent")
         if self.valence not in {"transitif_agent_patient", "passif_patient_par_agent"}:
             raise ErreurParseurP22("valence_non_prise_en_charge")
+        if self.accord_genre not in (None, "masculin", "feminin"):
+            raise ErreurParseurP22("accord_genre_verbal_invalide")
+        if self.accord_nombre not in (None, "singulier", "pluriel"):
+            raise ErreurParseurP22("accord_nombre_verbal_invalide")
 
 
 @dataclass(frozen=True)
@@ -100,6 +112,11 @@ def normaliser_mot(texte: str) -> str:
     ).replace("’", "'")
 
 
+def normaliser_forme_verbale(texte: str) -> str:
+    """Normalisation des verbes sensible aux accents : mesure != mesuré."""
+    return unicodedata.normalize("NFC", texte.casefold()).replace("’", "'")
+
+
 def tokeniser(texte: str) -> tuple[JetonP22, ...]:
     if not isinstance(texte, str) or not texte.strip():
         raise ErreurParseurP22("texte_vide")
@@ -143,7 +160,7 @@ def _construire_lexique_verbes(
         if not isinstance(entree, EntreeVerbeP22):
             raise ErreurParseurP22("entrée_verbale_invalide")
         for forme in entree.formes:
-            cle = normaliser_mot(forme)
+            cle = normaliser_forme_verbale(forme)
             resultat.setdefault(cle, []).append(entree)
     return {k: tuple(v) for k, v in resultat.items()}
 
@@ -180,6 +197,7 @@ def _analyser_passif(
     iv: int,
     verbe: EntreeVerbeP22,
     lex_entites,
+    verifier_accord: bool = False,
 ) -> ResultatParseP22:
     """Analyse DET patient (n')etre (pas) participe par DET agent."""
     normalises = tuple(t.normalise for t in jetons)
@@ -235,6 +253,53 @@ def _analyser_passif(
     if entite_patient.identifiant == entite_agent.identifiant:
         return ResultatParseP22("REFUS", raisons=("meme_identite_sur_les_deux_roles",))
 
+    nombre_auxiliaire = (
+        "singulier" if normalises[position_aux] == "est" else "pluriel"
+    )
+    accord_raisons = []
+    if entite_patient.nombre is not None and entite_patient.nombre != nombre_auxiliaire:
+        return ResultatParseP22(
+            "REFUS",
+            raisons=("accord_nombre_patient_auxiliaire_incompatible",),
+        )
+    if (
+        entite_patient.genre is not None
+        and verbe.accord_genre is not None
+        and entite_patient.genre != verbe.accord_genre
+    ):
+        return ResultatParseP22(
+            "REFUS",
+            raisons=("accord_genre_patient_participe_incompatible",),
+        )
+    if (
+        entite_patient.nombre is not None
+        and verbe.accord_nombre is not None
+        and entite_patient.nombre != verbe.accord_nombre
+    ):
+        return ResultatParseP22(
+            "REFUS",
+            raisons=("accord_nombre_patient_participe_incompatible",),
+        )
+
+    accord_complet = (
+        entite_patient.genre is not None
+        and entite_patient.nombre is not None
+        and verbe.accord_genre is not None
+        and verbe.accord_nombre is not None
+        and entite_patient.nombre == nombre_auxiliaire
+        and entite_patient.genre == verbe.accord_genre
+        and entite_patient.nombre == verbe.accord_nombre
+    )
+    if verifier_accord and not accord_complet:
+        return ResultatParseP22(
+            "INDETERMINE",
+            raisons=("informations_accord_grammatical_incompletes",),
+        )
+    accord_raisons.append(
+        "accord_grammatical_patient_participe_auxiliaire_verifie"
+        if accord_complet else "accord_grammatical_non_verifie"
+    )
+
     arguments = (
         ArgumentP22(
             "agent", entite_agent.identifiant, entite_agent.type_entite,
@@ -260,6 +325,7 @@ def _analyser_passif(
             "agent_identifie_apres_preposition_par",
             "roles_normalises_dans_ordre_agent_patient",
             "forme_participiale_fournie_explicitement_par_lexique",
+            *accord_raisons,
             "polarite_explicite",
             "sortie_candidate_non_factuelle",
         ),
@@ -270,7 +336,7 @@ def _analyser_passif(
         proposition,
         (
             "microgrammaire_passive_avec_agent_exprime",
-            "accord_grammatical_non_verifie_par_ce_modele",
+            *accord_raisons,
             "identites_et_types_fournis_par_lexique_explicite",
             "aucune_inference_de_role_ou_synonymie",
             "validation_humaine_requise",
@@ -284,6 +350,8 @@ def analyser_phrase_francaise(
         str, EntreeEntiteP22 | Sequence[EntreeEntiteP22]
     ],
     lexique_verbes: Sequence[EntreeVerbeP22],
+    *,
+    verifier_accord_passif: bool = False,
 ) -> ResultatParseP22:
     """Analyse une phrase SVO active contrôlée, sans inférence de synonymes.
 
@@ -320,7 +388,7 @@ def analyser_phrase_francaise(
     lex_verbes = _construire_lexique_verbes(lexique_verbes)
     indices_verbe = [
         i for i, jeton in enumerate(jetons)
-        if jeton.normalise in lex_verbes
+        if normaliser_forme_verbale(jeton.surface) in lex_verbes
     ]
     if not indices_verbe:
         return ResultatParseP22(
@@ -336,8 +404,11 @@ def analyser_phrase_francaise(
         return ResultatParseP22(
             "INDETERMINE", raisons=("position_du_verbe_incompatible_avec_sujet",)
         )
-    verbes = lex_verbes[jetons[iv].normalise]
-    signatures = {(v.lemme, v.predicat, v.valence) for v in verbes}
+    verbes = lex_verbes[normaliser_forme_verbale(jetons[iv].surface)]
+    signatures = {
+        (v.lemme, v.predicat, v.valence, v.accord_genre, v.accord_nombre)
+        for v in verbes
+    }
     if len(signatures) != 1:
         return ResultatParseP22(
             "AMBIGU", raisons=("forme_verbale_polysemique",),
@@ -345,7 +416,10 @@ def analyser_phrase_francaise(
         )
     verbe = verbes[0]
     if verbe.valence == "passif_patient_par_agent":
-        return _analyser_passif(phrase, offset, jetons, iv, verbe, lex_entites)
+        return _analyser_passif(
+            phrase, offset, jetons, iv, verbe, lex_entites,
+            verifier_accord=verifier_accord_passif,
+        )
     if iv >= len(jetons) - 2:
         return ResultatParseP22(
             "INDETERMINE", raisons=("position_du_verbe_incompatible_SVO",)

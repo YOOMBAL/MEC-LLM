@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -27,7 +27,7 @@ from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
 from resolution_pronom_objet_p35 import (
     ContexteAnaphoriqueP35, ResultatResolutionP35,
 )
-from resolution_pronom_elide_l_p38 import resoudre_pronom_objet_p38
+from resolution_pronom_compose_p40 import EntreeParticipePasseP40, resoudre_pronom_objet_p40
 from pont_pronom_observation_p17_d5_p36 import (
     RequeteObservationP36, ResultatObservationP36,
     convertir_resolution_p35_en_observation_p17,
@@ -106,6 +106,7 @@ def lancer_parcours_anaphorique_vers_e6(
     requete: RequeteParcoursP37,
     lexique_entites: dict[str, EntreeEntiteP22],
     lexique_verbes: tuple[EntreeVerbeP22, ...],
+    lexique_participes_passe_compose: tuple[EntreeParticipePasseP40, ...] = (),
     *,
     seuil: float = 0.62,
     marge_minimale: float = 0.12,
@@ -128,12 +129,12 @@ def lancer_parcours_anaphorique_vers_e6(
     if not isinstance(requete, RequeteParcoursP37):
         raise ErreurParcoursAnaphoriqueP37("RequeteParcoursP37_requise")
 
-    resolution_source = resoudre_pronom_objet_p38(
+    resolution_source = resoudre_pronom_objet_p40(
         requete.phrase_source, requete.contexte_source,
-        lexique_entites, lexique_verbes,
+        lexique_entites, lexique_verbes, lexique_participes_passe_compose,
     )
     if resolution_source.statut != "CANDIDAT_A_VALIDER":
-        resolution_cible = resoudre_pronom_objet_p38(
+        resolution_cible = resoudre_pronom_objet_p40(
             requete.phrase_cible, requete.contexte_cible,
             lexique_entites, lexique_verbes,
         )
@@ -143,9 +144,9 @@ def lancer_parcours_anaphorique_vers_e6(
             ("phrase_source_non_resolue", "aucune_proposition_E6_creee"),
         )
 
-    resolution_cible = resoudre_pronom_objet_p38(
+    resolution_cible = resoudre_pronom_objet_p40(
         requete.phrase_cible, requete.contexte_cible,
-        lexique_entites, lexique_verbes,
+        lexique_entites, lexique_verbes, lexique_participes_passe_compose,
     )
     if resolution_cible.statut != "CANDIDAT_A_VALIDER":
         return ResultatParcoursP37(

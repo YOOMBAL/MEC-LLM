@@ -88,6 +88,7 @@ def _empreinte(phrases: list[str]) -> str:
 
 def _mesurer_lot(
     nom: str,
+    phrases_train: list[str],
     phrases_brutes: list[str],
     phrases: list[str],
     vocabulaire_train: set[str],
@@ -100,7 +101,7 @@ def _mesurer_lot(
 ) -> dict:
     try:
         transfert = evaluer_transfert_classes(
-            phrases,
+            phrases_train,
             phrases_brutes,
             graine_permutation=graine_permutation + ":" + nom,
             seuil_similarite=seuil_similarite,
@@ -200,6 +201,7 @@ def evaluer_robustesse_classes(
 
         resultat = _mesurer_lot(
             nom,
+            train,
             lot_brut,
             lot,
             vocabulaire_train,

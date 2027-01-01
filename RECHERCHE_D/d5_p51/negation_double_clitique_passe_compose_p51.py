@@ -116,8 +116,12 @@ def resoudre_double_clitique_negatif_passe_compose_p51(
     # Retirer seulement ne/n et le marqueur final. Le segment COD/COI/auxiliaire/
     # participe est inchangé : P50 assure les deux résolutions et les accords.
     prefixe = phrase[:negation.debut].rstrip()
-    segment_compose = phrase[cod.debut:participe.fin]
-    synthetique = prefixe + " " + segment_compose + phrase[participe.fin:]
+    segment_clitiques_aux = phrase[cod.debut:auxiliaire.fin]
+    segment_participe = phrase[participe.debut:participe.fin]
+    synthetique = (
+        prefixe + " " + segment_clitiques_aux + " "
+        + segment_participe + phrase[participe.fin:]
+    )
 
     resolution = resoudre_double_clitique_passe_compose_p50(
         synthetique,

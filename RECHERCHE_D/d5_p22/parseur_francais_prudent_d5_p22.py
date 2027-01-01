@@ -94,6 +94,7 @@ class PropositionP22:
     fragment_source: str
     justification: tuple[str, ...]
     voix: str = "active"
+    temps_grammatical: str = "present"
 
 
 @dataclass(frozen=True)
@@ -202,6 +203,8 @@ def _analyser_passif(
     """Analyse DET patient (n')etre (pas) participe par DET agent."""
     normalises = tuple(t.normalise for t in jetons)
     negatif = False
+    temps_grammatical = "present"
+    # Passif simple : être au présent + participe.
     if iv >= 1 and normalises[iv - 1] in {"est", "sont"}:
         position_aux = iv - 1
         position_par = iv + 1
@@ -216,6 +219,25 @@ def _analyser_passif(
         position_aux = iv - 2
         position_par = iv + 1
         fin_patient = iv - 3
+    # Passif au passé composé : avoir (a/ont) + été + participe.
+    elif iv >= 2 and normalises[iv - 1] == "ete" and normalises[iv - 2] in {"a", "ont"}:
+        position_aux = iv - 2
+        position_par = iv + 1
+        fin_patient = position_aux
+        temps_grammatical = "passe_compose"
+    # Passif négatif au passé composé : ne + a/ont + pas + été + participe.
+    elif (
+        iv >= 5
+        and normalises[iv - 1] == "ete"
+        and normalises[iv - 2] in NEGATION_APRES
+        and normalises[iv - 3] in {"a", "ont"}
+        and normalises[iv - 4] in NEGATION_AVANT
+    ):
+        negatif = True
+        position_aux = iv - 3
+        position_par = iv + 1
+        fin_patient = iv - 4
+        temps_grammatical = "passe_compose"
     else:
         return ResultatParseP22(
             "INDETERMINE",
@@ -254,7 +276,7 @@ def _analyser_passif(
         return ResultatParseP22("REFUS", raisons=("meme_identite_sur_les_deux_roles",))
 
     nombre_auxiliaire = (
-        "singulier" if normalises[position_aux] == "est" else "pluriel"
+        "singulier" if normalises[position_aux] in {"est", "a"} else "pluriel"
     )
     accord_raisons = []
     if entite_patient.nombre is not None and entite_patient.nombre != nombre_auxiliaire:
@@ -321,6 +343,7 @@ def _analyser_passif(
         fragment_source=phrase,
         justification=(
             "construction_passive_etre_participe_par_reconnue",
+            "temps_grammatical:" + temps_grammatical,
             "patient_identifie_avant_auxiliaire",
             "agent_identifie_apres_preposition_par",
             "roles_normalises_dans_ordre_agent_patient",
@@ -330,6 +353,7 @@ def _analyser_passif(
             "sortie_candidate_non_factuelle",
         ),
         voix="passive",
+        temps_grammatical=temps_grammatical,
     )
     return ResultatParseP22(
         "CANDIDAT_A_VALIDER",

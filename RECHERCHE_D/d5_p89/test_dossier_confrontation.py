@@ -9,7 +9,7 @@ from dossier_confrontation import (
 )
 
 
-def p83(concept_id):
+def p83(concept_id, score):
     return {
         "schema": "MEC-LLM-D5-P83-1",
         "empreinte_train": ("a" if concept_id == "A" else "b") * 64,
@@ -18,7 +18,7 @@ def p83(concept_id):
             "formes": ["chat", "chien"],
             "paires_evidence": [{
                 "forme_a": "chat", "forme_b": "chien",
-                "similarite_jaccard": 0.7,
+                "similarite_jaccard": score,
                 "contextes_communs": ["GAUCHE:le"],
             }],
         }],
@@ -27,8 +27,8 @@ def p83(concept_id):
 
 def hypotheses():
     return [
-        {"hypothese_id": "H-A", "rapport_p83": p83("A")},
-        {"hypothese_id": "H-B", "rapport_p83": p83("B")},
+        {"hypothese_id": "H-A", "rapport_p83": p83("A", 0.9)},
+        {"hypothese_id": "H-B", "rapport_p83": p83("B", 0.1)},
     ]
 
 
@@ -51,6 +51,10 @@ class TestDossierConfrontation(unittest.TestCase):
         self.assertEqual(r["schema"], "MEC-LLM-D5-P89-1")
         self.assertEqual(len(r["rapports_hypotheses"]), 2)
         self.assertEqual(r["comparaison_p88"]["schema"], "MEC-LLM-D5-P88-1")
+        self.assertEqual(r["comparaison_p88"]["comparaisons"][0]["statut"],
+                         "DOMINATION_EXPLORATOIRE")
+        self.assertEqual(r["comparaison_p88"]["comparaisons"][0]["hypothese_dominante_exploratoire"],
+                         "H-A")
         self.assertTrue(verifier_dossier_confrontation(r))
 
     def test_determinisme(self):

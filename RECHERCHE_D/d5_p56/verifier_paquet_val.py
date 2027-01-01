@@ -43,7 +43,7 @@ def _chemin_sûr(racine: Path, relatif: str) -> Path:
     if not isinstance(relatif, str) or not relatif or "\\" in relatif:
         raise ErreurPaquetVAL("Chemin de fichier invalide dans le manifeste.")
     p = Path(relatif)
-    if p.is_absolute() or any(part in {"", ".", ".."} for part in p.parts):
+    if p.is_absolute() or p.as_posix() != relatif or any(part in {"", ".", ".."} for part in p.parts):
         raise ErreurPaquetVAL(f"Chemin non relatif ou dangereux : {relatif!r}")
     courant = racine
     for partie in p.parts:
@@ -88,7 +88,7 @@ def _lire_jsonl(chemin: Path, cle: str) -> list[dict[str, Any]]:
                     raise ErreurPaquetVAL(
                         f"Objet avec {cle!r} textuel requis : {chemin.name}:{numero}"
                     )
-                if not item[cle].strip():
+                if item[cle] != item[cle].strip() or not item[cle].strip():
                     raise ErreurPaquetVAL(
                         f"{cle} vide : {chemin.name}:{numero}"
                     )
@@ -175,13 +175,15 @@ def verifier_paquet(racine_paquet: str | Path, commit_geLE: str,
         raise ErreurPaquetVAL("case_id dupliqué dans cases.jsonl.")
     if len(ids_refs) != len(set(ids_refs)):
         raise ErreurPaquetVAL("case_id dupliqué dans references.jsonl.")
+    if any("expected" not in item for item in references):
+        raise ErreurPaquetVAL("Champ expected absent dans references.jsonl.")
     if set(ids_cases) != set(ids_refs):
         raise ErreurPaquetVAL("Les identifiants des cas et références ne correspondent pas.")
 
     comptes: dict[str, int] = {p: 0 for p in PARTITIONS}
     for numero, item in enumerate(cases, 1):
         partition = item.get("partition")
-        if partition not in PARTITIONS:
+        if not isinstance(partition, str) or partition not in PARTITIONS:
             raise ErreurPaquetVAL(f"Partition inconnue à la ligne {numero}.")
         if "input" not in item:
             raise ErreurPaquetVAL(f"Champ input absent à la ligne {numero}.")

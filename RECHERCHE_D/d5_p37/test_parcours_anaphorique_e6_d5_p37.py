@@ -405,13 +405,13 @@ class TestsD5P37(unittest.TestCase):
         entities, verbs = lexiques()
         verbes_datifs = (
             EntreeVerbeDativeP45(("parle",), "parler", "PARLER", "present", "singulier"),
-            EntreeVerbeDativeP45(("répondent",), "répondre", "REPONDRE", "present", "pluriel"),
+            EntreeVerbeDativeP45(("répond",), "répondre", "REPONDRE", "present", "singulier"),
         )
         ctx_s = "Le client arrive."
         ctx_t = "Les opérateurs attendent."
         req = request(
             phrase_source="Le technicien lui parle.",
-            phrase_cible="Le capteur leur répondent.",
+            phrase_cible="Le capteur leur répond.",
             contexte_source=ContexteAnaphoriqueP35(
                 ctx_s, (mention(ctx_s, "client", "CLIENT-01", "personne",
                                 "masculin", "singulier", "DOC-DAT-S", "doc:dative:source"),)
@@ -442,7 +442,7 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(r.observation_source.observation.roles, ("agent", "destinataire"))
         self.assertEqual(r.observation_cible.observation.roles, ("agent", "destinataire"))
         self.assertEqual(r.observation_source.observation.extrait_preuve, "Le technicien lui parle.")
-        self.assertEqual(r.observation_cible.observation.extrait_preuve, "Le capteur leur répondent.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve, "Le capteur leur répond.")
         decision = e6.consulter(r.proposition_e6_id)
         self.assertEqual(decision["statut"], "proposee")
         self.assertIsNone(decision["option_retenue"])

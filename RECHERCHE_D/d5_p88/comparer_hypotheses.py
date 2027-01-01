@@ -153,7 +153,7 @@ def comparer_hypotheses(
             elif _domine(b, a):
                 statut, dominant = "DOMINATION_EXPLORATOIRE", b["hypothese_id"]
             else:
-                statut, dominant = "NON_DEPARTAGE"
+                statut, dominant = "NON_DEPARTAGE", None
             comparaisons.append({
                 "hypothese_a": a["hypothese_id"],
                 "hypothese_b": b["hypothese_id"],

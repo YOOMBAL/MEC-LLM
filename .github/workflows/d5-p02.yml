@@ -237,7 +237,7 @@ jobs:
       - name: Exécuter les tests unitaires D5-P36
         run: python -m unittest discover -s RECHERCHE_D/d5_p36 -p "test_*.py" -v
       - name: Compiler le parcours anaphorique D5-P37
-        run: python -m compileall -q RECHERCHE_D/d5_p37 RECHERCHE_D/d5_p35 RECHERCHE_D/d5_p36
+        run: python -m compileall -q RECHERCHE_D/d5_p37 RECHERCHE_D/d5_p35 RECHERCHE_D/d5_p36 RECHERCHE_D/d5_p38
       - name: Exécuter les tests unitaires D5-P37
         run: python -m unittest discover -s RECHERCHE_D/d5_p37 -p "test_*.py" -v
       - name: Compiler la résolution du pronom élidé D5-P38

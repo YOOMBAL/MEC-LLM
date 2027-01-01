@@ -113,7 +113,9 @@ def convertir_phrase_en_observation_p17(
         roles=("agent", "patient"),
         types_par_role=types,
         polarite=proposition.polarite,
-        contexte=tuple(requete.contexte),
+        contexte=tuple(requete.contexte) + (
+            "voix_grammaticale:" + getattr(proposition, "voix", "active"),
+        ),
         preuve_id=requete.preuve_id,
         extrait_preuve=extrait,
         localisateur=requete.localisateur,

@@ -20,14 +20,16 @@ class TestP95(unittest.TestCase):
     def test_s_abstient_si_aucune_hypothese(self):
         self.assertEqual(predire(induire_hypotheses(train()),{"matiere":"bois"})["status"],"ABSTENTION")
     def test_conflit_sur_hypotheses_de_meme_simplicite(self):
-        rows=train()+[
-          {"observation_id":"o5","features":{"texture":"lisse","forme":"rond"},"label":"A"},
-          {"observation_id":"o6","features":{"texture":"lisse","forme":"ovale"},"label":"A"},
-          {"observation_id":"o7","features":{"texture":"rugueux","forme":"rond"},"label":"B"},
-          {"observation_id":"o8","features":{"texture":"rugueux","forme":"ovale"},"label":"B"},
+        rows=[
+          {"observation_id":"a1","features":{"indice_a":"oui"},"label":"A"},
+          {"observation_id":"a2","features":{"indice_a":"oui"},"label":"A"},
+          {"observation_id":"b1","features":{"indice_b":"oui"},"label":"B"},
+          {"observation_id":"b2","features":{"indice_b":"oui"},"label":"B"},
         ]
         model=induire_hypotheses(rows)
-        self.assertEqual(predire(model,{"couleur":"rouge","texture":"lisse"})["status"],"PREDICTION_CANDIDATE")
+        result=predire(model,{"indice_a":"oui","indice_b":"oui"})
+        self.assertEqual(result["status"],"CONFLIT")
+        self.assertIsNone(result["label"])
     def test_contre_exemple_reduit_hypothese_generale(self):
         counter=[{"observation_id":"c1","features":{"couleur":"rouge","forme":"triangle"},"label":"B"}]
         report=confronter_et_reviser(train(),counter)

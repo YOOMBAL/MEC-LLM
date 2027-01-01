@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53", "d5_p54",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53", "d5_p54", "d5_p55",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -415,6 +415,59 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_complements_datifs_contractes_au_aux_traversent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        entities.update({
+            "client": EntreeEntiteP22("CLIENT-01", "personne", "masculin", "singulier"),
+            "documents": EntreeEntiteP22("DOCS-01", "objet", "masculin", "pluriel"),
+        })
+        verbs = verbs + (
+            EntreeVerbeP22(("donne",), "donner", "DONNER", accord_sujet_nombre="singulier"),
+            EntreeVerbeP22(("donnent",), "donner", "DONNER", accord_sujet_nombre="pluriel"),
+        )
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("donne",), "donner", "DONNER", "present", "singulier"),
+            EntreeVerbeDativeP45(("donnent",), "donner", "DONNER", "present", "pluriel"),
+        )
+        phrase_s = "Le technicien donne le document au client."
+        phrase_t = "Les techniciens donnent les documents aux opérateurs."
+        req = request(
+            phrase_source=phrase_s,
+            phrase_cible=phrase_t,
+            contexte_source=ContexteAnaphoriqueP35(phrase_s, ()),
+            contexte_cible=ContexteAnaphoriqueP35(phrase_t, ()),
+            domaine_source="distribution_au",
+            domaine_cible="distribution_aux",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_source.proposition.arguments),
+            ("TECH-01", "DOC-01", "CLIENT-01"),
+        )
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_cible.proposition.arguments),
+            ("TECHS-01", "DOCS-01", "OPERATEURS-01"),
+        )
+        self.assertEqual(r.resolution_source.proposition.arguments[2].surface, "au client")
+        self.assertEqual(r.resolution_cible.proposition.arguments[2].surface, "aux opérateurs")
+        self.assertEqual(r.observation_source.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_source.observation.extrait_preuve, phrase_s)
+        self.assertEqual(r.observation_cible.observation.extrait_preuve, phrase_t)
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_complements_a_nominal_trois_roles_traversent_E6(self):
         e1, e2, e6, e7, c12 = environment()

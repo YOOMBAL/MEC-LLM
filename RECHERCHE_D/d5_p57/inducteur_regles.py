@@ -13,6 +13,7 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import dataclass
 from itertools import combinations
+from math import prod
 from typing import Any, Iterable
 
 
@@ -84,13 +85,16 @@ def _valider_exemples(exemples: Iterable[dict[str, Any]]) -> list[dict[str, Any]
 def induire_regles(exemples: Iterable[dict[str, Any]], *,
                    max_conditions: int = 2,
                    support_minimal: int = 2,
-                   precision_minimale: float = 0.8) -> list[RegleCandidate]:
-    """Énumère des conjonctions observées et les filtre sur le TRAIN seulement."""
+                   precision_minimale: float = 0.8,
+                   max_candidats: int = 10000) -> list[RegleCandidate]:
+    """Énumère des conjonctions sur TRAIN, avec plafond anti-explosion combinatoire."""
     donnees = _valider_exemples(exemples)
     if type(max_conditions) is not int or max_conditions < 1:
         raise ErreurInduction("max_conditions doit être un entier >= 1.")
     if type(support_minimal) is not int or support_minimal < 1:
         raise ErreurInduction("support_minimal doit être un entier >= 1.")
+    if type(max_candidats) is not int or max_candidats < 1:
+        raise ErreurInduction("max_candidats doit être un entier >= 1.")
     if (
         isinstance(precision_minimale, bool)
         or not isinstance(precision_minimale, (int, float))
@@ -108,6 +112,20 @@ def induire_regles(exemples: Iterable[dict[str, Any]], *,
         for attribut in attributs
     }
     total_par_label = Counter(x["label"] for x in donnees)
+
+    # Estimation exacte du nombre de combinaisons attribut/valeur à examiner.
+    # On refuse avant toute énumération si le budget est dépassé.
+    budget_estime = 0
+    for taille in range(1, min(max_conditions, len(attributs)) + 1):
+        for noms in combinations(attributs, taille):
+            budget_estime += prod(len(valeurs[nom]) for nom in noms)
+            if budget_estime > max_candidats:
+                raise ErreurInduction(
+                    f"Espace de recherche trop grand ({budget_estime} candidats "
+                    f"estimés, plafond {max_candidats}). Réduire les attributs/"
+                    "valeurs ou augmenter explicitement max_candidats."
+                )
+
     candidates: dict[tuple[str, tuple[tuple[str, str], ...]], RegleCandidate] = {}
 
     for taille in range(1, min(max_conditions, len(attributs)) + 1):

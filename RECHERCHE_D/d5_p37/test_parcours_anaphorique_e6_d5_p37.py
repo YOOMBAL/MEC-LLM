@@ -43,6 +43,9 @@ def lexiques():
         "niveau": EntreeEntiteP22("NIVEAU-01", "grandeur", "masculin", "singulier"),
         "température": EntreeEntiteP22("TEMPERATURE-01", "grandeur", "feminin", "singulier"),
         "débit": EntreeEntiteP22("DEBIT-01", "grandeur", "masculin", "singulier"),
+        "technicien": EntreeEntiteP22("TECH-01", "personne", "masculin", "singulier"),
+        "client": EntreeEntiteP22("CLIENT-01", "personne", "masculin", "singulier"),
+        "opérateurs": EntreeEntiteP22("OPERATEURS-01", "personne", "masculin", "pluriel"),
     }
     verbes = (
         EntreeVerbeP22(("mesure",), "mesurer", "MESURER"),

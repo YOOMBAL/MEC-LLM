@@ -13,6 +13,8 @@ on:
     branches: [dev/d5-p55-contractions-au-aux]
     paths:
       - "RECHERCHE_D/d5_p56/**"
+      - "RECHERCHE_D/d5_p57/**"
+      - "RECHERCHE_D/d5_p58/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:

@@ -136,7 +136,7 @@ def lancer_parcours_anaphorique_vers_e6(
     if resolution_source.statut != "CANDIDAT_A_VALIDER":
         resolution_cible = resoudre_pronom_objet_p40(
             requete.phrase_cible, requete.contexte_cible,
-            lexique_entites, lexique_verbes,
+            lexique_entites, lexique_verbes, lexique_participes_passe_compose,
         )
         return ResultatParcoursP37(
             resolution_source.statut, resolution_source, resolution_cible,

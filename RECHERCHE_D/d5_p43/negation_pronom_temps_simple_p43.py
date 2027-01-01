@@ -27,7 +27,7 @@ def resoudre_pronom_objet_negatif_temps_simple_p43(
     lexique_entites: Mapping[str, EntreeEntiteP22 | Sequence[EntreeEntiteP22]],
     lexique_verbes: Sequence[EntreeVerbeP22],
 ) -> ResultatResolutionP35:
-    """Résout « ne le/la/les/l' VERBE pas/point » sans inventer de conjugaison."""
+    """Résout « ne le/la/les/l' VERBE pas/point/jamais/plus » sans inventer de conjugaison."""
     if not isinstance(texte, str) or not texte.strip():
         return _refus("INDETERMINE", texte or "", ("phrase_vide",))
     if not isinstance(contexte, ContexteAnaphoriqueP35):
@@ -45,7 +45,7 @@ def resoudre_pronom_objet_negatif_temps_simple_p43(
     ne_token, clitique, verbe_token, marqueur_pas = jetons[-4:]
     if ne_token.normalise not in {"ne", "n"}:
         return _refus("INDETERMINE", texte, ("marqueur_ne_ou_n_avant_clitique_requis",))
-    if marqueur_pas.normalise not in {"pas", "point"}:
+    if marqueur_pas.normalise not in {"pas", "point", "jamais", "plus"}:
         return _refus("INDETERMINE", texte, ("marqueur_pas_ou_point_final_requis",))
     if clitique.normalise not in {"le", "la", "les", "l"}:
         return _refus("INDETERMINE", texte, ("clitique_COD_le_la_les_l_attendu",))
@@ -65,7 +65,7 @@ def resoudre_pronom_objet_negatif_temps_simple_p43(
     if not phrase[verbe_token.fin:marqueur_pas.debut].isspace():
         return _refus("INDETERMINE", texte, ("espace_verbe_marqueur_final_invalide",), pronom=clitique.surface)
 
-    marqueurs = {"ne", "n", "pas", "point"}
+    marqueurs = {"ne", "n", "pas", "point", "jamais", "plus"}
     if any(t.normalise in marqueurs for t in jetons[:-4]):
         return _refus("INDETERMINE", texte, ("negation_multiple_ou_mal_placee",), pronom=clitique.surface)
 
@@ -83,7 +83,7 @@ def resoudre_pronom_objet_negatif_temps_simple_p43(
     if len(signatures) != 1:
         return _refus("AMBIGU", texte, ("forme_verbale_associee_a_plusieurs_lectures_P22",), pronom=clitique.surface)
 
-    # Retirer uniquement ne/n et pas/point pour réutiliser P35/P38.
+    # Retirer uniquement ne/n et le marqueur négatif final pour réutiliser P35/P38.
     synthetique = phrase[:ne_token.debut] + phrase[clitique.debut:verbe_token.fin] + phrase[marqueur_pas.fin:]
     resolution = resoudre_pronom_objet_p38(synthetique, contexte, lexique_entites, lexique_verbes)
     if resolution.statut != "CANDIDAT_A_VALIDER" or resolution.proposition is None:

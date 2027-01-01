@@ -115,6 +115,11 @@ class TestsVerificateurPaquetVAL(unittest.TestCase):
         declaration["sha256"] = hashlib.sha256(contenu).hexdigest()
         declaration["byte_size"] = len(contenu)
         (self.root / "cases.jsonl").write_bytes(contenu)
+        refs = b'{"case_id":"C1","expected":{"role":"agent"}}\n'
+        ref_decl = self.manifest["files"]["references"]
+        ref_decl["sha256"] = hashlib.sha256(refs).hexdigest()
+        ref_decl["byte_size"] = len(refs)
+        (self.root / "references.jsonl").write_bytes(refs)
         self.manifest["case_count"] = 1
         self._ecrire_manifeste()
         with self.assertRaisesRegex(ErreurPaquetVAL, "Partition inconnue"):

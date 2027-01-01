@@ -6,6 +6,7 @@ from stabilite_classes_distributionnelles import (
     _permuter_ordre,
     evaluer_stabilite_classes,
 )
+from induction_cadre_surface import tokeniser_phrase
 
 
 class TestStabiliteClassesDistributionnelles(unittest.TestCase):
@@ -55,13 +56,16 @@ class TestStabiliteClassesDistributionnelles(unittest.TestCase):
 
     def test_permutation_conserve_les_sacs_de_mots_et_longueurs(self):
         permutees = _permuter_ordre(self.train, "graine-fixe")
-        self.assertEqual(
-            sorted(sorted(phrase.split()) for phrase in self.train),
-            sorted(sorted(phrase.split()) for phrase in permutees),
+        sacs_originaux = sorted(
+            tuple(sorted(tokeniser_phrase(phrase))) for phrase in self.train
         )
+        sacs_permutes = sorted(
+            tuple(sorted(tokeniser_phrase(phrase))) for phrase in permutees
+        )
+        self.assertEqual(sacs_originaux, sacs_permutes)
         self.assertEqual(
-            sorted(len(phrase.split()) for phrase in self.train),
-            sorted(len(phrase.split()) for phrase in permutees),
+            sorted(len(tokeniser_phrase(phrase)) for phrase in self.train),
+            sorted(len(tokeniser_phrase(phrase)) for phrase in permutees),
         )
 
     def test_permutation_reproductible(self):

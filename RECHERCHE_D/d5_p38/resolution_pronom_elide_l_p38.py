@@ -15,7 +15,6 @@ from typing import Mapping, Sequence
 from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
 from resolution_pronom_objet_p35 import (
     ContexteAnaphoriqueP35,
-    ErreurResolutionP35,
     MentionAntecedentP35,
     ResultatResolutionP35,
     resoudre_pronom_objet_p35,
@@ -180,7 +179,7 @@ def resoudre_pronom_elide_l_p38(
     )
     phrases = [
         x.strip()
-        for x in re.split(r"(?<=[.!?])\\s+", texte.strip())
+        for x in re.split(r"(?<=[.!?])\s+", texte.strip())
         if x.strip()
     ]
     if len(phrases) != 1:

@@ -83,6 +83,12 @@ def executer_systeme(package: str | Path, frozen_commit: str,
     ids_attendus = {x["case_id"] for x in cases}
 
     destination = Path(output_path)
+    try:
+        destination.resolve(strict=False).relative_to(racine.resolve(strict=True))
+    except ValueError:
+        pass
+    else:
+        raise ErreurExecutionVAL("Les prédictions doivent être conservées hors du paquet VAL.")
     if destination.exists() or destination.is_symlink():
         raise ErreurExecutionVAL("Le fichier de sortie existe déjà ou est un lien.")
     destination.parent.mkdir(parents=True, exist_ok=True)

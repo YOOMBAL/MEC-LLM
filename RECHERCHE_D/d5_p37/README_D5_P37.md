@@ -84,3 +84,8 @@ Le parcours prend maintenant en charge les pronoms indirects avec « a/ont + par
 ## Extension P48 — double clitique COD + COI
 
 Le parcours P37 reçoit maintenant deux contextes séparés lorsque la phrase contient les deux clitiques. P35 résout le COD dans le contexte patient, P45 résout le COI dans le contexte destinataire. P48 assemble les rôles `agent/patient/destinataire`, et P17/P19/C12 conservent les trois arguments. Le test intégré vérifie deux phrases ternaires jusqu'à une proposition E6 non appliquée.
+
+
+## Extension P49 — négation du double clitique
+
+Le parcours reconnaît aussi `ne/n + COD + COI + verbe + pas/point/jamais/plus`. P49 délègue les deux antécédents à P48 et restaure la polarité négative. Le test intégré combine « ne le lui donne jamais » et « ne la leur donne plus », conserve les trois rôles et vérifie les faits C12 ternaires avant la proposition E6.

@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -405,6 +405,91 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_double_clitique_negatif_trois_roles_traverse_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        entities.update({
+            "formateur": EntreeEntiteP22("FORM-01", "personne", "masculin", "singulier"),
+            "document": EntreeEntiteP22("DOC-01", "objet", "masculin", "singulier"),
+            "cliente": EntreeEntiteP22("CLI-01", "personne", "feminin", "singulier"),
+            "lettre": EntreeEntiteP22("LET-01", "objet", "feminin", "singulier"),
+        })
+        verbs = verbs + (EntreeVerbeP22(("donne",), "donner", "DONNER"),)
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("donne",), "donner", "DONNER", "present", "singulier"),
+        )
+        patient_source_text = "Le document est prêt."
+        destinataire_source_text = "La cliente attend."
+        patient_cible_text = "La lettre est prête."
+        destinataire_cible_text = "Les opérateurs attendent."
+        contexte_patient_source = ContexteAnaphoriqueP35(
+            patient_source_text, (
+                mention(patient_source_text, "document", "DOC-01", "objet",
+                        "masculin", "singulier", "DOC-PAT-NEG-S", "doc:patient:negative:source"),
+            )
+        )
+        contexte_destinataire_source = ContexteAnaphoriqueP35(
+            destinataire_source_text, (
+                mention(destinataire_source_text, "cliente", "CLI-01", "personne",
+                        "feminin", "singulier", "DOC-REC-NEG-S", "doc:recipient:negative:source"),
+            )
+        )
+        contexte_patient_cible = ContexteAnaphoriqueP35(
+            patient_cible_text, (
+                mention(patient_cible_text, "lettre", "LET-01", "objet",
+                        "feminin", "singulier", "DOC-PAT-NEG-T", "doc:patient:negative:target"),
+            )
+        )
+        contexte_destinataire_cible = ContexteAnaphoriqueP35(
+            destinataire_cible_text, (
+                mention(destinataire_cible_text, "opérateurs", "OPERATEURS-01",
+                        "personne", "masculin", "pluriel", "DOC-REC-NEG-T",
+                        "doc:recipient:negative:target"),
+            )
+        )
+        req = request(
+            phrase_source="Le technicien ne le lui donne jamais.",
+            phrase_cible="Le formateur ne la leur donne plus.",
+            contexte_patient_source=contexte_patient_source,
+            contexte_destinataire_source=contexte_destinataire_source,
+            contexte_patient_cible=contexte_patient_cible,
+            contexte_destinataire_cible=contexte_destinataire_cible,
+            domaine_source="distribution_documents_negative",
+            domaine_cible="transmission_correspondance_negative",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(r.observation_source.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_source.observation.polarite, "negative")
+        self.assertEqual(r.observation_cible.observation.polarite, "negative")
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve,
+            "Le technicien ne le lui donne jamais.",
+        )
+        self.assertEqual(
+            r.observation_cible.observation.extrait_preuve,
+            "Le formateur ne la leur donne plus.",
+        )
+        proprietes = [x["contenu"] for x in r.situation_c12.proprietes]
+        self.assertIn("polarite_source=negative", proprietes)
+        self.assertIn("polarite_cible=negative", proprietes)
+        self.assertEqual(
+            [len(x["predicat"][1]) for x in r.situation_c12.predicats_situes],
+            [3, 3],
+        )
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_double_clitique_COD_COI_trois_roles_traverse_E6(self):
         e1, e2, e6, e7, c12 = environment()

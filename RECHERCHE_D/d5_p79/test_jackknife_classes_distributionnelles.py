@@ -44,7 +44,14 @@ class TestJackknifeClassesDistributionnelles(unittest.TestCase):
         }
         self.assertEqual(len(empreintes), len(self.train))
         representation = self.resultat.vers_dict()
-        self.assertNotIn("phrase_retiree", representation["resultats_retraits"][0])
+        rapport = repr(representation)
+        for phrase in self.train:
+            self.assertNotIn(phrase, rapport)
+        for retrait in representation["resultats_retraits"]:
+            self.assertEqual(
+                len(retrait["empreinte_phrase_retiree_sha256"]),
+                64,
+            )
 
     def test_jaccard_moyen_et_pire_sont_bornes(self):
         self.assertIsNotNone(self.resultat.jaccard_moyen_retraits)

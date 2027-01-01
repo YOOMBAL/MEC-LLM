@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53", "d5_p54"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -51,6 +51,12 @@ from negation_double_clitique_passe_compose_p51 import (
 from accords_cod_pluriel_double_clitique_p52 import EntreeAccordDoubleP52
 from negation_cod_pluriel_double_clitique_p53 import (
     resoudre_negation_double_clitique_cod_pluriel_passe_compose_p53,
+)
+from complement_datif_nominal_p54 import (
+    ResultatDativeExpliciteP54, ResultatObservationDativeP54,
+    est_construction_dative_explicite_p54,
+    resoudre_complement_datif_nominal_p54,
+    convertir_dative_explicite_p54_en_observation_p17,
 )
 from pont_pronom_observation_p17_d5_p36 import (
     RequeteObservationP36, ResultatObservationP36,
@@ -133,10 +139,10 @@ class RequeteParcoursP37:
 @dataclass(frozen=True)
 class ResultatParcoursP37:
     statut: str
-    resolution_source: ResultatResolutionP35 | ResultatDoublePronomP48
-    resolution_cible: ResultatResolutionP35 | ResultatDoublePronomP48
-    observation_source: ResultatObservationP36 | ResultatObservationP48 | None
-    observation_cible: ResultatObservationP36 | ResultatObservationP48 | None
+    resolution_source: ResultatResolutionP35 | ResultatDoublePronomP48 | ResultatDativeExpliciteP54
+    resolution_cible: ResultatResolutionP35 | ResultatDoublePronomP48 | ResultatDativeExpliciteP54
+    observation_source: ResultatObservationP36 | ResultatObservationP48 | ResultatObservationDativeP54 | None
+    observation_cible: ResultatObservationP36 | ResultatObservationP48 | ResultatObservationDativeP54 | None
     situation_c12: ComprehensionSituation | None
     ancrage_p19: ResultatAncrageP19 | None
     proposition_e6_id: str | None
@@ -155,7 +161,13 @@ def _resoudre_phrase_p37(
     lexique_participes_datifs_p47,
     declarations_accord_double_p52=(),
 ):
-    """Route P53 pour COD pluriel négatif, puis P51/P50/P49/P48."""
+    """Route le groupe nominal datif P54 avant les constructions à clitiques."""
+    if est_construction_dative_explicite_p54(
+        phrase, lexique_verbes, lexique_verbes_datifs_p45
+    ):
+        return resoudre_complement_datif_nominal_p54(
+            phrase, lexique_entites, lexique_verbes, lexique_verbes_datifs_p45,
+        )
     if est_double_clitique_negatif_passe_compose_p51(phrase):
         try:
             jetons_p53 = tokeniser(phrase)
@@ -236,6 +248,10 @@ def _convertir_observation_p37(resolution, requete):
         requete.identifiant_observation, requete.domaine,
         requete.preuve_id, requete.localisateur, requete.contexte,
     )
+    if isinstance(resolution, ResultatDativeExpliciteP54):
+        return convertir_dative_explicite_p54_en_observation_p17(
+            resolution, provenance
+        )
     if isinstance(resolution, ResultatDoublePronomP48):
         return convertir_double_clitique_p48_en_observation_p17(
             resolution, provenance

@@ -109,3 +109,8 @@ P52 compile les formes de participe explicitement déclarées pour COD masculin/
 ## Extension P53 — négation au passé composé avec COD pluriel
 
 P37 route les phrases négatives contenant le COD pluriel `les` vers P53 si un lexique d'accord P52 est fourni. P53 compile les formes et supports explicitement déclarés, puis délègue à P51/P50/P40/P47. Le test intégré combine un sujet pluriel et un COD masculin pluriel, puis un sujet singulier et un COD féminin pluriel, jusqu'à une proposition E6 non appliquée.
+
+
+## Extension P54 — complément indirect nominal introduit par « à »
+
+Le parcours P37 route les phrases avec trois groupes nominaux vers P54 lorsque le verbe est lexicalisé dans P22 et P45. Les contextes anaphoriques ne sont pas utilisés : le sujet, le COD et le destinataire sont directement localisés dans la phrase. Le test intégré vérifie deux domaines jusqu'à une proposition E6 non appliquée.

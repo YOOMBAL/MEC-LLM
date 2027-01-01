@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53", "d5_p54",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -22,6 +22,7 @@ from resolution_pronom_compose_p40 import EntreeParticipePasseP40
 from pronoms_indirects_lui_leur_p45 import EntreeVerbeDativeP45
 from passe_compose_pronom_indirect_p47 import EntreeParticipeDativeP47
 from accords_cod_pluriel_double_clitique_p52 import EntreeAccordDoubleP52
+from complement_datif_nominal_p54 import ResultatDativeExpliciteP54
 from accords_cod_pluriel_double_clitique_p52 import (
     EntreeAccordDoubleP52, compiler_lexiques_accord_double_p52,
 )
@@ -53,6 +54,11 @@ def lexiques():
         "techniciens": EntreeEntiteP22("TECHS-01", "personne", "masculin", "pluriel"),
         "client": EntreeEntiteP22("CLIENT-01", "personne", "masculin", "singulier"),
         "opérateurs": EntreeEntiteP22("OPERATEURS-01", "personne", "masculin", "pluriel"),
+        "formateur": EntreeEntiteP22("FORM-01", "personne", "masculin", "singulier"),
+        "document": EntreeEntiteP22("DOC-01", "objet", "masculin", "singulier"),
+        "dossier": EntreeEntiteP22("DOS-01", "objet", "masculin", "singulier"),
+        "cliente": EntreeEntiteP22("CLI-01", "personne", "feminin", "singulier"),
+        "conductrice": EntreeEntiteP22("COND-01", "personne", "feminin", "singulier"),
     }
     verbes = (
         EntreeVerbeP22(("mesure",), "mesurer", "MESURER"),
@@ -409,6 +415,62 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_complements_a_nominal_trois_roles_traversent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        verbs = verbs + (
+            EntreeVerbeP22(("donne",), "donner", "DONNER", accord_sujet_nombre="singulier"),
+        )
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("donne",), "donner", "DONNER", "present", "singulier"),
+        )
+        phrase_s = "Le technicien donne le document à la cliente."
+        phrase_t = "Le formateur donne le dossier à la conductrice."
+        req = request(
+            phrase_source=phrase_s,
+            phrase_cible=phrase_t,
+            contexte_source=ContexteAnaphoriqueP35(phrase_s, ()),
+            contexte_cible=ContexteAnaphoriqueP35(phrase_t, ()),
+            domaine_source="distribution_documents",
+            domaine_cible="transmission_dossiers",
+            justification_ancrage=(
+                "Les groupes agent, patient et destinataire sont présents et "
+                "résolus par les lexiques explicites de chaque phrase."
+            ),
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertIsInstance(r.resolution_source, ResultatDativeExpliciteP54)
+        self.assertIsInstance(r.resolution_cible, ResultatDativeExpliciteP54)
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_source.proposition.arguments),
+            ("TECH-01", "DOC-01", "CLI-01"),
+        )
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_cible.proposition.arguments),
+            ("FORM-01", "DOS-01", "COND-01"),
+        )
+        self.assertEqual(r.observation_source.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve, phrase_s
+        )
+        self.assertEqual(
+            r.observation_cible.observation.extrait_preuve, phrase_t
+        )
+        self.assertEqual(r.ancrage_p19.statut_ancrage, "OK")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_double_clitique_COD_pluriel_deux_genres_deux_nombres_sujet_traverse_E6(self):
         e1, e2, e6, e7, c12 = environment()

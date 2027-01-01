@@ -88,6 +88,7 @@ on:
       - "RECHERCHE_D/d5_p93/**"
       - "RECHERCHE_D/d5_p94/**"
       - "RECHERCHE_D/d5_p95/**"
+      - "RECHERCHE_D/d5_p96/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:

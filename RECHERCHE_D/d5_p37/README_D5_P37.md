@@ -40,3 +40,13 @@ Deux tests intégrés vérifient :
 - un participe incompatible avec les traits de l'antécédent bloque le parcours avant E1/E6.
 
 La forme composée ne prend pas en charge la négation, le passif, l'auxiliaire être ou les formes non lexicalisées. Tests internes, non indépendants.
+
+
+## Extension P42 — négation au passé composé
+
+Le routeur P40 délègue désormais le patron négatif explicite à P42 : `ne/n + clitique + a/ont + pas/point + participe`. P42 restitue la polarité négative dans l'observation P17, tout en laissant à P40 la vérification du COD, du participe et de l'auxiliaire.
+
+Un test supplémentaire fait traverser deux phrases négatives au parcours C12/P19/E6 et vérifie que les deux polarités restent négatives. Toute décision E6 demeure une proposition humaine non appliquée.
+
+
+La négation intégrée P42 est conservée à deux niveaux : la polarité structurée des observations P17, comparée par P17, et deux propriétés explicites dans la situation C12. Le parseur C12 actuel stocke ces propriétés ; il ne réalise pas encore une inférence logique générale sur la polarité.

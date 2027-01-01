@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -206,6 +206,8 @@ def lancer_parcours_anaphorique_vers_e6(
         f"OBJET: transfert anaphorique {requete.domaine_source} vers {requete.domaine_cible}",
         fragment_source,
         fragment_cible,
+        f"PROPRIETE: polarite_source={source_prop.polarite}",
+        f"PROPRIETE: polarite_cible={cible_prop.polarite}",
         "QUESTION: les deux relations peuvent-elles être rapprochées ?",
     ))
     situation = ComprehensionSituation(requete.situation_id, texte_situation)

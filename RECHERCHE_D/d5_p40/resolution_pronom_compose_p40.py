@@ -412,6 +412,20 @@ def resoudre_pronom_objet_p40(
         except ValueError:
             jetons = ()
         if (
+            len(jetons) >= 7
+            and jetons[-5].normalise in {"ne", "n"}
+            and jetons[-4].normalise in {"le", "la", "les", "l"}
+            and jetons[-3].normalise in {"a", "ont"}
+            and jetons[-2].normalise in {"pas", "point"}
+        ):
+            from negation_pronom_compose_p42 import (
+                resoudre_pronom_objet_passe_compose_negatif_p42,
+            )
+            return resoudre_pronom_objet_passe_compose_negatif_p42(
+                texte, contexte, lexique_entites, lexique_verbes,
+                lexique_participes,
+            )
+        if (
             len(jetons) >= 5
             and jetons[-3].normalise in {"le", "la", "les", "l"}
             and jetons[-2].normalise in {"a", "ont"}

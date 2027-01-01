@@ -42,6 +42,12 @@ class TestsD5P29(unittest.TestCase):
         self.assertEqual(len(resultats), 2)
         self.assertTrue(all(r["obtenu"] == "SIGNATURE_DIFFERENTE" for r in resultats))
 
+    def test_changement_de_type_est_mesure_entre_lexiques(self):
+        rapport = executer_banc()
+        cas = next(r for r in rapport["resultats"] if r["identifiant"] == "M11")
+        self.assertEqual(cas["obtenu"], "SIGNATURE_DIFFERENTE")
+        self.assertEqual(cas["differences"], ("type_agent",))
+
     def test_ambiguous_et_unknown_ne_deviennent_pas_equivalents(self):
         rapport = executer_banc()
         ids = {"M13", "M14", "M15", "M16"}

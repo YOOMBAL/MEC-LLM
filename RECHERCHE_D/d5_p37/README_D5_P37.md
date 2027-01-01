@@ -50,3 +50,10 @@ Un test supplémentaire fait traverser deux phrases négatives au parcours C12/P
 
 
 La négation intégrée P42 est conservée à deux niveaux : la polarité structurée des observations P17, comparée par P17, et deux propriétés explicites dans la situation C12. Le parseur C12 actuel stocke ces propriétés ; il ne réalise pas encore une inférence logique générale sur la polarité.
+
+
+## Extension P43 — négation aux temps simples
+
+Le routeur P40 délègue désormais les formes `ne/n + clitique + verbe + pas/point` au module P43 lorsque le verbe appartient au lexique P22 au présent, à l'imparfait ou au futur simple. P35/P38 réalisent la résolution du clitique sur une phrase affirmative technique ; P43 restaure la phrase négative, sa polarité et ses offsets.
+
+Un test intégré compare une phrase à l'imparfait et une phrase au futur, toutes deux négatives, jusqu'à une proposition E6 non appliquée.

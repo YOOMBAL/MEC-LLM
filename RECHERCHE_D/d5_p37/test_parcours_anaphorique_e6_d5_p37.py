@@ -399,6 +399,54 @@ class TestsD5P37(unittest.TestCase):
 
 
 
+    def test_negations_jamais_plus_traversent_P17_C12_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        participes = (
+            EntreeParticipePasseP40(
+                "mesurée", "mesurer", "MESURER", "mesure", "feminin", "singulier"
+            ),
+        )
+        ctx_s = "La pression est stable."
+        ctx_t = "Le niveau reste normal."
+        req = request(
+            phrase_source="Le capteur ne l'a jamais mesurée.",
+            phrase_cible="Le détecteur ne le contrôle plus.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                                "feminin", "singulier", "DOC-JAMAIS-S", "doc:jamais:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "niveau", "NIVEAU-01", "grandeur",
+                                "masculin", "singulier", "DOC-PLUS-T", "doc:plus:cible"),)
+            ),
+            domaine_source="mesure_jamais",
+            domaine_cible="controle_plus",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_participes_passe_compose=participes,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
+        self.assertEqual(r.observation_source.observation.polarite, "negative")
+        self.assertEqual(r.observation_cible.observation.polarite, "negative")
+        self.assertEqual(
+            r.observation_source.observation.extrait_preuve,
+            "Le capteur ne l'a jamais mesurée.",
+        )
+        self.assertEqual(
+            r.observation_cible.observation.extrait_preuve,
+            "Le détecteur ne le contrôle plus.",
+        )
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:present",
+                      r.observation_cible.observation.contexte)
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
+
     def test_deux_phrases_negatives_aux_temps_simples_atteignent_E6(self):
         e1, e2, e6, e7, c12 = environment()
         entities, verbs = lexiques()

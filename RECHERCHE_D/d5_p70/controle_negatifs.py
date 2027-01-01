@@ -84,8 +84,10 @@ def evaluer_controles_negatifs(
             raise ErreurControle("paire_reference_dupliquee")
         vus.add(cle)
 
+    train = list(phrases_train)
+    test = list(phrases_test)
     try:
-        stabilite = evaluer_stabilite(phrases_train, phrases_test)
+        stabilite = evaluer_stabilite(train, test)
     except ErreurStabilite as exc:
         raise ErreurControle(str(exc)) from exc
 
@@ -95,7 +97,7 @@ def evaluer_controles_negatifs(
     }
     tokens_test = [
         token
-        for phrase in phrases_test
+        for phrase in test
         for token in tokeniser_phrase(phrase)
     ]
     frequences = Counter(tokens_test)

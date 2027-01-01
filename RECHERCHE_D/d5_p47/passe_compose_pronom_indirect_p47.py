@@ -15,7 +15,7 @@ from dataclasses import dataclass, replace
 import re
 from typing import Mapping, Sequence
 
-from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, normaliser_forme_verbale, tokeniser
+from parseur_francais_prudent_d5_p22 import (\n    EntreeEntiteP22, _construire_lexique_entites, _resoudre_entite,\n    normaliser_forme_verbale, tokeniser,\n)
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, ResultatResolutionP35
 from pronoms_indirects_lui_leur_p45 import (
     EntreeVerbeDativeP45,
@@ -33,6 +33,7 @@ class EntreeParticipeDativeP47:
     lemme: str
     predicat: str
     forme_support_p45: str
+    nombre_sujet: str
 
     def __post_init__(self):
         for nom, valeur in (
@@ -43,6 +44,8 @@ class EntreeParticipeDativeP47:
         ):
             if not isinstance(valeur, str) or not valeur.strip():
                 raise ErreurResolutionP47(nom + "_obligatoire")
+        if self.nombre_sujet not in ("singulier", "pluriel"):
+            raise ErreurResolutionP47("nombre_sujet_participe_datif_obligatoire")
 
 
 def _retour(statut, texte, raisons, *, resultat_p22=None, pronom=None,
@@ -137,14 +140,36 @@ def resoudre_pronom_indirect_passe_compose_p47(
     if auxiliaire.normalise not in {"a", "ont"}:
         return _retour("INDETERMINE", texte, ("auxiliaire_avoir_a_ou_ont_attendu",), pronom=clitique.surface)
 
+    # Résoudre d'abord le groupe sujet dans le lexique pour choisir la forme
+    # support P45 correspondant à son nombre. Le participe lui-même reste
+    # invariable vis-à-vis du destinataire COI.
+    index_clitique = len(jetons) - (4 if negatif else 3)
+    fin_groupe_sujet = index_clitique - 1 if negatif else index_clitique
+    lexique_noms = _construire_lexique_entites(lexique_entites)
+    statut_agent, agent_resolu, raisons_agent = _resoudre_entite(
+        jetons, 1, fin_groupe_sujet, lexique_noms
+    )
+    if statut_agent != "OK":
+        return _retour(
+            statut_agent, texte, raisons_agent + ("sujet_non_resolu_par_lexique_P47",),
+            pronom=clitique.surface,
+        )
+    entite_agent_syntaxique = agent_resolu[0]
+    if entite_agent_syntaxique.nombre not in ("singulier", "pluriel"):
+        return _retour(
+            "INDETERMINE", texte, ("nombre_du_sujet_inconnu_pour_forme_support_P45",),
+            pronom=clitique.surface,
+        )
+
     participes = tuple(
         e for e in lexique_participes_datifs
         if isinstance(e, EntreeParticipeDativeP47)
         and normaliser_forme_verbale(e.forme)
         == normaliser_forme_verbale(participe.surface)
+        and e.nombre_sujet == entite_agent_syntaxique.nombre
     )
     if not participes:
-        return _retour("INDETERMINE", texte, ("participe_datif_absent_du_lexique_P47",), pronom=clitique.surface)
+        return _retour("INDETERMINE", texte, ("participe_datif_absent_du_lexique_P47_pour_ce_nombre_sujet",), pronom=clitique.surface)
     if len(participes) != 1:
         return _retour("AMBIGU", texte, ("participe_datif_associe_a_plusieurs_entrees_P47",), pronom=clitique.surface)
     entree = participes[0]

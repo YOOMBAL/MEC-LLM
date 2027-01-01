@@ -202,6 +202,7 @@ def resoudre_pronom_indirect_passe_compose_p47(
         synthetique = (
             phrase[:ne_token.debut]
             + phrase[clitique.debut:clitique.fin]
+            + " "
             + entree.forme_support_p45
             + phrase[participe.fin:]
         )
@@ -209,6 +210,7 @@ def resoudre_pronom_indirect_passe_compose_p47(
         synthetique = (
             phrase[:clitique.debut]
             + phrase[clitique.debut:clitique.fin]
+            + " "
             + entree.forme_support_p45
             + phrase[participe.fin:]
         )

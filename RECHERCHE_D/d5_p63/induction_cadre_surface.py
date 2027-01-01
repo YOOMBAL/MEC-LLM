@@ -84,8 +84,7 @@ def induire_cadre_surface(phrases_train: Iterable[str], *,
     positions_par_mot = defaultdict(list)
     for i, vocab in enumerate(par_position):
         for mot in vocab:
-            if compte[i][mot] >= support_minimal:
-                positions_par_mot[mot].append(i)
+            positions_par_mot[mot].append(i)
 
     graphe = {i: set() for i in range(longueur)}
     for positions in positions_par_mot.values():
@@ -116,7 +115,7 @@ def induire_cadre_surface(phrases_train: Iterable[str], *,
         communs = set.intersection(*(par_position[i] for i in groupe))
         communs = {
             mot for mot in communs
-            if all(compte[i][mot] >= support_minimal for i in groupe)
+            if sum(compte[i][mot] for i in groupe) >= support_minimal
         }
         if communs:
             vocabulaires.append(tuple(sorted(communs)))

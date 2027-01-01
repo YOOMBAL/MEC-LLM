@@ -56,7 +56,11 @@ class EntreeVerbeP22:
             raise ErreurParseurP22("formes_verbales_absentes")
         if not self.lemme.strip() or not self.predicat.strip():
             raise ErreurParseurP22("lemme_ou_predicat_absent")
-        if self.valence not in {"transitif_agent_patient", "passif_patient_par_agent"}:
+        if self.valence not in {
+            "transitif_agent_patient",
+            "passif_patient_par_agent",
+            "actif_passe_compose_agent_patient",
+        }:
             raise ErreurParseurP22("valence_non_prise_en_charge")
         if self.accord_genre not in (None, "masculin", "feminin"):
             raise ErreurParseurP22("accord_genre_verbal_invalide")
@@ -189,6 +193,129 @@ def _resoudre_entite(
             "plusieurs_identites_pour:" + surface,
         )
     return "OK", (candidats[0], surface, groupe[0].debut, groupe[-1].fin), ()
+
+
+def _analyser_actif_passe_compose(
+    phrase: str,
+    offset: int,
+    jetons: tuple[JetonP22, ...],
+    iv: int,
+    verbe: EntreeVerbeP22,
+    lex_entites,
+) -> ResultatParseP22:
+    """Analyse DET agent a/ont (pas) participe DET patient."""
+    normalises = tuple(t.normalise for t in jetons)
+    negatif = False
+    if iv >= 1 and normalises[iv - 1] in {"a", "ont"}:
+        position_aux = iv - 1
+        fin_agent = position_aux
+    elif (
+        iv >= 3
+        and normalises[iv - 1] in NEGATION_APRES
+        and normalises[iv - 2] in {"a", "ont"}
+        and normalises[iv - 3] in NEGATION_AVANT
+    ):
+        negatif = True
+        position_aux = iv - 2
+        fin_agent = iv - 3
+    else:
+        return ResultatParseP22(
+            "INDETERMINE",
+            raisons=("auxiliaire_avoir_actif_non_reconnu",),
+        )
+
+    if fin_agent <= 1:
+        return ResultatParseP22(
+            "INDETERMINE", raisons=("agent_actif_passe_compose_absent",)
+        )
+    position_det_patient = iv + 1
+    if (
+        position_det_patient >= len(jetons)
+        or not _est_determinateur(normalises[position_det_patient])
+    ):
+        return ResultatParseP22(
+            "INDETERMINE", raisons=("determinant_patient_non_reconnu",)
+        )
+    debut_patient = position_det_patient + 1
+    if debut_patient >= len(jetons):
+        return ResultatParseP22(
+            "INDETERMINE", raisons=("patient_actif_passe_compose_absent",)
+        )
+
+    statut_agent, agent, raisons_agent = _resoudre_entite(
+        jetons, 1, fin_agent, lex_entites
+    )
+    if statut_agent != "OK":
+        return ResultatParseP22(statut_agent, raisons=raisons_agent)
+    statut_patient, patient, raisons_patient = _resoudre_entite(
+        jetons, debut_patient, len(jetons), lex_entites
+    )
+    if statut_patient != "OK":
+        return ResultatParseP22(statut_patient, raisons=raisons_patient)
+
+    entite_agent, surface_agent, debut_agent, fin_agent_reel = agent
+    entite_patient, surface_patient, debut_patient_reel, fin_patient_reel = patient
+    if entite_agent.identifiant == entite_patient.identifiant:
+        return ResultatParseP22(
+            "REFUS", raisons=("meme_identite_sur_les_deux_roles",)
+        )
+
+    nombre_auxiliaire = (
+        "singulier" if normalises[position_aux] == "a" else "pluriel"
+    )
+    if (
+        entite_agent.nombre is not None
+        and entite_agent.nombre != nombre_auxiliaire
+    ):
+        return ResultatParseP22(
+            "REFUS",
+            raisons=("accord_nombre_agent_auxiliaire_avoir_incompatible",),
+        )
+
+    arguments = (
+        ArgumentP22(
+            "agent", entite_agent.identifiant, entite_agent.type_entite,
+            surface_agent, offset + debut_agent, offset + fin_agent_reel,
+        ),
+        ArgumentP22(
+            "patient", entite_patient.identifiant, entite_patient.type_entite,
+            surface_patient, offset + debut_patient_reel, offset + fin_patient_reel,
+        ),
+    )
+    proposition = PropositionP22(
+        predicat=verbe.predicat,
+        lemme_verbal=verbe.lemme,
+        arguments=arguments,
+        polarite="negative" if negatif else "positive",
+        texte_source=phrase,
+        debut_source=offset,
+        fin_source=offset + len(phrase.rstrip(" .!?;:")),
+        fragment_source=phrase,
+        justification=(
+            "construction_active_avoir_participe_reconnue",
+            "agent_identifie_avant_auxiliaire",
+            "patient_identifie_apres_participe",
+            "roles_normalises_dans_ordre_agent_patient",
+            "participe_passe_fourni_explicitement_par_lexique",
+            "accord_nombre_agent_auxiliaire_verifie"
+            if entite_agent.nombre is not None else
+            "accord_nombre_agent_auxiliaire_non_verifie",
+            "polarite_explicite",
+            "sortie_candidate_non_factuelle",
+        ),
+        voix="active",
+        temps_grammatical="passe_compose",
+    )
+    return ResultatParseP22(
+        "CANDIDAT_A_VALIDER",
+        proposition,
+        (
+            "microgrammaire_active_passe_compose",
+            "identites_et_types_fournis_par_lexique_explicite",
+            "accord_participe_avec_objet_non_applique_car_objet_postpose",
+            "validation_humaine_requise",
+        ),
+    )
 
 
 def _analyser_passif(
@@ -443,6 +570,10 @@ def analyser_phrase_francaise(
         return _analyser_passif(
             phrase, offset, jetons, iv, verbe, lex_entites,
             verifier_accord=verifier_accord_passif,
+        )
+    if verbe.valence == "actif_passe_compose_agent_patient":
+        return _analyser_actif_passe_compose(
+            phrase, offset, jetons, iv, verbe, lex_entites
         )
     if iv >= len(jetons) - 2:
         return ResultatParseP22(

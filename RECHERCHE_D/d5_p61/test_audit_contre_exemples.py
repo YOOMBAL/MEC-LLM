@@ -69,7 +69,7 @@ class TestAuditContreExemples(unittest.TestCase):
             for p in resultat["predictions_apres_audit"]
         ))
 
-    def test_emp­reintes_stables(self):
+    def test_empreintes_stables_stables(self):
         a = auditer_contre_exemples(self.regles, [
             {"features": {"couleur": "vert"}, "label": "C"}
         ])

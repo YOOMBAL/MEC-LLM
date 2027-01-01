@@ -78,11 +78,17 @@ def verifier_journal(lignes: Iterable[Mapping[str, Any]]) -> dict:
     for numero, ligne in enumerate(lignes, 1):
         if not isinstance(ligne, Mapping):
             raise ErreurJournalConceptuel(f"ligne_{numero}_invalide")
-        e = dict(ligne)
-        empreinte = e.pop("empreinte_evenement", None)
-        chaine = e.pop("empreinte_precedente", None)
+        enveloppe = dict(ligne)
+        empreinte = enveloppe.pop("empreinte_evenement", None)
+        chaine = enveloppe.pop("empreinte_precedente", None)
+        evenement = enveloppe.pop("evenement", None)
+        if enveloppe:
+            raise ErreurJournalConceptuel(f"champs_enveloppe_inconnus_ligne_{numero}")
         if chaine != precedent:
             raise ErreurJournalConceptuel(f"chaine_rompue_ligne_{numero}")
+        if not isinstance(evenement, Mapping):
+            raise ErreurJournalConceptuel(f"evenement_absent_ligne_{numero}")
+        e = dict(evenement)
         _valider_evenement(e)
         if e["event_id"] in ids:
             raise ErreurJournalConceptuel("event_id_duplique")

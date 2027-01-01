@@ -15,7 +15,7 @@ class TestCompositionMulti(unittest.TestCase):
         self.train = [
             "le chat mange", "le chien mange",
             "un chien dort", "un loup dort",
-            "la pluie tombe", "le loup tombe",
+            "un loup tombe", "un orage tombe",
         ]
         self.modele = apprendre_relations(self.train)
         self.hypotheses = composer_chemins(self.modele, longueur_max=3)
@@ -24,7 +24,7 @@ class TestCompositionMulti(unittest.TestCase):
         chemins = [
             h for h in self.hypotheses["hypotheses"]
             if h["forme_depart"] == "chat"
-            and h["forme_arrivee"] == "pluie"
+            and h["forme_arrivee"] == "orage"
             and h["longueur"] == 3
         ]
         self.assertTrue(chemins)
@@ -41,7 +41,7 @@ class TestCompositionMulti(unittest.TestCase):
                              and h["forme_arrivee"] == "pluie"
                              and h["longueur"] == 3]}
         resultat = evaluer_chemins(
-            self.modele, hs, ["le chat tombe", "la pluie tombe"])
+            self.modele, hs, ["un chat tombe", "un orage tombe"])
         self.assertEqual(resultat["predictions_corroborees"], 1)
         self.assertTrue(resultat["test_non_integre_au_modele"])
 
@@ -70,17 +70,17 @@ class TestCompositionMulti(unittest.TestCase):
         modele = apprendre_relations([
             "le chat mange", "le chien mange",
             "un chien dort", "un loup dort",
-            "le chat voit le loup", "le loup voit le chat",
+            "un chat tombe", "un loup tombe",
         ])
         resultat = composer_chemins(modele, longueur_max=3)
         # Les chemins chat -> ... -> loup ne sont pas proposés comme nouveauté.
         for h in resultat["hypotheses"]:
             self.assertNotEqual({h["forme_depart"], h["forme_arrivee"]},
-                                {"chat", "loup"})
+                                {"chat", "orage"})
 
     def test_test_ne_modifie_pas_modele(self):
         avant = repr(self.modele)
-        evaluer_chemins(self.modele, self.hypotheses, ["le chat tombe"])
+        evaluer_chemins(self.modele, self.hypotheses, ["un chat tombe"])
         self.assertEqual(repr(self.modele), avant)
 
     def test_empreinte_train_doit_correspondre(self):

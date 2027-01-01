@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53", "d5_p54"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53", "d5_p54", "d5_p55"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -57,6 +57,10 @@ from complement_datif_nominal_p54 import (
     est_construction_dative_explicite_p54,
     resoudre_complement_datif_nominal_p54,
     convertir_dative_explicite_p54_en_observation_p17,
+)
+from complement_datif_contracte_p55 import (
+    est_construction_dative_contractee_p55,
+    resoudre_complement_datif_contracte_p55,
 )
 from pont_pronom_observation_p17_d5_p36 import (
     RequeteObservationP36, ResultatObservationP36,
@@ -161,7 +165,13 @@ def _resoudre_phrase_p37(
     lexique_participes_datifs_p47,
     declarations_accord_double_p52=(),
 ):
-    """Route le groupe nominal datif P54 avant les constructions à clitiques."""
+    """Route les contractions P55, les GN non contractés P54, puis les clitiques."""
+    if est_construction_dative_contractee_p55(
+        phrase, lexique_verbes, lexique_verbes_datifs_p45
+    ):
+        return resoudre_complement_datif_contracte_p55(
+            phrase, lexique_entites, lexique_verbes, lexique_verbes_datifs_p45,
+        )
     if est_construction_dative_explicite_p54(
         phrase, lexique_verbes, lexique_verbes_datifs_p45
     ):

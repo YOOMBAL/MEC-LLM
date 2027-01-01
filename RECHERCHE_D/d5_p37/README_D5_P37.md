@@ -114,3 +114,8 @@ P37 route les phrases négatives contenant le COD pluriel `les` vers P53 si un l
 ## Extension P54 — complément indirect nominal introduit par « à »
 
 Le parcours P37 route les phrases avec trois groupes nominaux vers P54 lorsque le verbe est lexicalisé dans P22 et P45. Les contextes anaphoriques ne sont pas utilisés : le sujet, le COD et le destinataire sont directement localisés dans la phrase. Le test intégré vérifie deux domaines jusqu'à une proposition E6 non appliquée.
+
+
+## Extension P55 — contractions « au / aux »
+
+P37 route désormais les contractions `au/aux` vers P55 avant le patron non contracté P54. P55 développe techniquement le groupe destinataire pour l'analyse, puis restaure la surface originale dans le résultat et P17. Le test intégré compare une relation au singulier (« au client ») et une relation au pluriel (« aux opérateurs ») jusqu'à E6.

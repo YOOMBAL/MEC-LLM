@@ -73,6 +73,15 @@ class TestComparaisonRevision(unittest.TestCase):
             self.assertEqual(len(stats["details"]), len(self.test))
             self.assertGreaterEqual(stats["cout_moyen"], 0)
 
+    def test_meme_observation_interdite_dans_deux_partitions(self):
+        partagee = {"features": {"x": "y"}, "label": "A"}
+        with self.assertRaises(ErreurComparaison):
+            comparer_strategies(
+                [partagee],
+                [{"features": {"x": "z"}, "label": "B"}],
+                [partagee],
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

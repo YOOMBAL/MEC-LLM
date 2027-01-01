@@ -113,7 +113,7 @@ class TestsD5P55(unittest.TestCase):
         d=(EntreeVerbeDativeP45(("donne",),"donner","DONNER","present","singulier"),)
         r=self.resoudre("Les techniciens donnent les documents aux opérateurs.",
                         entites=e,cod=c,datif=d)
-        self.assertEqual(r.statut,"REFUS")
+        self.assertEqual(r.statut,"INDETERMINE")
 
     def test_au_aux_multiples_hors_perimetre(self):
         r=self.resoudre("Le technicien donne le document au client et aux opérateurs.")

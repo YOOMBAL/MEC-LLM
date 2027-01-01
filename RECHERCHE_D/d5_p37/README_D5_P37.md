@@ -104,3 +104,8 @@ Le parcours prend maintenant en charge `ne/n + COD + COI + a/ont + pas/point/jam
 ## Extension P52 — COD pluriel et accord croisé
 
 P52 compile les formes de participe explicitement déclarées pour COD masculin/féminin, singulier/pluriel et produit les supports P47 du sujet singulier/pluriel. P37 teste les paires « les leur a donnés » (sujet singulier, COD masculin pluriel) et « les leur ont données » (sujet pluriel, COD féminin pluriel) jusqu'à E6.
+
+
+## Extension P53 — négation au passé composé avec COD pluriel
+
+P37 route les phrases négatives contenant le COD pluriel `les` vers P53 si un lexique d'accord P52 est fourni. P53 compile les formes et supports explicitement déclarés, puis délègue à P51/P50/P40/P47. Le test intégré combine un sujet pluriel et un COD masculin pluriel, puis un sujet singulier et un COD féminin pluriel, jusqu'à une proposition E6 non appliquée.

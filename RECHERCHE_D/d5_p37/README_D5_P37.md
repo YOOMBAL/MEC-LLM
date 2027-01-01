@@ -1,0 +1,21 @@
+# D5-P37 — parcours intégré de deux pronoms résolus vers E6
+
+## Objectif
+Relier les résolutions anaphoriques P35 aux observations P17 puis à la chaîne C12/P19/P18/E6, sans perdre les preuves des antécédents.
+
+## Étapes
+1. P35 résout chaque clitique le/la/les seulement à partir d'une mention antérieure exacte, sourcée et unique.
+2. P36 transforme chaque résultat candidat en ObservationRelation P17 tout en conservant la phrase originale et la référence de l'antécédent.
+3. P37 construit les fragments C12 `FAIT: PREDICAT(agent,patient)` depuis les identités résolues.
+4. P19 vérifie les fragments exacts et leurs prédicats/arités.
+5. P18 soumet une proposition E6 avec EQUIVALENT / DISTINCT / ABSTENTION.
+
+## Garde-fous
+- Si une phrase est AMBIGU ou INDETERMINE, la chaîne s'arrête avant E6.
+- Les domaines source/cible doivent être distincts.
+- E1/E6/E7/C12 doivent partager les mêmes instances de mémoire.
+- E6 reste `proposee`, sans option retenue; aucune décision appliquée ni label P17 n'est créé.
+- Les preuves des antécédents et les phrases originales sont conservées.
+
+## Limites
+P37 ne résout que des pronoms objets simples pris en charge par P35. Le lexique, les antécédents et leurs sources sont fournis explicitement. Tests internes, non indépendants.

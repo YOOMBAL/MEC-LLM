@@ -3,6 +3,11 @@ import tempfile
 import unittest
 from dataclasses import replace
 from pathlib import Path
+import sys
+
+_P71_DIR = Path(__file__).resolve().parent.parent / "d5_p71"
+if str(_P71_DIR) not in sys.path:
+    sys.path.insert(0, str(_P71_DIR))
 
 from charger_corpus_externe import CorpusPartitionne, DocumentSource
 from registre_provenance import (

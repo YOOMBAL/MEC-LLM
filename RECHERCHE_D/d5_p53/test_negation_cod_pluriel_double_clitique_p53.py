@@ -18,7 +18,7 @@ for dossier in (
 from parseur_francais_prudent_d5_p22 import EntreeEntiteP22,EntreeVerbeP22
 from pronoms_indirects_lui_leur_p45 import EntreeVerbeDativeP45
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35,MentionAntecedentP35
-from accords_cod_pluriel_double_clitique_p52 import EntreeAccordDoubleP52
+from accords_cod_pluriel_double_clitique_p52 import EntreeAccordDoubleP52, ErreurLexiqueAccordP52
 from pont_pronom_observation_p17_d5_p36 import RequeteObservationP36
 from double_clitique_cod_coi_p48 import convertir_double_clitique_p48_en_observation_p17
 from negation_double_clitique_passe_compose_p51 import est_double_clitique_negatif_passe_compose_p51
@@ -123,7 +123,7 @@ class TestsD5P53(unittest.TestCase):
                             ds,"clients","CLIENTS-01")
         entities,cod,datifs,declarations=donnees()
         datifs=datifs[:1]
-        with self.assertRaises(Exception):
+        with self.assertRaises(ErreurLexiqueAccordP52):
             self.resoudre(
                 "Les techniciens ne les leur ont jamais donnés.",pc,dc,
                 entities=entities,cod=cod,datifs=datifs,declarations=declarations,

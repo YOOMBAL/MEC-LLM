@@ -94,6 +94,19 @@ class TestsD5P43(unittest.TestCase):
         self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
         self.assertEqual(r.proposition.arguments[1].identifiant, "VANNES-01")
 
+    def test_negation_jamais_au_present(self):
+        ctx = contexte("La vanne est ouverte.", "vanne", "VANNE-01", "organe", "feminin", "singulier")
+        r = self.resoudre("Le capteur ne la mesure jamais.", ctx)
+        self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
+        self.assertEqual(r.proposition.polarite, "negative")
+
+    def test_negation_plus_au_futur(self):
+        ctx = contexte("Le niveau reste normal.", "niveau", "NIVEAU-01", "grandeur", "masculin", "singulier")
+        r = self.resoudre("Le capteur ne le contrôlera plus.", ctx)
+        self.assertEqual(r.statut, "CANDIDAT_A_VALIDER")
+        self.assertEqual(r.proposition.temps_grammatical, "futur_simple")
+        self.assertEqual(r.proposition.polarite, "negative")
+
     def test_antecedent_absent_indetermine(self):
         ctx = ContexteAnaphoriqueP35("La pression est stable.", ())
         r = self.resoudre("Le capteur ne la mesurait pas.", ctx)

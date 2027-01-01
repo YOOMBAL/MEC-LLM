@@ -67,7 +67,7 @@ class TestsD5P47(unittest.TestCase):
         txt="Le client arrive."
         ctx=ContexteAnaphoriqueP35(txt,(mention(txt,"client","CLIENT-01","masculin","singulier"),))
         r=self.resoudre("Le technicien lui a parlé.",ctx)
-        self.assertEqual(r.statut,"CANDIDAT_A_VALIDER")
+        self.assertEqual(r.statut,"CANDIDAT_A_VALIDER", msg=f"raisons={r.raisons}; antecedent={r.antecedent}; pronom={r.pronom}")
         self.assertEqual(r.proposition.temps_grammatical,"passe_compose")
         self.assertEqual(tuple(a.role for a in r.proposition.arguments),("agent","destinataire"))
 

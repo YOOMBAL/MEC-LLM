@@ -25,7 +25,7 @@ class TestControlesNegatifs(unittest.TestCase):
         self.references = [
             {"forme_a": "chat", "forme_b": "chien", "attendu": True},
             {"forme_a": "femme", "forme_b": "homme", "attendu": False},
-            {"forme_a": "chat", "forme_b": "rapidement", "attendu": False},
+            {"forme_a": "femme", "forme_b": "marche", "attendu": False},
         ]
 
     def test_controle_positif_chat_chien(self):

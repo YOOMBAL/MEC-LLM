@@ -108,5 +108,14 @@ class TestsExecuterSystemeVAL(unittest.TestCase):
             )
 
 
+    def test_sortie_dans_paquet_val_refusee(self):
+        with self.assertRaisesRegex(ErreurExecutionVAL, "hors du paquet"):
+            executer_systeme(
+                self.package, COMMIT, "INSIDE",
+                [sys.executable, "-c", "pass"],
+                self.package / "predictions.jsonl"
+            )
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

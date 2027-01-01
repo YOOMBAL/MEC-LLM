@@ -50,6 +50,7 @@ class EntreeVerbeP22:
     valence: str = "transitif_agent_patient"
     accord_genre: str | None = None
     accord_nombre: str | None = None
+    temps_grammatical: str = "present"
 
     def __post_init__(self):
         if not self.formes or any(not x.strip() for x in self.formes):
@@ -66,6 +67,8 @@ class EntreeVerbeP22:
             raise ErreurParseurP22("accord_genre_verbal_invalide")
         if self.accord_nombre not in (None, "singulier", "pluriel"):
             raise ErreurParseurP22("accord_nombre_verbal_invalide")
+        if self.temps_grammatical not in ("present", "imparfait"):
+            raise ErreurParseurP22("temps_grammatical_verbal_invalide")
 
 
 @dataclass(frozen=True)
@@ -346,6 +349,23 @@ def _analyser_passif(
         position_aux = iv - 2
         position_par = iv + 1
         fin_patient = iv - 3
+    # Passif à l'imparfait : était/étaient + participe.
+    elif iv >= 1 and normalises[iv - 1] in {"etait", "etaient"}:
+        position_aux = iv - 1
+        position_par = iv + 1
+        fin_patient = position_aux
+        temps_grammatical = "imparfait"
+    elif (
+        iv >= 3
+        and normalises[iv - 1] in NEGATION_APRES
+        and normalises[iv - 2] in {"etait", "etaient"}
+        and normalises[iv - 3] in NEGATION_AVANT
+    ):
+        negatif = True
+        position_aux = iv - 2
+        position_par = iv + 1
+        fin_patient = iv - 3
+        temps_grammatical = "imparfait"
     # Passif au passé composé : avoir (a/ont) + été + participe.
     elif iv >= 2 and normalises[iv - 1] == "ete" and normalises[iv - 2] in {"a", "ont"}:
         position_aux = iv - 2
@@ -403,7 +423,7 @@ def _analyser_passif(
         return ResultatParseP22("REFUS", raisons=("meme_identite_sur_les_deux_roles",))
 
     nombre_auxiliaire = (
-        "singulier" if normalises[position_aux] in {"est", "a"} else "pluriel"
+        "singulier" if normalises[position_aux] in {"est", "a", "etait"} else "pluriel"
     )
     accord_raisons = []
     if entite_patient.nombre is not None and entite_patient.nombre != nombre_auxiliaire:
@@ -557,7 +577,10 @@ def analyser_phrase_francaise(
         )
     verbes = lex_verbes[normaliser_forme_verbale(jetons[iv].surface)]
     signatures = {
-        (v.lemme, v.predicat, v.valence, v.accord_genre, v.accord_nombre)
+        (
+            v.lemme, v.predicat, v.valence, v.accord_genre,
+            v.accord_nombre, v.temps_grammatical,
+        )
         for v in verbes
     }
     if len(signatures) != 1:
@@ -643,7 +666,9 @@ def analyser_phrase_francaise(
         debut_source=offset,
         fin_source=offset + fin_utile,
         fragment_source=phrase,
+        temps_grammatical=verbe.temps_grammatical,
         justification=(
+            "temps_grammatical:" + verbe.temps_grammatical,
             "groupe_sujet_identifie_par_lexique",
             "groupe_objet_identifie_par_lexique",
             "forme_verbale_reconnue_sans_synonymie",

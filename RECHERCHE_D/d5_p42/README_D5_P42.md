@@ -4,7 +4,7 @@
 Reconnaître un patron négatif restreint avec pronom COD antéposé et auxiliaire avoir : « Le capteur ne l'a pas mesurée », « Le technicien ne les a point contrôlées ».
 
 ## Patron accepté
-`DET + sujet + ne/n + clitique COD + a/ont + pas/point + participe`
+`DET + sujet + ne/n + clitique COD + a/ont + pas/point/jamais/plus + participe`
 
 P42 retire uniquement les marqueurs négatifs pour réutiliser le contrôle positif P40, puis restaure la phrase originale et la polarité négative. L'accord du participe, l'accord sujet/auxiliaire et la résolution de l'antécédent ne sont pas réimplémentés ; ils sont validés par P40/P35/P38.
 

@@ -98,7 +98,14 @@ def evaluer_robustesse(
     cadre = induire_cadre_surface(train)
     cadre_inverse = induire_cadre_surface(list(reversed(train)))
     cadre_doublon = induire_cadre_surface(train + [train[0]])
-    stable_ordre = _empreinte_cadre(cadre) == _empreinte_cadre(cadre_inverse)
+    # L'empreinte TRAIN conserve volontairement l'ordre source ; la stabilité
+    # structurelle compare donc les seules propriétés induites du cadre.
+    stable_ordre = (
+        cadre.longueur == cadre_inverse.longueur
+        and cadre.groupes_ancrage == cadre_inverse.groupes_ancrage
+        and cadre.vocabulaires_ancrage == cadre_inverse.vocabulaires_ancrage
+        and cadre.vocabulaire_par_position == cadre_inverse.vocabulaire_par_position
+    )
     stable_doublon = (
         cadre.groupes_ancrage == cadre_doublon.groupes_ancrage
         and cadre.vocabulaires_ancrage == cadre_doublon.vocabulaires_ancrage

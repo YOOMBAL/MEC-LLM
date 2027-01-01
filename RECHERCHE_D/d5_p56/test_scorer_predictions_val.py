@@ -1,8 +1,12 @@
 # -*- coding: utf-8 -*-
 """Tests unitaires du scoring D5-P56, sur cas synthétiques uniquement."""
 import unittest
+import hashlib
+import json
+import tempfile
+from pathlib import Path
 
-from scorer_predictions_val import ErreurScoringVAL, calculer_metriques
+from scorer_predictions_val import ErreurScoringVAL, calculer_metriques, evaluer
 
 
 class TestsScoringPredictionsVAL(unittest.TestCase):
@@ -63,6 +67,56 @@ class TestsScoringPredictionsVAL(unittest.TestCase):
         refs[0] = {"case_id": "C1", "expected": {"prediction": "A"}}
         with self.assertRaisesRegex(ErreurScoringVAL, "expected"):
             calculer_metriques(self.cases, refs, self.predictions)
+
+
+    def test_evaluation_complete_sur_paquet_synthetique(self):
+        commit = "c" * 40
+        with tempfile.TemporaryDirectory() as dossier:
+            parent = Path(dossier)
+            package = parent / "val_package"
+            package.mkdir()
+            cases = b'{"case_id":"C1","partition":"transfert_lexical","input":"phrase"}\\n'
+            refs = b'{"case_id":"C1","expected":{"prediction":"ok","abstain":false}}\\n'
+            attestation = b"Attestation synthétique."
+            declarations = {}
+            for nom, fichier, contenu in (
+                ("cases", "cases.jsonl", cases),
+                ("references", "references.jsonl", refs),
+                ("attestation", "custodian_attestation.txt", attestation),
+            ):
+                (package / fichier).write_bytes(contenu)
+                declarations[nom] = {
+                    "path": fichier,
+                    "sha256": hashlib.sha256(contenu).hexdigest(),
+                    "byte_size": len(contenu),
+                }
+            manifeste = {
+                "schema_version": "d5-p56-val-1",
+                "study_id": "SYNTHETIC-E2E",
+                "frozen_commit": commit,
+                "sealed_at_utc": "2027-01-01T00:00:00Z",
+                "files": declarations,
+                "case_count": 1,
+                "partition_counts": {
+                    "transfert_lexical": 1,
+                    "transfert_structurel": 0,
+                    "contre_exemples": 0,
+                    "ambigu_hors_domaine": 0,
+                },
+            }
+            (package / "manifest.json").write_text(
+                json.dumps(manifeste), encoding="utf-8"
+            )
+            predictions = parent / "predictions.jsonl"
+            predictions.write_text(
+                '{"case_id":"C1","prediction":"ok","abstain":false,'
+                '"rule_ids":["R1"],"evidence_ids":["E1"]}\\n',
+                encoding="utf-8",
+            )
+            rapport = evaluer(package, commit, predictions, "MEC-LLM-SYNTHETIC")
+            self.assertEqual(rapport["package_integrity"], "verified")
+            self.assertEqual(rapport["case_count"], 1)
+            self.assertEqual(rapport["metrics"]["global"]["exact_accuracy"], 1.0)
 
 
 if __name__ == "__main__":

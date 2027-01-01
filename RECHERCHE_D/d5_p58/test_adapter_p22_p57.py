@@ -2,14 +2,14 @@
 """Tests D5-P58 : abstraction de types et transfert lexical synthétique."""
 import unittest
 
-from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
-from inducteur_regles import appliquer_regles
 from adapter_p22_p57 import (
     ErreurAdaptateurP58,
     construire_lot_p58,
     extraire_caracteristiques_p58,
     induire_depuis_annotations_p58,
 )
+from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
+from inducteur_regles import appliquer_regles
 
 
 def lexiques():

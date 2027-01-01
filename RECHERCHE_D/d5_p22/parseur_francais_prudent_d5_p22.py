@@ -51,6 +51,7 @@ class EntreeVerbeP22:
     accord_genre: str | None = None
     accord_nombre: str | None = None
     temps_grammatical: str = "present"
+    accord_sujet_nombre: str | None = None
 
     def __post_init__(self):
         if not self.formes or any(not x.strip() for x in self.formes):
@@ -67,8 +68,10 @@ class EntreeVerbeP22:
             raise ErreurParseurP22("accord_genre_verbal_invalide")
         if self.accord_nombre not in (None, "singulier", "pluriel"):
             raise ErreurParseurP22("accord_nombre_verbal_invalide")
-        if self.temps_grammatical not in ("present", "imparfait"):
+        if self.temps_grammatical not in ("present", "imparfait", "futur_simple"):
             raise ErreurParseurP22("temps_grammatical_verbal_invalide")
+        if self.accord_sujet_nombre not in (None, "singulier", "pluriel"):
+            raise ErreurParseurP22("accord_sujet_nombre_invalide")
 
 
 @dataclass(frozen=True)
@@ -334,21 +337,25 @@ def _analyser_passif(
     normalises = tuple(t.normalise for t in jetons)
     negatif = False
     temps_grammatical = "present"
-    # Passif simple : être au présent + participe.
-    if iv >= 1 and normalises[iv - 1] in {"est", "sont"}:
+    # Passif simple : être au présent ou au futur + participe.
+    if iv >= 1 and normalises[iv - 1] in {"est", "sont", "sera", "seront"}:
         position_aux = iv - 1
         position_par = iv + 1
         fin_patient = position_aux
+        if normalises[position_aux] in {"sera", "seront"}:
+            temps_grammatical = "futur_simple"
     elif (
         iv >= 3
         and normalises[iv - 1] in NEGATION_APRES
-        and normalises[iv - 2] in {"est", "sont"}
+        and normalises[iv - 2] in {"est", "sont", "sera", "seront"}
         and normalises[iv - 3] in NEGATION_AVANT
     ):
         negatif = True
         position_aux = iv - 2
         position_par = iv + 1
         fin_patient = iv - 3
+        if normalises[position_aux] in {"sera", "seront"}:
+            temps_grammatical = "futur_simple"
     # Passif à l'imparfait : était/étaient + participe.
     elif iv >= 1 and normalises[iv - 1] in {"etait", "etaient"}:
         position_aux = iv - 1
@@ -423,7 +430,7 @@ def _analyser_passif(
         return ResultatParseP22("REFUS", raisons=("meme_identite_sur_les_deux_roles",))
 
     nombre_auxiliaire = (
-        "singulier" if normalises[position_aux] in {"est", "a", "etait"} else "pluriel"
+        "singulier" if normalises[position_aux] in {"est", "a", "etait", "sera"} else "pluriel"
     )
     accord_raisons = []
     if entite_patient.nombre is not None and entite_patient.nombre != nombre_auxiliaire:
@@ -579,7 +586,7 @@ def analyser_phrase_francaise(
     signatures = {
         (
             v.lemme, v.predicat, v.valence, v.accord_genre,
-            v.accord_nombre, v.temps_grammatical,
+            v.accord_nombre, v.temps_grammatical, v.accord_sujet_nombre,
         )
         for v in verbes
     }
@@ -641,6 +648,21 @@ def analyser_phrase_francaise(
 
     entite_s, surface_s, debut_s, fin_s = sujet
     entite_o, surface_o, debut_o, fin_o = objet
+    if (
+        verbe.accord_sujet_nombre is not None
+        and entite_s.nombre is not None
+        and verbe.accord_sujet_nombre != entite_s.nombre
+    ):
+        return ResultatParseP22(
+            "REFUS",
+            raisons=("accord_nombre_sujet_forme_verbale_incompatible",),
+        )
+    accord_sujet_raison = (
+        "accord_nombre_sujet_forme_verbale_verifie"
+        if verbe.accord_sujet_nombre is not None
+        and entite_s.nombre == verbe.accord_sujet_nombre
+        else "accord_nombre_sujet_forme_verbale_non_verifie"
+    )
     if entite_s.identifiant == entite_o.identifiant:
         return ResultatParseP22(
             "REFUS", raisons=("même_identité_sur_les_deux_rôles",)
@@ -674,6 +696,7 @@ def analyser_phrase_francaise(
             "forme_verbale_reconnue_sans_synonymie",
             "roles_agent_patient_associes_par_la_grammaire_SVO",
             "polarite_explicite",
+            accord_sujet_raison,
             "sortie_candidate_non_factuelle",
         ),
     )

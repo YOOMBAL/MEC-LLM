@@ -108,6 +108,23 @@ class TestsD5P36(unittest.TestCase):
                 resultat_incoherent, self.requete()
             )
 
+    def test_espaces_originaux_sont_conserves_et_haches(self):
+        resultat, _ = resolution("  Le capteur la mesure. ")
+        r = convertir_resolution_p35_en_observation_p17(
+            resultat, self.requete()
+        )
+        self.assertEqual(resultat.proposition.texte_source, "  Le capteur la mesure. ")
+        self.assertEqual(r.observation.extrait_preuve, "  Le capteur la mesure. ")
+        self.assertEqual(
+            r.observation.sha256_extrait,
+            hashlib.sha256(b"  Le capteur la mesure. ").hexdigest(),
+        )
+        for argument in resultat.proposition.arguments:
+            self.assertEqual(
+                "  Le capteur la mesure. "[argument.debut:argument.fin],
+                argument.surface,
+            )
+
     def test_provenance_phrase_absente_refusee(self):
         with self.assertRaises(ErreurPontP36):
             RequeteObservationP36("", "mesure", "doc", "loc")

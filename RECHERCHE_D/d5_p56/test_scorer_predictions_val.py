@@ -77,7 +77,7 @@ class TestsScoringPredictionsVAL(unittest.TestCase):
             package.mkdir()
             cases = b'{"case_id":"C1","partition":"transfert_lexical","input":"phrase"}\n'
             refs = b'{"case_id":"C1","expected":{"prediction":"ok","abstain":false}}\n'
-            attestation = b"Attestation synthétique."
+            attestation = "Attestation synthétique.".encode("utf-8")
             declarations = {}
             for nom, fichier, contenu in (
                 ("cases", "cases.jsonl", cases),

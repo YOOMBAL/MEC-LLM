@@ -69,3 +69,8 @@ P42 (passé composé) et P43 (temps simples) acceptent désormais les marqueurs 
 Le parcours accepte désormais une construction dative explicite avec deux rôles `agent` et `destinataire`. P36 transporte ces rôles tels quels vers P17 ; le destinataire n'est jamais renommé en patient COD.
 
 Un test intégré fait traverser « lui » (singulier) et « leur » (pluriel) jusqu'à une proposition E6 non appliquée.
+
+
+## Extension P46 — négation des pronoms indirects
+
+Le routeur délègue désormais `ne/n + lui/leur + verbe + pas/point/jamais/plus` à P46. P46 réutilise P45 pour l'identité et le rôle destinataire, puis restaure la négation. Un test intégré traverse « lui » et « leur » à la forme négative jusqu'à une proposition E6, en gardant le rôle `destinataire`.

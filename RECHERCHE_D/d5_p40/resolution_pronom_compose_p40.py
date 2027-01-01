@@ -438,6 +438,18 @@ def resoudre_pronom_objet_p40(
             return resoudre_pronom_objet_negatif_temps_simple_p43(
                 texte, contexte, lexique_entites, lexique_verbes,
             )
+        if (
+            len(jetons) >= 6
+            and jetons[-4].normalise in {"ne", "n"}
+            and jetons[-3].normalise in {"lui", "leur"}
+            and jetons[-1].normalise in {"pas", "point", "jamais", "plus"}
+        ):
+            from negation_pronom_indirect_p46 import (
+                resoudre_pronom_indirect_negatif_p46,
+            )
+            return resoudre_pronom_indirect_negatif_p46(
+                texte, contexte, lexique_entites, lexique_verbes_datifs_p45,
+            )
         if len(jetons) >= 4 and jetons[-2].normalise in {"lui", "leur"}:
             from pronoms_indirects_lui_leur_p45 import (
                 resoudre_pronom_indirect_lui_leur_p45,

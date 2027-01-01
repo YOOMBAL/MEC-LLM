@@ -153,6 +153,7 @@ def lancer_parcours_francais_vers_e6(
             requete.contexte_cible,
         ),
         lexique_entites, lexique_verbes,
+        verifier_accord_passif=verifier_accord_passif,
     )
 
     if source.statut != "CANDIDAT_A_VALIDER" or source.observation is None:

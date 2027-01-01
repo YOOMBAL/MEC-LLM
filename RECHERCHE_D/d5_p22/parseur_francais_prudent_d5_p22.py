@@ -400,7 +400,10 @@ def analyser_phrase_francaise(
             "INDETERMINE", raisons=("position_du_verbe_incompatible_avec_sujet",)
         )
     verbes = lex_verbes[jetons[iv].normalise]
-    signatures = {(v.lemme, v.predicat, v.valence) for v in verbes}
+    signatures = {
+        (v.lemme, v.predicat, v.valence, v.accord_genre, v.accord_nombre)
+        for v in verbes
+    }
     if len(signatures) != 1:
         return ResultatParseP22(
             "AMBIGU", raisons=("forme_verbale_polysemique",),

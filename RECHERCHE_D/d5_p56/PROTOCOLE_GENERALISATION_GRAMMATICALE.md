@@ -109,13 +109,14 @@ Les tests écrits par les auteurs du moteur restent des tests internes, même s'
 ## 10. État actuel et prochaine action
 
 Le dépôt contient maintenant :
+- les contrôles D5-P59 : baseline majoritaire, permutation reproductible des labels et métriques séparant exactitude globale, couverture et exactitude sélective ;
 - un vérificateur strict d'intégrité SHA-256 du paquet VAL ;
 - un lanceur qui transmet les cas à un adaptateur sans transmettre les références, contrôle les sorties et les délais ;
 - un scorer exact séparé, exécuté après la production des prédictions ;
 - des tests synthétiques de bout en bout sur Python 3.11 et 3.14 ;
 - un prototype D5-P57 d'induction de conjonctions symboliques sur caractéristiques structurées.
 
-Ces composants constituent une infrastructure et un prototype d'induction, pas une démonstration de généralisation linguistique. Le lanceur n'est pas un bac à sable : l'exécution d'une vraie VAL exige encore une isolation OS/conteneur sans réseau. Aucun jeu VAL indépendant n'est fourni ni scellé dans le dépôt. Les adaptateurs des baselines et de MEC-LLM ne sont pas encore homologués.
+Ces composants constituent une infrastructure et un prototype d'induction, pas une démonstration de généralisation linguistique. Le lanceur n'est pas un bac à sable : l'exécution d'une vraie VAL exige encore une isolation OS/conteneur sans réseau. Aucun jeu VAL indépendant n'est fourni ni scellé dans le dépôt. Les adaptateurs des baselines et de MEC-LLM ne sont pas encore homologués. Les outils P59 sont des mesures génériques testées sur des cas synthétiques ; ils ne constituent pas encore une comparaison exécutée de B0/B1/B2/M.
 
 **Prochaine étape admissible :** définir le contrat des caractéristiques linguistiques et construire les adaptateurs B0/B1/B2/M sur un même format. Tester d'abord TRAIN/DEV et les contre-exemples, puis geler les versions avant toute VAL externe indépendante.
 

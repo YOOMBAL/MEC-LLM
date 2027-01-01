@@ -323,10 +323,10 @@ def resoudre_pronom_objet_p35(
     proposition = replace(
         proposition,
         arguments=(agent, patient),
-        texte_source=phrase,
+        texte_source=texte,
         debut_source=offset_global,
         fin_source=offset_global + len(phrase.rstrip(" .!?;:")),
-        fragment_source=phrase,
+        fragment_source=texte,
         justification=proposition.justification + (
             "pronom_objet_resolu_par_antecedent_unique",
             "antecedent_source:" + antecedent.localisateur,

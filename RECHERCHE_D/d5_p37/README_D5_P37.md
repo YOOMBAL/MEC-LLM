@@ -79,3 +79,8 @@ Le routeur délègue désormais `ne/n + lui/leur + verbe + pas/point/jamais/plus
 ## Extension P47 — « lui/leur » au passé composé
 
 Le parcours prend maintenant en charge les pronoms indirects avec « a/ont + participe » au moyen de P47. Le lexique du participe précise la forme support P45 adaptée au nombre du sujet. Le nombre du sujet détermine l'auxiliaire ; le destinataire COI ne déclenche pas d'accord du participe. Deux parcours intégrés vérifient les formes positives et négatives jusqu'à une proposition E6 non appliquée.
+
+
+## Extension P48 — double clitique COD + COI
+
+Le parcours P37 reçoit maintenant deux contextes séparés lorsque la phrase contient les deux clitiques. P35 résout le COD dans le contexte patient, P45 résout le COI dans le contexte destinataire. P48 assemble les rôles `agent/patient/destinataire`, et P17/P19/C12 conservent les trois arguments. Le test intégré vérifie deux phrases ternaires jusqu'à une proposition E6 non appliquée.

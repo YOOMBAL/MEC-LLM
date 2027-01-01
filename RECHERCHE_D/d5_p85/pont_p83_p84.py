@@ -6,6 +6,12 @@ import hashlib
 import json
 from pathlib import Path
 from typing import Mapping, Any
+import sys
+
+_D5_DIR = Path(__file__).resolve().parent.parent
+_P84_DIR = str(_D5_DIR / "d5_p84")
+if _P84_DIR not in sys.path:
+    sys.path.insert(0, _P84_DIR)
 
 from journal_concepts import construire_evenement, ajouter_evenement, lire_journal
 

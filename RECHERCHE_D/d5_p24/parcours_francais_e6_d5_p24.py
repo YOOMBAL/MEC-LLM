@@ -114,6 +114,7 @@ def lancer_parcours_francais_vers_e6(
     *,
     seuil: float = 0.62,
     marge_minimale: float = 0.12,
+    verifier_accord_passif: bool = False,
 ) -> ResultatParcoursP24:
     """Transforme deux phrases SVO contrôlées en proposition E6 non appliquée.
 
@@ -142,6 +143,7 @@ def lancer_parcours_francais_vers_e6(
             requete.contexte_source,
         ),
         lexique_entites, lexique_verbes,
+        verifier_accord_passif=verifier_accord_passif,
     )
     cible = convertir_phrase_en_observation_p17(
         requete.phrase_cible,

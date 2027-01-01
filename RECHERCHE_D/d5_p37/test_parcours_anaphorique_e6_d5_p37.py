@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -21,6 +21,9 @@ from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
 from resolution_pronom_compose_p40 import EntreeParticipePasseP40
 from pronoms_indirects_lui_leur_p45 import EntreeVerbeDativeP45
 from passe_compose_pronom_indirect_p47 import EntreeParticipeDativeP47
+from accords_cod_pluriel_double_clitique_p52 import (
+    EntreeAccordDoubleP52, compiler_lexiques_accord_double_p52,
+)
 from double_clitique_cod_coi_p48 import ResultatDoublePronomP48
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, MentionAntecedentP35
 from parcours_anaphorique_e6_d5_p37 import (
@@ -405,6 +408,118 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_double_clitique_COD_pluriel_deux_genres_deux_nombres_sujet_traverse_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        entities.update({
+            "techniciens": EntreeEntiteP22("TECHS-01", "personne", "masculin", "pluriel"),
+            "documents": EntreeEntiteP22("DOCS-01", "objet", "masculin", "pluriel"),
+            "lettres": EntreeEntiteP22("LETS-01", "objet", "feminin", "pluriel"),
+            "clients": EntreeEntiteP22("CLIENTS-01", "personne", "masculin", "pluriel"),
+        })
+        verbs = verbs + (EntreeVerbeP22(("donne",), "donner", "DONNER"),)
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("donne",), "donner", "DONNER", "present", "singulier"),
+            EntreeVerbeDativeP45(("donnent",), "donner", "DONNER", "present", "pluriel"),
+        )
+        declarations = (
+            EntreeAccordDoubleP52(
+                "donné", "donner", "DONNER", "masculin", "singulier",
+                "donne", "donne", "donnent",
+            ),
+            EntreeAccordDoubleP52(
+                "donnée", "donner", "DONNER", "feminin", "singulier",
+                "donne", "donne", "donnent",
+            ),
+            EntreeAccordDoubleP52(
+                "donnés", "donner", "DONNER", "masculin", "pluriel",
+                "donne", "donne", "donnent",
+            ),
+            EntreeAccordDoubleP52(
+                "données", "donner", "DONNER", "feminin", "pluriel",
+                "donne", "donne", "donnent",
+            ),
+        )
+        cod_supports = (EntreeVerbeP22(("donne",), "donner", "DONNER"),)
+        lexiques_compiles = compiler_lexiques_accord_double_p52(
+            declarations, cod_supports, verbes_datifs,
+        )
+        patient_source_text = "Les documents sont prêts."
+        destinataire_source_text = "Les clients attendent."
+        patient_cible_text = "Les lettres sont prêtes."
+        destinataire_cible_text = "Les opérateurs attendent."
+        contexte_patient_source = ContexteAnaphoriqueP35(
+            patient_source_text, (
+                mention(patient_source_text, "documents", "DOCS-01", "objet",
+                        "masculin", "pluriel", "DOC-P52-PAT-S",
+                        "doc:patient:plural:source"),
+            )
+        )
+        contexte_destinataire_source = ContexteAnaphoriqueP35(
+            destinataire_source_text, (
+                mention(destinataire_source_text, "clients", "CLIENTS-01",
+                        "personne", "masculin", "pluriel", "DOC-P52-REC-S",
+                        "doc:recipient:plural:source"),
+            )
+        )
+        contexte_patient_cible = ContexteAnaphoriqueP35(
+            patient_cible_text, (
+                mention(patient_cible_text, "lettres", "LETS-01", "objet",
+                        "feminin", "pluriel", "DOC-P52-PAT-T",
+                        "doc:patient:plural:target"),
+            )
+        )
+        contexte_destinataire_cible = ContexteAnaphoriqueP35(
+            destinataire_cible_text, (
+                mention(destinataire_cible_text, "opérateurs", "OPERATEURS-01",
+                        "personne", "masculin", "pluriel", "DOC-P52-REC-T",
+                        "doc:recipient:plural:target"),
+            )
+        )
+        req = request(
+            phrase_source="Le technicien les leur a donnés.",
+            phrase_cible="Les techniciens les leur ont données.",
+            contexte_patient_source=contexte_patient_source,
+            contexte_destinataire_source=contexte_destinataire_source,
+            contexte_patient_cible=contexte_patient_cible,
+            contexte_destinataire_cible=contexte_destinataire_cible,
+            domaine_source="distribution_cod_masculin_pluriel",
+            domaine_cible="transmission_cod_feminin_pluriel",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_participes_passe_compose=lexiques_compiles.participes_cod_p40,
+            lexique_verbes_datifs_p45=verbes_datifs,
+            lexique_participes_datifs_p47=lexiques_compiles.participes_datifs_p47,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_source.proposition.arguments),
+            ("TECH-01", "DOCS-01", "CLIENTS-01"),
+        )
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_cible.proposition.arguments),
+            ("TECHS-01", "LETS-01", "OPERATEURS-01"),
+        )
+        self.assertEqual(r.observation_source.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_cible.observation.contexte)
+        self.assertEqual(r.observation_source.observation.extrait_preuve,
+                         "Le technicien les leur a donnés.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve,
+                         "Les techniciens les leur ont données.")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_double_clitique_negatif_passe_compose_trois_roles_traverse_E6(self):
         e1, e2, e6, e7, c12 = environment()

@@ -85,7 +85,7 @@ class TestPaquetAnnotationIndependante(unittest.TestCase):
                 self.classes,
                 phrases,
                 empreinte_train="a" * 64,
-                contextes_minimaux_par_forme=2,
+                contextes_minimaux_par_forme=3,
             )
 
     def test_graine_vide_refusee(self):

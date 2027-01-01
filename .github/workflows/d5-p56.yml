@@ -18,6 +18,7 @@ on:
       - "RECHERCHE_D/d5_p66/**"
       - "RECHERCHE_D/d5_p67/**"
       - "RECHERCHE_D/d5_p68/**"
+      - "RECHERCHE_D/d5_p69/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -50,7 +51,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Compiler les modules expérimentaux P56 à P68
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
@@ -77,3 +78,5 @@ jobs:
         run: python -m unittest discover -s RECHERCHE_D/d5_p67 -p "test_*.py" -v
       - name: Exécuter les profils distributionnels P68
         run: python -m unittest discover -s RECHERCHE_D/d5_p68 -p "test_*.py" -v
+      - name: Exécuter la stabilité distributionnelle P69
+        run: python -m unittest discover -s RECHERCHE_D/d5_p69 -p "test_*.py" -v

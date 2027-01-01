@@ -4,7 +4,7 @@
 Reconnaître les constructions actives contrôlées « Le technicien lui a parlé » et « Les techniciens leur ont répondu », y compris la négation explicite.
 
 ## Lexique et contrôles
-Chaque participe passé est déclaré avec sa forme, son lemme, son prédicat et une forme support P45. La forme support doit correspondre à un verbe dative présent, lexicalisé, unique.
+Chaque participe passé est déclaré avec sa forme, son lemme, son prédicat et une forme support P45 et le nombre du sujet correspondant. La forme support doit correspondre à un verbe dative présent, lexicalisé, unique.
 
 - `lui` reste destinataire singulier ; `leur` reste destinataire pluriel.
 - `a/ont` est vérifié contre le nombre du sujet.

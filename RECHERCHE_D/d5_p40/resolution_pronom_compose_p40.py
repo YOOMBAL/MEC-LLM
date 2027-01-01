@@ -405,8 +405,9 @@ def resoudre_pronom_objet_p40(
     lexique_verbes: Sequence[EntreeVerbeP22],
     lexique_participes: Sequence[EntreeParticipePasseP40] = (),
     lexique_verbes_datifs_p45: Sequence = (),
+    lexique_participes_datifs_p47: Sequence = (),
 ) -> ResultatResolutionP35:
-    """Route les pronoms indirects P45 et les clitiques directs P35-P43."""
+    """Route les pronoms indirects P45-P47 et les clitiques directs P35-P43."""
     if isinstance(texte, str) and texte.strip():
         try:
             jetons = tokeniser(texte.strip())
@@ -437,6 +438,32 @@ def resoudre_pronom_objet_p40(
             )
             return resoudre_pronom_objet_negatif_temps_simple_p43(
                 texte, contexte, lexique_entites, lexique_verbes,
+            )
+        if (
+            len(jetons) >= 7
+            and jetons[-5].normalise in {"ne", "n"}
+            and jetons[-4].normalise in {"lui", "leur"}
+            and jetons[-3].normalise in {"a", "ont"}
+            and jetons[-2].normalise in {"pas", "point", "jamais", "plus"}
+        ):
+            from passe_compose_pronom_indirect_p47 import (
+                resoudre_pronom_indirect_passe_compose_p47,
+            )
+            return resoudre_pronom_indirect_passe_compose_p47(
+                texte, contexte, lexique_entites, lexique_verbes_datifs_p45,
+                lexique_participes_datifs_p47,
+            )
+        if (
+            len(jetons) >= 5
+            and jetons[-3].normalise in {"lui", "leur"}
+            and jetons[-2].normalise in {"a", "ont"}
+        ):
+            from passe_compose_pronom_indirect_p47 import (
+                resoudre_pronom_indirect_passe_compose_p47,
+            )
+            return resoudre_pronom_indirect_passe_compose_p47(
+                texte, contexte, lexique_entites, lexique_verbes_datifs_p45,
+                lexique_participes_datifs_p47,
             )
         if (
             len(jetons) >= 6

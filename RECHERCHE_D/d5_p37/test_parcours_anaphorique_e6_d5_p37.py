@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -20,6 +20,7 @@ from integration_cognitive_c12 import MoteurCognitif
 from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
 from resolution_pronom_compose_p40 import EntreeParticipePasseP40
 from pronoms_indirects_lui_leur_p45 import EntreeVerbeDativeP45
+from passe_compose_pronom_indirect_p47 import EntreeParticipeDativeP47
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, MentionAntecedentP35
 from parcours_anaphorique_e6_d5_p37 import (
     ErreurParcoursAnaphoriqueP37, RequeteParcoursP37,
@@ -44,6 +45,7 @@ def lexiques():
         "température": EntreeEntiteP22("TEMPERATURE-01", "grandeur", "feminin", "singulier"),
         "débit": EntreeEntiteP22("DEBIT-01", "grandeur", "masculin", "singulier"),
         "technicien": EntreeEntiteP22("TECH-01", "personne", "masculin", "singulier"),
+        "techniciens": EntreeEntiteP22("TECHS-01", "personne", "masculin", "pluriel"),
         "client": EntreeEntiteP22("CLIENT-01", "personne", "masculin", "singulier"),
         "opérateurs": EntreeEntiteP22("OPERATEURS-01", "personne", "masculin", "pluriel"),
     }
@@ -402,6 +404,100 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_datifs_passe_compose_lui_a_et_leur_ont_atteignent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("parle",), "parler", "PARLER", "present", "singulier"),
+            EntreeVerbeDativeP45(("répondent",), "répondre", "REPONDRE", "present", "pluriel"),
+        )
+        participes = (
+            EntreeParticipeDativeP47("parlé", "parler", "PARLER", "parle", "singulier"),
+            EntreeParticipeDativeP47("répondu", "répondre", "REPONDRE", "répondent", "pluriel"),
+        )
+        ctx_s = "Le client arrive."
+        ctx_t = "Les opérateurs attendent."
+        req = request(
+            phrase_source="Le technicien lui a parlé.",
+            phrase_cible="Les techniciens leur ont répondu.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "client", "CLIENT-01", "personne",
+                                "masculin", "singulier", "DOC-DAT-PC-S", "doc:dative:pc:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "opérateurs", "OPERATEURS-01", "personne",
+                                "masculin", "pluriel", "DOC-DAT-PC-T", "doc:dative:pc:cible"),)
+            ),
+            domaine_source="communication_passe",
+            domaine_cible="reponse_passe",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+            lexique_participes_datifs_p47=participes,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(r.observation_source.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles, ("agent", "destinataire"))
+        self.assertIn("temps_grammatical:passe_compose", r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:passe_compose", r.observation_cible.observation.contexte)
+        self.assertEqual(r.observation_source.observation.extrait_preuve, "Le technicien lui a parlé.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve, "Les techniciens leur ont répondu.")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
+
+    def test_datifs_negatifs_passe_compose_lui_leur_atteignent_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("parle",), "parler", "PARLER", "present", "singulier"),
+            EntreeVerbeDativeP45(("répondent",), "répondre", "REPONDRE", "present", "pluriel"),
+        )
+        participes = (
+            EntreeParticipeDativeP47("parlé", "parler", "PARLER", "parle", "singulier"),
+            EntreeParticipeDativeP47("répondu", "répondre", "REPONDRE", "répondent", "pluriel"),
+        )
+        ctx_s = "Le client arrive."
+        ctx_t = "Les opérateurs attendent."
+        req = request(
+            phrase_source="Le technicien ne lui a jamais parlé.",
+            phrase_cible="Les techniciens ne leur ont plus répondu.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "client", "CLIENT-01", "personne",
+                                "masculin", "singulier", "DOC-DAT-PC-NEG-S", "doc:dative:pc:negative:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "opérateurs", "OPERATEURS-01", "personne",
+                                "masculin", "pluriel", "DOC-DAT-PC-NEG-T", "doc:dative:pc:negative:cible"),)
+            ),
+            domaine_source="communication_passe_negative",
+            domaine_cible="reponse_passe_negative",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_verbes_datifs_p45=verbes_datifs,
+            lexique_participes_datifs_p47=participes,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(r.observation_source.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles, ("agent", "destinataire"))
+        self.assertEqual(r.observation_source.observation.polarite, "negative")
+        self.assertEqual(r.observation_cible.observation.polarite, "negative")
+        self.assertIn("temps_grammatical:passe_compose", r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:passe_compose", r.observation_cible.observation.contexte)
+        self.assertEqual(r.observation_source.observation.extrait_preuve, "Le technicien ne lui a jamais parlé.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve, "Les techniciens ne leur ont plus répondu.")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_pronoms_indirects_negatifs_lui_leur_atteignent_E6(self):
         e1, e2, e6, e7, c12 = environment()

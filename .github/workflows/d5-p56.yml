@@ -1,5 +1,5 @@
-name: D5-P56 external VAL verifier
-# Independent integrity harness checks; synthetic fixtures only.
+name: D5 research integrity checks
+# Integrity and regression checks for the experimental D5 line.
 
 on:
   push:
@@ -21,6 +21,7 @@ on:
       - "RECHERCHE_D/d5_p69/**"
       - "RECHERCHE_D/d5_p70/**"
       - "RECHERCHE_D/d5_p71/**"
+      - "RECHERCHE_D/d5_p73/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -41,6 +42,7 @@ on:
       - "RECHERCHE_D/d5_p69/**"
       - "RECHERCHE_D/d5_p70/**"
       - "RECHERCHE_D/d5_p71/**"
+      - "RECHERCHE_D/d5_p73/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:
@@ -54,9 +56,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
-      - name: Compiler les modules expérimentaux P56 à P71
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71
+          python-version: \${{ matrix.python-version }}
+      - name: Compiler les modules expérimentaux P56 à P73
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71 RECHERCHE_D/d5_p73
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
@@ -67,17 +69,17 @@ jobs:
         run: python -m unittest discover -s RECHERCHE_D/d5_p59 -p "test_*.py" -v
       - name: Exécuter la comparaison TRAIN/TEST P60
         run: python -m unittest discover -s RECHERCHE_D/d5_p60 -p "test_*.py" -v
-      - name: Exécuter l’audit des contre-exemples P61
+      - name: Exécuter l'audit des contre-exemples P61
         run: python -m unittest discover -s RECHERCHE_D/d5_p61 -p "test_*.py" -v
       - name: Exécuter la comparaison des stratégies de révision P62
         run: python -m unittest discover -s RECHERCHE_D/d5_p62 -p "test_*.py" -v
-      - name: Exécuter l’induction de cadres de surface P63
+      - name: Exécuter l'induction de cadres de surface P63
         run: python -m unittest discover -s RECHERCHE_D/d5_p63 -p "test_*.py" -v
       - name: Exécuter le banc de robustesse P64
         run: python -m unittest discover -s RECHERCHE_D/d5_p64 -p "test_*.py" -v
       - name: Exécuter le traitement multi-longueur P65
         run: python -m unittest discover -s RECHERCHE_D/d5_p65 -p "test_*.py" -v
-      - name: Exécuter l’induction de motifs locaux P66
+      - name: Exécuter l'induction de motifs locaux P66
         run: python -m unittest discover -s RECHERCHE_D/d5_p66 -p "test_*.py" -v
       - name: Exécuter la comparaison contrôlée P67
         run: python -m unittest discover -s RECHERCHE_D/d5_p67 -p "test_*.py" -v
@@ -87,5 +89,7 @@ jobs:
         run: python -m unittest discover -s RECHERCHE_D/d5_p69 -p "test_*.py" -v
       - name: Exécuter les contrôles négatifs et la baseline P70
         run: python -m unittest discover -s RECHERCHE_D/d5_p70 -p "test_*.py" -v
-      - name: Exécuter l’ingestion et la séparation du corpus P71
+      - name: Exécuter l'ingestion et la séparation du corpus P71
         run: python -m unittest discover -s RECHERCHE_D/d5_p71 -p "test_*.py" -v
+      - name: Exécuter le registre de provenance P73
+        run: python -m unittest discover -s RECHERCHE_D/d5_p73 -p "test_*.py" -v

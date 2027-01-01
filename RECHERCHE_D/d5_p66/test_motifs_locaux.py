@@ -25,7 +25,7 @@ class TestMotifsLocaux(unittest.TestCase):
         self.assertEqual(r["motifs_presents"][0]["motif"], ["mange"])
 
     def test_phrase_sans_motif_est_signalee(self):
-        r = rechercher_motifs(self.modele, "Une voiture avance lentement.")
+        r = rechercher_motifs(self.modele, "Cette voiture avance lentement.")
         self.assertEqual(r["statut"], "AUCUN_MOTIF_APPRIS_RETROUVE")
 
     def test_support_compte_les_phrases_et_non_les_repetitions_internes(self):

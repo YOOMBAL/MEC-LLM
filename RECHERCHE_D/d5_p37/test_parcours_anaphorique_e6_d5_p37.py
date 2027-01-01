@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -45,6 +45,8 @@ def lexiques():
     verbes = (
         EntreeVerbeP22(("mesure",), "mesurer", "MESURER"),
         EntreeVerbeP22(("contrôle",), "contrôler", "CONTROLER"),
+        EntreeVerbeP22(("analyse",), "analyser", "ANALYSER"),
+        EntreeVerbeP22(("évalue",), "évaluer", "EVALUER"),
     )
     return entites, verbes
 
@@ -183,6 +185,60 @@ class TestsD5P37(unittest.TestCase):
             r.observation_source.observation.extrait_preuve,
             "  Le capteur la mesure. ",
         )
+
+
+    def test_deux_elisions_traversent_P17_C12_P19_vers_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        ctx_s = "La pression est stable."
+        ctx_t = "Le niveau reste normal."
+        req = request(
+            phrase_source="Le capteur l'analyse.",
+            phrase_cible="Le détecteur l'évalue.",
+            contexte_source=ContexteAnaphoriqueP35(
+                ctx_s, (mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                                "feminin", "singulier", "DOC-ANT-EL-S", "doc:elision:source"),)
+            ),
+            contexte_cible=ContexteAnaphoriqueP35(
+                ctx_t, (mention(ctx_t, "niveau", "NIVEAU-01", "grandeur",
+                                "masculin", "singulier", "DOC-ANT-EL-T", "doc:elision:cible"),)
+            ),
+            domaine_source="analyse",
+            domaine_cible="evaluation",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
+        self.assertEqual(r.observation_source.observation.predicat, "ANALYSER")
+        self.assertEqual(r.observation_cible.observation.predicat, "EVALUER")
+        self.assertEqual(r.observation_source.observation.extrait_preuve, "Le capteur l'analyse.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve, "Le détecteur l'évalue.")
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
+
+    def test_elision_avec_deux_antecedents_singuliers_bloque_avant_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        ctx_s = "La pression est stable. La température augmente."
+        m1 = mention(ctx_s, "pression", "PRESSION-01", "grandeur",
+                     "feminin", "singulier", "DOC-EL-1", "doc:el:1")
+        m2 = mention(ctx_s, "température", "TEMPERATURE-01", "grandeur",
+                     "feminin", "singulier", "DOC-EL-2", "doc:el:2")
+        req = request(
+            phrase_source="Le capteur l'analyse.",
+            contexte_source=ContexteAnaphoriqueP35(ctx_s, (m1, m2)),
+            phrase_cible="Le détecteur le contrôle.",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs
+        )
+        self.assertEqual(r.statut, "AMBIGU")
+        self.assertIsNone(r.proposition_e6_id)
+        self.assertEqual(e6.nb(), 0)
+        self.assertEqual(e1.nb(), 0)
 
 
 if __name__ == "__main__":

@@ -97,25 +97,6 @@ class ResultatParcoursP37:
     raisons: tuple[str, ...]
 
 
-def _fragment_fait(observation) -> str:
-    roles = {role: ident for role, ident in (
-        ("agent", None), ("patient", None)
-    )}
-    if tuple(observation.roles) != ("agent", "patient"):
-        raise ErreurParcoursAnaphoriqueP37("roles_P17_non_canoniques")
-    arguments = dict(observation.types_par_role)
-    # Les identités proviennent des observations P35/P36 et sont conservées
-    # dans le résultat de résolution; aucune identité n'est reconstruite ici.
-    return ""
-
-
-def _fait_depuis_observation(observation) -> str:
-    return (
-        f"FAIT: {observation.predicat}("
-        f"{observation.identifiant_agent},{observation.identifiant_patient})"
-    )
-
-
 def lancer_parcours_anaphorique_vers_e6(
     e1,
     e6,

@@ -1,4 +1,5 @@
 name: D5-P56 external VAL verifier
+# Independent integrity harness checks; synthetic fixtures only.
 
 on:
   push:

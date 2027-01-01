@@ -362,7 +362,15 @@ class TestsD5P37(unittest.TestCase):
             e1, e6, e7, c12, req, entities, verbs,
             lexique_participes_passe_compose=participes,
         )
-        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
+        self.assertEqual(
+            r.statut, "PROPOSITION_E6_CREEE",
+            msg=(
+                f"source={r.resolution_source.raisons}; "
+                f"cible={r.resolution_cible.raisons}; "
+                f"source_obs={getattr(r.observation_source, 'raisons', None)}; "
+                f"cible_obs={getattr(r.observation_cible, 'raisons', None)}"
+            ),
+        )
         self.assertEqual(r.observation_source.observation.polarite, "negative")
         self.assertEqual(r.observation_cible.observation.polarite, "negative")
         proprietes = [p["contenu"] for p in r.situation_c12.proprietes]

@@ -65,7 +65,6 @@ def lexiques():
         EntreeVerbeP22(("contrôle",), "contrôler", "CONTROLER"),
         EntreeVerbeP22(("analyse",), "analyser", "ANALYSER"),
         EntreeVerbeP22(("évalue",), "évaluer", "EVALUER"),
-        EntreeVerbeP22(("donne",), "donner", "DONNER", accord_sujet_nombre="singulier"),
         EntreeVerbeP22(("mesurait",), "mesurer", "MESURER", temps_grammatical="imparfait"),
         EntreeVerbeP22(("contrôlait",), "contrôler", "CONTROLER", temps_grammatical="imparfait"),
         EntreeVerbeP22(("mesurera",), "mesurer", "MESURER", temps_grammatical="futur_simple"),
@@ -420,6 +419,9 @@ class TestsD5P37(unittest.TestCase):
     def test_complements_a_nominal_trois_roles_traversent_E6(self):
         e1, e2, e6, e7, c12 = environment()
         entities, verbs = lexiques()
+        verbs = verbs + (
+            EntreeVerbeP22(("donne",), "donner", "DONNER", accord_sujet_nombre="singulier"),
+        )
         verbes_datifs = (
             EntreeVerbeDativeP45(("donne",), "donner", "DONNER", "present", "singulier"),
         )

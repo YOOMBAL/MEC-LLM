@@ -63,6 +63,8 @@ def convertir_phrase_en_observation_p17(
         str, EntreeEntiteP22 | Sequence[EntreeEntiteP22]
     ],
     lexique_verbes: Sequence[EntreeVerbeP22],
+    *,
+    verifier_accord_passif: bool = False,
 ) -> ResultatObservationP23:
     """Parse et prépare une ObservationRelation P17, sans la persister.
 
@@ -74,7 +76,8 @@ def convertir_phrase_en_observation_p17(
     if not isinstance(requete, RequeteObservationP23):
         raise ErreurPontP23("requete_de_provenance_p23_requise")
     resultat = analyser_phrase_francaise(
-        texte, lexique_entites=lexique_entites, lexique_verbes=lexique_verbes
+        texte, lexique_entites=lexique_entites, lexique_verbes=lexique_verbes,
+        verifier_accord_passif=verifier_accord_passif,
     )
     if resultat.statut != "CANDIDAT_A_VALIDER" or resultat.proposition is None:
         return ResultatObservationP23(

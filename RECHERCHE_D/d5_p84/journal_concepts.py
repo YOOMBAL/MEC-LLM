@@ -124,7 +124,7 @@ def ajouter_evenement(chemin: str | Path, evenement: Mapping[str, Any]) -> dict:
     p = Path(chemin)
     existants = lire_journal(p)
     precedent = existants[-1]["empreinte_evenement"] if existants else GENESIS
-    if any(x["event_id"] == evenement["event_id"] for x in existants):
+    if any(x["evenement"]["event_id"] == evenement["event_id"] for x in existants):
         raise ErreurJournalConceptuel("event_id_deja_present")
     enveloppe = {
         "empreinte_precedente": precedent,

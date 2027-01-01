@@ -75,8 +75,8 @@ class TestsScoringPredictionsVAL(unittest.TestCase):
             parent = Path(dossier)
             package = parent / "val_package"
             package.mkdir()
-            cases = b'{"case_id":"C1","partition":"transfert_lexical","input":"phrase"}\\n'
-            refs = b'{"case_id":"C1","expected":{"prediction":"ok","abstain":false}}\\n'
+            cases = b'{"case_id":"C1","partition":"transfert_lexical","input":"phrase"}\n'
+            refs = b'{"case_id":"C1","expected":{"prediction":"ok","abstain":false}}\n'
             attestation = b"Attestation synthétique."
             declarations = {}
             for nom, fichier, contenu in (
@@ -110,7 +110,7 @@ class TestsScoringPredictionsVAL(unittest.TestCase):
             predictions = parent / "predictions.jsonl"
             predictions.write_text(
                 '{"case_id":"C1","prediction":"ok","abstain":false,'
-                '"rule_ids":["R1"],"evidence_ids":["E1"]}\\n',
+                '"rule_ids":["R1"],"evidence_ids":["E1"]}\n',
                 encoding="utf-8",
             )
             rapport = evaluer(package, commit, predictions, "MEC-LLM-SYNTHETIC")

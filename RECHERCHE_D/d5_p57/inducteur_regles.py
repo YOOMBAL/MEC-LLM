@@ -169,7 +169,8 @@ def appliquer_regles(regles: Iterable[RegleCandidate],
     """Retourne une classe seulement si les règles applicables sont unanimes."""
     if not isinstance(observation, dict):
         raise ErreurInduction("L'observation doit être un objet.")
-    applicables = [r for r in regles if r.correspond(observation)]
+    liste_regles = list(regles)
+    applicables = [r for r in liste_regles if r.correspond(observation)]
     labels = sorted({r.label for r in applicables})
     if not labels:
         return {"status": "abstain", "label": None, "rule_ids": []}
@@ -178,14 +179,14 @@ def appliquer_regles(regles: Iterable[RegleCandidate],
             "status": "conflict",
             "label": None,
             "candidate_labels": labels,
-            "rule_ids": [regles.index(r) for r in applicables],
+            "rule_ids": [liste_regles.index(r) for r in applicables],
         }
     label = labels[0]
     choisies = [r for r in applicables if r.label == label]
     return {
         "status": "predicted",
         "label": label,
-        "rule_ids": [regles.index(r) for r in choisies],
+        "rule_ids": [liste_regles.index(r) for r in choisies],
     }
 
 

@@ -170,7 +170,7 @@ def resoudre_pronom_objet_passe_compose_p40(
             "INDETERMINE", texte,
             ("pronom_objet_direct_le_la_les_ou_l_elide_attendu",),
         )
-    if not phrase[auxiliaire.debut:participe.debut].isspace():
+    if not phrase[auxiliaire.fin:participe.debut].isspace():
         return _resultat(
             "INDETERMINE", texte,
             ("auxiliaire_et_participe_doivent_etre_contigus_hors_espace",),

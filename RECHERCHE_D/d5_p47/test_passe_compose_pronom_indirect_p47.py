@@ -43,11 +43,15 @@ def lexiques():
     }
     verbes = (
         EntreeVerbeDativeP45(("parle",), "parler", "PARLER", "present", "singulier"),
+        EntreeVerbeDativeP45(("parlent",), "parler", "PARLER", "present", "pluriel"),
         EntreeVerbeDativeP45(("répond",), "répondre", "REPONDRE", "present", "singulier"),
+        EntreeVerbeDativeP45(("répondent",), "répondre", "REPONDRE", "present", "pluriel"),
     )
     participes = (
-        EntreeParticipeDativeP47("parlé", "parler", "PARLER", "parle"),
-        EntreeParticipeDativeP47("répondu", "répondre", "REPONDRE", "répond"),
+        EntreeParticipeDativeP47("parlé", "parler", "PARLER", "parle", "singulier"),
+        EntreeParticipeDativeP47("parlé", "parler", "PARLER", "parlent", "pluriel"),
+        EntreeParticipeDativeP47("répondu", "répondre", "REPONDRE", "répond", "singulier"),
+        EntreeParticipeDativeP47("répondu", "répondre", "REPONDRE", "répondent", "pluriel"),
     )
     return entites, verbes, participes
 
@@ -168,7 +172,7 @@ class TestsD5P47(unittest.TestCase):
 
     def test_entree_participe_vide_rejetee(self):
         with self.assertRaises(ErreurResolutionP47):
-            EntreeParticipeDativeP47("", "parler", "PARLER", "parle")
+            EntreeParticipeDativeP47("", "parler", "PARLER", "parle", "singulier")
 
 
 if __name__ == "__main__":

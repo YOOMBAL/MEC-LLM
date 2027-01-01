@@ -74,3 +74,8 @@ Un test intégré fait traverser « lui » (singulier) et « leur » (pluriel) j
 ## Extension P46 — négation des pronoms indirects
 
 Le routeur délègue désormais `ne/n + lui/leur + verbe + pas/point/jamais/plus` à P46. P46 réutilise P45 pour l'identité et le rôle destinataire, puis restaure la négation. Un test intégré traverse « lui » et « leur » à la forme négative jusqu'à une proposition E6, en gardant le rôle `destinataire`.
+
+
+## Extension P47 — « lui/leur » au passé composé
+
+Le parcours prend maintenant en charge les pronoms indirects avec « a/ont + participe » au moyen de P47. Le lexique du participe précise la forme support P45 adaptée au nombre du sujet. Le nombre du sujet détermine l'auxiliaire ; le destinataire COI ne déclenche pas d'accord du participe. Deux parcours intégrés vérifient les formes positives et négatives jusqu'à une proposition E6 non appliquée.

@@ -2,7 +2,7 @@ name: D5-P02 tests
 
 on:
   push:
-    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens, dev/d5-p15-apprentissage-contrastif, dev/d5-p16-memoire-persistante, dev/d5-p17-adaptateur-e1-e7, dev/d5-p18-orchestration-c12-e6, dev/d5-p19-ancrage-relations-c12, dev/d5-p20-retour-arbitrage-e6-p17, dev/d5-p21-corrections-arbitrage-e6, dev/d5-p22-francais-structure-prudent, dev/d5-p23-p22-vers-observation-p17, dev/d5-p24-parcours-francais-e6, dev/d5-p25-passif-francais, dev/d5-p26-invariance-proposition-fr, dev/d5-p27-accord-passif-fr, dev/d5-p28-accord-strict-pipeline, dev/d5-p29-banc-metamorphique-fr, dev/d5-p30-passif-passe-compose-fr, dev/d5-p31-actif-passe-compose, dev/d5-p32-imparfait-fr, dev/d5-p33-futur-simple-fr, dev/d5-p34-banc-temps-grammaticaux, dev/d5-p35-pronoms-antecedents-explicites, dev/d5-p36-pronom-vers-observation-p17, dev/d5-p37-parcours-anaphore-vers-e6]
+    branches: [dev/d5-p02, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens, dev/d5-p15-apprentissage-contrastif, dev/d5-p16-memoire-persistante, dev/d5-p17-adaptateur-e1-e7, dev/d5-p18-orchestration-c12-e6, dev/d5-p19-ancrage-relations-c12, dev/d5-p20-retour-arbitrage-e6-p17, dev/d5-p21-corrections-arbitrage-e6, dev/d5-p22-francais-structure-prudent, dev/d5-p23-p22-vers-observation-p17, dev/d5-p24-parcours-francais-e6, dev/d5-p25-passif-francais, dev/d5-p26-invariance-proposition-fr, dev/d5-p27-accord-passif-fr, dev/d5-p28-accord-strict-pipeline, dev/d5-p29-banc-metamorphique-fr, dev/d5-p30-passif-passe-compose-fr, dev/d5-p31-actif-passe-compose, dev/d5-p32-imparfait-fr, dev/d5-p33-futur-simple-fr, dev/d5-p34-banc-temps-grammaticaux, dev/d5-p35-pronoms-antecedents-explicites, dev/d5-p36-pronom-vers-observation-p17, dev/d5-p37-parcours-anaphore-vers-e6, dev/d5-p38-pronom-elide-l-antecedent-unique]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - "RECHERCHE_D/d5_p03/**"
@@ -40,9 +40,10 @@ on:
       - "RECHERCHE_D/d5_p35/**"
       - "RECHERCHE_D/d5_p36/**"
       - "RECHERCHE_D/d5_p37/**"
+      - "RECHERCHE_D/d5_p38/**"
       - ".github/workflows/d5-p02.yml"
   pull_request:
-    branches: [main, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens, dev/d5-p15-apprentissage-contrastif, dev/d5-p16-memoire-persistante, dev/d5-p17-adaptateur-e1-e7, dev/d5-p18-orchestration-c12-e6, dev/d5-p19-ancrage-relations-c12, dev/d5-p20-retour-arbitrage-e6-p17, dev/d5-p21-corrections-arbitrage-e6, dev/d5-p22-francais-structure-prudent, dev/d5-p23-p22-vers-observation-p17, dev/d5-p24-parcours-francais-e6, dev/d5-p25-passif-francais, dev/d5-p26-invariance-proposition-fr, dev/d5-p27-accord-passif-fr, dev/d5-p28-accord-strict-pipeline, dev/d5-p29-banc-metamorphique-fr, dev/d5-p30-passif-passe-compose-fr, dev/d5-p31-actif-passe-compose, dev/d5-p32-imparfait-fr, dev/d5-p33-futur-simple-fr, dev/d5-p34-banc-temps-grammaticaux, dev/d5-p35-pronoms-antecedents-explicites, dev/d5-p36-pronom-vers-observation-p17, dev/d5-p37-parcours-anaphore-vers-e6]
+    branches: [main, dev/d5-p02-clean, dev/d5-p02-hardening-20261231, dev/d5-p03-source-target-contract, dev/d5-p04-correspondance-ambiguite, dev/d5-p05-provenance-preuves, dev/d5-p06-ontologie-types, dev/d5-p07-transfert-ontologie, dev/d5-p08-alignement-structurel, dev/d5-p09-contexte-relationnel, dev/d5-p10-ancrage-relations, dev/d5-p11-relations-francais, dev/d5-p12-banc-fr-contrastif, dev/d5-p13-sens-relations, dev/d5-p14-preuves-sens, dev/d5-p15-apprentissage-contrastif, dev/d5-p16-memoire-persistante, dev/d5-p17-adaptateur-e1-e7, dev/d5-p18-orchestration-c12-e6, dev/d5-p19-ancrage-relations-c12, dev/d5-p20-retour-arbitrage-e6-p17, dev/d5-p21-corrections-arbitrage-e6, dev/d5-p22-francais-structure-prudent, dev/d5-p23-p22-vers-observation-p17, dev/d5-p24-parcours-francais-e6, dev/d5-p25-passif-francais, dev/d5-p26-invariance-proposition-fr, dev/d5-p27-accord-passif-fr, dev/d5-p28-accord-strict-pipeline, dev/d5-p29-banc-metamorphique-fr, dev/d5-p30-passif-passe-compose-fr, dev/d5-p31-actif-passe-compose, dev/d5-p32-imparfait-fr, dev/d5-p33-futur-simple-fr, dev/d5-p34-banc-temps-grammaticaux, dev/d5-p35-pronoms-antecedents-explicites, dev/d5-p36-pronom-vers-observation-p17, dev/d5-p37-parcours-anaphore-vers-e6, dev/d5-p38-pronom-elide-l-antecedent-unique]
     paths:
       - "RECHERCHE_D/d5_p02/**"
       - "RECHERCHE_D/d5_p03/**"
@@ -80,6 +81,7 @@ on:
       - "RECHERCHE_D/d5_p35/**"
       - "RECHERCHE_D/d5_p36/**"
       - "RECHERCHE_D/d5_p37/**"
+      - "RECHERCHE_D/d5_p38/**"
       - ".github/workflows/d5-p02.yml"
 
 jobs:
@@ -238,6 +240,10 @@ jobs:
         run: python -m compileall -q RECHERCHE_D/d5_p37 RECHERCHE_D/d5_p35 RECHERCHE_D/d5_p36
       - name: Exécuter les tests unitaires D5-P37
         run: python -m unittest discover -s RECHERCHE_D/d5_p37 -p "test_*.py" -v
+      - name: Compiler la résolution du pronom élidé D5-P38
+        run: python -m compileall -q RECHERCHE_D/d5_p38 RECHERCHE_D/d5_p35 RECHERCHE_D/d5_p22
+      - name: Exécuter les tests unitaires D5-P38
+        run: python -m unittest discover -s RECHERCHE_D/d5_p38 -p "test_*.py" -v
       - name: Exécuter le banc transversal des temps D5-P34
         run: python RECHERCHE_D/d5_p34/banc_temps_grammaticaux_p34.py
       - name: Executer le banc DEV de 120 cas

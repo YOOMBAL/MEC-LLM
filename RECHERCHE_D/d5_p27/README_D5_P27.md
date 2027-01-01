@@ -13,6 +13,7 @@ Les entrées verbales passives peuvent déclarer :
 - accord_nombre du participe.
 
 Ces champs sont optionnels afin de préserver la compatibilité des anciens lexiques.
+Les formes verbales utilisent désormais une normalisation sensible aux accents : « mesure » et « mesuré » restent deux formes distinctes. Les noms d'entités conservent la normalisation lexicale tolérante historique.
 
 ## Deux modes
 - Mode permissif (défaut) : conserve le candidat si l'accord ne peut pas être contrôlé; le résultat porte explicitement accord_grammatical_non_verifie.

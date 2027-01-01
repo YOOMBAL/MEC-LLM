@@ -99,3 +99,8 @@ P37 route les formes positives `COD + COI + a/ont + participe` à P50. P40 contr
 ## Extension P51 — négation du double clitique au passé composé
 
 Le parcours prend maintenant en charge `ne/n + COD + COI + a/ont + pas/point/jamais/plus + participe`. P51 délègue les deux antécédents et les contrôles d'accord à P50/P40/P47, puis restaure la polarité négative. Le test intégré compare « ne le lui a jamais donné » et « ne la leur a plus donnée » jusqu'à E6 en gardant les trois rôles.
+
+
+## Extension P52 — COD pluriel et accord croisé
+
+P52 compile les formes de participe explicitement déclarées pour COD masculin/féminin, singulier/pluriel et produit les supports P47 du sujet singulier/pluriel. P37 teste les paires « les leur a donnés » (sujet singulier, COD masculin pluriel) et « les leur ont données » (sujet pluriel, COD féminin pluriel) jusqu'à E6.

@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)

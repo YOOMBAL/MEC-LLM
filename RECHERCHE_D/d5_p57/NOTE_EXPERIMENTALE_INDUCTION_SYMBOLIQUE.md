@@ -12,7 +12,7 @@ Le module `inducteur_regles.py` reçoit des exemples structurés :
 - `features` : dictionnaire d'attributs observés ;
 - `label` : classe attendue.
 
-Il énumère des conjonctions `attribut = valeur`, calcule leur support et leur précision sur TRAIN, puis conserve les règles dépassant les paramètres déclarés. À l'application :
+Il énumère des conjonctions `attribut = valeur`, calcule leur support et leur précision sur TRAIN, puis conserve les règles dépassant les paramètres déclarés. Un plafond `max_candidats` (10 000 par défaut) estime le volume combinatoire avant l'énumération et refuse explicitement les espaces trop grands, afin d'éviter une explosion mémoire/CPU silencieuse. À l'application :
 - aucune règle correspondante : abstention ;
 - règles applicables unanimes : prédiction ;
 - règles applicables en désaccord : conflit explicite, sans choix arbitraire.
@@ -47,6 +47,6 @@ Les attributs sont fournis par les données d'entrée. L'extraction linguistique
 
 ## Tests
 
-Tests synthétiques : induction, transfert de combinaison, abstention, conflit, support minimal, paramètres invalides et entrées non conformes. La CI exécute les tests sur Python 3.11 et 3.14.
+Tests synthétiques : induction, transfert de combinaison, abstention, conflit, support minimal, plafond combinatoire, paramètres invalides et entrées non conformes. La CI exécute les tests sur Python 3.11 et 3.14.
 
 **Résultat attendu à ce stade :** validation du mécanisme expérimental et de ses limites, pas preuve d'une généralisation linguistique.

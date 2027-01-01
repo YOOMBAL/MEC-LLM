@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50", "d5_p51", "d5_p52", "d5_p53"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -23,7 +23,7 @@ for _chemin in (_C12, _ESPACE):
         sys.path.insert(0, str(_chemin))
 
 from integration_cognitive_c12 import ComprehensionSituation
-from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22
+from parseur_francais_prudent_d5_p22 import EntreeEntiteP22, EntreeVerbeP22, tokeniser
 from resolution_pronom_objet_p35 import (
     ContexteAnaphoriqueP35, ResultatResolutionP35,
 )
@@ -47,6 +47,10 @@ from double_clitique_passe_compose_p50 import (
 from negation_double_clitique_passe_compose_p51 import (
     est_double_clitique_negatif_passe_compose_p51,
     resoudre_double_clitique_negatif_passe_compose_p51,
+)
+from accords_cod_pluriel_double_clitique_p52 import EntreeAccordDoubleP52
+from negation_cod_pluriel_double_clitique_p53 import (
+    resoudre_negation_double_clitique_cod_pluriel_passe_compose_p53,
 )
 from pont_pronom_observation_p17_d5_p36 import (
     RequeteObservationP36, ResultatObservationP36,
@@ -149,9 +153,30 @@ def _resoudre_phrase_p37(
     lexique_participes_passe_compose,
     lexique_verbes_datifs_p45,
     lexique_participes_datifs_p47,
+    declarations_accord_double_p52=(),
 ):
-    """Route P51 (composé négatif), P50 (composé positif), puis P49/P48."""
+    """Route P53 pour COD pluriel négatif, puis P51/P50/P49/P48."""
     if est_double_clitique_negatif_passe_compose_p51(phrase):
+        try:
+            jetons_p53 = tokeniser(phrase)
+        except (TypeError, ValueError):
+            jetons_p53 = ()
+        if (
+            declarations_accord_double_p52
+            and len(jetons_p53) >= 6
+            and jetons_p53[-5].normalise == "les"
+        ):
+            if contexte_patient is None or contexte_destinataire is None:
+                return ResultatDoublePronomP48(
+                    "INDETERMINE", None, None, None, None, None, None, None,
+                    phrase,
+                    ("deux_contextes_dedies_patient_et_destinataire_requis_pour_P53",),
+                )
+            return resoudre_negation_double_clitique_cod_pluriel_passe_compose_p53(
+                phrase, contexte_patient, contexte_destinataire,
+                lexique_entites, lexique_verbes, lexique_verbes_datifs_p45,
+                declarations_accord_double_p52,
+            )
         if contexte_patient is None or contexte_destinataire is None:
             return ResultatDoublePronomP48(
                 "INDETERMINE", None, None, None, None, None, None, None,
@@ -229,6 +254,7 @@ def lancer_parcours_anaphorique_vers_e6(
     lexique_participes_passe_compose: tuple[EntreeParticipePasseP40, ...] = (),
     lexique_verbes_datifs_p45: tuple[EntreeVerbeDativeP45, ...] = (),
     lexique_participes_datifs_p47: tuple[EntreeParticipeDativeP47, ...] = (),
+    declarations_accord_double_p52: tuple[EntreeAccordDoubleP52, ...] = (),
     *,
     seuil: float = 0.62,
     marge_minimale: float = 0.12,
@@ -256,6 +282,7 @@ def lancer_parcours_anaphorique_vers_e6(
         requete.contexte_patient_source, requete.contexte_destinataire_source,
         lexique_entites, lexique_verbes, lexique_participes_passe_compose,
         lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+        declarations_accord_double_p52,
     )
     if resolution_source.statut != "CANDIDAT_A_VALIDER":
         resolution_cible = _resoudre_phrase_p37(
@@ -263,6 +290,7 @@ def lancer_parcours_anaphorique_vers_e6(
             requete.contexte_patient_cible, requete.contexte_destinataire_cible,
             lexique_entites, lexique_verbes, lexique_participes_passe_compose,
             lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+            declarations_accord_double_p52,
         )
         return ResultatParcoursP37(
             resolution_source.statut, resolution_source, resolution_cible,
@@ -275,6 +303,7 @@ def lancer_parcours_anaphorique_vers_e6(
         requete.contexte_patient_cible, requete.contexte_destinataire_cible,
         lexique_entites, lexique_verbes, lexique_participes_passe_compose,
         lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+        declarations_accord_double_p52,
     )
     if resolution_cible.statut != "CANDIDAT_A_VALIDER":
         return ResultatParcoursP37(

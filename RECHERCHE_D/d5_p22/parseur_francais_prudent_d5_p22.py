@@ -112,6 +112,11 @@ def normaliser_mot(texte: str) -> str:
     ).replace("’", "'")
 
 
+def normaliser_forme_verbale(texte: str) -> str:
+    """Normalisation des verbes sensible aux accents : mesure != mesuré."""
+    return unicodedata.normalize("NFC", texte.casefold()).replace("’", "'")
+
+
 def tokeniser(texte: str) -> tuple[JetonP22, ...]:
     if not isinstance(texte, str) or not texte.strip():
         raise ErreurParseurP22("texte_vide")
@@ -155,7 +160,7 @@ def _construire_lexique_verbes(
         if not isinstance(entree, EntreeVerbeP22):
             raise ErreurParseurP22("entrée_verbale_invalide")
         for forme in entree.formes:
-            cle = normaliser_mot(forme)
+            cle = normaliser_forme_verbale(forme)
             resultat.setdefault(cle, []).append(entree)
     return {k: tuple(v) for k, v in resultat.items()}
 
@@ -383,7 +388,7 @@ def analyser_phrase_francaise(
     lex_verbes = _construire_lexique_verbes(lexique_verbes)
     indices_verbe = [
         i for i, jeton in enumerate(jetons)
-        if jeton.normalise in lex_verbes
+        if normaliser_forme_verbale(jeton.surface) in lex_verbes
     ]
     if not indices_verbe:
         return ResultatParseP22(
@@ -399,7 +404,7 @@ def analyser_phrase_francaise(
         return ResultatParseP22(
             "INDETERMINE", raisons=("position_du_verbe_incompatible_avec_sujet",)
         )
-    verbes = lex_verbes[jetons[iv].normalise]
+    verbes = lex_verbes[normaliser_forme_verbale(jetons[iv].surface)]
     signatures = {
         (v.lemme, v.predicat, v.valence, v.accord_genre, v.accord_nombre)
         for v in verbes

@@ -3,7 +3,7 @@ import unittest
 from comparer_hypotheses import comparer_hypotheses, ErreurComparaisonHypotheses
 
 
-def rapport(effet, support=3, depasse=True, replication=True, cid="C"):
+def rapport(effet, support=3, depasse=True, replication=True, cid="C", fidelite=0.8):
     return {
         "schema": "MEC-LLM-D5-P87-1",
         "empreinte_evaluation": "e" * 64,
@@ -14,6 +14,7 @@ def rapport(effet, support=3, depasse=True, replication=True, cid="C"):
                 "forme_a": "chat", "forme_b": "chien",
                 "support_documents_independants": support,
                 "ecart_observe_moins_nul": effet,
+                "fidelite_train_evaluation": fidelite,
                 "depasse_controle_95": depasse,
                 "replication_suffisante": replication,
             }],
@@ -33,8 +34,8 @@ class TestComparerHypotheses(unittest.TestCase):
 
     def test_non_departage_si_compromis(self):
         r = comparer_hypotheses([
-            {"hypothese_id": "H-A", "rapport_p87": rapport(0.8, support=2, cid="A")},
-            {"hypothese_id": "H-B", "rapport_p87": rapport(0.4, support=4, cid="B")},
+            {"hypothese_id": "H-A", "rapport_p87": rapport(0.8, support=2, cid="A", fidelite=0.9)},
+            {"hypothese_id": "H-B", "rapport_p87": rapport(0.4, support=4, cid="B", fidelite=0.5)},
         ])
         self.assertEqual(r["comparaisons"][0]["statut"], "NON_DEPARTAGE")
 

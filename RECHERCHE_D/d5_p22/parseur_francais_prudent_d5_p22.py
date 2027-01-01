@@ -67,7 +67,7 @@ class EntreeVerbeP22:
             raise ErreurParseurP22("accord_genre_verbal_invalide")
         if self.accord_nombre not in (None, "singulier", "pluriel"):
             raise ErreurParseurP22("accord_nombre_verbal_invalide")
-        if self.temps_grammatical not in ("present", "imparfait"):
+        if self.temps_grammatical not in ("present", "imparfait", "futur_simple"):
             raise ErreurParseurP22("temps_grammatical_verbal_invalide")
 
 
@@ -334,21 +334,25 @@ def _analyser_passif(
     normalises = tuple(t.normalise for t in jetons)
     negatif = False
     temps_grammatical = "present"
-    # Passif simple : être au présent + participe.
-    if iv >= 1 and normalises[iv - 1] in {"est", "sont"}:
+    # Passif simple : être au présent ou au futur + participe.
+    if iv >= 1 and normalises[iv - 1] in {"est", "sont", "sera", "seront"}:
         position_aux = iv - 1
         position_par = iv + 1
         fin_patient = position_aux
+        if normalises[position_aux] in {"sera", "seront"}:
+            temps_grammatical = "futur_simple"
     elif (
         iv >= 3
         and normalises[iv - 1] in NEGATION_APRES
-        and normalises[iv - 2] in {"est", "sont"}
+        and normalises[iv - 2] in {"est", "sont", "sera", "seront"}
         and normalises[iv - 3] in NEGATION_AVANT
     ):
         negatif = True
         position_aux = iv - 2
         position_par = iv + 1
         fin_patient = iv - 3
+        if normalises[position_aux] in {"sera", "seront"}:
+            temps_grammatical = "futur_simple"
     # Passif à l'imparfait : était/étaient + participe.
     elif iv >= 1 and normalises[iv - 1] in {"etait", "etaient"}:
         position_aux = iv - 1
@@ -423,7 +427,7 @@ def _analyser_passif(
         return ResultatParseP22("REFUS", raisons=("meme_identite_sur_les_deux_roles",))
 
     nombre_auxiliaire = (
-        "singulier" if normalises[position_aux] in {"est", "a", "etait"} else "pluriel"
+        "singulier" if normalises[position_aux] in {"est", "a", "etait", "sera"} else "pluriel"
     )
     accord_raisons = []
     if entite_patient.nombre is not None and entite_patient.nombre != nombre_auxiliaire:

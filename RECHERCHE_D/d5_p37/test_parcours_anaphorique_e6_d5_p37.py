@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 for dossier in (
     "ESPACE_EXP_E", "C12_EXPERIMENTAL", "d5_p15", "d5_p16", "d5_p17",
-    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49",
+    "d5_p18", "d5_p19", "d5_p22", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48", "d5_p49", "d5_p50",
 ):
     chemin = ROOT / "RECHERCHE_D" / dossier if dossier.startswith("d5_") else ROOT / dossier
     if str(chemin) not in sys.path:
@@ -405,6 +405,100 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(e1.nb(), 1)
 
 
+
+    def test_double_clitique_passe_compose_COD_accord_COI_neutre_traverse_E6(self):
+        e1, e2, e6, e7, c12 = environment()
+        entities, verbs = lexiques()
+        entities.update({
+            "formateur": EntreeEntiteP22("FORM-01", "personne", "masculin", "singulier"),
+            "document": EntreeEntiteP22("DOC-01", "objet", "masculin", "singulier"),
+            "cliente": EntreeEntiteP22("CLI-01", "personne", "feminin", "singulier"),
+            "lettre": EntreeEntiteP22("LET-01", "objet", "feminin", "singulier"),
+        })
+        verbs = verbs + (EntreeVerbeP22(("donne",), "donner", "DONNER"),)
+        participes_cod = (
+            EntreeParticipePasseP40("donné", "donner", "DONNER", "donne", "masculin", "singulier"),
+            EntreeParticipePasseP40("donnée", "donner", "DONNER", "donne", "feminin", "singulier"),
+        )
+        verbes_datifs = (
+            EntreeVerbeDativeP45(("donne",), "donner", "DONNER", "present", "singulier"),
+        )
+        participes_datifs = (
+            EntreeParticipeDativeP47("donné", "donner", "DONNER", "donne", "singulier"),
+            EntreeParticipeDativeP47("donnée", "donner", "DONNER", "donne", "singulier"),
+        )
+        patient_source_text = "Le document est prêt."
+        destinataire_source_text = "La cliente attend."
+        patient_cible_text = "La lettre est prête."
+        destinataire_cible_text = "Les opérateurs attendent."
+        contexte_patient_source = ContexteAnaphoriqueP35(
+            patient_source_text, (
+                mention(patient_source_text, "document", "DOC-01", "objet",
+                        "masculin", "singulier", "DOC-PC-PAT-S", "doc:patient:compound:source"),
+            )
+        )
+        contexte_destinataire_source = ContexteAnaphoriqueP35(
+            destinataire_source_text, (
+                mention(destinataire_source_text, "cliente", "CLI-01", "personne",
+                        "feminin", "singulier", "DOC-PC-REC-S", "doc:recipient:compound:source"),
+            )
+        )
+        contexte_patient_cible = ContexteAnaphoriqueP35(
+            patient_cible_text, (
+                mention(patient_cible_text, "lettre", "LET-01", "objet",
+                        "feminin", "singulier", "DOC-PC-PAT-T", "doc:patient:compound:target"),
+            )
+        )
+        contexte_destinataire_cible = ContexteAnaphoriqueP35(
+            destinataire_cible_text, (
+                mention(destinataire_cible_text, "opérateurs", "OPERATEURS-01",
+                        "personne", "masculin", "pluriel", "DOC-PC-REC-T",
+                        "doc:recipient:compound:target"),
+            )
+        )
+        req = request(
+            phrase_source="Le technicien le lui a donné.",
+            phrase_cible="Le formateur la leur a donnée.",
+            contexte_patient_source=contexte_patient_source,
+            contexte_destinataire_source=contexte_destinataire_source,
+            contexte_patient_cible=contexte_patient_cible,
+            contexte_destinataire_cible=contexte_destinataire_cible,
+            domaine_source="distribution_composee",
+            domaine_cible="transmission_composee",
+        )
+        r = lancer_parcours_anaphorique_vers_e6(
+            e1, e6, e7, c12, req, entities, verbs,
+            lexique_participes_passe_compose=participes_cod,
+            lexique_verbes_datifs_p45=verbes_datifs,
+            lexique_participes_datifs_p47=participes_datifs,
+        )
+        self.assertEqual(r.statut, "PROPOSITION_E6_CREEE", msg=(
+            f"source={r.resolution_source.raisons}; cible={r.resolution_cible.raisons}"
+        ))
+        self.assertEqual(r.observation_source.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertEqual(r.observation_cible.observation.roles,
+                         ("agent", "patient", "destinataire"))
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_source.observation.contexte)
+        self.assertIn("temps_grammatical:passe_compose",
+                      r.observation_cible.observation.contexte)
+        self.assertEqual(r.observation_source.observation.extrait_preuve,
+                         "Le technicien le lui a donné.")
+        self.assertEqual(r.observation_cible.observation.extrait_preuve,
+                         "Le formateur la leur a donnée.")
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_source.proposition.arguments),
+            ("TECH-01", "DOC-01", "CLI-01"),
+        )
+        self.assertEqual(
+            tuple(a.identifiant for a in r.resolution_cible.proposition.arguments),
+            ("FORM-01", "LET-01", "OPERATEURS-01"),
+        )
+        decision = e6.consulter(r.proposition_e6_id)
+        self.assertEqual(decision["statut"], "proposee")
+        self.assertIsNone(decision["option_retenue"])
+        self.assertEqual(e1.nb(), 1)
 
     def test_double_clitique_negatif_trois_roles_traverse_E6(self):
         e1, e2, e6, e7, c12 = environment()

@@ -89,3 +89,8 @@ Le parcours P37 reçoit maintenant deux contextes séparés lorsque la phrase co
 ## Extension P49 — négation du double clitique
 
 Le parcours reconnaît aussi `ne/n + COD + COI + verbe + pas/point/jamais/plus`. P49 délègue les deux antécédents à P48 et restaure la polarité négative. Le test intégré combine « ne le lui donne jamais » et « ne la leur donne plus », conserve les trois rôles et vérifie les faits C12 ternaires avant la proposition E6.
+
+
+## Extension P50 — double clitique au passé composé
+
+P37 route les formes positives `COD + COI + a/ont + participe` à P50. P40 contrôle l'accord du participe avec le COD antéposé ; P47 vérifie l'identité du destinataire et l'accord du sujet avec l'auxiliaire sans accorder le participe avec le COI. Le parcours ternaire complet est testé avec `donné` (COD masculin) et `donnée` (COD féminin).

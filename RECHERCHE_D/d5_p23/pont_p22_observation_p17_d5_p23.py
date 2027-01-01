@@ -118,6 +118,7 @@ def convertir_phrase_en_observation_p17(
         polarite=proposition.polarite,
         contexte=tuple(requete.contexte) + (
             "voix_grammaticale:" + getattr(proposition, "voix", "active"),
+            "temps_grammatical:" + getattr(proposition, "temps_grammatical", "present"),
         ) + tuple(
             element for element in proposition.justification
             if element.startswith("accord_grammatical_")

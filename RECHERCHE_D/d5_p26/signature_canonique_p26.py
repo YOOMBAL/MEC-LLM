@@ -15,7 +15,7 @@ import json
 from parseur_francais_prudent_d5_p22 import ResultatParseP22, PropositionP22
 
 
-SCHEMA_P26 = "MEC-LLM/D5-P26/SIGNATURE_RELATION/1"
+SCHEMA_P26 = "MEC-LLM/D5-P26/SIGNATURE_RELATION/2"
 ROLES_CANONIQUES = ("agent", "patient")
 
 
@@ -35,6 +35,7 @@ class SignatureCanoniqueP26:
     schema: str
     predicat: str
     polarite: str
+    temps_grammatical: str
     arguments: tuple[ArgumentCanoniqueP26, ...]
     representation: str
     empreinte_sha256: str
@@ -58,6 +59,9 @@ def signer_proposition(proposition: PropositionP22) -> SignatureCanoniqueP26:
         raise ErreurSignatureP26("predicat_absent")
     if proposition.polarite not in ("positive", "negative"):
         raise ErreurSignatureP26("polarite_invalide")
+    temps = getattr(proposition, "temps_grammatical", "present")
+    if not isinstance(temps, str) or not temps.strip():
+        raise ErreurSignatureP26("temps_grammatical_invalide")
     if not isinstance(proposition.arguments, tuple) or len(proposition.arguments) != 2:
         raise ErreurSignatureP26("deux_arguments_exactement_requis")
 
@@ -86,6 +90,7 @@ def signer_proposition(proposition: PropositionP22) -> SignatureCanoniqueP26:
         "schema": SCHEMA_P26,
         "predicat": proposition.predicat,
         "polarite": proposition.polarite,
+        "temps_grammatical": temps,
         "arguments": [
             {
                 "role": arg.role,
@@ -101,7 +106,7 @@ def signer_proposition(proposition: PropositionP22) -> SignatureCanoniqueP26:
     empreinte = hashlib.sha256(representation.encode("utf-8")).hexdigest()
     return SignatureCanoniqueP26(
         SCHEMA_P26, proposition.predicat, proposition.polarite,
-        arguments, representation, empreinte,
+        temps, arguments, representation, empreinte,
     )
 
 
@@ -131,6 +136,8 @@ def comparer_signatures(
         differences.append("predicat")
     if gauche.polarite != droite.polarite:
         differences.append("polarite")
+    if gauche.temps_grammatical != droite.temps_grammatical:
+        differences.append("temps_grammatical")
     gauche_roles = {x.role: x for x in gauche.arguments}
     droite_roles = {x.role: x for x in droite.arguments}
     for role in ROLES_CANONIQUES:

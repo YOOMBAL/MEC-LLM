@@ -127,12 +127,12 @@ class TestsVerificateurPaquetVAL(unittest.TestCase):
 
 
     def test_partition_de_type_invalide_refuse_sans_exception_python(self):
-        contenu = b'{"case_id":"C1","partition":["transfert_lexical"],"input":"A"}\\n'
+        contenu = b'{"case_id":"C1","partition":["transfert_lexical"],"input":"A"}\n'
         declaration = self.manifest["files"]["cases"]
         declaration["sha256"] = hashlib.sha256(contenu).hexdigest()
         declaration["byte_size"] = len(contenu)
         (self.root / "cases.jsonl").write_bytes(contenu)
-        refs = b'{"case_id":"C1","expected":{"role":"agent"}}\\n'
+        refs = b'{"case_id":"C1","expected":{"role":"agent"}}\n'
         ref_decl = self.manifest["files"]["references"]
         ref_decl["sha256"] = hashlib.sha256(refs).hexdigest()
         ref_decl["byte_size"] = len(refs)
@@ -143,7 +143,7 @@ class TestsVerificateurPaquetVAL(unittest.TestCase):
             verifier_paquet(self.root, COMMIT)
 
     def test_reference_sans_expected_refuse(self):
-        refs = b'{"case_id":"C1"}\\n{"case_id":"C2","expected":{"role":"patient"}}\\n'
+        refs = b'{"case_id":"C1"}\n{"case_id":"C2","expected":{"role":"patient"}}\n'
         declaration = self.manifest["files"]["references"]
         declaration["sha256"] = hashlib.sha256(refs).hexdigest()
         declaration["byte_size"] = len(refs)

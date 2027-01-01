@@ -25,6 +25,12 @@ Les identifiants doivent correspondre à des documents réellement distincts.
 Le module refuse les phrases identiques entre documents, mais ne peut pas
 vérifier l'indépendance éditoriale ni les droits des sources.
 
+Pour chaque paire, P87 conserve aussi la similarité mesurée sur TRAIN par P83,
+la similarité moyenne observée sur l'évaluation, l'écart absolu entre les deux
+et une fidélité bornée entre 0 et 1 (1 - écart absolu). Cette mesure permet à P88
+de comparer des hypothèses qui ciblent les mêmes paires mais dont les preuves
+d'entraînement diffèrent.
+
 ## Interprétation prudente
 
 - `REPLICATION_DOCUMENTAIRE_INSUFFISANTE` : pas assez de documents contiennent les deux formes.

@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47"):
+for _dossier in ("d5_p15", "d5_p16", "d5_p17", "d5_p18", "d5_p19", "d5_p35", "d5_p36", "d5_p37", "d5_p38", "d5_p40", "d5_p42", "d5_p43", "d5_p45", "d5_p46", "d5_p47", "d5_p48"):
     _chemin = str(_ROOT / _dossier)
     if _chemin not in sys.path:
         sys.path.insert(0, _chemin)
@@ -30,6 +30,12 @@ from resolution_pronom_objet_p35 import (
 from resolution_pronom_compose_p40 import EntreeParticipePasseP40, resoudre_pronom_objet_p40
 from pronoms_indirects_lui_leur_p45 import EntreeVerbeDativeP45
 from passe_compose_pronom_indirect_p47 import EntreeParticipeDativeP47
+from double_clitique_cod_coi_p48 import (
+    ResultatDoublePronomP48, ResultatObservationP48,
+    est_double_clitique_p48,
+    resoudre_double_clitique_agent_patient_destinataire_p48,
+    convertir_double_clitique_p48_en_observation_p17,
+)
 from pont_pronom_observation_p17_d5_p36 import (
     RequeteObservationP36, ResultatObservationP36,
     convertir_resolution_p35_en_observation_p17,
@@ -61,6 +67,10 @@ class RequeteParcoursP37:
     justification_ancrage: str
     contexte_observation_source: tuple[str, ...] = ()
     contexte_observation_cible: tuple[str, ...] = ()
+    contexte_patient_source: ContexteAnaphoriqueP35 | None = None
+    contexte_destinataire_source: ContexteAnaphoriqueP35 | None = None
+    contexte_patient_cible: ContexteAnaphoriqueP35 | None = None
+    contexte_destinataire_cible: ContexteAnaphoriqueP35 | None = None
 
     def __post_init__(self):
         requis = (
@@ -85,19 +95,78 @@ class RequeteParcoursP37:
             raise ErreurParcoursAnaphoriqueP37("contexte_source_P35_requis")
         if not isinstance(self.contexte_cible, ContexteAnaphoriqueP35):
             raise ErreurParcoursAnaphoriqueP37("contexte_cible_P35_requis")
+        for nom_patient, nom_dest in (
+            ("contexte_patient_source", "contexte_destinataire_source"),
+            ("contexte_patient_cible", "contexte_destinataire_cible"),
+        ):
+            patient = getattr(self, nom_patient)
+            destinataire = getattr(self, nom_dest)
+            if (patient is None) != (destinataire is None):
+                raise ErreurParcoursAnaphoriqueP37(
+                    "les_contextes_patient_et_destinataire_doubles_doivent_etre_fournis_ensemble"
+                )
+            if patient is not None and (
+                not isinstance(patient, ContexteAnaphoriqueP35)
+                or not isinstance(destinataire, ContexteAnaphoriqueP35)
+            ):
+                raise ErreurParcoursAnaphoriqueP37(
+                    "contextes_patient_destinataire_P35_invalides"
+                )
 
 
 @dataclass(frozen=True)
 class ResultatParcoursP37:
     statut: str
-    resolution_source: ResultatResolutionP35
-    resolution_cible: ResultatResolutionP35
-    observation_source: ResultatObservationP36 | None
-    observation_cible: ResultatObservationP36 | None
+    resolution_source: ResultatResolutionP35 | ResultatDoublePronomP48
+    resolution_cible: ResultatResolutionP35 | ResultatDoublePronomP48
+    observation_source: ResultatObservationP36 | ResultatObservationP48 | None
+    observation_cible: ResultatObservationP36 | ResultatObservationP48 | None
     situation_c12: ComprehensionSituation | None
     ancrage_p19: ResultatAncrageP19 | None
     proposition_e6_id: str | None
     raisons: tuple[str, ...]
+
+
+def _resoudre_phrase_p37(
+    phrase,
+    contexte_simple,
+    contexte_patient,
+    contexte_destinataire,
+    lexique_entites,
+    lexique_verbes,
+    lexique_participes_passe_compose,
+    lexique_verbes_datifs_p45,
+    lexique_participes_datifs_p47,
+):
+    """Route une phrase double clitique vers P48, sinon vers P35-P47."""
+    if est_double_clitique_p48(phrase):
+        if contexte_patient is None or contexte_destinataire is None:
+            return ResultatDoublePronomP48(
+                "INDETERMINE", None, None, None, None, None, None, None,
+                phrase,
+                ("deux_contextes_dedies_patient_et_destinataire_requis_pour_P48",),
+            )
+        return resoudre_double_clitique_agent_patient_destinataire_p48(
+            phrase, contexte_patient, contexte_destinataire,
+            lexique_entites, lexique_verbes, lexique_verbes_datifs_p45,
+        )
+    return resoudre_pronom_objet_p40(
+        phrase, contexte_simple, lexique_entites, lexique_verbes,
+        lexique_participes_passe_compose, lexique_verbes_datifs_p45,
+        lexique_participes_datifs_p47,
+    )
+
+
+def _convertir_observation_p37(resolution, requete):
+    provenance = RequeteObservationP36(
+        requete.identifiant_observation, requete.domaine,
+        requete.preuve_id, requete.localisateur, requete.contexte,
+    )
+    if isinstance(resolution, ResultatDoublePronomP48):
+        return convertir_double_clitique_p48_en_observation_p17(
+            resolution, provenance
+        )
+    return convertir_resolution_p35_en_observation_p17(resolution, provenance)
 
 
 def lancer_parcours_anaphorique_vers_e6(
@@ -133,14 +202,18 @@ def lancer_parcours_anaphorique_vers_e6(
     if not isinstance(requete, RequeteParcoursP37):
         raise ErreurParcoursAnaphoriqueP37("RequeteParcoursP37_requise")
 
-    resolution_source = resoudre_pronom_objet_p40(
+    resolution_source = _resoudre_phrase_p37(
         requete.phrase_source, requete.contexte_source,
-        lexique_entites, lexique_verbes, lexique_participes_passe_compose, lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+        requete.contexte_patient_source, requete.contexte_destinataire_source,
+        lexique_entites, lexique_verbes, lexique_participes_passe_compose,
+        lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
     )
     if resolution_source.statut != "CANDIDAT_A_VALIDER":
-        resolution_cible = resoudre_pronom_objet_p40(
+        resolution_cible = _resoudre_phrase_p37(
             requete.phrase_cible, requete.contexte_cible,
-            lexique_entites, lexique_verbes, lexique_participes_passe_compose, lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+            requete.contexte_patient_cible, requete.contexte_destinataire_cible,
+            lexique_entites, lexique_verbes, lexique_participes_passe_compose,
+            lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
         )
         return ResultatParcoursP37(
             resolution_source.statut, resolution_source, resolution_cible,
@@ -148,9 +221,11 @@ def lancer_parcours_anaphorique_vers_e6(
             ("phrase_source_non_resolue", "aucune_proposition_E6_creee"),
         )
 
-    resolution_cible = resoudre_pronom_objet_p40(
+    resolution_cible = _resoudre_phrase_p37(
         requete.phrase_cible, requete.contexte_cible,
-        lexique_entites, lexique_verbes, lexique_participes_passe_compose, lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
+        requete.contexte_patient_cible, requete.contexte_destinataire_cible,
+        lexique_entites, lexique_verbes, lexique_participes_passe_compose,
+        lexique_verbes_datifs_p45, lexique_participes_datifs_p47,
     )
     if resolution_cible.statut != "CANDIDAT_A_VALIDER":
         return ResultatParcoursP37(
@@ -159,7 +234,7 @@ def lancer_parcours_anaphorique_vers_e6(
             ("phrase_cible_non_resolue", "aucune_proposition_E6_creee"),
         )
 
-    observation_source = convertir_resolution_p35_en_observation_p17(
+    observation_source = _convertir_observation_p37(
         resolution_source,
         RequeteObservationP36(
             requete.observation_source_id, requete.domaine_source,
@@ -167,7 +242,7 @@ def lancer_parcours_anaphorique_vers_e6(
             requete.contexte_observation_source,
         ),
     )
-    observation_cible = convertir_resolution_p35_en_observation_p17(
+    observation_cible = _convertir_observation_p37(
         resolution_cible,
         RequeteObservationP36(
             requete.observation_cible_id, requete.domaine_cible,
@@ -198,13 +273,13 @@ def lancer_parcours_anaphorique_vers_e6(
     cible_prop = resolution_cible.proposition
     fragment_source = (
         f"FAIT: {source_prop.predicat}("
-        f"{source_prop.arguments[0].identifiant},"
-        f"{source_prop.arguments[1].identifiant})"
+        + ",".join(a.identifiant for a in source_prop.arguments)
+        + ")"
     )
     fragment_cible = (
         f"FAIT: {cible_prop.predicat}("
-        f"{cible_prop.arguments[0].identifiant},"
-        f"{cible_prop.arguments[1].identifiant})"
+        + ",".join(a.identifiant for a in cible_prop.arguments)
+        + ")"
     )
     texte_situation = "\n".join((
         f"OBJET: transfert anaphorique {requete.domaine_source} vers {requete.domaine_cible}",

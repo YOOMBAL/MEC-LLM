@@ -83,10 +83,15 @@ def auditer_independance_documentaire(
             raise ErreurIndependanceDocument("identifiant_document_duplique")
         phrases = _extraire_phrases(doc)
         normalisees = [_normaliser(p) for p in phrases]
-        tokens = [t for phrase in normalisees for t in phrase.split()]
+        tokens_par_phrase = [phrase.split() for phrase in normalisees]
+        tokens = [token for phrase_tokens in tokens_par_phrase for token in phrase_tokens]
+        # Ne jamais créer de n-gramme artificiel à cheval sur deux phrases.
+        ngrams_document = set()
+        for phrase_tokens in tokens_par_phrase:
+            ngrams_document.update(_ngrams(phrase_tokens, taille_ngramme))
         prepares[doc_id] = {
             "phrases_exactes": set(p for p in normalisees if p),
-            "ngrams": _ngrams(tokens, taille_ngramme),
+            "ngrams": ngrams_document,
             "nombre_tokens": len(tokens),
             "empreinte_contenu": hashlib.sha256(
                 _canonique(normalisees)

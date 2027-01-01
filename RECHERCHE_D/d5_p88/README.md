@@ -23,10 +23,12 @@ sont des noms neutres ; ils ne doivent pas encoder une conclusion.
 Trois dimensions sont rapportées :
 - minimum de documents d'évaluation où chaque paire est observée ;
 - effet moyen observé moins contrôle par permutation ;
-- proportion de paires dépassant le quantile 95 % du contrôle P87.
+- proportion de paires dépassant le quantile 95 % du contrôle P87 ;
+- fidélité entre la similarité observée sur TRAIN et celle mesurée en évaluation
+  (1 moins l'écart absolu, borné entre 0 et 1).
 
 Une hypothèse domine exploratoirement une autre seulement si elle n'est
-inférieure sur aucune de ces trois dimensions et lui est strictement supérieure
+inférieure sur aucune de ces quatre dimensions et lui est strictement supérieure
 sur au moins une. En cas de compromis, le résultat reste NON_DEPARTAGE.
 Si la réplication est insuffisante, la comparaison est suspendue.
 

@@ -426,6 +426,18 @@ def resoudre_pronom_objet_p40(
                 lexique_participes,
             )
         if (
+            len(jetons) >= 6
+            and jetons[-4].normalise in {"ne", "n"}
+            and jetons[-3].normalise in {"le", "la", "les", "l"}
+            and jetons[-1].normalise in {"pas", "point"}
+        ):
+            from negation_pronom_temps_simple_p43 import (
+                resoudre_pronom_objet_negatif_temps_simple_p43,
+            )
+            return resoudre_pronom_objet_negatif_temps_simple_p43(
+                texte, contexte, lexique_entites, lexique_verbes,
+            )
+        if (
             len(jetons) >= 5
             and jetons[-3].normalise in {"le", "la", "les", "l"}
             and jetons[-2].normalise in {"a", "ont"}

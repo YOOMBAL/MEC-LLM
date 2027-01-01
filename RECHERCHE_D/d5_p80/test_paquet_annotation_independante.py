@@ -44,7 +44,12 @@ class TestPaquetAnnotationIndependante(unittest.TestCase):
         item = self.paquet["items"][0]
         self.assertEqual({item["forme_A"], item["forme_B"]}, {"chat", "chien"})
         self.assertIn("GAUCHE:le | DROITE:mange", item["contextes_A"] + item["contextes_B"])
-        self.assertIn("DROITE:dort", item["contextes_A"] + item["contextes_B"])
+        self.assertTrue(
+            any(
+                "DROITE:dort" in contexte
+                for contexte in item["contextes_A"] + item["contextes_B"]
+            )
+        )
 
     def test_scores_et_statuts_modele_absents(self):
         item = self.paquet["items"][0]

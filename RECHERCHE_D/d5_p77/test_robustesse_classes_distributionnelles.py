@@ -23,7 +23,7 @@ class TestRobustesseClassesDistributionnelles(unittest.TestCase):
                 "Un chien poursuit rapidement.",
             ],
             "phrases_longues": [
-                "Un petit chat observe le jardin calme.",
+                "Un petit chat observe le grand jardin calme.",
                 "Un jeune chien observe le champ paisible.",
                 "Le vieux chat poursuit le ballon rouge.",
                 "Le grand chien poursuit une balle jaune.",

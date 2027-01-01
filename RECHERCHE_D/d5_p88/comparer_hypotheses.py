@@ -108,7 +108,7 @@ def _resume(hypothese: dict, support_minimal: int) -> dict:
 
 
 def _domine(a: dict, b: dict) -> bool:
-    """Vrai si A est au moins aussi bon sur les trois indicateurs, et strictement meilleur sur un."""
+    """Vrai si A est au moins aussi bon sur les quatre indicateurs, et strictement meilleur sur un."""
     ma = (
         a["support_documents_minimal_observe"],
         a["effet_moyen_observe_moins_controle"],

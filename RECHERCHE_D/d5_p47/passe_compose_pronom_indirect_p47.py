@@ -15,7 +15,13 @@ from dataclasses import dataclass, replace
 import re
 from typing import Mapping, Sequence
 
-from parseur_francais_prudent_d5_p22 import (\n    EntreeEntiteP22, _construire_lexique_entites, _resoudre_entite,\n    normaliser_forme_verbale, tokeniser,\n)
+from parseur_francais_prudent_d5_p22 import (
+    EntreeEntiteP22,
+    _construire_lexique_entites,
+    _resoudre_entite,
+    normaliser_forme_verbale,
+    tokeniser,
+)
 from resolution_pronom_objet_p35 import ContexteAnaphoriqueP35, ResultatResolutionP35
 from pronoms_indirects_lui_leur_p45 import (
     EntreeVerbeDativeP45,
@@ -97,7 +103,7 @@ def resoudre_pronom_indirect_passe_compose_p47(
     if not isinstance(contexte, ContexteAnaphoriqueP35):
         raise ErreurResolutionP47("contexte_anaphorique_P35_requis")
 
-    phrases = [x.strip() for x in re.split(r"(?<=[.!?])\\s+", texte.strip()) if x.strip()]
+    phrases = [x.strip() for x in re.split(r"(?<=[.!?])\s+", texte.strip()) if x.strip()]
     if len(phrases) != 1:
         return _retour("AMBIGU", texte, ("plusieurs_phrases_dans_un_seul_appel",))
     phrase = phrases[0]

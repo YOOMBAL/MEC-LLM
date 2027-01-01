@@ -77,7 +77,7 @@ def calculer_metriques(cas: list[dict[str, Any]],
         return {
             "total": 0, "exact_matches": 0, "abstentions": 0,
             "false_assertions": 0, "expected_abstentions": 0,
-            "traceable_predictions": 0,
+            "non_abstained_exact_matches": 0, "traceable_predictions": 0,
         }
 
     totaux: dict[str, Any] = {"global": vide()}
@@ -94,6 +94,7 @@ def calculer_metriques(cas: list[dict[str, Any]],
         for stats in cibles:
             stats["total"] += 1
             stats["exact_matches"] += int(exact)
+            stats["non_abstained_exact_matches"] += int(exact and not obtenu["abstain"])
             stats["abstentions"] += int(obtenu["abstain"])
             if attendu["abstain"]:
                 stats["expected_abstentions"] += 1
@@ -115,9 +116,8 @@ def calculer_metriques(cas: list[dict[str, Any]],
             "abstention_rate": stats["abstentions"] / n if n else None,
             "coverage": couverts / n if n else None,
             "selective_exact_accuracy": (
-                (stats["exact_matches"] - stats["abstentions"]
-                 + sum(0 for _ in ()))
-                / couverts if couverts else None
+                stats["non_abstained_exact_matches"] / couverts
+                if couverts else None
             ),
             "false_assertion_rate": (
                 stats["false_assertions"] / attendus_abstention

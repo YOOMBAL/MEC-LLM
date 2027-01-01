@@ -41,6 +41,10 @@ class TestStabiliteClassesDistributionnelles(unittest.TestCase):
         self.assertLessEqual(self.resultat.jaccard_controle_permute, 1.0)
 
     def test_structure_observee_plus_stable_que_controle_factice(self):
+        # Sur cette fixture, les trois paires de classes sont identiques
+        # entre TRAIN et TEST ; le contrôle permuté n'en reproduit aucune.
+        self.assertEqual(self.resultat.jaccard_stabilite, 1.0)
+        self.assertEqual(self.resultat.jaccard_controle_permute, 0.0)
         self.assertGreater(
             self.resultat.jaccard_stabilite,
             self.resultat.jaccard_controle_permute,

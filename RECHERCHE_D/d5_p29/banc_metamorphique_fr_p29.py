@@ -193,22 +193,29 @@ CAS = (
 
 
 def _executer_cas(cas: CasMetamorphiqueP29) -> dict:
-    entites, verbes = _lexiques()
+    entites_gauche, verbes_gauche = _lexiques()
+    entites_droite, verbes_droite = _lexiques()
     if cas.modification_lexique == "type_agent":
-        entites["capteur"] = EntreeEntiteP22(
+        # Le lexique de droite seul change : la comparaison mesure bien le
+        # poids du type sur une même identité, sans modifier les deux côtés.
+        entites_droite["capteur"] = EntreeEntiteP22(
             "CAPTEUR-01", "appareil", "masculin", "singulier"
         )
     elif cas.modification_lexique == "entite_ambigue":
-        entites["capteur"] = (
+        ambigue = (
             EntreeEntiteP22("CAPTEUR-01", "instrument", "masculin", "singulier"),
             EntreeEntiteP22("CAPTEUR-02", "instrument", "masculin", "singulier"),
         )
+        entites_gauche["capteur"] = ambigue
+        entites_droite["capteur"] = ambigue
 
     gauche = analyser_phrase_francaise(
-        cas.phrase_gauche, entites, verbes, verifier_accord_passif=cas.accord_strict
+        cas.phrase_gauche, entites_gauche, verbes_gauche,
+        verifier_accord_passif=cas.accord_strict,
     )
     droite = analyser_phrase_francaise(
-        cas.phrase_droite, entites, verbes, verifier_accord_passif=cas.accord_strict
+        cas.phrase_droite, entites_droite, verbes_droite,
+        verifier_accord_passif=cas.accord_strict,
     )
     statuts = (gauche.statut, droite.statut)
     if "REFUS" in statuts:

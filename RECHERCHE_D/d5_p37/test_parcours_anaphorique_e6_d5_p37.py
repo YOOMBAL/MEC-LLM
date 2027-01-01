@@ -365,6 +365,9 @@ class TestsD5P37(unittest.TestCase):
         self.assertEqual(r.statut, "PROPOSITION_E6_CREEE")
         self.assertEqual(r.observation_source.observation.polarite, "negative")
         self.assertEqual(r.observation_cible.observation.polarite, "negative")
+        proprietes = [p["contenu"] for p in r.situation_c12.proprietes]
+        self.assertIn("polarite_source=negative", proprietes)
+        self.assertIn("polarite_cible=negative", proprietes)
         self.assertIn("temps_grammatical:passe_compose",
                       r.observation_source.observation.contexte)
         self.assertIn("temps_grammatical:passe_compose",

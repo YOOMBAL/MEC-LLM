@@ -24,6 +24,7 @@ on:
       - "RECHERCHE_D/d5_p73/**"
       - "RECHERCHE_D/d5_p74/**"
       - "RECHERCHE_D/d5_p75/**"
+      - "RECHERCHE_D/d5_p76/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -47,6 +48,7 @@ on:
       - "RECHERCHE_D/d5_p73/**"
       - "RECHERCHE_D/d5_p74/**"
       - "RECHERCHE_D/d5_p75/**"
+      - "RECHERCHE_D/d5_p76/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:
@@ -61,8 +63,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Compiler les modules expérimentaux P56 à P75
-        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71 RECHERCHE_D/d5_p73 RECHERCHE_D/d5_p74 RECHERCHE_D/d5_p75
+      - name: Compiler les modules expérimentaux P56 à P76
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71 RECHERCHE_D/d5_p73 RECHERCHE_D/d5_p74 RECHERCHE_D/d5_p75 RECHERCHE_D/d5_p76
       - name: Exécuter les tests du protocole P56
         run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
       - name: Exécuter les tests d'induction P57
@@ -103,3 +105,6 @@ jobs:
 
       - name: Exécuter la stabilité des classes distributionnelles P75
         run: python -m unittest discover -s RECHERCHE_D/d5_p75 -p "test_*.py" -v
+
+      - name: Exécuter le transfert des classes gelées P76
+        run: python -m unittest discover -s RECHERCHE_D/d5_p76 -p "test_*.py" -v

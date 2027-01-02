@@ -19,6 +19,8 @@ def _text(v, field):
     return v.strip()
 
 def _cases(cases):
+    if not isinstance(cases, list) or any(not isinstance(x, dict) or set(x) != {"case_id", "input"} for x in cases):
+        raise ErreurP111("cas_schema_top_level_invalide")
     try:
         return {x["case_id"]: x for x in p109.valider_cas(cases)}
     except (TypeError, ValueError) as exc:

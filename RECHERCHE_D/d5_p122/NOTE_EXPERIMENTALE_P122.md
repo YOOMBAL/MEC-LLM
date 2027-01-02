@@ -1,11 +1,16 @@
-# Note expérimentale P122
+# Note expérimentale P122 — réduction de la visibilité du sandbox
 
-P122 introduit une voie d'exécution système fondée sur bubblewrap : namespaces
-isolés, root filesystem en lecture seule, /tmp temporaire et répertoire de
-travail monté en écriture. Le constructeur n'est pas une preuve d'exécution :
-la commande doit être effectivement lancée avec succès par P118.
+Correction importante : la version initiale montait / hôte en lecture seule,
+ce qui empêchait les écritures mais laissait les références lisibles. Cette
+conception ne protégeait donc pas leur confidentialité.
 
-Limites : Linux/bubblewrap requis ; l'activation dépend des permissions du
-noyau et de l'hôte. Ce mécanisme ne prouve pas à lui seul l'absence de tous
-canaux auxiliaires, l'intégrité des références ou l'indépendance scientifique
-d'une VAL. Les tests unitaires ne prétendent pas exécuter un sandbox réel.
+La version corrigée crée une racine tmpfs et ne monte que le runtime Python,
+les bibliothèques système nécessaires, les modules MEC-LLM requis et le
+répertoire de travail. /home, /root, /mnt et la racine hôte ne sont pas montés.
+Le réseau est isolé par --unshare-all. Le constructeur n'affirme pas que le
+sandbox a réellement été exécuté ; seul un test d'intégration sur un hôte
+compatible pourrait l'établir.
+
+Limites restantes : les permissions des namespaces, les montages indirects
+et la configuration de l'hôte doivent être contrôlés sur la machine réelle.
+Les tests unitaires ne constituent pas une preuve de sécurité formelle.

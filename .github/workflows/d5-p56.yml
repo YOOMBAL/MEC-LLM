@@ -58,7 +58,8 @@ on:
       - "RECHERCHE_D/d5_p107/**"
       - "RECHERCHE_D/d5_p108/**"
       - "RECHERCHE_D/d5_p109/**"
-      - "RECHERCHE_D/d5_p110/**"\n      - "RECHERCHE_D/d5_p111/**"
+      - "RECHERCHE_D/d5_p110/**"
+      - "RECHERCHE_D/d5_p111/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:
     branches: [dev/d5-p55-contractions-au-aux]
@@ -116,7 +117,8 @@ on:
       - "RECHERCHE_D/d5_p107/**"
       - "RECHERCHE_D/d5_p108/**"
       - "RECHERCHE_D/d5_p109/**"
-      - "RECHERCHE_D/d5_p110/**"\n      - "RECHERCHE_D/d5_p111/**"
+      - "RECHERCHE_D/d5_p110/**"
+      - "RECHERCHE_D/d5_p111/**"
       - ".github/workflows/d5-p56.yml"
 
 jobs:
@@ -278,4 +280,6 @@ jobs:
 
       - name: Exécuter les tests P110 — extracteur de surface français
         run: python -m unittest discover -s RECHERCHE_D/d5_p110 -p "test_*.py" -v
-\n      - name: Exécuter les tests P111 — évaluateur comparatif\n        run: python -m unittest discover -s RECHERCHE_D/d5_p111 -p "test_*.py" -v\n
+
+      - name: Exécuter les tests P111 — évaluateur comparatif
+        run: python -m unittest discover -s RECHERCHE_D/d5_p111 -p "test_*.py" -v

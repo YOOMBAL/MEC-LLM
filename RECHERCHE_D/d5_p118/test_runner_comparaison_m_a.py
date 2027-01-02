@@ -80,6 +80,40 @@ class TestsP118(unittest.TestCase):
         self.assertEqual(control["method"], "HOLM_BONFERRONI")
         self.assertIn("alpha_reference", control)
 
+    def test_document_bootstrap_report_is_written_and_non_estimable_without_provenance(self):
+        result = self.execute()
+        path = self.out / "bootstrap_documentaire_M_A.json"
+        self.assertTrue(path.is_file())
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(saved["schema"], "MEC-LLM-D5-P120-v1")
+        self.assertEqual(saved["status"], "NON_ESTIMABLE")
+        self.assertEqual(saved["reason"], "DOCUMENT_ID_MANQUANT")
+        self.assertEqual(result["cluster_report"], saved)
+
+    def test_manifest_hashes_document_bootstrap_report(self):
+        manifest = self.execute()["manifest"]
+        actual = hashlib.sha256(
+            (self.out / "bootstrap_documentaire_M_A.json").read_bytes()
+        ).hexdigest()
+        self.assertEqual(
+            manifest["outputs_sha256"]["bootstrap_documentaire_M_A"], actual
+        )
+
+    def test_document_id_is_metadata_not_predictor_input(self):
+        self.cases.write_text(
+            '{"case_id":"C1","input":"Mamadou dort.","partition":"DEV",'
+            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-001"}\\n',
+            encoding="utf-8",
+        )
+        result = self.execute()
+        self.assertEqual(result["cluster_report"]["reason"], "MOINS_DE_DEUX_DOCUMENTS_INDEPENDANTS")
+        for system in ("M", "A"):
+            row = json.loads(
+                (self.out / f"predictions_{system}.jsonl")
+                .read_text(encoding="utf-8").splitlines()[0]
+            )
+            self.assertNotIn("document_id", row)
+
     def test_reference_path_not_sent_to_predictors(self):
         manifest = self.execute()["manifest"]
         self.assertFalse(manifest["isolation"]["references_path_passed_to_predictors"])

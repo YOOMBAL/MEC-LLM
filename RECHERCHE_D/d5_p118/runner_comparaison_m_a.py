@@ -23,11 +23,13 @@ M_SCRIPT = ROOT / "RECHERCHE_D" / "d5_p115" / "adaptateur_mec_v61.py"
 A_SCRIPT = ROOT / "RECHERCHE_D" / "d5_p116" / "adaptateur_ablation_morphologie_v61.py"
 P117_DIR = ROOT / "RECHERCHE_D" / "d5_p117"
 P119_DIR = ROOT / "RECHERCHE_D" / "d5_p119"
-for _directory in (P117_DIR, P119_DIR):
+P120_DIR = ROOT / "RECHERCHE_D" / "d5_p120"
+for _directory in (P117_DIR, P119_DIR, P120_DIR):
     if str(_directory) not in sys.path:
         sys.path.insert(0, str(_directory))
 from evaluateur_dimensions_rep import ErreurP117, evaluer_systemes  # noqa: E402
 from analyseur_statistique_m_a import ErreurP119, analyser_statistique_m_a  # noqa: E402
+from analyseur_bootstrap_documents import ErreurP120, analyser_bootstrap_documents  # noqa: E402
 
 SCHEMA = "MEC-LLM-D5-P118-v1"
 PARTITIONS = {"DEV", "VALIDATION", "TEST", "VAL-AVEUGLE"}
@@ -71,7 +73,7 @@ def _lire_jsonl(path: Path, source: str) -> tuple[list[dict], bytes]:
 
 
 def _valider_cas(rows: list[dict]) -> list[dict]:
-    allowed = {"case_id", "input", "partition", "category"}
+    allowed = {"case_id", "input", "partition", "category", "document_id"}
     ids = set()
     result = []
     for item in rows:
@@ -90,12 +92,18 @@ def _valider_cas(rows: list[dict]) -> list[dict]:
         if not isinstance(category, str) or not category.strip():
             raise ErreurP118("category_non_vide_requise")
         ids.add(cid)
-        result.append({
+        output_case = {
             "case_id": cid,
             "input": surface,
             "partition": partition,
             "category": category,
-        })
+        }
+        if "document_id" in item:
+            document_id = item["document_id"]
+            if not isinstance(document_id, str) or not document_id.strip():
+                raise ErreurP118("document_id_si_fourni_doit_etre_un_texte_non_vide")
+            output_case["document_id"] = document_id.strip()
+        result.append(output_case)
     return result
 
 
@@ -221,8 +229,14 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
     # du fichier des références.
     references, reference_bytes = _lire_jsonl(references_path, "references")
     try:
+        # document_id reste une métadonnée de scorer : P117 ne reçoit que son
+        # schéma de cas strict, tandis que P120 reçoit le mapping cas/document.
+        cases_for_scoring = [
+            {key: item[key] for key in ("case_id", "input", "partition", "category")}
+            for item in cases
+        ]
         report = evaluer_systemes(
-            cases,
+            cases_for_scoring,
             references,
             {"M": pred_m, "A": pred_a},
         )
@@ -234,9 +248,23 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
     except (ErreurP119, TypeError, ValueError, KeyError) as exc:
         raise ErreurP118("analyse_statistique_P119_refusee:" + str(exc)) from exc
 
+    document_by_case = {
+        item["case_id"]: item["document_id"]
+        for item in cases if "document_id" in item
+    }
+    try:
+        cluster_report = analyser_bootstrap_documents(
+            report, document_by_case if document_by_case else None
+        )
+    except (ErreurP120, TypeError, ValueError, KeyError) as exc:
+        raise ErreurP118("bootstrap_documentaire_P120_refuse:" + str(exc)) from exc
+
     report_hash = _ecrire_json(output_dir / "rapport_dimensionnel_M_A.json", report)
     statistical_hash = _ecrire_json(
         output_dir / "analyse_statistique_M_A.json", statistical_report
+    )
+    cluster_hash = _ecrire_json(
+        output_dir / "bootstrap_documentaire_M_A.json", cluster_report
     )
     manifest = {
         "schema": SCHEMA,
@@ -250,6 +278,7 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
         "outputs_sha256": {
             "rapport_dimensionnel_M_A": report_hash,
             "analyse_statistique_M_A": statistical_hash,
+            "bootstrap_documentaire_M_A": cluster_hash,
         },
         "execution_order": [
             "lecture_cases_sans_references",
@@ -260,7 +289,8 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
             "premiere_lecture_du_fichier_references",
             "scoring_dimensionnel_P117",
             "analyse_statistique_appariee_P119",
-            "ecriture_rapports_dimensionnel_et_statistique",
+            "bootstrap_par_document_P120",
+            "ecriture_rapports_dimensionnel_statistique_et_cluster",
         ],
         "isolation": {
             "separate_subprocesses": True,
@@ -284,6 +314,7 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
     return {
         "report": report,
         "statistical_report": statistical_report,
+        "cluster_report": cluster_report,
         "manifest": manifest,
         "manifest_sha256": manifest_hash,
         "output_dir": str(output_dir),
@@ -312,6 +343,7 @@ def main(argv=None) -> int:
         "report": "rapport_dimensionnel_M_A.json",
         "manifest": "manifest_comparaison_M_A.json",
         "statistical_report": "analyse_statistique_M_A.json",
+        "cluster_bootstrap": "bootstrap_documentaire_M_A.json",
         "strict_accuracy": {
             name: report["metrics"]["strict_accuracy_all_cases"]
             for name, report in result["report"]["systems"].items()

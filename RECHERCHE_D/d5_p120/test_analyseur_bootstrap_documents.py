@@ -8,14 +8,14 @@ from analyseur_bootstrap_documents import (
 def p117_fixture():
     m = {
         "c1": {"case_correct": True, "dimensions": {"D1": {"ok": True}, "D2": {"ok": True}}},
-        "c2": {"case_correct": False, "dimensions": {"D1": {"ok": False}, "D2": {"ok": True}}},
+        "c2": {"case_correct": True, "dimensions": {"D1": {"ok": True}, "D2": {"ok": True}}},
         "c3": {"case_correct": False, "dimensions": {"D2": {"ok": False}}},
         "c4": {"case_correct": True, "dimensions": {}},
     }
     a = {
         "c1": {"case_correct": False, "dimensions": {"D1": {"ok": False}, "D2": {"ok": True}}},
         "c2": {"case_correct": True, "dimensions": {"D1": {"ok": True}, "D2": {"ok": False}}},
-        "c3": {"case_correct": False, "dimensions": {"D2": {"ok": True}}},
+        "c3": {"case_correct": True, "dimensions": {"D2": {"ok": True}}},
         "c4": {"case_correct": True, "dimensions": {}},
     }
     def system(cases):

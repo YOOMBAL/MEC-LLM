@@ -55,7 +55,7 @@ def diagnostiquer_hypothese(hypothese: Mapping, observations: list[dict]) -> dic
         raise ErreurP105("observations_liste_requise")
 
     ids = set()
-    references_partition = {}
+    references_partition = {}\n    references_vues = set()
     retenues = {"VALIDATION": [], "TEST": []}
     exclues_train = []
     hors_antecedent = []
@@ -90,7 +90,7 @@ def diagnostiquer_hypothese(hypothese: Mapping, observations: list[dict]) -> dic
             "reference": ref,
             "source_group": o["groupe_source"].strip(),
             "position": "POUR" if o["consequent_present"] else "CONTRE",
-            "independante": bool(o.get("independance_declaree", False)),
+            "independante": independance,
         })
 
     diagnostics = {}

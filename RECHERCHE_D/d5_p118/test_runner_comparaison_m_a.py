@@ -117,6 +117,29 @@ class TestsP118(unittest.TestCase):
         self.assertEqual(result["cluster_report"]["cluster_count"], 2)
         self.assertIn("strict_accuracy", result["cluster_report"])
 
+    def test_provenance_status_not_provided_by_default(self):
+        self.assertEqual(self.execute()["manifest"]["provenance_P121"]["status"], "NOT_PROVIDED")
+
+    def test_provenance_registry_validates_cases(self):
+        import sys
+        sys.path.insert(0, str(ROOT / "RECHERCHE_D" / "d5_p121"))
+        from test_verifier_provenance_campagne import fixture
+        path = self.root / "registry.json"
+        path.write_text(json.dumps(fixture()), encoding="utf-8")
+        self.cases.write_text('{"case_id":"C1","input":"Mamadou dort.","partition":"DEV","category":"X","document_id":"c"}\\n', encoding="utf-8")
+        result = self.execute(provenance_registry_path=path)
+        self.assertEqual(result["manifest"]["provenance_P121"]["status"], "VERIFIED")
+
+    def test_provenance_rejects_train_document(self):
+        import sys
+        sys.path.insert(0, str(ROOT / "RECHERCHE_D" / "d5_p121"))
+        from test_verifier_provenance_campagne import fixture
+        path = self.root / "registry.json"
+        path.write_text(json.dumps(fixture()), encoding="utf-8")
+        self.cases.write_text('{"case_id":"C1","input":"Mamadou dort.","partition":"DEV","category":"X","document_id":"a"}\\n', encoding="utf-8")
+        with self.assertRaisesRegex(ErreurP118, "provenance_P121_refusee"):
+            self.execute(provenance_registry_path=path)
+
     def test_document_id_is_metadata_not_predictor_input(self):
         self.cases.write_text(
             '{"case_id":"C1","input":"Mamadou dort.","partition":"DEV",'

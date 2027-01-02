@@ -255,4 +255,6 @@ jobs:
 
       - name: Exécuter les tests P105 — révision épistémique traçable
         run: python -m unittest discover -s RECHERCHE_D/d5_p105 -p "test_*.py" -v
-\n      - name: Exécuter les tests P106 — priorisation des expériences\n        run: python -m unittest discover -s RECHERCHE_D/d5_p106 -p "test_*.py" -v\n
+
+      - name: Exécuter les tests P106 — priorisation des expériences
+        run: python -m unittest discover -s RECHERCHE_D/d5_p106 -p "test_*.py" -v

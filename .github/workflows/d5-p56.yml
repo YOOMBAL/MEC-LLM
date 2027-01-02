@@ -1,7 +1,7 @@
 name: D5 research integrity checks
 # Integrity and regression checks for the experimental D5 line.
 # P114 preflight validates independent VAL requirements without exposing its contents.
-# P116 standalone-launch import path corrected for isolated subprocess runs.
+# P116 standalone-launch import path and JSONL newline fixture corrected.
 
 on:
   push:

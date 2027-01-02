@@ -159,6 +159,13 @@ class TestsP118(unittest.TestCase):
         manifest = self.execute()["manifest"]
         self.assertFalse(manifest["isolation"]["references_path_passed_to_predictors"])
 
+    def test_os_sandbox_request_fails_closed_when_backend_unavailable(self):
+        from unittest.mock import patch
+        from runner_comparaison_m_a import ErreurP122
+        with patch("runner_comparaison_m_a.construire_commande_bwrap", side_effect=ErreurP122("BWRAP_ABSENT")):
+            with self.assertRaisesRegex(ErreurP118, "sandbox_systeme_requis_indisponible"):
+                self.execute(require_os_sandbox=True)
+
     def test_no_network_sandbox_claim(self):
         isolation = self.execute()["manifest"]["isolation"]
         self.assertFalse(isolation["network_disabled"])

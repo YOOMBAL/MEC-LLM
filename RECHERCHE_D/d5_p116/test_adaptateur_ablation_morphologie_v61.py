@@ -102,7 +102,7 @@ class TestsP116(unittest.TestCase):
         payload = json.dumps(
             {"case_id": "C-STANDALONE", "input": "Mamadou dort."},
             ensure_ascii=False,
-        ) + "\\n"
+        ) + "\n"
         with tempfile.TemporaryDirectory() as workdir:
             process = subprocess.run(
                 [sys.executable, str(script)],

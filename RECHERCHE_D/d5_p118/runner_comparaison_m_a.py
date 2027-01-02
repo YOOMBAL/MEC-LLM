@@ -316,11 +316,12 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
             "separate_subprocesses": True,
             "separate_temporary_workdirs": True,
             "references_path_passed_to_predictors": False,
-            "network_disabled": bool(require_os_sandbox),
-            "os_sandbox_proven": bool(require_os_sandbox),
+            "network_namespace_unshared_by_bwrap": bool(require_os_sandbox),
+            "sandbox_command_completed": bool(require_os_sandbox),
+            "security_proof": False,
             "sandbox_backend": "bubblewrap" if require_os_sandbox else None,
             "qualification": (
-                "Les deux adaptateurs ont terminé via bubblewrap."
+                "Les deux adaptateurs ont terminé via bubblewrap avec racine tmpfs minimale ; cela ne constitue pas une preuve formelle de sécurité."
                 if require_os_sandbox else
                 "Sous-processus uniquement ; réseau non désactivé."
             ),

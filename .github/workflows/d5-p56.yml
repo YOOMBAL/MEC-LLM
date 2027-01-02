@@ -1,7 +1,7 @@
 name: D5 research integrity checks
 # Integrity and regression checks for the experimental D5 line.
 # P114 preflight validates independent VAL requirements without exposing its contents.
-# P120 integration fixture JSONL delimiters normalized for two-document cluster test.
+# P120 reproducibility test asserts recorded seed, not distinct percentile summaries.
 
 on:
   push:

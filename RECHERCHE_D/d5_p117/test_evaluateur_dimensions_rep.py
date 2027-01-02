@@ -62,7 +62,7 @@ class TestsP117(unittest.TestCase):
             self.cases, self.refs, {"M": self.m, "A": self.a}
         )
         self.assertIn("A_vs_M", report["paired_comparisons"])
-        self.assertTrue(report["paired_comparisons"]["M_vs_A"]["same_case_ids"])
+        self.assertTrue(report["paired_comparisons"]["A_vs_M"]["same_case_ids"])
 
     def test_dimensions_absentes_pas_dans_denominateur(self):
         refs = copy.deepcopy(self.refs)

@@ -102,14 +102,14 @@ class TestsP118(unittest.TestCase):
     def test_bootstrap_estimates_when_two_document_ids_are_supplied(self):
         self.cases.write_text(
             '{"case_id":"C1","input":"Mamadou dort.","partition":"DEV",'
-            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-001"}\\n'
+            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-001"}\n'
             '{"case_id":"C2","input":"Fatou mange.","partition":"DEV",'
-            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-002"}\\n',
+            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-002"}\n',
             encoding="utf-8",
         )
         self.refs.write_text(
-            '{"case_id":"C1","expected":{"abstain":false,"dimensions":{"D1":{"evenements":[{"verbe":"dormir","agent":"Mamadou"}]}}}}\\n'
-            '{"case_id":"C2","expected":{"abstain":false,"dimensions":{"D1":{"evenements":[{"verbe":"manger","agent":"Fatou"}]}}}}\\n',
+            '{"case_id":"C1","expected":{"abstain":false,"dimensions":{"D1":{"evenements":[{"verbe":"dormir","agent":"Mamadou"}]}}}}\n'
+            '{"case_id":"C2","expected":{"abstain":false,"dimensions":{"D1":{"evenements":[{"verbe":"manger","agent":"Fatou"}]}}}}\n',
             encoding="utf-8",
         )
         result = self.execute()

@@ -7,6 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "V61_EXPERIMENTAL" / "modules"))
 sys.path.insert(0, str(ROOT / "RECHERCHE_D" / "d5_p115"))
+sys.path.insert(0, str(ROOT / "RECHERCHE_D" / "d5_p116"))
 
 from adaptateur_mec_v61 import predire_cas as predire_m
 from adaptateur_ablation_morphologie_v61 import predire_cas_ablation as predire_a

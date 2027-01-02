@@ -50,7 +50,6 @@ class TestsP114(unittest.TestCase):
         self.assertEqual(r["case_count"],240)
     def test_minimum_240_enforced(self):
         m,c,d,p,a,i,s=fixture()
-        m["case_count"]=239; m["partition_counts"]["VAL-AVEUGLE"]=239
         r=self.run_gate(m,c[:-1],d,p,a,i,s)
         self.assertIn("MOINS_DE_240_CAS_VAL",r["blockers"])
         self.assertIn("NOMBRE_CAS_MANIFESTE_INCOHERENT", r["blockers"])

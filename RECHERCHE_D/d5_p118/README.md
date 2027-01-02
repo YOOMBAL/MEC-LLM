@@ -39,3 +39,13 @@ aveugle tant que l'isolation OS/réseau requise par P56 n'est pas mise en place.
 
 Les essais CI utilisent une phrase de contrôle synthétique. Ils testent la
 mécanique M/A et le scorer, pas l'apprentissage indépendant du français.
+
+
+## Analyse statistique automatique P119
+
+Chaque campagne calcule désormais aussi `analyse_statistique_M_A.json` :
+intervalles de Wilson à 95 %, tests exacts bilatéraux de McNemar sur la
+comparaison stricte et les dimensions applicables, puis correction
+Holm-Bonferroni. Le manifeste contient l'empreinte SHA-256 de ce rapport.
+Les tests et p-values restent descriptifs et ne prouvent pas la généralisation
+sur une VAL indépendante.

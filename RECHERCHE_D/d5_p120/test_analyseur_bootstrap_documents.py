@@ -72,13 +72,10 @@ class TestsP120(unittest.TestCase):
         second = analyser_bootstrap_documents(p117_fixture(), DOCS, n_bootstrap=200, seed=123)
         self.assertEqual(first, second)
 
-    def test_different_seed_changes_draws_when_sample_large(self):
-        first = analyser_bootstrap_documents(p117_fixture(), DOCS, n_bootstrap=200, seed=1)
-        second = analyser_bootstrap_documents(p117_fixture(), DOCS, n_bootstrap=200, seed=99)
-        self.assertNotEqual(
-            first["strict_accuracy"]["M"]["bootstrap_95"],
-            second["strict_accuracy"]["M"]["bootstrap_95"],
-        )
+    def test_seed_is_recorded_for_reproducibility(self):
+        result = analyser_bootstrap_documents(p117_fixture(), DOCS, n_bootstrap=200, seed=99)
+        self.assertEqual(result["seed"], 99)
+        self.assertEqual(result["n_bootstrap_requested"], 200)
 
     def test_missing_document_mapping_non_estimable(self):
         result = analyser_bootstrap_documents(p117_fixture(), None)

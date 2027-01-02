@@ -103,7 +103,9 @@ def _valider_dossier(dossier: dict) -> None:
             evenement.get("type") not in TYPES or empreinte != _sha(copie)):
             raise ErreurP101("chaine_evenements_invalide")
         ids.add(evenement["identifiant"])
-        precedent = empreinte
+        # Le champ empreinte_precedente référence l'empreinte du journal
+        # cumulatif précédent, pas l'empreinte isolée du dernier événement.
+        precedent = _sha({"evenements": evenements[:index]})
     if dossier.get("empreinte_journal") != _sha({"evenements": evenements}):
         raise ErreurP101("empreinte_journal_invalide")
 

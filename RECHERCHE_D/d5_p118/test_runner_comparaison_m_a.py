@@ -55,6 +55,31 @@ class TestsP118(unittest.TestCase):
                         order.index("premiere_lecture_du_fichier_references"))
         self.assertTrue(result["manifest"]["claims"]["references_read_after_both_prediction_files_written"])
 
+    def test_statistical_report_is_written(self):
+        result = self.execute()
+        path = self.out / "analyse_statistique_M_A.json"
+        self.assertTrue(path.is_file())
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(saved["schema"], "MEC-LLM-D5-P119-v1")
+        self.assertEqual(set(saved["systems"]), {"M", "A"})
+        self.assertIn("strict_case_correctness", saved["paired_comparisons_M_vs_A"])
+        self.assertEqual(result["statistical_report"], saved)
+
+    def test_manifest_hashes_statistical_report(self):
+        manifest = self.execute()["manifest"]
+        actual = hashlib.sha256(
+            (self.out / "analyse_statistique_M_A.json").read_bytes()
+        ).hexdigest()
+        self.assertEqual(
+            manifest["outputs_sha256"]["analyse_statistique_M_A"], actual
+        )
+
+    def test_dimension_specific_p_values_are_corrected(self):
+        report = self.execute()["statistical_report"]
+        control = report["multiple_comparison_control"]
+        self.assertEqual(control["method"], "HOLM_BONFERRONI")
+        self.assertIn("alpha_reference", control)
+
     def test_reference_path_not_sent_to_predictors(self):
         manifest = self.execute()["manifest"]
         self.assertFalse(manifest["isolation"]["references_path_passed_to_predictors"])

@@ -20,3 +20,13 @@ OS/réseau indépendante et un dépositaire n'ont pas été mis en place.
 Le test d'intégration utilise une phrase synthétique connue. La différence M/A
 mesurée sur ce contrôle montre seulement que l'ablation est techniquement
 active ; elle ne prouve pas une généralisation grammaticale.
+
+
+## Intégration statistique P119
+
+P118 appelle maintenant P119 à partir du seul rapport dimensionnel P117.
+Le rapport statistique `analyse_statistique_M_A.json` est écrit à côté du
+rapport D1-D7, et son empreinte SHA-256 est ajoutée au manifeste. Les statistiques
+sont appariées et corrigées par Holm pour les comparaisons multiples disponibles.
+Elles restent descriptives et ne corrigent pas la dépendance entre phrases d'un
+même document ; aucune VAL indépendante n'a été ouverte.

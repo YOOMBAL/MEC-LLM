@@ -1,0 +1,362 @@
+name: D5 research integrity checks
+# Integrity and regression checks for the experimental D5 line.
+# P114 preflight validates independent VAL requirements without exposing its contents.
+# P120 reproducibility test asserts recorded seed, not distinct percentile summaries.
+
+on:
+  push:
+    branches: [research/d5-p56-generalisation-protocol]
+    paths:
+      - "RECHERCHE_D/d5_p56/**"
+      - "RECHERCHE_D/d5_p57/**"
+      - "RECHERCHE_D/d5_p58/**"
+      - "RECHERCHE_D/d5_p59/**"
+      - "RECHERCHE_D/d5_p60/**"
+      - "RECHERCHE_D/d5_p61/**"
+      - "RECHERCHE_D/d5_p62/**"
+      - "RECHERCHE_D/d5_p63/**"
+      - "RECHERCHE_D/d5_p64/**"
+      - "RECHERCHE_D/d5_p65/**"
+      - "RECHERCHE_D/d5_p66/**"
+      - "RECHERCHE_D/d5_p67/**"
+      - "RECHERCHE_D/d5_p68/**"
+      - "RECHERCHE_D/d5_p69/**"
+      - "RECHERCHE_D/d5_p70/**"
+      - "RECHERCHE_D/d5_p71/**"
+      - "RECHERCHE_D/d5_p73/**"
+      - "RECHERCHE_D/d5_p74/**"
+      - "RECHERCHE_D/d5_p75/**"
+      - "RECHERCHE_D/d5_p76/**"
+      - "RECHERCHE_D/d5_p77/**"
+      - "RECHERCHE_D/d5_p78/**"
+      - "RECHERCHE_D/d5_p79/**"
+      - "RECHERCHE_D/d5_p80/**"
+      - "RECHERCHE_D/d5_p81/**"
+      - "RECHERCHE_D/d5_p82/**"
+      - "RECHERCHE_D/d5_p83/**"
+      - "RECHERCHE_D/d5_p84/**"
+      - "RECHERCHE_D/d5_p85/**"
+      - "RECHERCHE_D/d5_p86/**"
+      - "RECHERCHE_D/d5_p87/**"
+      - "RECHERCHE_D/d5_p88/**"
+      - "RECHERCHE_D/d5_p89/**"
+      - "RECHERCHE_D/d5_p90/**"
+      - "RECHERCHE_D/d5_p91/**"
+      - "RECHERCHE_D/d5_p92/**"
+      - "RECHERCHE_D/d5_p93/**"
+      - "RECHERCHE_D/d5_p94/**"
+      - "RECHERCHE_D/d5_p95/**"
+      - "RECHERCHE_D/d5_p96/**"
+      - "RECHERCHE_D/d5_p97/**"
+      - "RECHERCHE_D/d5_p98/**"
+      - "RECHERCHE_D/d5_p99/**"
+      - "RECHERCHE_D/d5_p100/**"
+      - "RECHERCHE_D/d5_p101/**"
+      - "RECHERCHE_D/d5_p102/**"
+      - "RECHERCHE_D/d5_p103/**"
+      - "RECHERCHE_D/d5_p104/**"
+      - "RECHERCHE_D/d5_p105/**"
+      - "RECHERCHE_D/d5_p106/**"
+      - "RECHERCHE_D/d5_p107/**"
+      - "RECHERCHE_D/d5_p108/**"
+      - "RECHERCHE_D/d5_p109/**"
+      - "RECHERCHE_D/d5_p110/**"
+      - "RECHERCHE_D/d5_p111/**"
+      - "RECHERCHE_D/d5_p112/**"
+      - "RECHERCHE_D/d5_p113/**"
+      - "RECHERCHE_D/d5_p114/**"
+      - "RECHERCHE_D/d5_p115/**"
+      - "RECHERCHE_D/d5_p116/**"
+      - "RECHERCHE_D/d5_p117/**"
+      - "RECHERCHE_D/d5_p118/**"
+      - "RECHERCHE_D/d5_p119/**"
+      - "RECHERCHE_D/d5_p120/**"
+      - "RECHERCHE_D/d5_p121/**"
+      - "RECHERCHE_D/d5_p122/**"
+      - "V61_EXPERIMENTAL/ETAPE_D/comparateur_d3.py"
+      - "V61_EXPERIMENTAL/modules/mec_validateur_semantique_v61.py"
+      - "V61_EXPERIMENTAL/modules/**"
+      - "V61_EXPERIMENTAL/SCHEMA_DONNEES_SEMANTIQUES_V61.json"
+      - "V61_EXPERIMENTAL/tests/mec_tests_m13_v61.py"
+      - "V61_EXPERIMENTAL/tests/mec_tests_m14_v61.py"
+      - ".github/workflows/d5-p56.yml"
+  pull_request:
+    branches: [dev/d5-p55-contractions-au-aux]
+    paths:
+      - "RECHERCHE_D/d5_p56/**"
+      - "RECHERCHE_D/d5_p57/**"
+      - "RECHERCHE_D/d5_p58/**"
+      - "RECHERCHE_D/d5_p59/**"
+      - "RECHERCHE_D/d5_p60/**"
+      - "RECHERCHE_D/d5_p61/**"
+      - "RECHERCHE_D/d5_p62/**"
+      - "RECHERCHE_D/d5_p63/**"
+      - "RECHERCHE_D/d5_p64/**"
+      - "RECHERCHE_D/d5_p65/**"
+      - "RECHERCHE_D/d5_p66/**"
+      - "RECHERCHE_D/d5_p67/**"
+      - "RECHERCHE_D/d5_p68/**"
+      - "RECHERCHE_D/d5_p69/**"
+      - "RECHERCHE_D/d5_p70/**"
+      - "RECHERCHE_D/d5_p71/**"
+      - "RECHERCHE_D/d5_p73/**"
+      - "RECHERCHE_D/d5_p74/**"
+      - "RECHERCHE_D/d5_p75/**"
+      - "RECHERCHE_D/d5_p76/**"
+      - "RECHERCHE_D/d5_p77/**"
+      - "RECHERCHE_D/d5_p78/**"
+      - "RECHERCHE_D/d5_p79/**"
+      - "RECHERCHE_D/d5_p80/**"
+      - "RECHERCHE_D/d5_p81/**"
+      - "RECHERCHE_D/d5_p82/**"
+      - "RECHERCHE_D/d5_p83/**"
+      - "RECHERCHE_D/d5_p84/**"
+      - "RECHERCHE_D/d5_p85/**"
+      - "RECHERCHE_D/d5_p86/**"
+      - "RECHERCHE_D/d5_p87/**"
+      - "RECHERCHE_D/d5_p88/**"
+      - "RECHERCHE_D/d5_p89/**"
+      - "RECHERCHE_D/d5_p90/**"
+      - "RECHERCHE_D/d5_p91/**"
+      - "RECHERCHE_D/d5_p92/**"
+      - "RECHERCHE_D/d5_p93/**"
+      - "RECHERCHE_D/d5_p94/**"
+      - "RECHERCHE_D/d5_p95/**"
+      - "RECHERCHE_D/d5_p96/**"
+      - "RECHERCHE_D/d5_p97/**"
+      - "RECHERCHE_D/d5_p98/**"
+      - "RECHERCHE_D/d5_p99/**"
+      - "RECHERCHE_D/d5_p100/**"
+      - "RECHERCHE_D/d5_p101/**"
+      - "RECHERCHE_D/d5_p102/**"
+      - "RECHERCHE_D/d5_p103/**"
+      - "RECHERCHE_D/d5_p104/**"
+      - "RECHERCHE_D/d5_p105/**"
+      - "RECHERCHE_D/d5_p106/**"
+      - "RECHERCHE_D/d5_p107/**"
+      - "RECHERCHE_D/d5_p108/**"
+      - "RECHERCHE_D/d5_p109/**"
+      - "RECHERCHE_D/d5_p110/**"
+      - "RECHERCHE_D/d5_p111/**"
+      - "RECHERCHE_D/d5_p112/**"
+      - "RECHERCHE_D/d5_p113/**"
+      - "RECHERCHE_D/d5_p114/**"
+      - "RECHERCHE_D/d5_p115/**"
+      - "RECHERCHE_D/d5_p116/**"
+      - "RECHERCHE_D/d5_p117/**"
+      - "RECHERCHE_D/d5_p118/**"
+      - "RECHERCHE_D/d5_p119/**"
+      - "RECHERCHE_D/d5_p120/**"
+      - "RECHERCHE_D/d5_p121/**"
+      - "RECHERCHE_D/d5_p122/**"
+      - "V61_EXPERIMENTAL/ETAPE_D/comparateur_d3.py"
+      - "V61_EXPERIMENTAL/modules/mec_validateur_semantique_v61.py"
+      - "V61_EXPERIMENTAL/modules/**"
+      - "V61_EXPERIMENTAL/SCHEMA_DONNEES_SEMANTIQUES_V61.json"
+      - "V61_EXPERIMENTAL/tests/mec_tests_m13_v61.py"
+      - "V61_EXPERIMENTAL/tests/mec_tests_m14_v61.py"
+      - ".github/workflows/d5-p56.yml"
+
+jobs:
+  integrity-verifier:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compiler les modules expérimentaux P56 à P122 et le moteur V61
+        run: python -m compileall -q RECHERCHE_D/d5_p56 RECHERCHE_D/d5_p57 RECHERCHE_D/d5_p58 RECHERCHE_D/d5_p59 RECHERCHE_D/d5_p60 RECHERCHE_D/d5_p61 RECHERCHE_D/d5_p62 RECHERCHE_D/d5_p63 RECHERCHE_D/d5_p64 RECHERCHE_D/d5_p65 RECHERCHE_D/d5_p66 RECHERCHE_D/d5_p67 RECHERCHE_D/d5_p68 RECHERCHE_D/d5_p69 RECHERCHE_D/d5_p70 RECHERCHE_D/d5_p71 RECHERCHE_D/d5_p73 RECHERCHE_D/d5_p74 RECHERCHE_D/d5_p75 RECHERCHE_D/d5_p76 RECHERCHE_D/d5_p77 RECHERCHE_D/d5_p78 RECHERCHE_D/d5_p79 RECHERCHE_D/d5_p80 RECHERCHE_D/d5_p81 RECHERCHE_D/d5_p82 RECHERCHE_D/d5_p83 RECHERCHE_D/d5_p84 RECHERCHE_D/d5_p85 RECHERCHE_D/d5_p86 RECHERCHE_D/d5_p87 RECHERCHE_D/d5_p88 RECHERCHE_D/d5_p89 RECHERCHE_D/d5_p90 RECHERCHE_D/d5_p91 RECHERCHE_D/d5_p92 RECHERCHE_D/d5_p93 RECHERCHE_D/d5_p94 RECHERCHE_D/d5_p95 RECHERCHE_D/d5_p96 RECHERCHE_D/d5_p97 RECHERCHE_D/d5_p98 RECHERCHE_D/d5_p99 RECHERCHE_D/d5_p100 RECHERCHE_D/d5_p101 RECHERCHE_D/d5_p102 RECHERCHE_D/d5_p103 RECHERCHE_D/d5_p104 RECHERCHE_D/d5_p105 RECHERCHE_D/d5_p106 RECHERCHE_D/d5_p107 RECHERCHE_D/d5_p108 RECHERCHE_D/d5_p109 RECHERCHE_D/d5_p110 RECHERCHE_D/d5_p111 RECHERCHE_D/d5_p112 RECHERCHE_D/d5_p113 RECHERCHE_D/d5_p114 RECHERCHE_D/d5_p115 RECHERCHE_D/d5_p116 RECHERCHE_D/d5_p117 RECHERCHE_D/d5_p118 RECHERCHE_D/d5_p119 RECHERCHE_D/d5_p120 RECHERCHE_D/d5_p121 RECHERCHE_D/d5_p122 V61_EXPERIMENTAL/modules V61_EXPERIMENTAL/ETAPE_D
+      - name: Exécuter les tests du protocole P56
+        run: python -m unittest discover -s RECHERCHE_D/d5_p56 -p "test_*.py" -v
+      - name: Exécuter les tests d'induction P57
+        run: python -m unittest discover -s RECHERCHE_D/d5_p57 -p "test_*.py" -v
+      - name: Exécuter les tests du pont linguistique P58
+        run: python -m unittest discover -s RECHERCHE_D/d5_p58 -p "test_*.py" -v
+      - name: Exécuter les contrôles expérimentaux P59
+        run: python -m unittest discover -s RECHERCHE_D/d5_p59 -p "test_*.py" -v
+      - name: Exécuter la comparaison TRAIN/TEST P60
+        run: python -m unittest discover -s RECHERCHE_D/d5_p60 -p "test_*.py" -v
+      - name: Exécuter l'audit des contre-exemples P61
+        run: python -m unittest discover -s RECHERCHE_D/d5_p61 -p "test_*.py" -v
+      - name: Exécuter la comparaison des stratégies de révision P62
+        run: python -m unittest discover -s RECHERCHE_D/d5_p62 -p "test_*.py" -v
+      - name: Exécuter l'induction de cadres de surface P63
+        run: python -m unittest discover -s RECHERCHE_D/d5_p63 -p "test_*.py" -v
+      - name: Exécuter le banc de robustesse P64
+        run: python -m unittest discover -s RECHERCHE_D/d5_p64 -p "test_*.py" -v
+      - name: Exécuter le traitement multi-longueur P65
+        run: python -m unittest discover -s RECHERCHE_D/d5_p65 -p "test_*.py" -v
+      - name: Exécuter l'induction de motifs locaux P66
+        run: python -m unittest discover -s RECHERCHE_D/d5_p66 -p "test_*.py" -v
+      - name: Exécuter la comparaison contrôlée P67
+        run: python -m unittest discover -s RECHERCHE_D/d5_p67 -p "test_*.py" -v
+      - name: Exécuter les profils distributionnels P68
+        run: python -m unittest discover -s RECHERCHE_D/d5_p68 -p "test_*.py" -v
+      - name: Exécuter la stabilité distributionnelle P69
+        run: python -m unittest discover -s RECHERCHE_D/d5_p69 -p "test_*.py" -v
+      - name: Exécuter les contrôles négatifs et la baseline P70
+        run: python -m unittest discover -s RECHERCHE_D/d5_p70 -p "test_*.py" -v
+      - name: Exécuter l'ingestion et la séparation du corpus P71
+        run: python -m unittest discover -s RECHERCHE_D/d5_p71 -p "test_*.py" -v
+      - name: Exécuter le registre de provenance P73
+        run: python -m unittest discover -s RECHERCHE_D/d5_p73 -p "test_*.py" -v
+
+      - name: Exécuter l'induction de classes distributionnelles P74
+        run: python -m unittest discover -s RECHERCHE_D/d5_p74 -p "test_*.py" -v
+
+      - name: Exécuter la stabilité des classes distributionnelles P75
+        run: python -m unittest discover -s RECHERCHE_D/d5_p75 -p "test_*.py" -v
+
+      - name: Exécuter le transfert des classes gelées P76
+        run: python -m unittest discover -s RECHERCHE_D/d5_p76 -p "test_*.py" -v
+
+      - name: Exécuter la robustesse multi-conditions P77
+        run: python -m unittest discover -s RECHERCHE_D/d5_p77 -p "test_*.py" -v
+
+      - name: Exécuter l'audit de diversité contextuelle P78
+        run: python -m unittest discover -s RECHERCHE_D/d5_p78 -p "test_*.py" -v
+
+      - name: Exécuter la sensibilité au retrait unitaire P79
+        run: python -m unittest discover -s RECHERCHE_D/d5_p79 -p "test_*.py" -v
+
+      - name: Exécuter le paquet d'annotation indépendante P80
+        run: python -m unittest discover -s RECHERCHE_D/d5_p80 -p "test_*.py" -v
+
+      - name: Exécuter l'orchestrateur de campagne D5-P81
+        run: python -m unittest discover -s RECHERCHE_D/d5_p81 -p "test_*.py" -v
+
+      - name: Exécuter la porte d’admission des sources P82
+        run: python -m unittest discover -s RECHERCHE_D/d5_p82 -p "test_*.py" -v
+
+      - name: Exécuter les tests P83
+        run: python -m unittest discover -s RECHERCHE_D/d5_p83 -p "test_*.py" -v
+
+      - name: Exécuter les tests P84
+        run: python -m unittest discover -s RECHERCHE_D/d5_p84 -p "test_*.py" -v
+
+      - name: Exécuter les tests P85
+        run: python -m unittest discover -s RECHERCHE_D/d5_p85 -p "test_*.py" -v
+
+      - name: Exécuter les tests P86
+        run: python -m unittest discover -s RECHERCHE_D/d5_p86 -p "test_*.py" -v
+
+      - name: Exécuter les tests P87
+        run: python -m unittest discover -s RECHERCHE_D/d5_p87 -p "test_*.py" -v
+
+      - name: Exécuter les tests P88
+        run: python -m unittest discover -s RECHERCHE_D/d5_p88 -p "test_*.py" -v
+
+      - name: Exécuter les tests P89
+        run: python -m unittest discover -s RECHERCHE_D/d5_p89 -p "test_*.py" -v
+
+      - name: Exécuter les tests P90
+        run: python -m unittest discover -s RECHERCHE_D/d5_p90 -p "test_*.py" -v
+
+      - name: Exécuter les tests P91
+        run: python -m unittest discover -s RECHERCHE_D/d5_p91 -p "test_*.py" -v
+
+      - name: Exécuter les tests P92
+        run: python -m unittest discover -s RECHERCHE_D/d5_p92 -p "test_*.py" -v
+
+      - name: Exécuter les tests P93
+        run: python -m unittest discover -s RECHERCHE_D/d5_p93 -p "test_*.py" -v
+
+      - name: Exécuter les tests P94
+        run: python -m unittest discover -s RECHERCHE_D/d5_p94 -p "test_*.py" -v
+
+      - name: Exécuter les tests P95 — induction et révision contrôlées
+        run: python -m unittest discover -s RECHERCHE_D/d5_p95 -p "test_*.py" -v
+
+      - name: Exécuter les tests P96 — induction contextuelle pondérée
+        run: python -m unittest discover -s RECHERCHE_D/d5_p96 -p "test_*.py" -v
+
+      - name: Exécuter les tests P97 — relations candidates par cadres
+        run: python -m unittest discover -s RECHERCHE_D/d5_p97 -p "test_*.py" -v
+
+      - name: Exécuter les tests P98 — composition falsifiable de relations
+        run: python -m unittest discover -s RECHERCHE_D/d5_p98 -p "test_*.py" -v
+
+      - name: Exécuter les tests P99 — composition multi-relations
+        run: python -m unittest discover -s RECHERCHE_D/d5_p99 -p "test_*.py" -v
+
+      - name: Exécuter les tests P100 — induction de règles et contre-exemples
+        run: python -m unittest discover -s RECHERCHE_D/d5_p100 -p "test_*.py" -v
+
+      - name: Exécuter les tests P101 — révision append-only des règles
+        run: python -m unittest discover -s RECHERCHE_D/d5_p101 -p "test_*.py" -v
+
+      - name: Exécuter les tests P102 — révision guidée par contre-exemples
+        run: python -m unittest discover -s RECHERCHE_D/d5_p102 -p "test_*.py" -v
+
+      - name: Exécuter les tests P103 — comparaison d’hypothèses concurrentes
+        run: python -m unittest discover -s RECHERCHE_D/d5_p103 -p "test_*.py" -v
+
+      - name: Exécuter les tests P104 — limites de connaissance
+        run: python -m unittest discover -s RECHERCHE_D/d5_p104 -p "test_*.py" -v
+
+      - name: Exécuter les tests P105 — révision épistémique traçable
+        run: python -m unittest discover -s RECHERCHE_D/d5_p105 -p "test_*.py" -v
+
+      - name: Exécuter les tests P106 — priorisation des expériences
+        run: python -m unittest discover -s RECHERCHE_D/d5_p106 -p "test_*.py" -v
+
+      - name: Exécuter les tests P107 — intégration des résultats
+        run: python -m unittest discover -s RECHERCHE_D/d5_p107 -p "test_*.py" -v
+
+      - name: Exécuter les tests P108 — orchestration du cycle expérimental
+        run: python -m unittest discover -s RECHERCHE_D/d5_p108 -p "test_*.py" -v
+
+      - name: Exécuter les tests P109 — adaptateurs baselines
+        run: python -m unittest discover -s RECHERCHE_D/d5_p109 -p "test_*.py" -v
+
+      - name: Exécuter les tests P110 — extracteur de surface français
+        run: python -m unittest discover -s RECHERCHE_D/d5_p110 -p "test_*.py" -v
+
+      - name: Exécuter les tests P111 — évaluateur comparatif
+        run: python -m unittest discover -s RECHERCHE_D/d5_p111 -p "test_*.py" -v
+
+      - name: Exécuter les tests P112 — lanceur de campagne
+        run: python -m unittest discover -s RECHERCHE_D/d5_p112 -p "test_*.py" -v
+
+      - name: Exécuter les tests P113 — incertitude statistique
+        run: python -m unittest discover -s RECHERCHE_D/d5_p113 -p "test_*.py" -v
+
+      - name: Exécuter les tests P114 — porte de préparation VAL
+        run: python -m unittest discover -s RECHERCHE_D/d5_p114 -p "test_*.py" -v
+
+      - name: Exécuter les tests historiques M13 V61
+        working-directory: V61_EXPERIMENTAL
+        run: python tests/mec_tests_m13_v61.py
+
+      - name: Exécuter les tests historiques M14 V61
+        working-directory: V61_EXPERIMENTAL
+        run: python -m unittest discover -s tests -p "mec_tests_m14_v61.py" -v
+
+      - name: Exécuter les tests P115 — adaptateur MEC-LLM V61
+        run: python -m unittest discover -s RECHERCHE_D/d5_p115 -p "test_*.py" -v
+
+      - name: Exécuter les tests P116 — ablation morphologique M13
+        run: python -m unittest discover -s RECHERCHE_D/d5_p116 -p "test_*.py" -v
+
+      - name: Exécuter les tests P117 — scorer dimensionnel des REPs
+        run: python -m unittest discover -s RECHERCHE_D/d5_p117 -p "test_*.py" -v
+
+      - name: Exécuter les tests P118 — campagne appariée M/A
+        run: python -m unittest discover -s RECHERCHE_D/d5_p118 -p "test_*.py" -v
+
+      - name: Exécuter les tests P119 — statistiques appariées M/A
+        run: python -m unittest discover -s RECHERCHE_D/d5_p119 -p "test_*.py" -v
+
+      - name: Exécuter les tests P120 — bootstrap par document
+        run: python -m unittest discover -s RECHERCHE_D/d5_p120 -p "test_*.py" -v
+
+      - name: Exécuter les tests P121 — provenance des campagnes
+        run: python -m unittest discover -s RECHERCHE_D/d5_p121 -p "test_*.py" -v
+
+      - name: Exécuter les tests P122 — sandbox système
+        run: python -m unittest discover -s RECHERCHE_D/d5_p122 -p "test_*.py" -v

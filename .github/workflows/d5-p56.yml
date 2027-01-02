@@ -70,7 +70,8 @@ on:
       - "RECHERCHE_D/d5_p117/**"
       - "RECHERCHE_D/d5_p118/**"
       - "RECHERCHE_D/d5_p119/**"
-      - "RECHERCHE_D/d5_p120/**"\n      - "RECHERCHE_D/d5_p121/**"
+      - "RECHERCHE_D/d5_p120/**"
+      - "RECHERCHE_D/d5_p121/**"
       - "RECHERCHE_D/d5_p122/**"
       - "V61_EXPERIMENTAL/ETAPE_D/comparateur_d3.py"
       - "V61_EXPERIMENTAL/modules/mec_validateur_semantique_v61.py"
@@ -145,7 +146,8 @@ on:
       - "RECHERCHE_D/d5_p117/**"
       - "RECHERCHE_D/d5_p118/**"
       - "RECHERCHE_D/d5_p119/**"
-      - "RECHERCHE_D/d5_p120/**"\n      - "RECHERCHE_D/d5_p121/**"
+      - "RECHERCHE_D/d5_p120/**"
+      - "RECHERCHE_D/d5_p121/**"
       - "RECHERCHE_D/d5_p122/**"
       - "V61_EXPERIMENTAL/ETAPE_D/comparateur_d3.py"
       - "V61_EXPERIMENTAL/modules/mec_validateur_semantique_v61.py"
@@ -352,3 +354,9 @@ jobs:
 
       - name: Exécuter les tests P120 — bootstrap par document
         run: python -m unittest discover -s RECHERCHE_D/d5_p120 -p "test_*.py" -v
+
+      - name: Exécuter les tests P121 — provenance des campagnes
+        run: python -m unittest discover -s RECHERCHE_D/d5_p121 -p "test_*.py" -v
+
+      - name: Exécuter les tests P122 — sandbox système
+        run: python -m unittest discover -s RECHERCHE_D/d5_p122 -p "test_*.py" -v

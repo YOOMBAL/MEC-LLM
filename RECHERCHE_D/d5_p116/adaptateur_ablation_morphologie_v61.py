@@ -11,7 +11,15 @@ import argparse
 import copy
 import json
 import sys
+from pathlib import Path
 from typing import Any, TextIO
+
+# Résoudre explicitement le module partagé P115 : le script A doit fonctionner
+# même lorsqu'il est lancé depuis un répertoire de travail temporaire externe.
+_REPO_ROOT = Path(__file__).resolve().parents[2]
+_P115_DIR = _REPO_ROOT / "RECHERCHE_D" / "d5_p115"
+if str(_P115_DIR) not in sys.path:
+    sys.path.insert(0, str(_P115_DIR))
 
 from adaptateur_mec_v61 import (
     _sha256_texte,

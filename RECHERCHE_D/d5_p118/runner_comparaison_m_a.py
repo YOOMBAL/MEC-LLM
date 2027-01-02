@@ -24,12 +24,14 @@ A_SCRIPT = ROOT / "RECHERCHE_D" / "d5_p116" / "adaptateur_ablation_morphologie_v
 P117_DIR = ROOT / "RECHERCHE_D" / "d5_p117"
 P119_DIR = ROOT / "RECHERCHE_D" / "d5_p119"
 P120_DIR = ROOT / "RECHERCHE_D" / "d5_p120"
-for _directory in (P117_DIR, P119_DIR, P120_DIR):
+P121_DIR = ROOT / "RECHERCHE_D" / "d5_p121"
+for _directory in (P117_DIR, P119_DIR, P120_DIR, P121_DIR):
     if str(_directory) not in sys.path:
         sys.path.insert(0, str(_directory))
 from evaluateur_dimensions_rep import ErreurP117, evaluer_systemes  # noqa: E402
 from analyseur_statistique_m_a import ErreurP119, analyser_statistique_m_a  # noqa: E402
 from analyseur_bootstrap_documents import ErreurP120, analyser_bootstrap_documents  # noqa: E402
+from verifier_provenance_campagne import ErreurP121, verifier_fichier_cas  # noqa: E402
 
 SCHEMA = "MEC-LLM-D5-P118-v1"
 PARTITIONS = {"DEV", "VALIDATION", "TEST", "VAL-AVEUGLE"}
@@ -187,7 +189,7 @@ def _ecrire_json(path: Path, value: Any) -> str:
 
 
 def executer_comparaison_m_a(cases_path, references_path, output_dir,
-                             timeout_seconds: int = 90) -> dict:
+                             timeout_seconds: int = 90, provenance_registry_path=None) -> dict:
     cases_path = Path(cases_path)
     references_path = Path(references_path)
     output_dir = Path(output_dir)
@@ -201,6 +203,13 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
     case_rows, case_bytes = _lire_jsonl(cases_path, "cases")
     cases = _valider_cas(case_rows)
     payload = _payload_adaptateur(cases)
+    provenance_report = None
+    provenance_file_hash = None
+    if provenance_registry_path is not None:
+        try:
+            provenance_report, provenance_file_hash = verifier_fichier_cas(cases, provenance_registry_path)
+        except (ErreurP121, OSError, TypeError, ValueError) as exc:
+            raise ErreurP118("provenance_P121_refusee:" + str(exc)) from exc
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Les deux adaptateurs tournent dans des répertoires temporaires distincts.
@@ -275,6 +284,8 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
             "payload_transmis_aux_predictors": _sha(payload),
         },
         "predictions_sha256": {"M": hash_m, "A": hash_a},
+        "provenance_P121": provenance_report or {"status": "NOT_PROVIDED"},
+        "provenance_registry_file_sha256": provenance_file_hash,
         "outputs_sha256": {
             "rapport_dimensionnel_M_A": report_hash,
             "analyse_statistique_M_A": statistical_hash,
@@ -329,6 +340,7 @@ def main(argv=None) -> int:
     parser.add_argument("--references", required=True)
     parser.add_argument("--output-dir", required=True)
     parser.add_argument("--timeout-seconds", type=int, default=90)
+    parser.add_argument("--provenance-registry", default=None)
     args = parser.parse_args(argv)
     try:
         result = executer_comparaison_m_a(
@@ -344,6 +356,7 @@ def main(argv=None) -> int:
         "manifest": "manifest_comparaison_M_A.json",
         "statistical_report": "analyse_statistique_M_A.json",
         "cluster_bootstrap": "bootstrap_documentaire_M_A.json",
+        "provenance_P121": result["manifest"]["provenance_P121"]["status"],
         "strict_accuracy": {
             name: report["metrics"]["strict_accuracy_all_cases"]
             for name, report in result["report"]["systems"].items()

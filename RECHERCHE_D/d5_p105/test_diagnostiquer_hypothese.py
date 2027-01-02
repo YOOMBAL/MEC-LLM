@@ -3,8 +3,6 @@
 import unittest
 from copy import deepcopy
 
-from diagnostic_limites_connaissance import SCHEMA as SCHEMA_P104
-from diagnostic_limites_connaissance import diagnostiquer
 from diagnostiquer_hypothese import (
     SCHEMA, ErreurP105, diagnostiquer_hypothese,
     enregistrer_revision, verifier_historique,

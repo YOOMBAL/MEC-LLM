@@ -313,7 +313,7 @@ jobs:
 
       - name: Exécuter les tests historiques M13 V61
         working-directory: V61_EXPERIMENTAL
-        run: python -m unittest discover -s tests -p "mec_tests_m13_v61.py" -v
+        run: python tests/mec_tests_m13_v61.py
 
       - name: Exécuter les tests historiques M14 V61
         working-directory: V61_EXPERIMENTAL

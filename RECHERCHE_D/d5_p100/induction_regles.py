@@ -8,10 +8,17 @@ Aucune étiquette grammaticale ou sémantique n'est utilisée.
 from __future__ import annotations
 
 from collections import defaultdict
+from pathlib import Path
+import sys
 import hashlib
 import json
 from typing import Iterable
 
+_P97 = Path(__file__).resolve().parent.parent / "d5_p97"
+_P63 = Path(__file__).resolve().parent.parent / "d5_p63"
+for _path in (_P97, _P63):
+    if str(_path) not in sys.path:
+        sys.path.insert(0, str(_path))
 from relations_cadres import _cadre
 from induction_cadre_surface import tokeniser_phrase
 

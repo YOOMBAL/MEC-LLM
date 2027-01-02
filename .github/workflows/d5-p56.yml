@@ -235,4 +235,6 @@ jobs:
 
       - name: Exécuter les tests P101 — révision append-only des règles
         run: python -m unittest discover -s RECHERCHE_D/d5_p101 -p "test_*.py" -v
-\n      - name: Exécuter les tests P102 — révision guidée par contre-exemples\n        run: python -m unittest discover -s RECHERCHE_D/d5_p102 -p "test_*.py" -v\n
+
+      - name: Exécuter les tests P102 — révision guidée par contre-exemples
+        run: python -m unittest discover -s RECHERCHE_D/d5_p102 -p "test_*.py" -v

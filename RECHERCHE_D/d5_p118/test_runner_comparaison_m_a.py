@@ -126,7 +126,7 @@ class TestsP118(unittest.TestCase):
         from test_verifier_provenance_campagne import fixture
         path = self.root / "registry.json"
         path.write_text(json.dumps(fixture()), encoding="utf-8")
-        self.cases.write_text('{"case_id":"C1","input":"Mamadou dort.","partition":"DEV","category":"X","document_id":"c"}\\n', encoding="utf-8")
+        self.cases.write_text('{"case_id":"C1","input":"Mamadou dort.","partition":"DEV","category":"X","document_id":"c"}\n', encoding="utf-8")
         result = self.execute(provenance_registry_path=path)
         self.assertEqual(result["manifest"]["provenance_P121"]["status"], "VERIFIED")
 
@@ -136,7 +136,7 @@ class TestsP118(unittest.TestCase):
         from test_verifier_provenance_campagne import fixture
         path = self.root / "registry.json"
         path.write_text(json.dumps(fixture()), encoding="utf-8")
-        self.cases.write_text('{"case_id":"C1","input":"Mamadou dort.","partition":"DEV","category":"X","document_id":"a"}\\n', encoding="utf-8")
+        self.cases.write_text('{"case_id":"C1","input":"Mamadou dort.","partition":"DEV","category":"X","document_id":"a"}\n', encoding="utf-8")
         with self.assertRaisesRegex(ErreurP118, "provenance_P121_refusee"):
             self.execute(provenance_registry_path=path)
 

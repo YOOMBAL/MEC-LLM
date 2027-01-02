@@ -30,3 +30,11 @@ rapport D1-D7, et son empreinte SHA-256 est ajoutée au manifeste. Les statistiq
 sont appariées et corrigées par Holm pour les comparaisons multiples disponibles.
 Elles restent descriptives et ne corrigent pas la dépendance entre phrases d'un
 même document ; aucune VAL indépendante n'a été ouverte.
+
+
+P118 intègre également P120 : si les métadonnées de cas contiennent un
+`document_id`, le mapping est transmis au bootstrap documentaire après le
+scoring. Les identifiants documentaires ne sont pas transmis à M/A. Le rapport
+`bootstrap_documentaire_M_A.json` et son empreinte sont ajoutés au manifeste.
+En l'absence de provenance complète ou d'au moins deux documents, P120 renvoie
+NON_ESTIMABLE plutôt que de traiter les phrases comme indépendantes.

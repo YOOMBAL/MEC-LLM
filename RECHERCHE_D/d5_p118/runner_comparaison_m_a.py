@@ -344,7 +344,8 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
     try:
         result = executer_comparaison_m_a(
-            args.cases, args.references, args.output_dir, args.timeout_seconds
+            args.cases, args.references, args.output_dir, args.timeout_seconds,
+            args.provenance_registry
         )
     except (OSError, ErreurP118, ValueError, TypeError, KeyError) as exc:
         print("ERREUR P118 : " + str(exc), file=sys.stderr)

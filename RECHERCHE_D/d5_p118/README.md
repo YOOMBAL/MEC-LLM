@@ -29,6 +29,8 @@ Fichiers produits :
 - predictions_A.jsonl
 - rapport_dimensionnel_M_A.json
 - manifest_comparaison_M_A.json
+- analyse_statistique_M_A.json
+- bootstrap_documentaire_M_A.json
 
 ## Limites de sécurité et scientifiques
 
@@ -49,3 +51,9 @@ comparaison stricte et les dimensions applicables, puis correction
 Holm-Bonferroni. Le manifeste contient l'empreinte SHA-256 de ce rapport.
 Les tests et p-values restent descriptifs et ne prouvent pas la généralisation
 sur une VAL indépendante.
+
+
+Si le fichier cases JSONL fournit un champ facultatif `document_id`, P118
+transmet uniquement ce mapping au scorer, jamais aux adaptateurs. P120 calcule
+des intervalles par bootstrap de documents. Sans mapping complet et au moins
+deux documents, le résultat reste explicitement NON_ESTIMABLE.

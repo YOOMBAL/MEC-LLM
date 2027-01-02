@@ -22,9 +22,12 @@ ROOT = Path(__file__).resolve().parents[2]
 M_SCRIPT = ROOT / "RECHERCHE_D" / "d5_p115" / "adaptateur_mec_v61.py"
 A_SCRIPT = ROOT / "RECHERCHE_D" / "d5_p116" / "adaptateur_ablation_morphologie_v61.py"
 P117_DIR = ROOT / "RECHERCHE_D" / "d5_p117"
-if str(P117_DIR) not in sys.path:
-    sys.path.insert(0, str(P117_DIR))
+P119_DIR = ROOT / "RECHERCHE_D" / "d5_p119"
+for _directory in (P117_DIR, P119_DIR):
+    if str(_directory) not in sys.path:
+        sys.path.insert(0, str(_directory))
 from evaluateur_dimensions_rep import ErreurP117, evaluer_systemes  # noqa: E402
+from analyseur_statistique_m_a import ErreurP119, analyser_statistique_m_a  # noqa: E402
 
 SCHEMA = "MEC-LLM-D5-P118-v1"
 PARTITIONS = {"DEV", "VALIDATION", "TEST", "VAL-AVEUGLE"}
@@ -226,7 +229,15 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
     except (ErreurP117, TypeError, ValueError, KeyError) as exc:
         raise ErreurP118("scoring_dimensionnel_refuse:" + str(exc)) from exc
 
+    try:
+        statistical_report = analyser_statistique_m_a(report)
+    except (ErreurP119, TypeError, ValueError, KeyError) as exc:
+        raise ErreurP118("analyse_statistique_P119_refusee:" + str(exc)) from exc
+
     report_hash = _ecrire_json(output_dir / "rapport_dimensionnel_M_A.json", report)
+    statistical_hash = _ecrire_json(
+        output_dir / "analyse_statistique_M_A.json", statistical_report
+    )
     manifest = {
         "schema": SCHEMA,
         "systems": {"M": run_m, "A": run_a},
@@ -236,7 +247,10 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
             "payload_transmis_aux_predictors": _sha(payload),
         },
         "predictions_sha256": {"M": hash_m, "A": hash_a},
-        "outputs_sha256": {"rapport_dimensionnel_M_A": report_hash},
+        "outputs_sha256": {
+            "rapport_dimensionnel_M_A": report_hash,
+            "analyse_statistique_M_A": statistical_hash,
+        },
         "execution_order": [
             "lecture_cases_sans_references",
             "execution_M_sur_cases_seules",
@@ -245,6 +259,8 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
             "persistance_et_hashage_predictions_A",
             "premiere_lecture_du_fichier_references",
             "scoring_dimensionnel_P117",
+            "analyse_statistique_appariee_P119",
+            "ecriture_rapports_dimensionnel_et_statistique",
         ],
         "isolation": {
             "separate_subprocesses": True,
@@ -267,6 +283,7 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
     manifest_hash = _ecrire_json(output_dir / "manifest_comparaison_M_A.json", manifest)
     return {
         "report": report,
+        "statistical_report": statistical_report,
         "manifest": manifest,
         "manifest_sha256": manifest_hash,
         "output_dir": str(output_dir),
@@ -294,6 +311,7 @@ def main(argv=None) -> int:
         "systems": ["M", "A"],
         "report": "rapport_dimensionnel_M_A.json",
         "manifest": "manifest_comparaison_M_A.json",
+        "statistical_report": "analyse_statistique_M_A.json",
         "strict_accuracy": {
             name: report["metrics"]["strict_accuracy_all_cases"]
             for name, report in result["report"]["systems"].items()

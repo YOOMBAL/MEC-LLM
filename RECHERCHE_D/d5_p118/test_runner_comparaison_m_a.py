@@ -102,7 +102,7 @@ class TestsP118(unittest.TestCase):
     def test_document_id_is_metadata_not_predictor_input(self):
         self.cases.write_text(
             '{"case_id":"C1","input":"Mamadou dort.","partition":"DEV",'
-            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-001"}\\n',
+            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-001"}\n',
             encoding="utf-8",
         )
         result = self.execute()

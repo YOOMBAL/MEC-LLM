@@ -23,7 +23,7 @@ class TestsP122(unittest.TestCase):
             self.assertFalse(any(pair==["/","/"] for pair in binds))
             self.assertIn([str((root/"repo"/"V61_EXPERIMENTAL"/"modules").resolve()),str((root/"repo"/"V61_EXPERIMENTAL"/"modules").resolve())],binds)
             self.assertIn([str(work.resolve()),str(work.resolve())], [cmd[i+1:i+3] for i,x in enumerate(cmd) if x=="--bind"])
-            self.assertEqual(cmd[-3:],[str(Path(__import__("sys").executable).resolve()),str(script.resolve())])
+            self.assertEqual(cmd[-2:],[str(Path(__import__("sys").executable).resolve()),str(script.resolve())])
     def test_host_home_and_root_are_never_mounted(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);script,work=self._fixture(root)

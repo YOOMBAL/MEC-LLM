@@ -142,7 +142,6 @@ def _executer_adaptateur(script: Path, system_id: str, payload: bytes,
             command = construire_commande_bwrap(script, workdir, sys.executable, env["PATH"])
         except ErreurP122 as exc:
             raise ErreurP118("sandbox_systeme_requis_indisponible:" + str(exc)) from exc
-        env = None
     start = time.perf_counter()
     try:
         process = subprocess.run(

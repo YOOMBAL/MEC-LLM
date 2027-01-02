@@ -25,8 +25,9 @@ def intervalle_wilson(succes, total, z=Z95):
     denom = 1 + z2 / total
     centre = (p + z2 / (2 * total)) / denom
     marge = z * ((p * (1 - p) / total + z2 / (4 * total * total)) ** 0.5) / denom
-    return {"lower": max(0.0, centre - marge), "upper": min(1.0, centre + marge),
-            "n": total, "successes": succes}
+    lower = 0.0 if succes == 0 else max(0.0, centre - marge)
+    upper = 1.0 if succes == total else min(1.0, centre + marge)
+    return {"lower": lower, "upper": upper, "n": total, "successes": succes}
 
 def _mcnemar_exact(a_seul, b_seul):
     n = a_seul + b_seul

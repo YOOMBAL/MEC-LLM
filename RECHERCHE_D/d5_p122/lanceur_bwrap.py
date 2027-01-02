@@ -31,7 +31,7 @@ def construire_commande_bwrap(script, workdir, python_executable, path_value, bw
         executable, "--die-with-parent", "--new-session", "--unshare-all",
         "--ro-bind", "/", "/", "--dev", "/dev", "--proc", "/proc",
         "--tmpfs", "/tmp", "--bind", work_path, work_path,
-        "--chdir", work_path, "--setenv", "PATH", path_value,
+        "--chdir", work_path, "--clearenv", "--setenv", "PATH", path_value,
         "--setenv", "PYTHONIOENCODING", "utf-8",
         "--setenv", "PYTHONHASHSEED", "0",
         "--setenv", "PYTHONDONTWRITEBYTECODE", "1",

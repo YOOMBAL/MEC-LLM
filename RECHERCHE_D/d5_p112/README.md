@@ -27,3 +27,13 @@ jusqu'à la persistance des prédictions. Cela ne prouve pas qu'un opérateur ou
 système externe n'a jamais vu ces références. Les fichiers, le processus
 d'annotation et le gel de B2 doivent être contrôlés séparément. Le lanceur ne
 détermine pas si les données sont synthétiques ou réelles.
+
+
+## Rapport statistique automatique (intégration P113)
+
+Chaque campagne produit désormais aussi `analyse_statistique.json`, avec les
+intervalles de Wilson à 95 % et les comparaisons exactes appariées de McNemar.
+Le manifeste inclut les empreintes SHA-256 du rapport comparatif et du rapport
+statistique. Cela reste descriptif : les intervalles ne corrigent pas la
+dépendance des phrases par document et les résultats synthétiques ne prouvent
+pas de généralisation linguistique.

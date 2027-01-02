@@ -16,3 +16,12 @@ Les tests sont synthétiques. L'ordre d'exécution réduit le risque de fuite da
 ce lanceur, mais ne prouve pas l'aveuglement d'un dépositaire ou d'un opérateur
 externe. Aucun corpus réel n'est intégré et aucune performance linguistique
 n'est revendiquée.
+
+
+## Intégration P113
+
+Le lanceur P112 appelle maintenant P113 après avoir produit les prédictions et
+lu le fichier des références, puis écrit `analyse_statistique.json` à côté du
+rapport P111. Le manifeste conserve les empreintes SHA-256 des deux rapports.
+Cette intégration automatise les statistiques ; elle ne change pas le statut
+scientifique des exemples synthétiques.

@@ -61,7 +61,7 @@ class TestsP117(unittest.TestCase):
         report = evaluer_systemes(
             self.cases, self.refs, {"M": self.m, "A": self.a}
         )
-        self.assertIn("M_vs_A", report["paired_comparisons"])
+        self.assertIn("A_vs_M", report["paired_comparisons"])
         self.assertTrue(report["paired_comparisons"]["M_vs_A"]["same_case_ids"])
 
     def test_dimensions_absentes_pas_dans_denominateur(self):
@@ -185,7 +185,7 @@ class TestsP117(unittest.TestCase):
         reports = evaluer_systemes(
             self.cases, self.refs, {"M": self.m, "M-copy": copy.deepcopy(self.m)}
         )
-        paired = reports["paired_comparisons"]["M-copy_vs_M"]
+        paired = reports["paired_comparisons"]["M_vs_M-copy"]
         self.assertEqual(paired["discordant_cases"], 0)
         self.assertEqual(paired["difference_strict_accuracy_left_minus_right"], 0.0)
 

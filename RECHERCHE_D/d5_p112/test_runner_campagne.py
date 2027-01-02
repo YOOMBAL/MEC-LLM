@@ -36,6 +36,26 @@ class TestsP112(unittest.TestCase):
         self.assertTrue((self.out/"predictions_B0.jsonl").exists())
         self.assertTrue((self.out/"predictions_B1.jsonl").exists())
         self.assertEqual(set(r["report"]["systems"]),{"B0","B1"})
+    def test_statistical_report_is_written(self):
+        result = self.run_it()
+        path = self.out / "analyse_statistique.json"
+        self.assertTrue(path.exists())
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(saved["schema"], "MEC-LLM-D5-P113-v1")
+        self.assertEqual(set(saved["systems"]), {"B0", "B1"})
+        self.assertIn("B0_vs_B1", saved["paired_comparisons"])
+        self.assertEqual(result["statistical_report"], saved)
+
+    def test_manifest_hashes_both_reports(self):
+        import hashlib
+        manifest = self.run_it()["manifest"]
+        for key, filename in (
+            ("rapport_comparatif", "rapport_comparatif.json"),
+            ("analyse_statistique", "analyse_statistique.json"),
+        ):
+            actual = hashlib.sha256((self.out / filename).read_bytes()).hexdigest()
+            self.assertEqual(manifest["output_sha256"][key], actual)
+
     def test_manifest_declares_late_reference_read(self):
         m=self.run_it()["manifest"]
         self.assertLess(m["execution_order"].index("persistance_et_hashage_des_predictions"),

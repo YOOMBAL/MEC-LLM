@@ -55,7 +55,8 @@ def diagnostiquer_hypothese(hypothese: Mapping, observations: list[dict]) -> dic
         raise ErreurP105("observations_liste_requise")
 
     ids = set()
-    references_partition = {}\n    references_vues = set()
+    references_partition = {}
+    references_vues = set()
     retenues = {"VALIDATION": [], "TEST": []}
     exclues_train = []
     hors_antecedent = []

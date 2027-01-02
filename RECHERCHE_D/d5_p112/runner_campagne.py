@@ -94,8 +94,16 @@ def executer_campagne(train_path, surfaces_path, references_path, output_dir,
         p110.construire_exemples_train(train_cases, train_labels)
     )
     b2_model = None
+    b2_model_bytes = None
     if b2_model_path is not None:
-        b2_model = json.loads(Path(b2_model_path).read_text(encoding="utf-8"))
+        b2_path = Path(b2_model_path)
+        if b2_path.resolve() in set(paths):
+            raise ErreurP112("fichier_modele_b2_doit_etre_distinct_des_entrees")
+        b2_model_bytes = b2_path.read_bytes()
+        try:
+            b2_model = json.loads(b2_model_bytes.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise ErreurP112("modele_b2_json_utf8_invalide") from exc
 
     # Phase aveugle : aucune lecture ni analyse du fichier de références ici.
     predictions = {
@@ -129,7 +137,7 @@ def executer_campagne(train_path, surfaces_path, references_path, output_dir,
             "train": _sha(train_bytes),
             "evaluation_surfaces": _sha(surfaces_bytes),
             "references": _sha(references_bytes),
-            "b2_model": _sha(Path(b2_model_path).read_bytes()) if b2_model_path is not None else None,
+            "b2_model": _sha(b2_model_bytes) if b2_model_bytes is not None else None,
         },
         "prediction_sha256": prediction_hashes,
         "execution_order": [

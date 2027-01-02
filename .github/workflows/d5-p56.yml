@@ -50,7 +50,8 @@ on:
       - "RECHERCHE_D/d5_p99/**"
       - "RECHERCHE_D/d5_p100/**"
       - "RECHERCHE_D/d5_p101/**"
-      - "RECHERCHE_D/d5_p102/**"
+      - "RECHERCHE_D/d5_p102/**
+      - "RECHERCHE_D/d5_p103/**""
       - "RECHERCHE_D/d5_p103/**"
       - ".github/workflows/d5-p56.yml"
   pull_request:

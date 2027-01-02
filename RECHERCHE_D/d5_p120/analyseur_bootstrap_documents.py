@@ -39,7 +39,7 @@ def _intervalle(values: list[float]) -> dict:
     }
 
 
-def _valider_rapport(report: Any) -> tuple[dict, dict, list[str]]:
+def _valider_rapport(report: Any) -> tuple[dict, dict, list[str], list[str]]:
     if not isinstance(report, dict) or report.get("schema") != SCHEMA_P117:
         raise ErreurP120("rapport_p117_invalide")
     systems = report.get("systems")
@@ -65,8 +65,10 @@ def _valider_rapport(report: Any) -> tuple[dict, dict, list[str]]:
             for dim, result in dimensions.items():
                 if not isinstance(result, dict) or type(result.get("ok")) is not bool:
                     raise ErreurP120("verdict_dimension_booleen_requis:" + cid + ":" + dim)
-            if set(dimensions) != set(a_cases[cid].get("dimensions", {})) if name == "M" else False:
-                raise ErreurP120("dimensions_applicables_m_a_differentes:" + cid)
+        dimensions_m = set(m_cases[cid].get("dimensions", {}))
+        dimensions_a = set(a_cases[cid].get("dimensions", {}))
+        if dimensions_m != dimensions_a:
+            raise ErreurP120("dimensions_applicables_m_a_differentes:" + cid)
     dimension_names = sorted({
         dim for cid in ids for dim in m_cases[cid].get("dimensions", {})
     })

@@ -4,6 +4,8 @@ import io
 import json
 import sys
 import unittest
+import subprocess
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -94,6 +96,28 @@ class TestsP116(unittest.TestCase):
     def test_entree_non_textuelle_refusee(self):
         with self.assertRaises(ValueError):
             predire_cas_ablation({"case_id": "C-A", "input": {"text": "dort"}})
+
+    def test_script_autonome_depuis_repertoire_neutre(self):
+        script = Path(__file__).with_name("adaptateur_ablation_morphologie_v61.py")
+        payload = json.dumps(
+            {"case_id": "C-STANDALONE", "input": "Mamadou dort."},
+            ensure_ascii=False,
+        ) + "\\n"
+        with tempfile.TemporaryDirectory() as workdir:
+            process = subprocess.run(
+                [sys.executable, str(script)],
+                input=payload,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                text=True,
+                cwd=workdir,
+                timeout=30,
+                check=False,
+            )
+        self.assertEqual(process.returncode, 0, process.stderr)
+        prediction = json.loads(process.stdout.strip().splitlines()[0])
+        self.assertEqual(prediction["case_id"], "C-STANDALONE")
+        self.assertEqual(prediction["diagnostics"]["system_id"], "A")
 
     def test_flux_jsonl(self):
         entree = io.StringIO(

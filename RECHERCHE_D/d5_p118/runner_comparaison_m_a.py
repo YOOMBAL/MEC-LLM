@@ -25,13 +25,15 @@ P117_DIR = ROOT / "RECHERCHE_D" / "d5_p117"
 P119_DIR = ROOT / "RECHERCHE_D" / "d5_p119"
 P120_DIR = ROOT / "RECHERCHE_D" / "d5_p120"
 P121_DIR = ROOT / "RECHERCHE_D" / "d5_p121"
-for _directory in (P117_DIR, P119_DIR, P120_DIR, P121_DIR):
+P122_DIR = ROOT / "RECHERCHE_D" / "d5_p122"
+for _directory in (P117_DIR, P119_DIR, P120_DIR, P121_DIR, P122_DIR):
     if str(_directory) not in sys.path:
         sys.path.insert(0, str(_directory))
 from evaluateur_dimensions_rep import ErreurP117, evaluer_systemes  # noqa: E402
 from analyseur_statistique_m_a import ErreurP119, analyser_statistique_m_a  # noqa: E402
 from analyseur_bootstrap_documents import ErreurP120, analyser_bootstrap_documents  # noqa: E402
 from verifier_provenance_campagne import ErreurP121, verifier_fichier_cas  # noqa: E402
+from lanceur_bwrap import ErreurP122, construire_commande_bwrap  # noqa: E402
 
 SCHEMA = "MEC-LLM-D5-P118-v1"
 PARTITIONS = {"DEV", "VALIDATION", "TEST", "VAL-AVEUGLE"}
@@ -123,7 +125,7 @@ def _payload_adaptateur(cases: list[dict]) -> bytes:
 
 
 def _executer_adaptateur(script: Path, system_id: str, payload: bytes,
-                         workdir: Path, timeout_seconds: int) -> tuple[list[dict], dict, bytes]:
+                         workdir: Path, timeout_seconds: int, require_os_sandbox: bool = False) -> tuple[list[dict], dict, bytes]:
     if not script.is_file():
         raise ErreurP118("adaptateur_introuvable:" + str(script))
     script_bytes = script.read_bytes()
@@ -134,10 +136,17 @@ def _executer_adaptateur(script: Path, system_id: str, payload: bytes,
         "PYTHONIOENCODING": "utf-8",
         "PYTHONHASHSEED": "0",
     }
+    command = [sys.executable, str(script)]
+    if require_os_sandbox:
+        try:
+            command = construire_commande_bwrap(script, workdir, sys.executable, env["PATH"])
+        except ErreurP122 as exc:
+            raise ErreurP118("sandbox_systeme_requis_indisponible:" + str(exc)) from exc
+        env = None
     start = time.perf_counter()
     try:
         process = subprocess.run(
-            [sys.executable, str(script)],
+            command,
             input=payload,
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
@@ -189,7 +198,8 @@ def _ecrire_json(path: Path, value: Any) -> str:
 
 
 def executer_comparaison_m_a(cases_path, references_path, output_dir,
-                             timeout_seconds: int = 90, provenance_registry_path=None) -> dict:
+                             timeout_seconds: int = 90, provenance_registry_path=None,
+                             require_os_sandbox: bool = False) -> dict:
     cases_path = Path(cases_path)
     references_path = Path(references_path)
     output_dir = Path(output_dir)
@@ -221,14 +231,14 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
         work_m.mkdir()
         work_a.mkdir()
         pred_m, run_m, bytes_m = _executer_adaptateur(
-            M_SCRIPT, "M", payload, work_m, timeout_seconds
+            M_SCRIPT, "M", payload, work_m, timeout_seconds, require_os_sandbox
         )
         path_m = output_dir / "predictions_M.jsonl"
         path_m.write_bytes(bytes_m)
         hash_m = _sha(path_m.read_bytes())
 
         pred_a, run_a, bytes_a = _executer_adaptateur(
-            A_SCRIPT, "A", payload, work_a, timeout_seconds
+            A_SCRIPT, "A", payload, work_a, timeout_seconds, require_os_sandbox
         )
         path_a = output_dir / "predictions_A.jsonl"
         path_a.write_bytes(bytes_a)
@@ -307,11 +317,13 @@ def executer_comparaison_m_a(cases_path, references_path, output_dir,
             "separate_subprocesses": True,
             "separate_temporary_workdirs": True,
             "references_path_passed_to_predictors": False,
-            "network_disabled": False,
-            "os_sandbox_proven": False,
+            "network_disabled": bool(require_os_sandbox),
+            "os_sandbox_proven": bool(require_os_sandbox),
+            "sandbox_backend": "bubblewrap" if require_os_sandbox else None,
             "qualification": (
-                "Sous-processus et répertoires temporaires uniquement ; "
-                "l'accès réseau n'est pas désactivé par P118."
+                "Les deux adaptateurs ont terminé via bubblewrap."
+                if require_os_sandbox else
+                "Sous-processus uniquement ; réseau non désactivé."
             ),
         },
         "claims": {
@@ -341,11 +353,12 @@ def main(argv=None) -> int:
     parser.add_argument("--output-dir", required=True)
     parser.add_argument("--timeout-seconds", type=int, default=90)
     parser.add_argument("--provenance-registry", default=None)
+    parser.add_argument("--require-os-sandbox", action="store_true")
     args = parser.parse_args(argv)
     try:
         result = executer_comparaison_m_a(
             args.cases, args.references, args.output_dir, args.timeout_seconds,
-            args.provenance_registry
+            args.provenance_registry, args.require_os_sandbox
         )
     except (OSError, ErreurP118, ValueError, TypeError, KeyError) as exc:
         print("ERREUR P118 : " + str(exc), file=sys.stderr)

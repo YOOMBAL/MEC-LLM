@@ -152,11 +152,12 @@ def _valider_references(references: list[dict], case_ids: set[str]) -> dict[str,
             raise ErreurP117("expected_champs_invalides")
         if type(expected["abstain"]) is not bool:
             raise ErreurP117("expected_abstain_booleen_requis")
-        dims = _valider_dimensions(expected["dimensions"])
-        if expected["abstain"] and dims:
-            raise ErreurP117("abstention_attendue_ne_doit_pas_exiger_dimensions")
-        if not expected["abstain"] and not dims:
-            raise ErreurP117("sens_determine_doit_avoir_dimensions_attendues")
+        if expected["abstain"]:
+            if expected["dimensions"] != {}:
+                raise ErreurP117("abstention_attendue_ne_doit_pas_exiger_dimensions")
+            dims = {}
+        else:
+            dims = _valider_dimensions(expected["dimensions"])
         resultat[cid] = {"abstain": expected["abstain"], "dimensions": dims}
     return resultat
 

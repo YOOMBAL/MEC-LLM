@@ -8,13 +8,14 @@ from pathlib import Path
 import sys
 
 _ROOT = Path(__file__).resolve().parents[1]
-for _name in ("d5_p109", "d5_p110", "d5_p111"):
+for _name in ("d5_p109", "d5_p110", "d5_p111", "d5_p113"):
     _path = str(_ROOT / _name)
     if _path not in sys.path:
         sys.path.insert(0, _path)
 import adaptateurs_baselines as p109
 import extracteur_surface_fr as p110
 from evaluateur_comparatif import comparer_systemes
+from analyseur_incertitude import analyser_incertitude
 
 SCHEMA = "MEC-LLM-D5-P112-v1"
 class ErreurP112(ValueError):
@@ -57,7 +58,9 @@ def _verifier_schema(items, champs, source):
     return ids
 
 def _ecrire_json(path: Path, value):
-    path.write_text(json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+    data = (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode("utf-8")
+    path.write_bytes(data)
+    return _sha(data)
 
 def _ecrire_predictions(path: Path, predictions):
     payload = "".join(json.dumps(x, ensure_ascii=False, sort_keys=True) + "\n" for x in predictions)
@@ -130,6 +133,11 @@ def executer_campagne(train_path, surfaces_path, references_path, output_dir,
         raise ErreurP112("reference_label_non_vide_requis")
 
     report = comparer_systemes(eval_cases, references, predictions, partition, train_cases)
+    statistical_report = analyser_incertitude(
+        eval_cases, references, predictions, partition, train_cases
+    )
+    report_hash = _ecrire_json(output_dir / "rapport_comparatif.json", report)
+    statistical_hash = _ecrire_json(output_dir / "analyse_statistique.json", statistical_report)
     manifest = {
         "schema": SCHEMA,
         "partition": partition,
@@ -140,6 +148,10 @@ def executer_campagne(train_path, surfaces_path, references_path, output_dir,
             "b2_model": _sha(b2_model_bytes) if b2_model_bytes is not None else None,
         },
         "prediction_sha256": prediction_hashes,
+        "output_sha256": {
+            "rapport_comparatif": report_hash,
+            "analyse_statistique": statistical_hash,
+        },
         "execution_order": [
             "lecture_train_et_surfaces_sans_references",
             "construction_des_modeles_et_predictions",
@@ -153,9 +165,13 @@ def executer_campagne(train_path, surfaces_path, references_path, output_dir,
             "synthetic_or_real_data": "non_déterminé_par_le_lanceur",
         },
     }
-    _ecrire_json(output_dir / "rapport_comparatif.json", report)
     _ecrire_json(output_dir / "manifest_experience.json", manifest)
-    return {"report": report, "manifest": manifest, "output_dir": str(output_dir)}
+    return {
+        "report": report,
+        "statistical_report": statistical_report,
+        "manifest": manifest,
+        "output_dir": str(output_dir),
+    }
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Lanceur de campagne D5-P112.")

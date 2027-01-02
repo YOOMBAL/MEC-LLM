@@ -140,6 +140,8 @@ def auditer_preparation(manifeste, catalogue_cas, documents, politique_licences,
     doc_ids = {d.get("document_id") for d in docs if isinstance(d, dict)}
     if not docs:
         bloquer("DOCUMENTS_SOURCES_ABSENTS")
+    elif len(doc_ids) < 4:
+        bloquer("MOINS_DE_QUATRE_DOCUMENTS_SOURCES")
     if any(item.get("document_id") not in doc_ids for item in catalogue if isinstance(item, dict)):
         bloquer("DOCUMENT_SOURCE_CAS_INCONNU")
     try:

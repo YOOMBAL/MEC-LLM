@@ -72,10 +72,16 @@ def diagnostiquer_hypothese(hypothese: Mapping, observations: list[dict]) -> dic
         if partition not in PARTITIONS:
             raise ErreurP105("partition_inconnue")
         ref = _texte(o, "reference_preuve")
+        if ref in references_vues:
+            raise ErreurP105("reference_preuve_dupliquee")
+        references_vues.add(ref)
         if ref in references_partition and references_partition[ref] != partition:
             raise ErreurP105("reference_partagee_entre_partitions")
         references_partition[ref] = partition
         _texte(o, "groupe_source")
+        independance = o.get("independance_declaree", False)
+        if not isinstance(independance, bool):
+            raise ErreurP105("independance_declaree_booleen_requis")
         if not isinstance(o.get("antecedent_present"), bool) or not isinstance(o.get("consequent_present"), bool):
             raise ErreurP105("indicateurs_presence_booleens_requis")
         _texte(o, "forme")

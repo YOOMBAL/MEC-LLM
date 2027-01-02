@@ -1,7 +1,7 @@
 name: D5 research integrity checks
 # Integrity and regression checks for the experimental D5 line.
 # P114 preflight validates independent VAL requirements without exposing its contents.
-# P120 cluster bootstrap includes both estimable and missing-provenance integration tests.
+# P120 integration fixture JSONL delimiters normalized for two-document cluster test.
 
 on:
   push:

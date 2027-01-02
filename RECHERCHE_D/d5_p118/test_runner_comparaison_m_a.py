@@ -99,6 +99,24 @@ class TestsP118(unittest.TestCase):
             manifest["outputs_sha256"]["bootstrap_documentaire_M_A"], actual
         )
 
+    def test_bootstrap_estimates_when_two_document_ids_are_supplied(self):
+        self.cases.write_text(
+            '{"case_id":"C1","input":"Mamadou dort.","partition":"DEV",'
+            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-001"}\\n'
+            '{"case_id":"C2","input":"Fatou mange.","partition":"DEV",'
+            '"category":"TRANSFERT_STRUCTUREL","document_id":"DOC-002"}\\n',
+            encoding="utf-8",
+        )
+        self.refs.write_text(
+            '{"case_id":"C1","expected":{"abstain":false,"dimensions":{"D1":{"evenements":[{"verbe":"dormir","agent":"Mamadou"}]}}}}\\n'
+            '{"case_id":"C2","expected":{"abstain":false,"dimensions":{"D1":{"evenements":[{"verbe":"manger","agent":"Fatou"}]}}}}\\n',
+            encoding="utf-8",
+        )
+        result = self.execute()
+        self.assertEqual(result["cluster_report"]["status"], "ESTIMATED_CLUSTER_BOOTSTRAP")
+        self.assertEqual(result["cluster_report"]["cluster_count"], 2)
+        self.assertIn("strict_accuracy", result["cluster_report"])
+
     def test_document_id_is_metadata_not_predictor_input(self):
         self.cases.write_text(
             '{"case_id":"C1","input":"Mamadou dort.","partition":"DEV",'
